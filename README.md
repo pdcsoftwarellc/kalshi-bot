@@ -99,11 +99,11 @@ place an order.
 | Tennis dip, 80–90¢ | First-round qualifying favourite at 80–90¢ before play: bids 10¢ and 20¢ below the pre-match price | Yes, trial budget |
 | Women's college dip, 80–90¢ | Women's college favourite at 80–90¢ before play: a bid 15¢ below the pre-match price | Yes, trial budget |
 | Tennis pre-match | Buy a qualifying-round favourite at 90¢+ at the ask before play | No |
-| NBA late favourite | Fourth quarter or overtime, leader ahead by 6+, ask 97–99¢: buy at the ask, or bid 1¢ below | Only with `--live-rules tennis_dip nba_take` |
+| NBA late favourite | With a fourth-quarter or overtime lead of 6+ and an ask of 97–99¢, buy at the ask or rest a paper bid 1¢ below for three minutes | Only the taker order can go live with `nba_take` |
 | College basketball dip | The three tennis dip bids on men's college games | The 80¢ bid only |
 | Women's college basketball dip | The same three bids on women's college games | The 80¢ bid only |
 | NBA and college volleyball dips | The same three bids on NBA pre-game favourites and women's college volleyball | No |
-| College basketball underdog | Buy a men's college underdog priced 35–50¢ at the ask within ten minutes of the start | Yes, its own trial budget |
+| College basketball underdog | In the ten minutes before tip, buy the 35–50¢ underdog at the cheaper available ask across the two team books | Yes, its own trial budget |
 | Ladder and just-in-time rows | For every dip family: bids at 75¢, 70¢ and 60¢, and the 80¢ bid placed only once the ask falls to 88¢. `report` also shows the 80¢ bid's return at 300 contracts with fills limited to the first 20 minutes | The just-in-time bid only, in men's college basketball and first-round qualifying tennis, and only when the game has no other real order (see one real order per game) |
 | Nightly basket | Buy every 90¢+ basketball favourite at the ask within ten minutes of the start | No |
 
@@ -125,7 +125,8 @@ already on the exchange stay there until the match ends or they are cancelled by
   to the size displayed at the ask. Positions are held to the exchange settlement value.
 - State and a journal are kept in `data/paper/`, so a restart resumes. A match that starts
   while the trader is not running is skipped, because its pre-match price was not observed.
-- Run only one copy against a state folder.
+- Each runner locks its own ledger at startup. The sports and mentions runners can share the
+  state folder, and reports can read their snapshots while trading continues.
 - With Kalshi credentials in `.env`, the trader also follows the markets waiting on a
   just-in-time bid over Kalshi's WebSocket price stream (`paper/stream.py`) and acts within
   about a second. If the stream drops, the pass-by-pass polling does the same job more
@@ -139,12 +140,20 @@ already on the exchange stay there until the match ends or they are cancelled by
   --max-loss 15` by default). The `STOP` file stops it too.
   It places the same pair on Netflix chart and reality TV markets (`wide_no`,
   `wide_mirror`); the NO bid is real under the same limits, the mirror never is.
+- The paper earnings trial tracks the side that won on the same phrase at the issuer's previous call.
+  Five consecutive S&P 500 closes below their respective 200-session averages pause new entries.
+  Five above resume them. Missing or stale index data skips the entry. The report tracks the
+  skipped signals separately and deducts 1¢ per simulated fill from the trial and its controls.
+  Review after 30 completed calls. Compare net profit per eligible word with always bidding YES
+  and always bidding NO on those same words, counting an unfilled bid as zero. Check the result
+  by call so that one issuer with many words cannot obscure a loss elsewhere.
 - Trial rules are unproven rules trading real money at the smallest size. They have their own
   cap (`--max-trial-exposure 20`), so they cannot use the cash of the proven rules. The underdog
   rule fires on many games a night, so it has a cap of its own (`--max-underdog-exposure 20`).
-- One real order per game. When several live rules fire on one game, the resting dip bid keeps it,
-  then its just-in-time copy, then the trial rules. A lower-ranked rule is skipped; a higher-ranked
-  one cancels an unfilled lower-ranked order first. A filled order stays, since it cannot be undone.
+- The first real fill, including a partial fill, takes the game's entire slot across sports rules.
+  A higher-priority bid can replace an unfilled order once the exchange confirms it closed empty.
+  An unconfirmed submission reserves its stake while the trader looks it up. The optional
+  `--max-game-exposure DOLLARS` caps entry principal before fees and rounds the size down to whole contracts.
 - `--contracts` sizes every live order. `--size cbb=30 --size wcbb=10 --size tennis=60` sets a
   larger size for one proven family; trial rules always keep `--contracts`.
 - `report` also shows the weekly pre-game gap of every 90¢+ favourite the trader priced (the

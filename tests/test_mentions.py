@@ -68,6 +68,17 @@ def test_tight_or_one_sided_books_are_retried_then_dropped(tmp_path):
     assert not book.state["orders"] and book.state["queue"][ticker]["looks"] == 1
 
 
+def test_legacy_midpoint_reconstructed_from_each_sides_bid():
+    rows = [
+        dict(family="earnings calls", event="E", rule="mention_"+side, side=side,
+             price=price, spread=8, status="open")
+        for side, price in (("yes", 17), ("yes", 16), ("no", 77), ("no", 78))
+    ]
+    table = summary(rows)
+    for side in ("no", "yes"):
+        assert table[f"non-sports, YES 20-80c | mention_{side}"]["orders"] == 1
+
+
 class FakeBroker:
     contracts, max_exposure, max_loss = 3, 4, 15
 

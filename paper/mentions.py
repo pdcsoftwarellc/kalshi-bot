@@ -16,6 +16,12 @@ least 2c wide, once:
   mention_no      a NO bid one cent above the best NO bid
   mention_mirror  the control: a YES bid one cent above the best YES bid
 
+For earnings, the paper repeat-phrase trial chooses the side that settled on
+the previous call for the same issuer and exact phrase. It skips new entries
+after five S&P 500 closes below their 200-session averages, until five close
+above. Missing or stale index data also skips the trial. The existing pair
+of bids provides a same-market control and records what skipped signals did.
+
 Both rest until the market closes and are held to settlement. A bid counts as
 filled only when a trade prints strictly below it. If YES is overpriced the NO
 side should win and the mirror lose; a wide book alone would pay both.
@@ -40,7 +46,7 @@ trader without crowding it. State is saved after every change.
   .venv/bin/python -m paper.mentions report
 """
 import argparse
-from collections import defaultdict
+from collections import Counter, defaultdict
 from datetime import datetime, timedelta, timezone
 import json
 from pathlib import Path
@@ -53,7 +59,8 @@ import httpx
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from paper import rules
+from paper import earnings, rules
+from paper.ledger import ledger_writer
 from paper.broker import Broker, BrokerError
 from paper.trader import Api, interval, stamp
 
@@ -94,6 +101,7 @@ class Mentions:
         self.state = (json.loads(self.file.read_text()) if self.file.exists()
                       else dict(series=[], listed=0, next=0, queue={}, done=[], orders=[]))
         self.done = set(self.state["done"])
+        self.earnings = earnings.EarningsTrial(api)
 
     def save(self):
         self.state["done"] = sorted(self.done)
@@ -160,19 +168,37 @@ class Mentions:
         series = self.state["series"][self.state["next"] % len(self.state["series"])]
         self.state["next"] += 1
         today = datetime.fromtimestamp(now, timezone.utc).date()
-        for m in self.api.get("/markets", status="open", series_ticker=series, limit=1000).get("markets", []):
+        markets = self.api.get("/markets", status="open", series_ticker=series, limit=1000).get("markets", [])
+        is_earnings = series.startswith("KXEARNINGSMENTION")
+        terms = Counter((m["event_ticker"], earnings.phrase(m.get("yes_sub_title"))) for m in markets) if is_earnings else {}
+        for m in markets:
             day = event_day(m["event_ticker"])
             if m["ticker"] in self.done or m["ticker"] in self.state["queue"]:
                 continue
             if extra(m["ticker"]):
                 self.state["queue"][m["ticker"]] = dict(event=m["event_ticker"], day=str(day or ""), looks=0, look_at=0)
             elif day is not None and today <= day <= today+timedelta(days=1):
-                self.state["queue"][m["ticker"]] = dict(event=m["event_ticker"], day=str(day), looks=0, look_at=0)
+                item = dict(event=m["event_ticker"], day=str(day), looks=0, look_at=0)
+                if is_earnings:
+                    term = earnings.phrase(m.get("yes_sub_title"))
+                    item["earnings_repeat"] = ({"status": "ambiguous phrase"} if term and terms[(m["event_ticker"], term)] > 1
+                                               else self.earnings.match(m["event_ticker"], term, now))
+                self.state["queue"][m["ticker"]] = item
 
     def quote(self, ticker, now):
         """Place the simulated NO bid and its YES mirror if the book is two-sided and wide enough."""
         item = self.state["queue"][ticker]
+        started = time.monotonic()
+        signal = dict(item.get("earnings_repeat") or {})
+        if signal.get("side"):
+            today = datetime.fromtimestamp(now, timezone.utc).date()
+            if not today <= event_day(item["event"]) <= today + timedelta(days=1):
+                signal["status"] = "outside call window"
+            else:
+                signal.update(self.earnings.regime(now))
+                signal["status"] = {"clear": "paper entry", "bear": "bear skip", "unknown": "index unavailable"}[signal["regime"]]
         top = rules.top(self.api.get(f"/markets/{ticker}/orderbook"))
+        now += time.monotonic()-started               # a new bid cannot use prints from before receipt of its quote
         yes, no = top["yes"]["bid"], top["no"]["bid"]
         if yes is None or no is None or 100-yes-no < MIN_SPREAD:
             item.update(looks=item["looks"]+1, look_at=now+LOOK_AGAIN)   # one-sided or tight: look again later, then give up
@@ -187,6 +213,8 @@ class Mentions:
                                              yes_mid=(yes+100-no)/2,
                                              placed=now, seen=now, polled=now, checked=0, status="open", size_through=0.0))
             if rule in ("mention_no", "wide_no"):
+                if signal:
+                    self.state["orders"][-1]["earnings_repeat"] = signal
                 self.send(self.state["orders"][-1])
         self.done.add(ticker)
         del self.state["queue"][ticker]
@@ -263,7 +291,12 @@ def summary(orders):
             continue
         groups[("all non-sports", o["rule"])].append(o)
         # Where the edge sat in both research periods: mid-priced words and wide books.
-        if 20 <= o.get("yes_mid", 50) <= 80:
+        mid = o.get("yes_mid")
+        if mid is None:
+            # Both legacy bids were one cent inside the book on their own side.
+            side_mid = o["price"] - 1 + o["spread"] / 2
+            mid = side_mid if o["side"] == "yes" else 100 - side_mid
+        if LIVE_YES[0] <= mid <= LIVE_YES[1]:
             groups[("non-sports, YES 20-80c", o["rule"])].append(o)
         if o["spread"] >= 10:
             groups[("non-sports, spread 10c+", o["rule"])].append(o)
@@ -312,6 +345,17 @@ def report(out=OUT):
         if "unfilled_would_have_made_cents" in r:
             line += f'  unfilled would have made {r["unfilled_would_have_made_cents"]:+.1f}c'
         print(line)
+    repeat = earnings.trial_summary(state["orders"])
+    if not repeat:
+        print("  Earnings repeat | awaiting first forward observation")
+    for status, r in sorted(repeat.items()):
+        line = f'  Earnings repeat | {status} | {r["quoted"]} words across {r["calls"]} calls'
+        if r["finished"]:
+            label = "paper" if status == "paper entry" else "skipped signal replay"
+            line += (f', {r["finished"]} finished, {r["fills"]} fills, {label} ${r["repeat_cents"]/100:+.2f}, '
+                     f'always YES ${r["yes_cents"]/100:+.2f}, always NO ${r["no_cents"]/100:+.2f} '
+                     '(one contract per word, 1c per fill)')
+        print(line)
     return table
 
 
@@ -329,6 +373,11 @@ def main():
     if args.command == "report":
         report(args.dir)
         return
+    with ledger_writer(Path(args.dir)/"mentions.json"):
+        run(args)
+
+
+def run(args):
     broker = None
     if args.live:
         broker = Broker(args.contracts, args.max_exposure, args.max_loss, ("mention_no",))

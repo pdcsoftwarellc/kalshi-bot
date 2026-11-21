@@ -167,6 +167,75 @@ def test_nba_take_and_rest(tmp_path):
     assert rest["status"] == "expired" and "net" not in rest
 
 
+@pytest.mark.parametrize("fills", [True, False])
+def test_nba_rest_window_survives_restart_and_late_poll(tmp_path, fills):
+    api = FakeApi()
+    event = "KXNBAGAME-26NOV17CHALAL"
+    ticker = event+"-CHA"
+    api.listing[ticker] = market(ticker, 2, 3)
+    api.books[ticker] = book(2, 3)
+    api.states[event] = dict(status="inprogress", period=4, home_points=90, away_points=70)
+    Trader(api, tmp_path).step(T0)
+
+    trader = Trader(api, tmp_path)
+    _, rest = trader.state["orders"]
+    assert rest["expires_at"] == T0+180
+    api.tape[ticker] = [
+        dict(trade(T0-1, 6), taker_side="yes"),
+        dict(trade(T0+30, 6), taker_side="no"),                    # buyer of our side
+        dict(trade(T0+60, 6), taker_side="yes", is_block_trade=True),
+        dict(trade(T0+90, 3), taker_side="yes"),                   # touch at 97c
+        dict(trade(T0+180, 6), taker_side="yes"),                  # expires before this print
+        dict(trade(T0+200, 6), taker_side="yes"),
+    ]
+    if fills:
+        api.tape[ticker].append(dict(trade(T0+179.5, 6, 4), taker_side="yes"))
+    trader.step(T0+250)
+    assert rest["status"] == ("filled" if fills else "expired")
+    assert rest["size_through"] == (4 if fills else 0)
+    assert rest["touched_at"] == T0+90
+    row = summary([rest])["nba_rest (validated)"]
+    assert row["waiting"] == 0 and "unfilled_win_rate" not in row
+
+    api.states[event]["status"] = "final"                          # still listed, both orders need the same game state
+    api.settled[ticker] = dict(status="finalized", settlement_value_dollars="0.0000", settlement_ts=iso(T0+600))
+    trader.step(T0+700)
+    assert rest["payout"] == 1
+    if fills:
+        assert (rest["status"], rest["net"], rest["size"], rest["size_window"]) == ("settled", 3, 4, 4)
+    else:
+        assert rest["status"] == "expired" and "net" not in rest
+        assert summary([rest])["nba_rest (validated)"]["hours_funded"] == pytest.approx(0.05)
+
+    legacy = dict(rest)
+    del legacy["expires_at"]
+    assert len(summary([rest, legacy])) == 2                        # the old until-close rule has its own row
+
+
+def test_nba_rest_starts_when_the_book_is_observed(tmp_path, monkeypatch):
+    api = FakeApi()
+    event = "KXNBAGAME-26NOV17CHALAL"
+    ticker = event+"-CHA"
+    api.listing[ticker] = market(ticker, 2, 3)
+    api.books[ticker] = book(2, 3)
+    api.states[event] = dict(status="inprogress", period=4, home_points=90, away_points=70)
+    api.tape[ticker] = [dict(trade(T0+5, 6), taker_side="yes")]
+    clock = [T0]
+    get = api.get
+
+    def delayed_read(path, **params):
+        if path.endswith("/orderbook"):
+            clock[0] += 10
+        return get(path, **params)
+
+    monkeypatch.setattr(api, "get", delayed_read)
+    monkeypatch.setattr("paper.trader.time.time", lambda: clock[0])
+    trader = Trader(api, tmp_path)
+    trader.step()
+    _, rest = trader.state["orders"]
+    assert (rest["placed"], rest["expires_at"], rest["status"]) == (T0+10, T0+190, "open")
+
+
 class FakeBroker:
     contracts, max_exposure, max_loss, rules = 5, 10, 30, ("tennis_dip", "cbb_dip", "nba_take")
     max_trial = 6
@@ -175,7 +244,7 @@ class FakeBroker:
     def __init__(self):
         self.sent, self.fills = [], {}
 
-    def buy(self, ticker, side, price, count, rest, post_only=False):
+    def buy(self, ticker, side, price, count, rest, post_only=False, client_order_id=None):
         self.sent.append((ticker, side, price, count, rest))
         order_id = f"o{len(self.sent)}"
         self.fills[order_id] = 0 if rest else count
@@ -189,7 +258,11 @@ class FakeBroker:
 
     def order(self, order_id):
         filled = self.fills[order_id]
-        return dict(status="executed", filled=filled, remaining=0, cost=filled*.98, fees=.01 if filled else 0)
+        _, _, _, count, rest = self.sent[int(order_id[1:])-1]
+        status = ("canceled" if order_id in getattr(self, "cancelled", [])
+                  else "resting" if rest and filled < count else "executed")
+        return dict(status=status, filled=filled, remaining=count-filled if status == "resting" else 0,
+                    cost=filled*.98, fees=.01 if filled else 0)
 
 
 def test_live_orders_follow_the_validated_rules_and_limits(tmp_path):
@@ -582,7 +655,7 @@ def test_one_real_order_per_game_goes_to_the_higher_ranked_rule(tmp_path):
     trader.send(dog, available=100)                  # filled at once, so the dip that follows cannot cancel it
     later = trader.order(T0, rule="cbb_dip", event="E2", ticker="E2-A", **common)
     trader.send(later)
-    assert "order_id" in later["live"] and not dog["live"].get("cancelled")
+    assert "live" not in later and not dog["live"].get("cancelled")
 
     low = trader.order(T0, rule="wcbb_low_rel15", event="E3", ticker="E3-A", **dict(common, price=72))
     trader.send(low)                                 # resting, unfilled: the proven dip bid replaces it
@@ -591,3 +664,77 @@ def test_one_real_order_per_game_goes_to_the_higher_ranked_rule(tmp_path):
     trader.send(wdip)
     assert low["live"]["cancelled"] and broker.cancelled == [low["live"]["order_id"]] and "order_id" in wdip["live"]
     assert exposure > 0 and trader.exposure("trial") == 0
+
+
+@pytest.mark.parametrize("after_cancel", ["partial", "still resting", "unconfirmed"])
+def test_replacement_requires_confirmed_zero_fill(tmp_path, after_cancel):
+    from paper.broker import BrokerError
+
+    broker = FakeBroker()
+    broker.rules = ("cbb_dip", "cbb_dip_jit")
+    trader = Trader(FakeApi(), tmp_path, broker)
+    fields = dict(event="E", ticker="E-A", kind="rest", tier="validated", side="no", price=80)
+    first = trader.order(T0, rule="cbb_dip_jit", **fields)
+    trader.send(first)
+    broker.max_exposure = 4
+    read = broker.order
+
+    def reconcile(order_id):
+        if after_cancel == "unconfirmed":
+            raise BrokerError("temporarily unavailable")
+        result = read(order_id)
+        if after_cancel == "partial":
+            result.update(filled=1, status="canceled")
+        else:
+            result.update(status="resting")
+        return result
+
+    broker.order = reconcile
+    for i in (1, 2):
+        trader.send(trader.order(T0+i, rule="cbb_dip", **fields))
+    assert len(broker.sent) == 1
+    assert trader.exposure() == (0.8 if after_cancel == "partial" else 4.0)
+
+
+def test_game_principal_cap_and_interrupted_submission(tmp_path):
+    from paper.broker import BrokerError
+
+    broker = FakeBroker()
+    broker.rules = ("cbb_dip", "cbb_dip_jit")
+    broker.game_cents = 161
+    trader = Trader(FakeApi(), tmp_path, broker)
+    fields = dict(event="E", ticker="E-A", kind="rest", tier="validated", side="no", price=80)
+
+    def interrupted(ticker, side, price, count, rest, client_order_id):
+        assert count == 2
+        saved = Trader(FakeApi(), tmp_path).state["orders"][0]
+        assert saved["live"]["pending_id"] == client_order_id
+        raise BrokerError("acknowledgement unavailable")
+
+    broker.buy = interrupted
+    trader.send(trader.order(T0, rule="cbb_dip_jit", **fields))
+    trader = Trader(FakeApi(), tmp_path, broker)
+    assert trader.exposure() == 1.60
+    trader.send(trader.order(T0+1, rule="cbb_dip", **fields))
+    assert "live" not in trader.state["orders"][-1]
+    broker.find_order = lambda ticker, client_id: dict(order_id="original", fill_count="1.0")
+    first = trader.state["orders"][0]
+    trader.recover_submission(first)
+    assert first["live"]["order_id"] == "original" and "pending_id" not in first["live"]
+    trader.send(trader.order(T0+2, rule="cbb_dip", **fields))
+    assert "live" not in trader.state["orders"][-1]
+
+
+@pytest.mark.parametrize(("alternate_size", "picked"), [(3, "B"), (0.5, "A")])
+def test_underdog_routes_equivalent_side_with_tradable_size(tmp_path, alternate_size, picked):
+    api, broker = FakeApi(), FakeBroker()
+    trader = Trader(api, tmp_path, broker)
+    event = "KXNCAAMBGAME-26NOV18AB"
+    a, b = market(event+"-A", 56, 58), market(event+"-B", 42, 43)
+    trader.pairs[event] = [a, b]
+    trader.state["watch"][event] = [[T0+n, 57] for n in range(12)]
+    api.books = {a["ticker"]: book(56, 58), b["ticker"]: book(42, 43, alternate_size)}
+    broker.rules = ("cbb_underdog",)
+    trader.underdog(event, a, T0+20)
+    ticker, side, price, count, _ = broker.sent[0]
+    assert (ticker, side, price, count) == ((b["ticker"], "yes", 43, 3) if picked == "B" else (a["ticker"], "no", 44, 5))

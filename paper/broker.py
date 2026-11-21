@@ -16,6 +16,10 @@ class BrokerError(RuntimeError):
     pass
 
 
+class OrderRejected(BrokerError):
+    """The exchange definitively rejected the submission."""
+
+
 class Broker:
     def __init__(self, contracts, max_exposure, max_loss, rules=("tennis_dip", "cbb_dip", "wcbb_dip", "tennis_dip_jit", "cbb_dip_jit"),
                  max_trial=0, max_underdog=0):
@@ -31,15 +35,28 @@ class Broker:
         headers = self.signer._auth_headers(method, "/trade-api/v2"+endpoint)
         r = self.client.request(method, config.KALSHI_PROD_BASE+endpoint, params=params, json=body, headers=headers)
         if r.status_code >= 400:
-            raise BrokerError(f"{method} {endpoint}: HTTP {r.status_code} {r.text[:200]}")
+            error = (OrderRejected if method == "POST" and 400 <= r.status_code < 500
+                     and r.status_code not in (408, 409, 499) else BrokerError)
+            raise error(f"{method} {endpoint}: HTTP {r.status_code} {r.text[:200]}")
         return r.json()
 
     def balance(self):
         return float(self.call("GET", "/portfolio/balance")["balance_dollars"])
 
-    def buy(self, ticker, side, price, count, rest, post_only=False):
+    def find_order(self, ticker, client_order_id):
+        cursor = ""
+        while True:
+            page = self.call("GET", "/portfolio/orders", params=dict(ticker=ticker, limit=200, cursor=cursor))
+            for order in page["orders"]:
+                if order.get("client_order_id") == client_order_id:
+                    return dict(order_id=order["order_id"], fill_count=order["fill_count_fp"])
+            cursor = page.get("cursor")
+            if not cursor:
+                return None
+
+    def buy(self, ticker, side, price, count, rest, post_only=False, client_order_id=None):
         """Buy `count` contracts of `side` at up to `price` cents. Resting orders stay until the market closes."""
-        body = dict(ticker=ticker, client_order_id=f"rules-{uuid.uuid4()}",
+        body = dict(ticker=ticker, client_order_id=client_order_id or f"rules-{uuid.uuid4()}",
                     side="bid" if side == "yes" else "ask",
                     price=f"{(price if side == 'yes' else 100-price)/100:.4f}", count=f"{count:.2f}",
                     time_in_force="good_till_canceled" if rest else "immediate_or_cancel",
@@ -48,10 +65,10 @@ class Broker:
             return self.call("POST", "/portfolio/events/orders", body=body)
         except httpx.RequestError as exc:
             # The request may or may not have reached the exchange. Never resend: look for it instead.
-            for o in self.call("GET", "/portfolio/orders", params=dict(ticker=ticker, limit=200)).get("orders", []):
-                if o.get("client_order_id") == body["client_order_id"]:
-                    return dict(order_id=o["order_id"], fill_count=o["fill_count_fp"], remaining_count=o["remaining_count_fp"])
-            raise BrokerError(f"order for {ticker} was not accepted ({type(exc).__name__})") from exc
+            found = self.find_order(ticker, body["client_order_id"])
+            if found:
+                return found
+            raise BrokerError(f"order for {ticker} is unconfirmed ({type(exc).__name__})") from exc
 
     def order(self, order_id):
         """Filled contracts, dollars paid and fees for one order."""

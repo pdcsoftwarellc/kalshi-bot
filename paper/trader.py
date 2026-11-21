@@ -18,7 +18,7 @@ few markets with an order) the order book and the trade record.
   tennis prematch  first-round qualifying favourite at 90c+: buy at the ask before play
   nba take         4th quarter or overtime, leader ahead by 6+ with its ask at
                    97-99c: buy at the ask, limited to the size displayed there
-  nba rest         the same signal, a bid 1c below the ask instead
+  nba rest         the same signal, a bid 1c below the ask for three minutes
   cbb dip (...)    men's college basketball, the same three dip bids as tennis
   wcbb dip (...)   women's college basketball, the same three dip bids
   nba / vball dip  the same on NBA pre-game favourites and women's college volleyball
@@ -54,6 +54,8 @@ State is saved after every pass, so a restart resumes where it stopped.
   .venv/bin/python -m paper.trader report
 """
 import argparse
+from decimal import Decimal, InvalidOperation
+import uuid
 from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 import json
@@ -70,7 +72,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 import config
 from paper import rules
-from paper.broker import Broker, BrokerError
+from paper.ledger import ledger_writer
+from paper.broker import Broker, BrokerError, OrderRejected
 from paper.stream import Stream
 
 OUT = ROOT / "data/paper"
@@ -83,6 +86,9 @@ DIPS = {"KXWTAMATCH": ("tennis", "validated"), "KXATPCHALLENGERMATCH": ("tennis"
 TRIAL_RULES = ("tennis_low_rel10", "tennis_low_rel20", "wcbb_low_rel15", "cbb_underdog")   # real at the smallest size, on their own budget
 OWN_BUDGET = ("cbb_underdog",)                  # trial rules that fire often enough to crowd the others: capped apart
 LIVE_RULES = ("tennis_dip", "cbb_dip", "wcbb_dip", "tennis_dip_jit", "cbb_dip_jit", *TRIAL_RULES)       # sent as real orders unless --live-rules says otherwise
+
+
+TERMINAL_ORDER = {"executed", "canceled", "cancelled"}
 
 
 def rank(rule):
@@ -101,6 +107,7 @@ WINDOW, SIZED, SHARE = 1200, 300, .25         # fill window after the first prin
 UNDERDOG = (35, 50)                             # men's college basketball underdogs bought on paper before the start
 LOW = {"tennis": (10, 20), "wcbb": (15,)}       # trial rules: cents below the pre-match price, for 80-90c favourites
 NBA = "KXNBAGAME"
+NBA_REST_SECONDS = 180
 BASKET, BASKET_LEAD = ("cbb", "wcbb", "nba"), 600     # families bought before the start, and how long before
 SLOW_POLL, NEAR, STALE_QUOTES, SETTLE_POLL, HORIZON = 300, 8, 600, 60, 12*3600
 CLIP = 100                                    # contracts per trade for the dollar figures
@@ -185,10 +192,11 @@ class Trader:
                 out[ids[row["milestone_id"]]] = row.get("details") or {}
         return out
 
-    def trades(self, ticker, since):
+    def trades(self, ticker, since, until=None):
         rows, cursor = [], ""
+        end = {"max_ts": math.ceil(until)} if until is not None else {}
         while True:
-            page = self.api.get("/markets/trades", ticker=ticker, min_ts=int(since), limit=1000, cursor=cursor)
+            page = self.api.get("/markets/trades", ticker=ticker, min_ts=int(since), limit=1000, cursor=cursor, **end)
             rows += page.get("trades", [])
             cursor = page.get("cursor")
             if not cursor or not page.get("trades"):
@@ -215,14 +223,16 @@ class Trader:
 
     # ---- live orders -------------------------------------------------------------------------
 
-    def exposure(self, budget="proven"):
+    def exposure(self, budget="proven", except_event=None):
         """Dollars committed to unsettled live orders drawing on one budget, resting orders in full."""
         total = 0.0
         for o in self.state["orders"]:
+            if o["event"] == except_event:
+                continue
             live = o.get("live") or {}
-            if "order_id" in live and "pnl" not in live and budget_of(o["rule"]) == budget:
-                resting = o["kind"] == "rest" and o["status"] in ("open", "filled") and not live.get("cancelled")
-                total += (live["count"] if resting else live["filled"])*o["price"]/100
+            if ("order_id" in live or "pending_id" in live) and "pnl" not in live and budget_of(o["rule"]) == budget:
+                reserved = "pending_id" in live or (o["kind"] == "rest" and live.get("exchange_status") not in TERMINAL_ORDER)
+                total += (live["count"] if reserved else live["filled"])*o["price"]/100
         return total
 
     def realized(self):
@@ -230,54 +240,91 @@ class Trader:
 
     def send(self, o, available=None):
         """Place the real order behind a simulated one, when live trading is on and the limits allow."""
+        prior = o.get("live") or {}
+        if "pending_id" in prior or "order_id" in prior:
+            return
         budget = budget_of(o["rule"])                   # unproven rules: real, but they cannot use the proven rules' cash
         trial = budget != "proven"
         if not self.broker or o["rule"] not in self.broker.rules or not (trial or o["tier"] == "validated"):
             return                                     # all else is simulated
         size = self.broker.contracts if trial else getattr(self.broker, "sizes", {}).get(o["rule"].split("_")[0], self.broker.contracts)
         count = size if available is None else min(size, int(available))
+        ceiling = getattr(self.broker, "game_cents", None)
+        if ceiling is not None:
+            count = min(count, ceiling // o["price"])
         cost = count*o["price"]/100
         room = dict(proven=self.broker.max_exposure, trial=self.broker.max_trial, underdog=self.broker.max_underdog)[budget]
         why = ("STOP file present" if (self.out/"STOP").exists()
                else "loss limit reached" if self.realized() <= -self.broker.max_loss
-               else "exposure limit" if self.exposure(budget)+cost > room
-               else "nothing displayed" if count < 1 else None)
+               else "exposure limit" if self.exposure(budget, except_event=o["event"])+cost > room
+               else "size below one contract" if count < 1 else None)
         if why:
             self.log("live_skip", id=o["id"], event=o["event"], why=why)
             return
         if not self.one_per_game(o):
             return
+        if self.exposure(budget)+cost > room:
+            self.log("live_skip", id=o["id"], event=o["event"], why="exposure limit")
+            return
+        # A restart between the POST and the next pass must still reserve the stake.
+        client_id = f"rules-{uuid.uuid4()}"
+        o["live"] = dict(pending_id=client_id, count=count, filled=0)
+        self.save()
         try:
-            sent = self.broker.buy(o["ticker"], o["side"], o["price"], count, rest=o["kind"] == "rest")
+            sent = self.broker.buy(o["ticker"], o["side"], o["price"], count, rest=o["kind"] == "rest",
+                                   client_order_id=client_id)
+            o["live"] = dict(order_id=sent["order_id"], count=count, filled=float(sent.get("fill_count") or 0))
         except (BrokerError, httpx.HTTPError, KeyError, ValueError) as exc:
-            o["live"] = dict(error=str(exc)[:200])
+            if isinstance(exc, OrderRejected):
+                o["live"] = {}
+            o["live"]["error"] = str(exc)[:200]
+            self.save()
             self.log("live_error", id=o["id"], event=o["event"], error=o["live"]["error"])
             return
-        o["live"] = dict(order_id=sent["order_id"], count=count, filled=float(sent.get("fill_count") or 0))
+        self.save()
         self.log("live_order", id=o["id"], event=o["event"], side=o["side"], price=o["price"], count=count,
                  filled=o["live"]["filled"])
 
     def one_per_game(self, o):
-        """One real order per game. A rule ranked no higher than the game's existing real order is skipped;
-        a higher-ranked one cancels an unfilled lower one first. A filled lower one stays (it cannot be undone)."""
-        others = [x for x in self.state["orders"] if x is not o and x["event"] == o["event"]
-                  and "order_id" in (x.get("live") or {}) and "pnl" not in x["live"] and not x["live"].get("cancelled")]
-        held = [x for x in others if rank(x["rule"]) <= rank(o["rule"])]
-        if held:
-            self.log("live_skip", id=o["id"], event=o["event"], why=f'game already has a real order ({held[0]["rule"]})')
-            return False
-        for x in others:
+        """Allow a replacement only after the exchange confirms the previous order closed empty."""
+        replace = []
+        for x in self.state["orders"]:
+            if x is o or x["event"] != o["event"]:
+                continue
+            live = x.get("live") or {}
+            if "pending_id" in live or live.get("filled", 0) > 0:
+                self.log("live_skip", id=o["id"], event=o["event"], why=f'game already committed ({x["rule"]})')
+                return False
+            if "order_id" not in live or "pnl" in live or live.get("exchange_status") in TERMINAL_ORDER:
+                continue
+            if rank(x["rule"]) <= rank(o["rule"]):
+                self.log("live_skip", id=o["id"], event=o["event"], why=f'game already has a real order ({x["rule"]})')
+                return False
+            replace.append(x)
+        for x in replace:
             live = x["live"]
-            if not live["filled"] and live.get("exchange_status", "resting") == "resting":
+            if not live.get("cancelled"):
                 try:
                     self.broker.cancel(live["order_id"], x["ticker"])
                 except (BrokerError, httpx.HTTPError, KeyError, ValueError) as exc:
+                    self.refresh(x)
                     self.log("live_error", id=x["id"], event=x["event"], error=str(exc)[:200])
-                    return False                       # keep to one order: do not add a second beside it
+                    return False
                 live["cancelled"] = True
-                self.refresh(x)                        # a fill that landed before the cancel is kept and settled
                 self.log("live_cancel", id=x["id"], event=x["event"], rule=x["rule"], why=f'{o["rule"]} ranks higher')
+            if not self.refresh(x) or live["filled"] or live.get("exchange_status") not in TERMINAL_ORDER:
+                self.log("live_skip", id=o["id"], event=o["event"], why="replacement requires a confirmed empty order")
+                return False
         return True
+
+    def recover_submission(self, o):
+        """Find the original order after an interrupted submission."""
+        live = o["live"]
+        found = self.broker.find_order(o["ticker"], live["pending_id"])
+        if found:
+            live.update(order_id=found["order_id"], filled=float(found["fill_count"]))
+            del live["pending_id"]
+            self.save()
 
     def refresh(self, o):
         """Read a live order's fills from the exchange. Returns False when the read failed."""
@@ -394,16 +441,11 @@ class Trader:
         pick = rules.favourite(self.state["watch"][event])
         if not pick or (prefix != "tennis" and pick[1] >= 99):
             return
-        offers = [(m["ticker"], pick[0])]
-        others = [x for x in self.pairs.get(event, []) if x["ticker"] != m["ticker"]]
-        if len(others) == 1:
-            offers.append((others[0]["ticker"], "no" if pick[0] == "yes" else "yes"))
-        books = [(rules.top(self.api.get(f"/markets/{ticker}/orderbook"))[side], ticker, side) for ticker, side in offers]
-        books = [b for b in books if b[0]["ask"] is not None and b[0]["ask"] < 100]
+        offer = self.best_offer(event, m, pick[0])
         self.handled.add(key)
-        if not books:
+        if offer is None:
             return
-        book, ticker, side = min(books, key=lambda b: b[0]["ask"])
+        book, ticker, side = offer
         if prefix != "tennis" and (book["ask"] >= 99 or book["ask"] > pick[1]+2):
             return                                     # nothing sensible on offer
         band = "90-93" if pick[1] < 93 else "93-96" if pick[1] < 96 else "96-99"
@@ -411,6 +453,19 @@ class Trader:
                        price=book["ask"], start=pick[1], band=band,
                        **(dict(round="qualifying") if prefix == "tennis" else {}))
         o.update(status="filled", filled_at=now, size=book["ask_size"])
+
+    def best_offer(self, event, market, side, min_size=0):
+        """Find the cheaper equivalent ask on the two team markets."""
+        offers = [(market["ticker"], side)]
+        others = [m for m in self.pairs.get(event, []) if m["ticker"] != market["ticker"]]
+        if len(others) == 1:
+            offers.append((others[0]["ticker"], "no" if side == "yes" else "yes"))
+        available = []
+        for ticker, outcome in offers:
+            top = rules.top(self.api.get(f"/markets/{ticker}/orderbook"))[outcome]
+            if top["ask"] is not None and 0 < top["ask"] < 100 and top["ask_size"] >= min_size:
+                available.append((top, ticker, outcome))
+        return min(available, key=lambda entry: entry[0]["ask"], default=None)
 
     def underdog(self, event, m, now):
         """A trial rule: buy a men's college basketball underdog priced 35-50c at the ask, just before the start.
@@ -423,9 +478,10 @@ class Trader:
         mid = median(q[1] for q in quotes)
         side, price = ("yes", mid) if mid <= 50 else ("no", 100-mid)
         if UNDERDOG[0] <= price <= UNDERDOG[1]:
-            book = rules.top(self.api.get(f'/markets/{m["ticker"]}/orderbook'))[side]
-            if book["ask"] is not None and book["ask"] <= price+2:
-                o = self.order(now, rule="cbb_underdog", tier="simulated", kind="take", event=event, ticker=m["ticker"],
+            offer = self.best_offer(event, m, side, min_size=1)
+            if offer is not None and offer[0]["ask"] <= price+2:
+                book, ticker, side = offer
+                o = self.order(now, rule="cbb_underdog", tier="simulated", kind="take", event=event, ticker=ticker,
                                side=side, price=book["ask"], start=price)
                 o.update(status="filled", filled_at=now, size=book["ask_size"])
                 self.send(o, available=book["ask_size"])
@@ -453,15 +509,17 @@ class Trader:
             book = rules.top(self.api.get(f'/markets/{m["ticker"]}/orderbook'))[side]
             if book["ask"] is None or not rules.NBA_BAND[0] <= book["ask"] <= rules.NBA_BAND[1]:
                 continue
+            placed = time.time() if now is None else now   # the quote arrives after the pass began
             s = live[event]
             seen = dict(period=s.get("period"), clock=s.get("period_remaining_time"),
                         score=f'{s.get("away_points")}-{s.get("home_points")}', ask_size=book["ask_size"], bid=book["bid"])
             self.handled.add(key)
             common = dict(tier="shadow" if small else "validated", event=event, ticker=m["ticker"], side=side, **seen)
-            take = self.order(now, rule="nba_take", kind="take", price=book["ask"], **common)
-            take.update(status="filled", filled_at=now, size=book["ask_size"])
+            take = self.order(placed, rule="nba_take", kind="take", price=book["ask"], **common)
+            take.update(status="filled", filled_at=placed, size=book["ask_size"])
             self.send(take, available=book["ask_size"])
-            self.order(now, rule="nba_rest", kind="rest", price=book["ask"]-1, **common)
+            self.order(placed, rule="nba_rest", kind="rest", price=book["ask"]-1,
+                       expires_at=placed+NBA_REST_SECONDS, **common)
 
     def near(self, o, ask, now, by):
         """The ask has come within reach of a resting bid: note it and place the just-in-time version of the bid.
@@ -500,6 +558,10 @@ class Trader:
     def apply(self, o, trades):
         """Update one resting bid from the trade record. Returns what the new trades showed."""
         since = o["seen"]
+        if "expires_at" in o:
+            sell = "no" if o["side"] == "yes" else "yes"
+            trades = [t for t in trades if not t.get("is_block_trade") and t.get("taker_side") == sell
+                      and stamp(t["created_time"]) < o["expires_at"]]
         found = rules.prints(trades, o["side"], o["price"], since)
         o["seen"] = found["latest"]
         o["size_through"] = o.get("size_through", 0)+found["size_through"]
@@ -520,6 +582,8 @@ class Trader:
         groups = defaultdict(list)
         for o in self.state["orders"]:
             if o["kind"] == "rest" and o["status"] in ("open", "filled"):
+                if "expires_at" in o and o["polled"] >= o["expires_at"]:
+                    continue                           # the complete three-minute tape was already read
                 groups[o["ticker"]].append(o)
         for ticker, group in groups.items():
             m, due = self.by_ticker.get(ticker), False
@@ -535,14 +599,18 @@ class Trader:
                                 self.near(o, ask, now, "poll")
                     except (KeyError, TypeError, ValueError):
                         near = True
-                due = due or (near and o["status"] == "open") or now-o["polled"] >= SLOW_POLL
+                due = (due or (near and o["status"] == "open") or
+                       now-o["polled"] >= SLOW_POLL or now >= o.get("expires_at", math.inf))
             if not due:
                 continue
-            trades = self.trades(ticker, min(o["seen"] for o in group)-1)
+            until = max(o["expires_at"] for o in group) if all("expires_at" in o for o in group) else None
+            trades = self.trades(ticker, min(o["seen"] for o in group)-1, until)
             for o in group:
                 was = o["status"]
                 self.apply(o, trades)
                 o["polled"] = now
+                if o["status"] == "open" and now >= o.get("expires_at", math.inf):
+                    o["status"] = "expired"
                 if self.broker:
                     self.refresh(o)
                 if was == "open" and o["status"] == "filled":
@@ -551,7 +619,8 @@ class Trader:
 
     def settle(self, markets, live, now):
         for o in self.state["orders"]:
-            if o["status"] not in ("open", "filled"):
+            awaiting_payout = o["status"] == "expired" and "expires_at" in o and "payout" not in o
+            if o["status"] not in ("open", "filled") and not awaiting_payout:
                 continue
             ended = o["event"] not in markets or str(live.get(o["event"], {}).get("status", "")).lower() in rules.DONE
             if not ended or now-o.get("settle_polled", 0) < SETTLE_POLL:
@@ -564,14 +633,26 @@ class Trader:
                 continue
             if m.get("status") not in ("finalized", "settled") or not m.get("settlement_ts"):
                 continue
-            live = o.get("live") or {}
-            if "order_id" in live:                     # the exchange's own record decides the live result
+            execution = o.get("live") or {}
+            if "pending_id" in execution:
+                if not self.broker:
+                    continue
+                try:
+                    self.recover_submission(o)
+                except (BrokerError, httpx.HTTPError, KeyError, ValueError) as exc:
+                    self.log("live_error", id=o["id"], event=o["event"], error=str(exc)[:200])
+                    continue
+                if "pending_id" in execution:
+                    # Final market and no matching order in the exchange's paginated history.
+                    del execution["pending_id"]
+                    execution["error"] = "no exchange order found at settlement"
+            if "order_id" in execution:                # the exchange's own record decides the live result
                 if not self.broker or not self.refresh(o):
                     continue
                 payout = value if o["side"] == "yes" else 1-value
-                live["pnl"] = live["filled"]*payout-live["cost"]-live["fees"]
-            if o["kind"] == "rest":                    # trades that printed between the last check and the close
-                self.apply(o, self.trades(o["ticker"], o["seen"]-1))
+                execution["pnl"] = execution["filled"]*payout-execution["cost"]-execution["fees"]
+            if o["kind"] == "rest" and o["polled"] < o.get("expires_at", math.inf):
+                self.apply(o, self.trades(o["ticker"], o["seen"]-1, o.get("expires_at")))
             o["payout"] = value if o["side"] == "yes" else 1-value
             o["settled_at"] = stamp(m["settlement_ts"])
             if o["status"] == "filled":
@@ -580,10 +661,20 @@ class Trader:
                     o["size"] = o["size_through"]
             o["status"] = "settled" if o["status"] == "filled" else "expired"
             self.log("settle", id=o["id"], rule=o["rule"], event=o["event"], status=o["status"],
-                     payout=o["payout"], net=o.get("net"), live_pnl=live.get("pnl"))
+                     payout=o["payout"], net=o.get("net"), live_pnl=execution.get("pnl"))
 
     def step(self, now=None):
+        nba_time = now                                 # fixed in replays, current at the book read in production
         now = now or time.time()
+        if self.broker:
+            for o in self.state["orders"]:
+                attempt = o.get("live") or {}
+                if "pending_id" in attempt and now-attempt.get("checked", 0) >= SETTLE_POLL:
+                    attempt["checked"] = now
+                    try:
+                        self.recover_submission(o)
+                    except (BrokerError, httpx.HTTPError, KeyError, ValueError) as exc:
+                        self.log("live_error", id=o["id"], event=o["event"], error=str(exc)[:200])
         if now-self.refreshed > 300:
             self.known, self.refreshed = self.milestones(now), now
         markets = self.markets()
@@ -592,7 +683,7 @@ class Trader:
                 if not m.get("expected_expiration_time") or stamp(m["expected_expiration_time"]) < now+HORIZON}
         live = self.live(soon | {o["event"] for o in self.state["orders"] if o["status"] in ("open", "filled")})
         self.dips(markets, live, now)
-        self.nba(markets, live, now)
+        self.nba(markets, live, nba_time)
         self.fills(markets, now)
         self.settle(markets, live, now)
         if self.stream:
@@ -614,12 +705,15 @@ def interval(nets, draws=2000):
 def summary(orders):
     groups = defaultdict(list)
     for o in orders:
-        groups[(o["rule"], o["tier"])].append(o)
+        rule = o["rule"]
+        if rule == "nba_rest" and "expires_at" not in o:
+            rule = "nba_rest until close (legacy)"
+        groups[(rule, o["tier"])].append(o)
     out = {}
     for (rule, tier), rows in sorted(groups.items()):
         done = [o for o in rows if o["status"] in ("settled", "expired")]
         won = [o for o in done if o["status"] == "settled"]
-        missed = [o for o in done if o["status"] == "expired"]
+        missed = [o for o in done if o["status"] == "expired" and "payout" in o]
         row = dict(orders=len(rows), waiting=sum(o["status"] == "open" for o in rows),
                    filled_unsettled=sum(o["status"] == "filled" for o in rows), finished=len(done), fills=len(won))
         if done:
@@ -642,7 +736,13 @@ def summary(orders):
                 row[key] = sum(n*o["net"] for n, o in held)/paid if paid else None
         placed = [o for o in done if o["kind"] == "rest" and "settled_at" in o]
         if placed:
-            row["hours_funded"] = mean((o["settled_at"]-o["placed"])/3600 for o in placed)
+            durations = []
+            for o in placed:
+                released = o["settled_at"]
+                if o["status"] == "expired" and "expires_at" in o:
+                    released = min(released, o["expires_at"])
+                durations.append((released-o["placed"])/3600)
+            row["hours_funded"] = mean(durations)
         sent = [o["live"] for o in rows if "order_id" in (o.get("live") or {})]
         if sent:                                       # real orders, in dollars, from the exchange's own figures
             closed = [l for l in sent if "pnl" in l]
@@ -735,6 +835,7 @@ def main():
     parser.add_argument("--contracts", type=int, default=3, help="contracts per live order")
     parser.add_argument("--size", action="append", default=[], metavar="FAMILY=N",
                         help="contracts per live order for one proven family (tennis, cbb, wcbb); trial rules keep --contracts")
+    parser.add_argument("--max-game-exposure", metavar="DOLLARS", help="optional ceiling on entry principal per game across sports rules")
     parser.add_argument("--max-exposure", type=float, default=60, help="dollars in unsettled live orders")
     parser.add_argument("--max-underdog-exposure", type=float, default=20, help="dollars in unsettled live underdog orders")
     parser.add_argument("--max-trial-exposure", type=float, default=20, help="dollars in unsettled live orders of the trial rules")
@@ -746,9 +847,22 @@ def main():
     if args.command == "report":
         report(args.dir)
         return
+    with ledger_writer(Path(args.dir)/"state.json"):
+        run(args, parser)
+
+
+def run(args, parser):
     broker = None
     if args.live:
         broker = Broker(args.contracts, args.max_exposure, args.max_loss, args.live_rules, args.max_trial_exposure, args.max_underdog_exposure)
+        if args.max_game_exposure is not None:
+            try:
+                dollars = Decimal(args.max_game_exposure)
+            except InvalidOperation:
+                parser.error("--max-game-exposure requires a nonnegative dollar amount")
+            if not dollars.is_finite() or dollars < 0:
+                parser.error("--max-game-exposure requires a nonnegative dollar amount")
+            broker.game_cents = int(100*dollars)
         broker.sizes = {family: int(n) for family, n in (item.split("=") for item in args.size)}
         if set(broker.sizes) - {"tennis", "cbb", "wcbb"}:
             parser.error("--size families are tennis, cbb and wcbb")

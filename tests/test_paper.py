@@ -184,6 +184,9 @@ class FakeBroker:
     def queue(self, order_id):
         return 40.0
 
+    def cancel(self, order_id, ticker):
+        self.cancelled = getattr(self, "cancelled", [])+[order_id]
+
     def order(self, order_id):
         filled = self.fills[order_id]
         return dict(status="executed", filled=filled, remaining=0, cost=filled*.98, fees=.01 if filled else 0)
@@ -427,7 +430,7 @@ def test_nba_dip_and_late_rule_do_not_block_each_other(tmp_path):
     assert [o["rule"] for o in trader.state["orders"]][6:] == ["nba_take", "nba_rest"]
 
 
-def test_just_in_time_bid_is_a_second_real_order_for_mens_basketball_only(tmp_path):
+def test_just_in_time_bid_stays_on_paper_beside_a_real_resting_bid(tmp_path):
     api, broker = FakeApi(), FakeBroker()
     broker.rules, broker.max_exposure = ("cbb_dip", "wcbb_dip", "cbb_dip_jit", "tennis_dip_jit"), 100
     tickers = ["KXNCAAMBGAME-26NOV18DUKEUNC-DUKE", "KXNCAAWBGAME-26NOV18UCONNLSU-UCONN"]
@@ -447,8 +450,8 @@ def test_just_in_time_bid_is_a_second_real_order_for_mens_basketball_only(tmp_pa
     trader.step(T0+280)
     jit = [o for o in trader.state["orders"] if o["rule"].endswith("_jit")]
     assert [o["rule"] for o in jit] == ["cbb_dip_jit", "wcbb_dip_jit"]
-    assert broker.sent[2:] == [(tickers[0], "yes", 80, 5, True)]  # the women's just-in-time bid stays on paper
-    assert "order_id" in jit[0]["live"] and "live" not in jit[1]
+    assert broker.sent[2:] == []                       # one real order per game: the resting bid already holds it
+    assert "live" not in jit[0] and "live" not in jit[1]
 
 
 class FakeStream:
@@ -484,12 +487,12 @@ def test_live_stream_triggers_the_just_in_time_bid_between_passes(tmp_path):
     trader.watch(0)
     trader.watch(0)                                              # fires once
     (jit,) = [o for o in trader.state["orders"] if o["rule"].endswith("_jit")]
-    assert (jit["trigger"], jit["price"], jit["ask_when_placed"]) == ("stream", 80, 87) and len(broker.sent) == 2
+    assert (jit["trigger"], jit["price"], jit["ask_when_placed"]) == ("stream", 80, 87) and len(broker.sent) == 1
 
     api.listing[ticker] = market(ticker, 86, 87)                 # the next pass sees it too: no second bid
     trader.step(T0+280)
     base = trader.state["orders"][0]
-    assert base["near_by"] == "stream" and base["poll_near_at"] == T0+280 and len(broker.sent) == 2
+    assert base["near_by"] == "stream" and base["poll_near_at"] == T0+280 and len(broker.sent) == 1
     assert stream.watched == set()                               # nothing left to wait for
 
 
@@ -560,3 +563,31 @@ def test_proven_families_can_have_their_own_size(tmp_path):
     trader.send(dip)
     trader.send(dog, available=100)
     assert [s[3] for s in broker.sent] == [30, 5]     # the underdog is a trial rule and keeps the small size
+
+
+def test_one_real_order_per_game_goes_to_the_higher_ranked_rule(tmp_path):
+    trader, broker = Trader(FakeApi(), tmp_path, FakeBroker()), FakeBroker()
+    broker.rules = ("cbb_dip", "cbb_dip_jit", "cbb_underdog", "wcbb_dip", "wcbb_low_rel15")
+    broker.max_exposure, broker.max_trial, broker.max_underdog = 100, 100, 100
+    trader.broker = broker
+    common = dict(tier="validated", kind="rest", side="no", price=80)
+    dip = trader.order(T0, rule="cbb_dip", event="E1", ticker="E1-A", **common)
+    jit = trader.order(T0, rule="cbb_dip_jit", event="E1", ticker="E1-A", **common)
+    late_dog = trader.order(T0, rule="cbb_underdog", tier="simulated", kind="take", event="E1", ticker="E1-B", side="yes", price=40)
+    for o in (dip, jit, late_dog):
+        trader.send(o, available=100 if o["kind"] == "take" else None)
+    assert "order_id" in dip["live"] and "live" not in jit and "live" not in late_dog   # the same game: one bet
+
+    dog = trader.order(T0, rule="cbb_underdog", tier="simulated", kind="take", event="E2", ticker="E2-B", side="yes", price=40)
+    trader.send(dog, available=100)                  # filled at once, so the dip that follows cannot cancel it
+    later = trader.order(T0, rule="cbb_dip", event="E2", ticker="E2-A", **common)
+    trader.send(later)
+    assert "order_id" in later["live"] and not dog["live"].get("cancelled")
+
+    low = trader.order(T0, rule="wcbb_low_rel15", event="E3", ticker="E3-A", **dict(common, price=72))
+    trader.send(low)                                 # resting, unfilled: the proven dip bid replaces it
+    exposure = trader.exposure("trial")
+    wdip = trader.order(T0, rule="wcbb_dip", event="E3", ticker="E3-A", **common)
+    trader.send(wdip)
+    assert low["live"]["cancelled"] and broker.cancelled == [low["live"]["order_id"]] and "order_id" in wdip["live"]
+    assert exposure > 0 and trader.exposure("trial") == 0

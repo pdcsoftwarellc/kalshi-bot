@@ -85,6 +85,12 @@ OWN_BUDGET = ("cbb_underdog",)                  # trial rules that fire often en
 LIVE_RULES = ("tennis_dip", "cbb_dip", "wcbb_dip", "tennis_dip_jit", "cbb_dip_jit", *TRIAL_RULES)       # sent as real orders unless --live-rules says otherwise
 
 
+def rank(rule):
+    """Which rule keeps a game's one real order: the resting dip bid (the proven bet, and first in the
+    queue), then its just-in-time copy (the same bet, placed later behind it), then the trial rules."""
+    return 2 if budget_of(rule) != "proven" else 1 if rule.endswith("_jit") else 0
+
+
 def budget_of(rule):
     """Which exposure cap a rule draws on: the proven rules', the trial rules', or the underdog rule's own."""
     return "underdog" if rule in OWN_BUDGET else "trial" if rule in TRIAL_RULES else "proven"
@@ -215,7 +221,8 @@ class Trader:
         for o in self.state["orders"]:
             live = o.get("live") or {}
             if "order_id" in live and "pnl" not in live and budget_of(o["rule"]) == budget:
-                total += (live["count"] if o["kind"] == "rest" and o["status"] in ("open", "filled") else live["filled"])*o["price"]/100
+                resting = o["kind"] == "rest" and o["status"] in ("open", "filled") and not live.get("cancelled")
+                total += (live["count"] if resting else live["filled"])*o["price"]/100
         return total
 
     def realized(self):
@@ -238,6 +245,8 @@ class Trader:
         if why:
             self.log("live_skip", id=o["id"], event=o["event"], why=why)
             return
+        if not self.one_per_game(o):
+            return
         try:
             sent = self.broker.buy(o["ticker"], o["side"], o["price"], count, rest=o["kind"] == "rest")
         except (BrokerError, httpx.HTTPError, KeyError, ValueError) as exc:
@@ -247,6 +256,28 @@ class Trader:
         o["live"] = dict(order_id=sent["order_id"], count=count, filled=float(sent.get("fill_count") or 0))
         self.log("live_order", id=o["id"], event=o["event"], side=o["side"], price=o["price"], count=count,
                  filled=o["live"]["filled"])
+
+    def one_per_game(self, o):
+        """One real order per game. A rule ranked no higher than the game's existing real order is skipped;
+        a higher-ranked one cancels an unfilled lower one first. A filled lower one stays (it cannot be undone)."""
+        others = [x for x in self.state["orders"] if x is not o and x["event"] == o["event"]
+                  and "order_id" in (x.get("live") or {}) and "pnl" not in x["live"] and not x["live"].get("cancelled")]
+        held = [x for x in others if rank(x["rule"]) <= rank(o["rule"])]
+        if held:
+            self.log("live_skip", id=o["id"], event=o["event"], why=f'game already has a real order ({held[0]["rule"]})')
+            return False
+        for x in others:
+            live = x["live"]
+            if not live["filled"] and live.get("exchange_status", "resting") == "resting":
+                try:
+                    self.broker.cancel(live["order_id"], x["ticker"])
+                except (BrokerError, httpx.HTTPError, KeyError, ValueError) as exc:
+                    self.log("live_error", id=x["id"], event=x["event"], error=str(exc)[:200])
+                    return False                       # keep to one order: do not add a second beside it
+                live["cancelled"] = True
+                self.refresh(x)                        # a fill that landed before the cancel is kept and settled
+                self.log("live_cancel", id=x["id"], event=x["event"], rule=x["rule"], why=f'{o["rule"]} ranks higher')
+        return True
 
     def refresh(self, o):
         """Read a live order's fills from the exchange. Returns False when the read failed."""

@@ -104,7 +104,7 @@ place an order.
 | Women's college basketball dip | The same three bids on women's college games | The 80¢ bid only |
 | NBA and college volleyball dips | The same three bids on NBA pre-game favourites and women's college volleyball | No |
 | College basketball underdog | Buy a men's college underdog priced 35–50¢ at the ask within ten minutes of the start | Yes, its own trial budget |
-| Ladder and just-in-time rows | For every dip family: bids at 75¢, 70¢ and 60¢, and the 80¢ bid placed only once the ask falls to 88¢. `report` also shows the 80¢ bid's return at 300 contracts with fills limited to the first 20 minutes | The just-in-time bid only, in men's college basketball and first-round qualifying tennis, as a second order beside the resting one |
+| Ladder and just-in-time rows | For every dip family: bids at 75¢, 70¢ and 60¢, and the 80¢ bid placed only once the ask falls to 88¢. `report` also shows the 80¢ bid's return at 300 contracts with fills limited to the first 20 minutes | The just-in-time bid only, in men's college basketball and first-round qualifying tennis, and only when the game has no other real order (see one real order per game) |
 | Nightly basket | Buy every 90¢+ basketball favourite at the ask within ten minutes of the start | No |
 
 Main-draw matches, ATP main tour, WTA Challenger and NBA leads under 6 are simulated and
@@ -142,6 +142,9 @@ already on the exchange stay there until the match ends or they are cancelled by
 - Trial rules are unproven rules trading real money at the smallest size. They have their own
   cap (`--max-trial-exposure 20`), so they cannot use the cash of the proven rules. The underdog
   rule fires on many games a night, so it has a cap of its own (`--max-underdog-exposure 20`).
+- One real order per game. When several live rules fire on one game, the resting dip bid keeps it,
+  then its just-in-time copy, then the trial rules. A lower-ranked rule is skipped; a higher-ranked
+  one cancels an unfilled lower-ranked order first. A filled order stays, since it cannot be undone.
 - `--contracts` sizes every live order. `--size cbb=30 --size wcbb=10 --size tennis=60` sets a
   larger size for one proven family; trial rules always keep `--contracts`.
 - `report` also shows the weekly pre-game gap of every 90¢+ favourite the trader priced (the

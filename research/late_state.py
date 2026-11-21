@@ -18,6 +18,9 @@ Commands
     trades    Kalshi trade tape for close late games (staleness, capacity), capped
     live      poll one in-progress game: is the win probability served in real time, and how late are plays stamped?
     report    tests 4a-4e, capacity and the bottom line (no network)
+    capture   save live win-probability snapshots of up to 6 games in progress (every ~25 s, 45 minutes at most)
+    capturecheck  after captured games ended: how late plays and their win probability appeared, and any revisions
+    forward   the frozen out-of-sample test of section 6b on games that started after FREEZE (incremental)
 
     .venv/bin/python research/late_state.py listing
     .venv/bin/python research/late_state.py espn
@@ -25,6 +28,16 @@ Commands
     .venv/bin/python research/late_state.py build
     .venv/bin/python research/late_state.py trades --cap 1200
     .venv/bin/python research/late_state.py report
+    .venv/bin/python research/late_state.py capture --minutes 45     (during a game window; bounded)
+    .venv/bin/python research/late_state.py capturecheck             (after those games ended; again a day later)
+    .venv/bin/python research/late_state.py forward --minutes 25     (any time; rerun until nothing is waiting)
+
+`forward`: section 6b (leaders offered at 95-99c late, split by whether the archive's win probability covers ask + fee)
+was found after looking at the data. The rule is frozen in FROZEN below and scored only on games that started after
+FROZEN["freeze"], the latest game start in the study. Nothing is refitted. Each game is scored twice where possible:
+from the archive read after the game (plays used 45 s after their stamp, as in the study) and from the snapshots
+`capture` saved while the game was on (the state and probability in the last snapshot fetched before the decision,
+no delay assumed). The two are reported separately. Scored games are kept in forward.json and not read again.
 
 Definitions
 * Link: an NBA event is linked by date and both team codes; a college event by
@@ -213,6 +226,11 @@ def events_of(league):
     fresh = load(RAW/"listing"/f"{league}.json")
     if fresh:
         fc.parse(fresh, events, False, cfg["series"])
+    return rows_of(league, events)
+
+
+def rows_of(league, events):
+    """Parsed listing entries (research/favourite_contexts.py `parse`) as the dicts events_of returns."""
     out = []
     for settle, _, event, archived, ms in events.values():
         try:
@@ -348,26 +366,31 @@ def summary(client, league, game):
 
 def link_all(client, league):
     """[(kalshi game, archive game, yes_home)] plus the reasons the rest were not linked."""
-    from research import college_basketball as cb
     games, linked, why = events_of(league), [], Counter()
     days = sorted({g["day"]+timedelta(days=s) for g in games for s in (-1, 0, 1)})
     slates = {d: slate(client, league, d) for d in days if d <= date.today()}
     for g in games:
-        if league == "nba":
-            teams = set(g["names"])
-            found = [e for s in (0, -1, 1) for e in slates.get(g["day"]+timedelta(days=s), [])
-                     if {t["code"] for t in e["teams"].values()} == teams and e["status"] == "STATUS_FINAL"
-                     and 3600 <= g["settle"]-e["start"] <= 8*3600]
-            if len({e["id"] for e in found}) != 1:
-                why["no single archive game with both teams"] += 1
-                continue
-            linked.append((g, found[0], found[0]["teams"]["home"]["code"] == g["yes"]))
-        else:
-            hit, reason = cb.link(g, slates)
+        hit, reason = link_one(league, g, slates)
+        if reason:
             why[reason] += 1
-            if hit:
-                linked.append((g, hit[1], hit[2][g["yes"]]))
+        if hit:
+            linked.append((g, *hit))
     return games, linked, why
+
+
+def link_one(league, g, slates):
+    """((archive game, yes_home) or None, the reason counted by link_all or None)."""
+    from research import college_basketball as cb
+    if league == "nba":
+        teams = set(g["names"])
+        found = [e for s in (0, -1, 1) for e in slates.get(g["day"]+timedelta(days=s), [])
+                 if {t["code"] for t in e["teams"].values()} == teams and e["status"] == "STATUS_FINAL"
+                 and 3600 <= g["settle"]-e["start"] <= 8*3600]
+        if len({e["id"] for e in found}) != 1:
+            return None, "no single archive game with both teams"
+        return (found[0], found[0]["teams"]["home"]["code"] == g["yes"]), None
+    hit, reason = cb.link(g, slates)
+    return ((hit[1], hit[2][g["yes"]]) if hit else None), reason
 
 
 def shuffled(items, key):
@@ -1379,13 +1402,633 @@ def report(leagues):
     (OUT/"summary.json").write_text(json.dumps(summary, default=lambda o: None if isinstance(o, float) and math.isnan(o) else str(o)))
 
 
+# ------------------------------------------------------------------ frozen forward test of section 6b
+
+# Frozen on 2026-11-19 from the `report` run of 21:03 UTC that day (data/processed/late-state/report.txt, section 6b,
+# "delay 45s" lines; code: wp_filter, states_of, build). Nothing below is refitted by `forward`. Changing any value
+# makes `forward` refuse to add to an existing forward.json.
+FROZEN = dict(
+    leagues=["nba", "mcbb", "wcbb"],   # KXNBAGAME, KXNCAAMBGAME, KXNCAAWBGAME (LEAGUES)
+    late=600,                          # final 10 game-minutes of regulation, and any overtime (LATE; states_of `late`)
+    ask_lo=95, ask_hi=99,              # the leader's ask in cents at the decision, both ends included (wp_filter)
+    delay=45,                          # archive scoring: a play is used 45 s after its stamp (DELAYS[0]; build)
+    fee_rate=7.0,                      # taker fee 7*p*(1-p) cents on the ask (fee)
+    covers="100*P(leader wins, ESPN) - ask - 7*(ask/100)*(1-ask/100) >= 0",   # wp_filter `edge >= 0`; the code is `judge`
+    first="per game and per side of the split, the first minute that qualifies (so a game can be in both sides)",   # wp_filter -> cell -> first_minute
+    freeze=1795057200,                 # 2026-11-19 03:00 UTC: latest ESPN game start among the joined games of games-*.pkl
+                                       # (KXNBAGAME-26NOV18PHXSAC, KXNCAAMBGAME-26NOV18ULLSF); only later starts count
+    live_max_age=60,                   # live scoring: the last captured snapshot must be at most this old at the decision
+    # the study's own numbers, used only for the "how many more bets" line (report.txt 6b, delay 45 s, all three leagues)
+    history=dict(covers=dict(games=3172, won=0.9779, ask=96.9), does_not=dict(games=3963, won=0.9576, ask=96.8)),
+)
+FORWARD = OUT/"forward.json"
+FWD_RAW = RAW/"forward"
+CAPTURE = RAW/"capture"
+FORWARD_KALSHI_PACE = 5.0                   # a live trading program shares the limit
+CAPTURE_EVERY, CAPTURE_GAMES, CAPTURE_MAX_MINUTES = 25, 6, 45
+SIDES = (("covers", "covers ask + fee"), ("does_not", "does not cover"))
+
+
+def live_state(j, cfg):
+    """The study's state (timeline) from one live summary: the latest clocked play of the last regulation period or
+    overtime, the score from scoring plays only, the latest home win probability. None before the last period."""
+    wp = {w.get("playId"): w.get("homeWinPercentage") for w in j.get("winprobability") or []}
+    home = away = prob = out = None
+    for p in j.get("plays") or []:
+        try:
+            period = int(p["period"]["number"])
+            if period < cfg["reg"]:
+                continue
+            clock, h, a = clock_seconds(p["clock"]["displayValue"]), int(p["homeScore"]), int(p["awayScore"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        if home is None or p.get("scoringPlay"):
+            home, away = h, a
+        if wp.get(p.get("id")) is not None:
+            prob = wp[p.get("id")]
+        if clock is None:
+            continue
+        out = dict(period=period, clock=clock, home=home, away=away, wp=prob, kind=(p.get("type") or {}).get("text") or "",
+                   play=p.get("id"), stamp=p.get("wallclock"))
+    return out
+
+
+class Tape:
+    """One game's capture file: a line per poll with its fetch time, the state, and what changed since the last poll."""
+
+    def __init__(self, league, game, name):
+        self.league, self.game, self.name = league, game, name
+        self.file = CAPTURE/f"{league}-{game}.jsonl"
+        self.plays, self.wp, self.fresh = {}, {}, True
+        for line in read_tape(self.file):
+            for row in line.get("new", []):
+                self.plays[row[0]] = row[1]
+            for k, v in line.get("restamped", {}).items():
+                self.plays[k] = v
+            self.wp.update(line.get("wp", {}))
+            for k in line.get("wp_gone", []):
+                self.wp.pop(k, None)
+            for k in line.get("plays_gone", []):
+                self.plays.pop(k, None)
+
+    def record(self, j, sent, got):
+        cfg = LEAGUES[self.league]
+        comp = j["header"]["competitions"][0]
+        status = comp.get("status", {})
+        plays = j.get("plays") or []
+        now = {w.get("playId"): w.get("homeWinPercentage") for w in j.get("winprobability") or []}
+        new, restamped = [], {}
+        for p in plays:
+            k, stamp = p.get("id"), p.get("wallclock")
+            if k not in self.plays:
+                try:
+                    row = [k, stamp, int(p["period"]["number"]), p["clock"]["displayValue"], int(p["homeScore"]), int(p["awayScore"]),
+                           int(bool(p.get("scoringPlay"))), (p.get("type") or {}).get("text") or ""]
+                except (KeyError, TypeError, ValueError):
+                    row = [k, stamp, None, None, None, None, 0, ""]
+                new.append(row)
+            elif self.plays[k] != stamp:
+                restamped[k] = stamp
+            self.plays[k] = stamp
+        ids = {p.get("id") for p in plays}
+        line = dict(t=got, sent=sent, first=self.fresh, status=status.get("type", {}).get("name"), period=status.get("period"),
+                    clock=status.get("displayClock"), score={c["homeAway"]: c.get("score") for c in comp["competitors"]},
+                    n_plays=len(plays), n_wp=len(now), state=live_state(j, cfg), new=new, restamped=restamped,
+                    wp={k: v for k, v in now.items() if k not in self.wp or self.wp[k] != v},
+                    wp_was={k: self.wp[k] for k, v in now.items() if k in self.wp and self.wp[k] != v},
+                    wp_gone=[k for k in self.wp if k not in now], plays_gone=[k for k in self.plays if k not in ids])
+        if self.fresh:
+            line.update(league=self.league, game=self.game, name=self.name,
+                        teams={c["homeAway"]: c["team"].get("abbreviation") for c in comp["competitors"]})
+        for k in line["plays_gone"]:
+            del self.plays[k]
+        self.wp = dict(now)
+        self.fresh = False
+        self.file.parent.mkdir(parents=True, exist_ok=True)
+        with self.file.open("a") as f:
+            f.write(json.dumps(line)+"\n")
+        return line
+
+
+def read_tape(file):
+    out = []
+    try:
+        for text in file.read_text().splitlines():
+            try:
+                out.append(json.loads(text))
+            except ValueError:
+                continue
+    except OSError:
+        pass
+    return out
+
+
+def to_late(league, period, clock):
+    """Game seconds until the late window opens (zero or less: inside it)."""
+    cfg = LEAGUES[league]
+    if period > cfg["reg"]:
+        return -1e6
+    return (cfg["reg"]-period)*cfg["plen"]+(clock or 0)-FROZEN["late"]
+
+
+def in_progress(client):
+    """Games in progress on the three scoreboards: (league, id, name, game seconds until the late window)."""
+    out = []
+    for league, cfg in LEAGUES.items():
+        params = dict(limit=100) if league == "nba" else dict(groups=50, limit=400)
+        j = espn_get(client, cfg["path"]+"/scoreboard", params) or {}
+        for e in j.get("events", []):
+            s = e["status"]
+            if s["type"]["name"] in ("STATUS_IN_PROGRESS", "STATUS_HALFTIME", "STATUS_END_PERIOD") and s.get("period", 0) >= 1:
+                out.append((league, e["id"], e.get("name"), to_late(league, int(s["period"]), clock_seconds(s.get("displayClock") or "0"))))
+    return out
+
+
+def capture(minutes):
+    """Poll up to CAPTURE_GAMES games in progress every CAPTURE_EVERY seconds for at most CAPTURE_MAX_MINUTES.
+
+    Games about to enter the final ten minutes come first, then games inside them, then the rest; the leagues take
+    turns. A finished game gets one last snapshot and its place goes to another game. About one read a second."""
+    until = time.time()+60*min(minutes, CAPTURE_MAX_MINUTES)
+    tapes, done, next_scan = {}, set(), 0.0
+    with httpx.Client(timeout=20, headers=HEADERS) as client:
+        while time.time() < until:
+            cycle = time.time()
+            if len(tapes) < CAPTURE_GAMES and cycle >= next_scan:
+                found = [x for x in in_progress(client) if (x[0], x[1]) not in tapes and (x[0], x[1]) not in done]
+                rank = lambda x: (0, x[3]) if 0 < x[3] <= 600 else (1, x[3]) if x[3] <= 0 else (2, x[3])
+                queues = {league: sorted((x for x in found if x[0] == league), key=rank) for league in LEAGUES}
+                while len(tapes) < CAPTURE_GAMES and any(queues.values()):
+                    for league in LEAGUES:
+                        if queues[league] and len(tapes) < CAPTURE_GAMES:
+                            lg, game, name, gap = queues[league].pop(0)
+                            tapes[lg, game] = Tape(lg, game, name)
+                            log("capturing", lg, game, name, "| game seconds to the late window", round(gap))
+                next_scan = time.time()+240
+                if not tapes:
+                    log("no game in progress; looking again in 4 minutes")
+            for key, tape in list(tapes.items()):
+                if time.time() >= until:
+                    break
+                wait = last["espn"]+ESPN_PACE-time.time()
+                if wait > 0:
+                    time.sleep(wait)
+                last["espn"] = sent = time.time()
+                counts["espn"] += 1
+                try:
+                    r = client.get(ESPN+LEAGUES[key[0]]["path"]+"/summary", params=dict(event=key[1]))
+                    j = r.json() if r.status_code == 200 else None
+                except (httpx.RequestError, ValueError):
+                    j = None
+                if not j or "header" not in j:
+                    counts["failed polls"] += 1
+                    continue
+                try:
+                    line = tape.record(j, sent, time.time())
+                except (KeyError, IndexError, TypeError):
+                    counts["unreadable polls"] += 1
+                    continue
+                counts["snapshots"] += 1
+                if line["status"] == "STATUS_FINAL":
+                    log("final", *key, tape.name)
+                    done.add(key)
+                    del tapes[key]
+                    next_scan = 0.0
+            pause = min(cycle+(CAPTURE_EVERY if tapes else 240), until)-time.time()
+            if pause > 0:
+                time.sleep(pause)
+    log("capture ended", dict(counts), "games still going", [k[1] for k in tapes], "| files in", CAPTURE)
+
+
+def tape_lags(lines):
+    """For plays that appeared between two polls at most 45 s apart: [stamp to first seen (upper bound), stamp to the
+    previous poll (lower bound), stamp to its win probability first seen or None, came together]."""
+    out, seen_wp, play_at, prev = [], {}, {}, None
+    for line in lines:
+        for k in line.get("wp", {}):
+            seen_wp.setdefault(k, line["t"])
+        tight = not line.get("first") and prev is not None and line["t"]-prev <= 45
+        for row in line.get("new", []):
+            if tight and row[1]:
+                play_at[row[0]] = (line["t"], prev, timestamp(row[1]))
+        prev = line["t"]
+    for k, (t, before, stamp) in play_at.items():
+        w = seen_wp.get(k)
+        out.append((t-stamp, before-stamp, None if w is None else w-stamp, w is not None and w <= t))
+    return out
+
+
+def tape_revisions(lines):
+    """Win-probability values that changed while the capture ran: (play, time first seen, time changed, old, new)."""
+    out, first = [], {}
+    for line in lines:
+        for k, v in line.get("wp", {}).items():
+            if k in first:
+                out.append((k, first[k], line["t"], line.get("wp_was", {}).get(k), v))
+            else:
+                first[k] = line["t"]
+    return out
+
+
+def first_values(lines):
+    """play -> (first win probability served, when); the value a live user would have acted on."""
+    out = {}
+    for line in lines:
+        for k, v in line.get("wp", {}).items():
+            out.setdefault(k, (v, line["t"]))
+    return out
+
+
+def capturecheck(refetch_hours=6.0):
+    """Delays and revisions in every capture file. For a finished game the final summary's probabilities are read
+    (again when the last read is over `refetch_hours` old, so later revisions show up) and compared with the live ones."""
+    files = sorted(CAPTURE.glob("*.jsonl")) if CAPTURE.exists() else []
+    if not files:
+        print("no capture files")
+        return
+    by_league, revised_any = defaultdict(list), []
+    q = lambda v, ps=(10, 50, 90): "/".join(f"{x:.0f}" for x in np.percentile(v, ps))
+    with httpx.Client(timeout=30, headers=HEADERS) as client:
+        for file in files:
+            lines = read_tape(file)
+            if not lines:
+                continue
+            league, game, name = lines[0].get("league"), lines[0].get("game"), lines[0].get("name")
+            lags, live_changes, first = tape_lags(lines), tape_revisions(lines), first_values(lines)
+            gaps = np.diff([x["t"] for x in lines])
+            by_league[league] += lags
+            print(f"\n{league} {game} {name}: {len(lines)} snapshots {datetime.fromtimestamp(lines[0]['t'], UTC):%Y-%m-%d %H:%M:%S}-"
+                  f"{datetime.fromtimestamp(lines[-1]['t'], UTC):%H:%M:%S} UTC, median gap {np.median(gaps) if len(gaps) else 0:.0f} s; last status {lines[-1]['status']}")
+            if lags:
+                up, lo = [x[0] for x in lags], [x[1] for x in lags]
+                wp_lag = [x[2] for x in lags if x[2] is not None]
+                print(f"  (a) {len(lags)} plays appeared between two polls: seen at most p10/p50/p90 {q(up)} s after their stamp (max {max(up):.0f}), "
+                      f"at least {q(lo)} s; a win probability came with the play or before it for {sum(x[3] for x in lags)}, "
+                      f"later for {sum(x[2] is not None and not x[3] for x in lags)}, never for {sum(x[2] is None for x in lags)}"
+                      + (f"; stamp to win probability seen (upper bound) p10/p50/p90 {q(wp_lag)} s (max {max(wp_lag):.0f})" if wp_lag else ""))
+            big = [x for x in live_changes if x[3] is None or abs(x[4]-x[3]) > .005]
+            print(f"  (b) values changed while the game was being polled: {len(live_changes)} ({len(big)} by more than half a point)"
+                  + ("".join(f"\n      play {k}: {a} -> {b}, {t2-t1:.0f} s after it was first seen" for k, t1, t2, a, b in big[:8])))
+            gone = sorted({k for x in lines for k in x.get("plays_gone", [])})
+            moved = sorted({k for x in lines for k in x.get("restamped", {})})
+            print(f"      plays removed after being served: {len(gone)}; plays whose stamp changed: {len(moved)}; "
+                  f"win probabilities removed: {len({k for x in lines for k in x.get('wp_gone', [])})}")
+            store = CAPTURE/f"{league}-{game}-final.json"
+            finals = load(store) or []
+            if not finals or time.time()-finals[-1]["t"] > 3600*refetch_hours:
+                j = espn_get(client, LEAGUES[league]["path"]+"/summary", dict(event=game))
+                try:
+                    status = j["header"]["competitions"][0]["status"]["type"]["name"]
+                except (KeyError, IndexError, TypeError):
+                    status = None
+                if status == "STATUS_FINAL":
+                    finals.append(dict(t=time.time(), wp={w.get("playId"): w.get("homeWinPercentage") for w in j.get("winprobability") or []},
+                                       stamps={p.get("id"): p.get("wallclock") for p in j.get("plays") or []}))
+                    save(store, finals)
+                else:
+                    print(f"      not final yet ({status}); run again after the game for the comparison with the archive")
+            for n, final in enumerate(finals):
+                both = [(k, v[0], final["wp"][k]) for k, v in first.items() if k in final["wp"] and v[0] is not None and final["wp"][k] is not None]
+                changed = sorted((x for x in both if abs(x[1]-x[2]) > .005), key=lambda x: -abs(x[1]-x[2]))
+                hours = (final["t"]-lines[-1]["t"])/3600
+                print(f"      archive read {hours:.1f} h after the last snapshot: {len(both)} of {len(first)} live values still listed, "
+                      f"{len(changed)} differ by more than half a point (largest {100*abs(changed[0][1]-changed[0][2]) if changed else 0:.1f} points), "
+                      f"{sum(x[1] != x[2] for x in both)} differ at all; archive values with no live counterpart {len(set(final['wp'])-set(first))}")
+                if changed:
+                    revised_any.append((league, game, name, len(changed), len(both), 100*abs(changed[0][1]-changed[0][2])))
+            if big:
+                revised_any.append((league, game, name, len(big), len(first), 100*max((abs(x[4]-x[3]) for x in big if x[3] is not None), default=0)))
+    print("\nDelay per league (plays that appeared between two polls at most 45 s apart; polls are about "
+          f"{CAPTURE_EVERY} s apart, so the true delay lies between the two columns):")
+    for league, lags in by_league.items():
+        if not lags:
+            print(f"  {NAMES[league]}: no new plays")
+            continue
+        up, lo, wp_lag = [x[0] for x in lags], [x[1] for x in lags], [x[2] for x in lags if x[2] is not None]
+        print(f"  {NAMES[league]:15s} plays {len(lags):4d}: stamp to first seen, upper bound p10/p50/p90/p99 {q(up, (10, 50, 90, 99))} s; lower bound {q(lo, (10, 50, 90, 99))} s; "
+              f"win probability with the play or before it {100*np.mean([x[3] for x in lags]):.0f}%, never {100*np.mean([x[2] is None for x in lags]):.0f}%"
+              + (f"; stamp to win probability seen (upper) p10/p50/p90/p99 {q(wp_lag, (10, 50, 90, 99))} s; over {FROZEN['delay']} s: {100*np.mean(np.array(wp_lag) > FROZEN['delay']):.0f}%" if wp_lag else ""))
+    if revised_any:
+        print("\n*** REVISIONS FOUND: ESPN changed win probabilities after serving them. The archive is not what was live; the historical test may be contaminated. ***")
+        for x in revised_any:
+            print(f"    {x[0]} {x[1]} {x[2]}: {x[3]} of {x[4]} values, largest change {x[5]:.1f} points")
+    else:
+        print("\nNo win probability changed by more than half a point after it was first served, in any captured game read so far.")
+
+
+def quote_at(by_end, ends, t, leader_yes):
+    """The leader's ask at bar close t, as build does: the next bar's opening quote, else the last quote within 15 minutes."""
+    nxt = by_end.get(t+60)
+    if nxt is not None:
+        _, ask = leader_price(nxt, leader_yes, "open")
+    else:
+        j = bisect_right(ends, t)-1
+        if j < 0 or t-ends[j] > 900:
+            return None
+        _, ask = leader_price(by_end[ends[j]], leader_yes, "close")
+    return ask if ask is not None and 1 <= ask <= 99 else None
+
+
+def judge(cfg, t, period, clock, home, away, wp, by_end, ends, yes_home, yes_won):
+    """The frozen rule on one minute's state: a row when the leader is offered inside the band late with a probability on file."""
+    if home == away or (period == cfg["reg"] and clock > 720):
+        return None
+    if not (period > cfg["reg"] or clock <= FROZEN["late"]):
+        return None
+    leader_home = home > away
+    leader_yes = leader_home == yes_home
+    ask = quote_at(by_end, ends, t, leader_yes)
+    if ask is None or wp is None or not FROZEN["ask_lo"] <= ask <= FROZEN["ask_hi"]:
+        return None
+    mine = 100*(wp if leader_home else 1-wp)
+    return dict(t=t, period=period, left=clock, lead=abs(home-away), ask=ask, wp=mine,
+                covers=bool(mine-ask-fee(ask, FROZEN["fee_rate"]) >= 0), won=int(leader_yes == yes_won))
+
+
+def archive_minutes(cfg, walls, plays, by_end, ends, yes_home, yes_won):
+    """Every qualifying minute of one game from the archive, as build makes the rows of states-*-d45."""
+    start = next((w for w, r in zip(walls, plays) if r[0] > cfg["reg"] or r[1] <= 720), None)
+    out = []
+    if start is None:
+        return out
+    t = int(math.ceil(start/60)*60)
+    while t <= walls[-1]+60:
+        i = bisect_right(walls, t-FROZEN["delay"])-1
+        if not (i < 0 or i >= len(plays)-1 or plays[i][6] == "End Game"):
+            row = judge(cfg, t, *plays[i][:4], plays[i][5], by_end, ends, yes_home, yes_won)
+            if row:
+                out.append(row)
+        t += 60
+    return out
+
+
+def live_minutes(cfg, lines, by_end, ends, yes_home, yes_won):
+    """Every qualifying minute from the live capture: the state in the last snapshot fetched at or before the bar's close.
+
+    Returns (rows, minutes with a fresh snapshot, whether the capture began before the late window)."""
+    times = [x["t"] for x in lines]
+    out, fresh = [], 0
+    t = int(math.ceil(times[0]/60)*60)
+    while t <= times[-1]+60:
+        i = bisect_right(times, t)-1
+        t += 60
+        if i < 0 or t-60-times[i] > FROZEN["live_max_age"]:
+            continue
+        s, status = lines[i].get("state"), lines[i].get("status")
+        if status == "STATUS_FINAL" or (s and s["kind"] == "End Game"):
+            continue
+        fresh += 1
+        if not s:
+            continue
+        row = judge(cfg, t-60, s["period"], s["clock"], s["home"], s["away"], s["wp"], by_end, ends, yes_home, yes_won)
+        if row:
+            out.append(row)
+    s = lines[0].get("state")
+    before = s is None or (s["period"] == cfg["reg"] and s["clock"] > FROZEN["late"])
+    return out, fresh, bool(before)
+
+
+def picks(rows):
+    """The first qualifying minute on each side of the split."""
+    return {side: next((r for r in rows if r["covers"] == (side == "covers")), None) for side, _ in SIDES}
+
+
+def forward_kalshi(client, path, params):
+    """One public, unauthenticated Kalshi read, 5 s after the last; 60-300 s pauses after HTTP 429. None when it keeps failing."""
+    for pause in (60, 120, 240, 300):
+        wait = last["kalshi"]+FORWARD_KALSHI_PACE-time.time()
+        if wait > 0:
+            time.sleep(wait)
+        last["kalshi"] = time.time()
+        counts["kalshi"] += 1
+        try:
+            r = client.get(config.KALSHI_PROD_BASE+path, params=params)
+        except httpx.RequestError:
+            r = None
+        if r is not None and r.status_code == 200:
+            return r.json()
+        if r is not None and r.status_code != 429 and r.status_code < 500:
+            counts[f"http{r.status_code}"] += 1
+            return None
+        counts["throttled"] += 1
+        log("Kalshi throttled or unreachable; pausing", pause, "s")
+        time.sleep(pause)
+    return None
+
+
+def forward_events(client, league):
+    """Settled games of the league that closed after the freeze, as events_of rows (fresh listing; saved raw)."""
+    from research import favourite_contexts as fc
+    series, rows, cursor = LEAGUES[league]["series"], [], ""
+    while True:
+        params = dict(series_ticker=series, status="settled", limit=1000, min_close_ts=FROZEN["freeze"])
+        if cursor:
+            params["cursor"] = cursor
+        data = forward_kalshi(client, "/markets", params)
+        if not data or "markets" not in data:
+            return None
+        rows += data["markets"]
+        cursor = data.get("cursor")
+        if not cursor or not data["markets"]:
+            break
+    save(FWD_RAW/f"listing-{league}.json", rows)
+    events = {}
+    fc.parse(rows, events, False, series)
+    return rows_of(league, events)
+
+
+def binomial(n, wins, p, upper=True):
+    """P(at least `wins` of n) when each wins with probability p; with upper False, P(at most `wins`)."""
+    from scipy.stats import binom
+    return float(binom.sf(wins-1, n, p) if upper else binom.cdf(wins, n, p))
+
+
+def side_line(rows, side):
+    """games, wins, mean ask, return per bet at ask plus fee, and the one-sided binomial p-value against break-even."""
+    if not rows:
+        return "games    0"
+    n, wins = len(rows), sum(r["won"] for r in rows)
+    ask = float(np.mean([r["ask"] for r in rows]))
+    cost = float(np.mean([r["ask"]+fee(r["ask"], FROZEN["fee_rate"]) for r in rows]))
+    net = float(np.mean([100*r["won"]-r["ask"]-fee(r["ask"], FROZEN["fee_rate"]) for r in rows]))
+    upper = side == "covers"
+    p = binomial(n, wins, cost/100, upper)
+    return (f"games {n:4d} wins {wins:4d} mean ask {ask:5.2f}c return {100*net/cost:+6.2f}% per bet ({net:+.2f}c on {cost:.2f}c) "
+            f"p {p:.3f} (P({'at least' if upper else 'at most'} {wins} wins | break-even {cost:.2f}%))")
+
+
+def more_bets(rows, side):
+    """How many more bets until a one-sided p < 0.05: at the losses so far, and at the study's own win rate."""
+    hist, upper = FROZEN["history"][side], side == "covers"
+    cost = float(np.mean([r["ask"]+fee(r["ask"], FROZEN["fee_rate"]) for r in rows]))/100 if rows else (hist["ask"]+fee(hist["ask"], FROZEN["fee_rate"]))/100
+    n, wins = len(rows), sum(r["won"] for r in rows)
+    even = (hist["ask"]+fee(hist["ask"], FROZEN["fee_rate"]))/100       # the study's own break-even, so the figure does not move with a small sample
+    expected = math.ceil(1.645**2*even*(1-even)/(hist["won"]-even)**2)
+    if upper:
+        if n and binomial(n, wins, cost) < .05:
+            now = "already below 0.05"
+        else:
+            total = next((m for m in range(max(n, 1), 20000) if binomial(m, m-(n-wins), cost) < .05), None)
+            now = f"{total-n} more wins in a row with no further loss ({n-wins} lost so far)" if total else "over 20,000"
+    else:
+        if n and binomial(n, wins, cost, False) < .05:
+            now = "already below 0.05"
+        else:
+            now = f"cannot be reached by wins; needs losses at the study's rate ({100*(1-hist['won']):.1f}% against {100*(1-cost):.1f}% at break-even)"
+    return (f"break-even {100*cost:.2f}%; {now}; if the study's win rate {100*hist['won']:.2f}% and mean ask {hist['ask']}c hold, about {expected} bets in all "
+            f"for an expected one-sided p of 0.05 ({max(expected-n, 0)} more)")
+
+
+def forward(minutes):
+    deadline = time.time()+60*minutes
+    frozen = json.loads(json.dumps(FROZEN))
+    state = load(FORWARD) or dict(frozen=frozen, games={})
+    if state["frozen"] != frozen:
+        raise SystemExit("forward.json was built with different frozen constants; move it aside rather than mixing rules")
+    games = state["games"]
+    run = Counter()
+    OUT.mkdir(parents=True, exist_ok=True)
+    with httpx.Client(timeout=40, headers=HEADERS) as client:
+        for league in FROZEN["leagues"]:
+            cfg = LEAGUES[league]
+            if time.time() > deadline:
+                break
+            listed = forward_events(client, league)
+            if listed is None:
+                run[f"{league}: listing not read"] += 1
+                continue
+            todo = [g for g in listed if g["event"] not in games]
+            run["settled Kalshi games closed after the freeze"] += len(listed)
+            days = sorted({g["day"]+timedelta(days=s) for g in todo for s in (-1, 0, 1)})
+            slates = {d: slate(client, league, d) for d in days if d <= date.today()+timedelta(days=1)}
+            for g in todo:
+                if time.time() > deadline:
+                    run["left for the next run (time)"] += 1
+                    continue
+                hit, _ = link_one(league, g, slates)
+                if hit is None:
+                    if time.time()-g["settle"] > 3*86400:
+                        games[g["event"]] = dict(league=league, settle=g["settle"], status="not linked to an archive game")
+                    else:
+                        run["waiting: no final archive game linked yet"] += 1
+                    continue
+                e, yes_home = hit
+                row = dict(league=league, game=e["id"], ticker=g["ticker"], start=e["start"], settle=g["settle"], yes_home=yes_home,
+                           yes_won=g["outcome"] == 1, scored_at=int(time.time()))
+                if e["start"] <= FROZEN["freeze"]:
+                    games[g["event"]] = dict(row, status="started at or before the freeze")
+                    continue
+                data = summary(client, league, e["id"])
+                if data is None or data.get("status") != "STATUS_FINAL":
+                    run["waiting: play-by-play not final"] += 1
+                    continue
+                line = timeline(data)
+                if line is None:
+                    games[g["event"]] = dict(row, status="no play-by-play in the archive")
+                    continue
+                walls, plays, share = line
+                final = plays[-1]
+                if share < .9:
+                    games[g["event"]] = dict(row, status="under 90% of plays stamped")
+                    continue
+                if final[2] == final[3] or (final[2] > final[3]) != (row["yes_won"] == yes_home):
+                    games[g["event"]] = dict(row, status="archive winner disagrees with settlement")
+                    continue
+                file = FWD_RAW/"bars"/f"{g['ticker']}.json"
+                raw = load(file)
+                if raw is None:
+                    raw = forward_kalshi(client, *bar_request(g))
+                    if raw is None:
+                        run["waiting: bars not read"] += 1
+                        continue
+                    save(file, raw)
+                series = sorted(raw.get("candlesticks") or [], key=lambda b: b["end_period_ts"])
+                if not covered(series, g):
+                    if time.time()-g["settle"] < 6*3600:           # the bars may not be complete yet
+                        file.unlink()
+                        run["waiting: bars do not reach the end yet"] += 1
+                    else:
+                        games[g["event"]] = dict(row, status="no late bars")
+                    continue
+                by_end = {b["end_period_ts"]: b for b in series}
+                ends = sorted(by_end)
+                rows = archive_minutes(cfg, walls, plays, by_end, ends, yes_home, row["yes_won"])
+                row.update(status="scored", margin=abs(final[2]-final[3]), archive=picks(rows), archive_minutes=len(rows), live=None)
+                lines = read_tape(CAPTURE/f"{league}-{e['id']}.jsonl")
+                if lines:
+                    live_rows, fresh, before = live_minutes(cfg, lines, by_end, ends, yes_home, row["yes_won"])
+                    old = {r["t"]: r for r in rows}
+                    same = [(r, old[r["t"]]) for r in live_rows if r["t"] in old]
+                    row["live"] = dict(picks(live_rows), minutes=len(live_rows), fresh_minutes=fresh, began_before_late=before,
+                                       snapshots=len(lines), first=lines[0]["t"], last=lines[-1]["t"],
+                                       both=len(same), same_verdict=sum(a["covers"] == b["covers"] for a, b in same),
+                                       wp_gap=[round(a["wp"]-b["wp"], 2) for a, b in same],
+                                       archive_in_span=picks([r for r in rows if lines[0]["t"] <= r["t"] <= lines[-1]["t"]+60]))
+                games[g["event"]] = row
+                run["scored this run"] += 1
+                save(FORWARD, state)
+            save(FORWARD, state)
+
+    # ---- output: everything recorded so far
+    scored = {k: g for k, g in games.items() if g["status"] == "scored"}
+    print("FORWARD TEST, frozen rule (section 6b of report.txt, found post hoc on games that started up to the freeze)")
+    print(f"  leagues {FROZEN['leagues']}; final {FROZEN['late']//60} game-minutes of regulation or overtime; leader's ask {FROZEN['ask_lo']}-{FROZEN['ask_hi']}c; "
+          f"taker fee {FROZEN['fee_rate']:g}*p*(1-p) cents; covers: {FROZEN['covers']}")
+    print(f"  {FROZEN['first']}")
+    print(f"  only games that started after {datetime.fromtimestamp(FROZEN['freeze'], UTC):%Y-%m-%d %H:%M} UTC. Archive scoring uses plays {FROZEN['delay']} s after their stamp; "
+          f"live scoring uses the last captured snapshot (at most {FROZEN['live_max_age']} s old).")
+    print(f"  this run: {dict(run)} | reads: {dict(counts)}")
+    print(f"  recorded so far: {len(games)} games: {Counter(g['status'] for g in games.values()).most_common()}")
+    if scored:
+        starts = [g["start"] for g in scored.values()]
+        print(f"  scored games started {datetime.fromtimestamp(min(starts), UTC):%Y-%m-%d %H:%M} .. {datetime.fromtimestamp(max(starts), UTC):%Y-%m-%d %H:%M} UTC; "
+              f"with a live capture: {sum(bool(g['live']) for g in scored.values())}")
+
+    def block(title, pick_of, note=""):
+        print(f"\n{title}{note}")
+        if not any(pick_of(g) and any(pick_of(g)[side] for side, _ in SIDES) for g in scored.values()):
+            print("  no bets yet")
+            return
+        for side, label in SIDES:
+            pooled = []
+            for league in FROZEN["leagues"]:
+                rows = [r for g in scored.values() if g["league"] == league for r in [pick_of(g)[side] if pick_of(g) else None] if r]
+                pooled += rows
+                print(f"  {label:16s} {NAMES[league]:15s} {side_line(rows, side)}")
+            print(f"  {label:16s} {'all three':15s} {side_line(pooled, side)}")
+            print(f"  {label:16s} to significance: {more_bets(pooled, side)}")
+
+    block("A. ARCHIVE-DERIVED probabilities (read after the game; every scored game)", lambda g: g["archive"])
+    block("B. LIVE-CAPTURED probabilities, capture began before the final ten minutes (the clean live test)",
+          lambda g: g["live"] if g["live"] and g["live"]["began_before_late"] else None)
+    block("C. LIVE-CAPTURED probabilities, capture began inside the final ten minutes (first minute may have been missed)",
+          lambda g: g["live"] if g["live"] and not g["live"]["began_before_late"] else None)
+    block("D. ARCHIVE-DERIVED probabilities on the captured games, minutes inside the capture only (compare with B and C)",
+          lambda g: g["live"]["archive_in_span"] if g["live"] else None)
+    live = [g for g in scored.values() if g["live"]]
+    if live:
+        both, same = sum(g["live"]["both"] for g in live), sum(g["live"]["same_verdict"] for g in live)
+        gaps = [abs(x) for g in live for x in g["live"]["wp_gap"]]
+        print(f"\n  live against archive on the same minutes (both in the band): {both} minutes in {len(live)} games; same covers verdict {same}"
+              + (f"; probability gap in points: median {np.median(gaps):.2f}, p90 {np.percentile(gaps, 90):.2f}, max {max(gaps):.2f}" if gaps else ""))
+        print("  the gap mixes two things: the archive's 45 s delay against the real arrival time, and any revision. `capturecheck` separates revisions.")
+        for k, g in sorted((k, g) for k, g in scored.items() if g["live"]):
+            x = g["live"]
+            text = lambda r: "none" if not r else f"{datetime.fromtimestamp(r['t'], UTC):%H:%M} ask {r['ask']} wp {r['wp']:.1f} {'won' if r['won'] else 'LOST'}"
+            print(f"    {k}: capture {'before' if x['began_before_late'] else 'inside'} the late window, {x['snapshots']} snapshots, {x['fresh_minutes']} fresh minutes | "
+                  f"live covers {text(x['covers'])}; live does not {text(x['does_not'])} | archive covers {text(g['archive']['covers'])}; archive does not {text(g['archive']['does_not'])}")
+    print(f"\n  saved {FORWARD}")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("command", choices=("listing", "espn", "prior", "bars", "build", "trades", "live", "livecheck", "report"))
+    parser.add_argument("command", choices=("listing", "espn", "prior", "bars", "build", "trades", "live", "livecheck", "report",
+                                            "capture", "capturecheck", "forward"))
     parser.add_argument("--leagues", nargs="+", choices=tuple(LEAGUES), default=list(LEAGUES))
     parser.add_argument("--cap", type=int, default=4000, help="total Kalshi network reads this script may ever make")
     parser.add_argument("--limit", type=int, default=10**9)
-    parser.add_argument("--minutes", type=float, default=8)
+    parser.add_argument("--minutes", type=float, default=None, help="live: 8; capture: 45 (the most allowed); forward: 25")
+    parser.add_argument("--hours", type=float, default=6.0, help="capturecheck: read a finished game's archive again when the last read is older")
     args = parser.parse_args()
     if args.command == "listing":
         listing(args.cap)
@@ -1402,7 +2045,13 @@ def main():
     elif args.command == "report":
         report(args.leagues)
     elif args.command == "live":
-        live(args.minutes)
+        live(8 if args.minutes is None else args.minutes)
+    elif args.command == "capture":
+        capture(CAPTURE_MAX_MINUTES if args.minutes is None else args.minutes)
+    elif args.command == "capturecheck":
+        capturecheck(args.hours)
+    elif args.command == "forward":
+        forward(25 if args.minutes is None else args.minutes)
     elif args.command == "livecheck":
         livecheck()
 

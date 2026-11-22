@@ -39,7 +39,8 @@ With `--live`, a validated row of a rule named in --live-rules (default: the
 80c dip bid in tennis and men's and women's college basketball) is also sent to the production
 Kalshi account as a real order
 (real money). Everything else stays simulated. New live orders stop when open
-exposure would pass --max-exposure, when settled live losses reach --max-loss,
+exposure would pass --max-exposure, when the day's settled live losses reach --max-loss
+(the day runs midnight to midnight US Central, so the stop resets each midnight),
 or while a file named STOP exists in the state folder.
 
 Just-in-time bids need the quote quickly. With credentials present the trader
@@ -58,6 +59,7 @@ from decimal import Decimal, InvalidOperation
 import uuid
 from collections import defaultdict
 from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 import json
 import math
 from pathlib import Path
@@ -108,6 +110,7 @@ UNDERDOG = (35, 50)                             # men's college basketball under
 LOW = {"tennis": (10, 20), "wcbb": (15,)}       # trial rules: cents below the pre-match price, for 80-90c favourites
 NBA = "KXNBAGAME"
 NBA_REST_SECONDS = 180
+LOSS_DAY = ZoneInfo("America/Chicago")          # the day --max-loss counts settled losses over
 BASKET, BASKET_LEAD = ("cbb", "wcbb", "nba"), 600     # families bought before the start, and how long before
 SLOW_POLL, NEAR, STALE_QUOTES, SETTLE_POLL, HORIZON = 300, 8, 600, 60, 12*3600
 CLIP = 100                                    # contracts per trade for the dollar figures
@@ -235,8 +238,11 @@ class Trader:
                 total += (live["count"] if reserved else live["filled"])*o["price"]/100
         return total
 
-    def realized(self):
-        return sum((o.get("live") or {}).get("pnl", 0) for o in self.state["orders"])
+    def realized(self, now=None):
+        """Live profit settled on the current US Central calendar day (the loss stop resets at midnight)."""
+        today = datetime.fromtimestamp(time.time() if now is None else now, LOSS_DAY).date()
+        return sum(o["live"]["pnl"] for o in self.state["orders"] if "pnl" in (o.get("live") or {})
+                   and ("settled_at" not in o or datetime.fromtimestamp(o["settled_at"], LOSS_DAY).date() == today))
 
     def send(self, o, available=None):
         """Place the real order behind a simulated one, when live trading is on and the limits allow."""
@@ -839,7 +845,7 @@ def main():
     parser.add_argument("--max-exposure", type=float, default=60, help="dollars in unsettled live orders")
     parser.add_argument("--max-underdog-exposure", type=float, default=20, help="dollars in unsettled live underdog orders")
     parser.add_argument("--max-trial-exposure", type=float, default=20, help="dollars in unsettled live orders of the trial rules")
-    parser.add_argument("--max-loss", type=float, default=30, help="settled live loss in dollars that stops new orders")
+    parser.add_argument("--max-loss", type=float, default=30, help="settled live loss in dollars in one US Central day that stops new orders until midnight")
     parser.add_argument("--no-stream", action="store_true", help="do not use the live price stream; poll only")
     parser.add_argument("--live-rules", nargs="+", choices=(*LIVE_RULES, "nba_take"), default=list(LIVE_RULES),
                         help="rules allowed to place real orders; everything else is simulated")
@@ -867,7 +873,7 @@ def run(args, parser):
         if set(broker.sizes) - {"tennis", "cbb", "wcbb"}:
             parser.error("--size families are tennis, cbb and wcbb")
         print(f"LIVE ({', '.join(args.live_rules)}): real orders on the production account, balance ${broker.balance():.2f}; {args.contracts} contracts "
-              f"an order{''.join(f', {n} for {f}' for f, n in broker.sizes.items())}, at most ${args.max_exposure:.0f} unsettled (${args.max_trial_exposure:.0f} more for trial rules, ${args.max_underdog_exposure:.0f} more for underdogs), stop after ${args.max_loss:.0f} lost", flush=True)
+              f"an order{''.join(f', {n} for {f}' for f, n in broker.sizes.items())}, at most ${args.max_exposure:.0f} unsettled (${args.max_trial_exposure:.0f} more for trial rules, ${args.max_underdog_exposure:.0f} more for underdogs), stop after ${args.max_loss:.0f} lost in a day", flush=True)
     stream = None
     if not args.no_stream and config.KALSHI_API_KEY and config.KALSHI_PRIVATE_KEY_PATH:
         stream = Stream()

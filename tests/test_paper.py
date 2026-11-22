@@ -738,3 +738,18 @@ def test_underdog_routes_equivalent_side_with_tradable_size(tmp_path, alternate_
     trader.underdog(event, a, T0+20)
     ticker, side, price, count, _ = broker.sent[0]
     assert (ticker, side, price, count) == ((b["ticker"], "yes", 43, 3) if picked == "B" else (a["ticker"], "no", 44, 5))
+
+
+def test_loss_stop_counts_only_todays_settled_losses(tmp_path):
+    from datetime import datetime
+    from paper.trader import LOSS_DAY
+    noon = datetime(2026, 11, 22, 12, tzinfo=LOSS_DAY).timestamp()
+    trader = Trader(FakeApi(), tmp_path, FakeBroker())
+    trader.state["orders"] = [
+        dict(live=dict(pnl=-48.0), settled_at=noon-13*3600),     # 11pm the evening before: yesterday
+        dict(live=dict(pnl=-20.0), settled_at=noon-11*3600),     # 1am today
+        dict(live=dict(pnl=5.0), settled_at=noon),
+        dict(live=dict(order_id="x")),                            # unsettled: no pnl yet
+    ]
+    assert trader.realized(noon) == pytest.approx(-15.0)
+    assert trader.realized(noon+12*3600+1) == 0                  # just past midnight: a fresh day

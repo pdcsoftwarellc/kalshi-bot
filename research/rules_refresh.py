@@ -1,9 +1,9 @@
 """Rerun the backtest of every rule that trades real money, this season, including the games since the live test began.
 
-Kalshi keeps markets settled after 2026-09-18 on its regular endpoints; this script lists every settled game in
-the live rules' series from then until today, reads the one-minute bars of the six hours before settlement
-(cached by research.api_cost.fetch, so a rerun costs nothing), and replays the rules on them. The original
-studies' longer histories (last season, the tennis archive) live in caches that are not on this machine.
+Kalshi keeps markets settled after 2026-09-18 on its regular endpoints and everything earlier on its historical
+endpoints. This script lists every settled game in the live rules' series from both, reads the one-minute bars of
+the six hours before settlement (cached by research.api_cost.fetch, so a rerun costs nothing and an interrupted
+download resumes), and replays the rules on them.
 
 Rules and conventions (those of research/dip_surface.py and research/favorite_dip.py)
   Market: the alphabetically first market of each event; the favourite is the side whose pre-game midpoint is
@@ -22,7 +22,9 @@ Rules and conventions (those of research/dip_surface.py and research/favorite_di
       underdog      cbb, the side priced 35-50c, ask at most 2c above that price  (live trial)
       basket        cbb/wcbb favourites at P 90-98.9c; tennis first-round qualifying (bar before the start)  (paper:
                     a direct read of whether favourites win as often as their price says)
-Periods: "before" = settled up to 2026-11-18 (what the rules were chosen and checked on), "new" = from 2026-11-19,
+Periods: "archive" = settled before 2026-09-18 (Kalshi's historical endpoints; last season's basketball start is
+the close minus 130 minutes, known to about 20 minutes, with the price read 25 minutes before it), "before" = settled
+2026-09-18 to 2026-11-18 (what the rules were chosen and checked on), "new" = from 2026-11-19,
 the games the live test has traded. Interval: bootstrap over games, 4,000 draws.
 
     .venv/bin/python research/rules_refresh.py download --minutes 60
@@ -32,6 +34,7 @@ Public market data only; no orders, no authentication. Output: data/processed/ru
 """
 import argparse
 import hashlib
+from itertools import product
 from collections import defaultdict
 from datetime import date, datetime, timedelta, timezone
 import json
@@ -56,16 +59,21 @@ SINCE, SPLIT = date(2026, 9, 18), date(2026, 11, 19)
 WARMUP, PACE = 15, 0.35
 
 
-def listing(client, series):
-    path = OUT/f"listing-{series}.json"
-    # max_close_ts changes every day, so the cached listing pages never go stale.
-    markets = list(pages(client, "/markets", "markets", series_ticker=series, status="settled", limit=1000,
-                         min_close_ts=midnight(SINCE), max_close_ts=midnight(date.today()+timedelta(days=1))))
-    save(path, markets)
+def listing_file(series, archived):
+    return OUT/f"listing-{series}{'-archive' if archived else ''}.json"
+
+
+def listing(client, series, archived):
+    if archived:      # settled before Kalshi's historical cutoff; the archive no longer changes
+        markets = list(pages(client, "/historical/markets", "markets", series_ticker=series, limit=1000))
+    else:             # max_close_ts changes every day, so the cached listing pages never go stale
+        markets = list(pages(client, "/markets", "markets", series_ticker=series, status="settled", limit=1000,
+                             min_close_ts=midnight(SINCE), max_close_ts=midnight(date.today()+timedelta(days=1))))
+    save(listing_file(series, archived), markets)
     return markets
 
 
-def events(markets, family):
+def events(markets, family, archived=False):
     out = {}
     groups = defaultdict(list)
     for m in markets:
@@ -78,9 +86,12 @@ def events(markets, family):
             outcome, settle = float(m["settlement_value_dollars"]), int(timestamp(m["settlement_ts"]))
         except (KeyError, TypeError, ValueError):
             continue
-        expected = m.get("expected_expiration_time")
+        if archived and settle >= midnight(SINCE):
+            continue
+        expected, close = m.get("expected_expiration_time"), m.get("close_time")
         out[event] = dict(ticker=m["ticker"], series=m["ticker"].split("-")[0], settle=settle, outcome=outcome,
-                          expected=int(timestamp(expected)) if expected else None)
+                          expected=int(timestamp(expected)) if expected else None, archived=archived,
+                          close=int(timestamp(close)) if close else None)
     return out
 
 
@@ -89,7 +100,8 @@ def params(e):
 
 
 def cache_path(e):
-    path = f'/series/{e["series"]}/markets/{e["ticker"]}/candlesticks'
+    path = (f'/historical/markets/{e["ticker"]}/candlesticks' if e.get("archived")
+            else f'/series/{e["series"]}/markets/{e["ticker"]}/candlesticks')
     key = hashlib.sha256(json.dumps([path, params(e)], sort_keys=True).encode()).hexdigest()
     return path, COLLECTION/(key+".json")
 
@@ -97,11 +109,11 @@ def cache_path(e):
 def download(minutes):
     deadline = time.monotonic()+60*minutes
     with httpx.Client(timeout=40) as client:
-        for family, series_list in FAMILIES.items():
+        for archived, (family, series_list) in product((False, True), FAMILIES.items()):
             for series in series_list:
-                evs = events(listing(client, series), family)
+                evs = events(listing(client, series, archived), family, archived)
                 todo = [e for e in evs.values() if not cache_path(e)[1].exists()]
-                print(f"{series}: {len(evs)} events, {len(todo)} to download", flush=True)
+                print(f"{series}{' archive' if archived else ''}: {len(evs)} events, {len(todo)} to download", flush=True)
                 for i, e in enumerate(sorted(todo, key=lambda e: -e["settle"])):
                     if time.monotonic() > deadline:
                         print("  time budget reached", flush=True)
@@ -138,9 +150,9 @@ def yes_mid(b):
     return None if bid is None or ask is None or not 0 < bid <= ask < 100 or ask-bid > 4 else (bid+ask)/2
 
 
-def basketball_price(bars, start):
-    """Median YES midpoint of the last 10-15 clean bars ending two minutes before the start, all within 3c."""
-    before = [b for b in bars if b["end_period_ts"] <= start-120][-15:]
+def basketball_price(bars, start, margin=120):
+    """Median YES midpoint of the last 10-15 clean bars ending `margin` seconds before the start, all within 3c."""
+    before = [b for b in bars if b["end_period_ts"] <= start-margin][-15:]
     mids = [m for m in map(yes_mid, before) if m is not None]
     if len(before) < 10 or len(mids) < 10 or max(mids)-min(mids) > 3:
         return None
@@ -172,10 +184,16 @@ def replay(family, e, bars):
             return None, []
         p = yes_mid(bars[i-1])
     else:
-        start = e["expected"]-3*3600 if e["expected"] else None
-        if start is None or start < bars[0]["end_period_ts"]+15*60:
+        if e.get("archived"):
+            # Last season's expected expirations are rounded and unreliable: the start is the close minus 130
+            # minutes (known to about 20 minutes), the price read 25 minutes before it (wcbb_backfill's convention).
+            start = min(e["close"], e["settle"])-130*60 if e["close"] else None
+            margin = 25*60
+        else:
+            start, margin = (e["expected"]-3*3600 if e["expected"] else None), 120
+        if start is None or start < bars[0]["end_period_ts"]+15*60+margin:
             return None, []
-        p = basketball_price(bars, start)
+        p = basketball_price(bars, start, margin)
     if p is None:
         return None, []
     yes = p > 50
@@ -226,12 +244,12 @@ def interval(nets, draws=4000):
 
 def report():
     rows = []
-    for family, series_list in FAMILIES.items():
+    for archived, (family, series_list) in product((False, True), FAMILIES.items()):
         for series in series_list:
-            listed = OUT/f"listing-{series}.json"
+            listed = listing_file(series, archived)
             if not listed.exists():
                 continue
-            evs = events(json.loads(listed.read_text()), family)
+            evs = events(json.loads(listed.read_text()), family, archived)
             missing = 0
             for event, e in evs.items():
                 path, cache = cache_path(e)
@@ -245,7 +263,7 @@ def report():
                 day = datetime.fromtimestamp(e["settle"], timezone.utc).date()
                 for rule, kind, price, filled, net, payout in orders:
                     rows.append(dict(family=family, series=series, event=event, day=str(day),
-                                     period="new" if day >= SPLIT else "before", rule=rule, kind=kind,
+                                     period="archive" if e["archived"] else "new" if day >= SPLIT else "before", rule=rule, kind=kind,
                                      price=price, fav=fav, filled=filled, net=net, won=payout > .5))
             if missing:
                 print(f"{series}: {missing} of {len(evs)} events not downloaded yet")
@@ -255,7 +273,7 @@ def report():
         groups[(r["family"], r["rule"], r["period"])].append(r)
     table = []
     print(f'\n{"family":7}{"rule":10}{"period":8}{"orders":>7}{"fills":>6}{"win%":>6}{"need":>6}{"c/fill":>8}{"return":>8}  95% interval c/fill')
-    for (family, rule, period) in sorted(groups, key=lambda k: (k[0], k[1], k[2] != "before")):
+    for (family, rule, period) in sorted(groups, key=lambda k: (k[0], k[1], ("archive", "before", "new").index(k[2]))):
         g = groups[(family, rule, period)]
         fills = [r for r in g if r["filled"]]
         if not fills:

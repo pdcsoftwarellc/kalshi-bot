@@ -1,6 +1,30 @@
-# Testing the monthly API cost
+# Trading research
 
 The experiment reports are versioned alongside the code. Raw recordings, API response caches, fitted models, and generated ledgers are local files. Replay examples with dated capture IDs require those local inputs.
+
+## Rules worth tracking
+
+Snapshot from November 21, 2026, around 7:35 p.m. Central. Live dollars below are exchange-reconciled P&L after fees on settled fills. Paper and historical figures use the sizing and fee assumptions stated for each rule. Several sports rules can trigger on the same game.
+
+| Rule | Evidence so far | What would strengthen it |
+| --- | --- | --- |
+| Men's college basketball underdog, 35–50¢, cheaper team book in the last ten minutes before tip | **Live trial. +$8.46 on 54 settled filled orders**, with five filled games still open. The delayed-entry variation gained only 0.46¢ per eligible game against early entry across the historical tape check. | Positive settled returns across additional game weeks at the existing trial size. [Timing study](november-rule-trials.md) |
+| Women's college basketball favorite dip | **Live.** The 80¢ bid on a 90¢+ pregame favorite earned **+$4.60 on eight settled filled orders**. The separate 15¢ dip on an 80–90¢ favorite earned **+$1.77 on two**. | More settled games per rule. The paper-only 75¢ bid also merits watching, with six wins in seven fills and +9.40¢ per contract under the full taker-fee assumption. |
+| First-round qualifying tennis favorite, buy the dip at 80¢ | **Live-enabled, zero settled real fills** at the snapshot. A broader, all-tour historical holdout had 279 fills and +5.6¢ per filled contract under the study's resting-order assumptions. The current qualifying-only live sample is narrower. | Measure actual qualifying fills, queue depth, and realized profit separately by tour. The 10¢ and 20¢ dips on 80–90¢ favorites are separate small-size trial variants. [Tennis study](parallel-round4.md) |
+| NBA late favorite, leading by 6+ in the fourth quarter or overtime, ask 97–99¢ | **Paper.** All 16 qualifying forward taker entries won, averaging +1.86¢ per contract in the paper report. A single losing contract near 98¢ can erase dozens of wins. | Compare holding all entries with skipping 99¢ asks on new games. The entry cap added $0.56 historically and gave up $0.32 in the latest period. A 90¢ stop cost $10.59 across both periods. [NBA study](parallel-round4.md) · [Exit threshold replay](nba-thresholds.md) |
+| Earnings vocabulary NO when the market expects at least 1.5 more phrases than last call | **Paper.** Seven historical signals, four corroborated one-contract fills, **+$1.56**. Forward worker at **0/30 qualifying calls**. The directional split came from inspecting the first panel. | Score all 30 calls including misses. Require a positive net and positive lower bound against the same-call control before a sizing review. [Vocabulary study](november-rule-trials.md) |
+| Earnings phrase repeat, follow the last call's outcome on the same issuer and phrase | **Paper.** Fifteen eligible words entered across two calls, with no completed comparison in the report yet. Five S&P 500 closes below their 200-session averages suspend entries. | Review 30 completed calls against always-YES and always-NO on the same terms. |
+| Non-sports mention YES, price band 20–80¢ | **Paper control.** The YES side averaged +10.03¢ per simulated fill on 35 fills from eight events under the report's resting-order fee assumption. The mirrored NO side averaged −7.11¢ on 36 fills. | Replicate over more independent events and charge realistic maker fees. Many words can win or lose together on one call. |
+| U.S. gasoline 30-minute momentum | **Paper, one contract.** Historical +$1.08 on 41 fills, +$0.26 after an extra 2¢ per fill, and −$0.68 in the November holdout. | First review after 30 settled forward fills. Compare stressed net and the same-strike favorite on all selected days, including misses. [Gasoline study](fuel-offer-discovery.md) |
+| Men's college road underdog, 25–34¢ | **Paper, one contract.** The prior season returned +$10.18 on 113 trade-supported buys. November had zero such buys on 16 signals. | Measure how often either team book offers one contract, how often a subsequent buy supports the selected quote, and both after-fee returns. [Road-underdog study](cbb-home-underdogs.md) |
+
+**Rules with weak or adverse evidence.** The men's 80¢ favorite dip and its just-in-time version lost $18.21 on seven and $22.90 on three settled real fills, respectively. The gasoline neighbor discount lost $6.19 across the three historical periods. TSA trend adjustment lost $1.48 on four November fills. Earnings-letter highlights lost $0.90 on four corroborated entries. CPI crossings produced zero five-minute fills in 46 signals. [Fuel and TSA](daily-fuel-tsa.md) · [Letters and CPI](public-signal-replay.md)
+
+Refresh the forward figures with `.venv/bin/python -m paper.trader report`, `.venv/bin/python -m paper.mentions report`, `.venv/bin/python -m paper.vocabulary report`, and `.venv/bin/python -m paper.gasoline report`.
+
+The November 23 test of 25–34¢ men's college home underdogs lost $3.97 across 53 simulated fills. Road underdogs at the same prices earned $10.18 on 113 prior-season simulated fills, with zero trade-confirmed buys on 16 November signals. [Home-underdog replay](cbb-home-underdogs.md)
+
+## Testing the monthly API cost
 
 Run the historical ATP experiment from the repository root. Results and individual order and fill records are saved under `data/processed/api-cost-research/`. The source requests are cached in `data/raw/cost-research-v1/`. The current cache reproduces the November 17, 2026 snapshot offline. A new download after archival will require routing requests to Kalshi's historical endpoints.
 

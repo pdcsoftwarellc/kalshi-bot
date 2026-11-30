@@ -782,9 +782,15 @@ def gaps(orders):
 
 
 def report(out=OUT):
+    from paper import road_underdog
+
+    has_road_trial = (Path(out) / road_underdog.FILE).exists()
+    if has_road_trial:
+        road_underdog.report(out)
     file = Path(out)/"state.json"
     if not file.exists():
-        print("No paper trades recorded yet.")
+        if not has_road_trial:
+            print("No paper trades recorded yet.")
         return {}
     state = json.loads(file.read_text())
     table = summary(state["orders"])

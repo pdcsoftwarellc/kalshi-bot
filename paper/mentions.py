@@ -59,7 +59,7 @@ import httpx
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from paper import earnings, rules
+from paper import earnings, rules, vocabulary
 from paper.ledger import ledger_writer
 from paper.broker import Broker, BrokerError
 from paper.trader import Api, interval, stamp
@@ -319,6 +319,7 @@ def summary(orders):
 
 
 def report(out=OUT):
+    vocabulary.report(out)
     file = Path(out)/"mentions.json"
     if not file.exists():
         print("No mention markets recorded yet.")

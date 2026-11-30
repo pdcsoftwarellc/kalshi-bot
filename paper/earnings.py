@@ -67,7 +67,10 @@ def previous_call(api, event, now):
                 past_event = row["event_ticker"]
                 if past_event.partition("-")[0] != series or past_event == event:
                     continue
-                day = datetime.strptime(past_event.partition("-")[2], "%y%b%d").date()
+                try:
+                    day = datetime.strptime(past_event.partition("-")[2], "%y%b%d").date()
+                except ValueError:
+                    continue  # Some archived event tickers contain only a month.
                 if day < current_day:
                     markets[row["ticker"]] = (day, row)
             cursor = page.get("cursor")

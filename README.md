@@ -6,6 +6,7 @@ The research workflow can download ATP singles history from API-Tennis, train a
 point model, and score held-out matches. Trading replay additionally requires
 timestamped predictions, Kalshi quotes with depth, and exchange settlements.
 The [research guide](research/README.md) links the experiments, results, and replay commands.
+The [rule watchlist](research/README.md#rules-worth-tracking) gives settled live results, paper evidence, and review criteria.
 
 ---
 
@@ -104,6 +105,7 @@ place an order.
 | Women's college basketball dip | The same three bids on women's college games | The 80¢ bid only |
 | NBA and college volleyball dips | The same three bids on NBA pre-game favourites and women's college volleyball | No |
 | College basketball underdog | In the ten minutes before tip, buy the 35–50¢ underdog at the cheaper available ask across the two team books | Yes, its own trial budget |
+| Men's college road underdog | Ten minutes before tip on a non-neutral court, check both team books for a 25–34¢ road underdog and confirm one minute later | Paper only, one contract |
 | Ladder and just-in-time rows | For every dip family: bids at 75¢, 70¢ and 60¢, and the 80¢ bid placed only once the ask falls to 88¢. `report` also shows the 80¢ bid's return at 300 contracts with fills limited to the first 20 minutes | The just-in-time bid only, in men's college basketball and first-round qualifying tennis, and only when the game has no other real order (see one real order per game) |
 | Nightly basket | Buy every 90¢+ basketball favourite at the ask within ten minutes of the start | No |
 
@@ -147,6 +149,26 @@ already on the exchange stay there until the match ends or they are cancelled by
   Review after 30 completed calls. Compare net profit per eligible word with always bidding YES
   and always bidding NO on those same words, counting an unfilled bid as zero. Check the result
   by call so that one issuer with many words cannot obscure a loss elsewhere.
+- The earnings vocabulary worker runs a separate one-contract paper trial. At 20:00 UTC on the
+  day before a call, it compares the market-implied count for at least four matched phrases with
+  the number said last call. A gap of at least +1.5 and a clear S&P 500 guard select NO on the
+  highest-priced previously absent phrase. At 21:00 UTC it checks the fixed bid and a randomly
+  selected same-call repeat control against fresh books, allowing five minutes for receipt.
+  Both expire at midnight UTC or earlier market close. The trial scores the first 30 qualifying
+  calls including misses, charges 1¢ per fill, and stops after settlement. Run
+  `.venv/bin/python -m paper.vocabulary run` to start or resume and
+  `.venv/bin/python -m paper.vocabulary report` to read the results.
+- The gasoline momentum worker scans tomorrow's national gas-price strikes every 15 minutes from
+  1 to 3 p.m. Eastern. Its first qualifying 5¢ move over 30 minutes uses the day's one paper
+  contract. It checks live depth and credits a fill only when a subsequent ordinary buy trades
+  at or below the limit. The ledger tracks misses, coverage gaps, fees, a 2¢ cost stress and a
+  favorite control. Review after 30 settled momentum fills. Start or resume with
+  `.venv/bin/python -m paper.gasoline run`. Read the ledger with `.venv/bin/python -m paper.gasoline report`.
+- Start or resume the road-underdog worker with `.venv/bin/python -m paper.road_underdog run`.
+  It records both sized books at each check, freezes the cheapest eligible route before observing trades,
+  and credits a paper fill only when a subsequent one-contract buyer on that route supports the price.
+  The report compares realized paper P&L after fees with buying every confirmed displayed ask.
+  Read it with `.venv/bin/python -m paper.road_underdog report` or the main trader report.
 - Trial rules are unproven rules trading real money at the smallest size. They have their own
   cap (`--max-trial-exposure 20`), so they cannot use the cash of the proven rules. The underdog
   rule fires on many games a night, so it has a cap of its own (`--max-underdog-exposure 20`).

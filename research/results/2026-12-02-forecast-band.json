@@ -1,0 +1,1809 @@
+{
+  "protocol": "148f79edd434f59282fbd8cf4e0bf2e2483fb9681af9bf55319edbcebd40d1ac",
+  "historical_cutoffs": {
+    "market_positions_last_updated_ts": "2026-10-03T00:00:00Z",
+    "market_settled_ts": "2026-10-03T00:00:00Z",
+    "orders_updated_ts": "2026-11-18T00:00:00Z",
+    "trades_created_ts": "2026-10-03T00:00:00Z"
+  },
+  "source_hashes": {
+    "central_park_as_issued_forecast_highs": "5bba1fb6ef11fb08937ac98e78bdb30988150b5a56f2bdeecc8f91635c2dd47d",
+    "central_park_nws_climate_reports": "90b3a62a4b0099f3bc11aefa789d6f27ea3e0f7eebea2808aee52242af99e62a"
+  },
+  "rows": [
+    {
+      "day": "2026-09-01",
+      "event": "KXHIGHNY-26SEP01",
+      "at": 1788264000,
+      "forecast": 83,
+      "available": 1788255780.0,
+      "bulletin_hash": "c9c8e322fd2038835fde3c82955133152a5fa022bed8b14d7c4019b66049bcf0",
+      "ticker": "KXHIGHNY-26SEP01-B83.5",
+      "low": 83,
+      "high": 84,
+      "errors": 90,
+      "outside": 68,
+      "bid": 35.0,
+      "ask": 37.0,
+      "gate": true,
+      "candidate": {
+        "side": "no",
+        "cap": 65.0,
+        "through": {
+          "id": "07212f8a-4299-90f3-00af-c0bf0023a59a",
+          "ts": "2026-09-01T12:00:10.907689Z",
+          "size": "82.00",
+          "side": "yes",
+          "price": 63.0
+        },
+        "buyer": null
+      },
+      "unfiltered": {
+        "side": "no",
+        "cap": 65.0,
+        "through": {
+          "id": "07212f8a-4299-90f3-00af-c0bf0023a59a",
+          "ts": "2026-09-01T12:00:10.907689Z",
+          "size": "82.00",
+          "side": "yes",
+          "price": 63.0
+        },
+        "buyer": null
+      },
+      "yes_cash": 0.0,
+      "settled": "2026-09-02T11:19:51.103528Z",
+      "prints": 6
+    },
+    {
+      "day": "2026-09-02",
+      "event": "KXHIGHNY-26SEP02",
+      "at": 1788350400,
+      "forecast": 74,
+      "available": 1788341100.0,
+      "bulletin_hash": "be074f72248117b0ee62623893127b96d86ec3ccebea8c8c7c0fab53377e179d",
+      "skip": "no unique listed two-degree band"
+    },
+    {
+      "day": "2026-09-03",
+      "event": "KXHIGHNY-26SEP03",
+      "at": 1788436800,
+      "forecast": 84,
+      "available": 1788428040.0,
+      "bulletin_hash": "e42344fb4135e11836251c1f623e28ae1410172c6ce37cf99435b10214847d85",
+      "ticker": "KXHIGHNY-26SEP03-B83.5",
+      "low": 83,
+      "high": 84,
+      "errors": 90,
+      "outside": 59,
+      "bid": 47.0,
+      "ask": 51.0,
+      "gate": true,
+      "candidate": {
+        "side": "no",
+        "cap": 53.0,
+        "through": {
+          "id": "0721fbb5-0659-8d11-13ba-9dd11da9cd71",
+          "ts": "2026-09-03T12:00:29.524042Z",
+          "size": "19.32",
+          "side": "yes",
+          "price": 50.0
+        },
+        "buyer": {
+          "id": "0721fbb3-d1e1-be69-7e56-1634dfe5a91c",
+          "ts": "2026-09-03T12:00:11.332239Z",
+          "size": "10.00",
+          "side": "no",
+          "price": 52.0
+        }
+      },
+      "unfiltered": {
+        "side": "no",
+        "cap": 53.0,
+        "through": {
+          "id": "0721fbb5-0659-8d11-13ba-9dd11da9cd71",
+          "ts": "2026-09-03T12:00:29.524042Z",
+          "size": "19.32",
+          "side": "yes",
+          "price": 50.0
+        },
+        "buyer": {
+          "id": "0721fbb3-d1e1-be69-7e56-1634dfe5a91c",
+          "ts": "2026-09-03T12:00:11.332239Z",
+          "size": "10.00",
+          "side": "no",
+          "price": 52.0
+        }
+      },
+      "yes_cash": 100.0,
+      "settled": "2026-09-04T11:20:15.489719Z",
+      "prints": 6
+    },
+    {
+      "day": "2026-09-04",
+      "event": "KXHIGHNY-26SEP04",
+      "at": 1788523200,
+      "forecast": 84,
+      "available": 1788503520.0,
+      "bulletin_hash": "7cfbbdc94848f209a097bf96c7044542f974a7992017b53b7b82abb91a1e4a69",
+      "ticker": "KXHIGHNY-26SEP04-B84.5",
+      "low": 84,
+      "high": 85,
+      "errors": 90,
+      "outside": 68,
+      "bid": 45.0,
+      "ask": 46.0,
+      "gate": true,
+      "candidate": {
+        "side": "no",
+        "cap": 55.0,
+        "through": null,
+        "buyer": null
+      },
+      "unfiltered": {
+        "side": "no",
+        "cap": 55.0,
+        "through": null,
+        "buyer": null
+      },
+      "yes_cash": 100.0,
+      "settled": "2026-09-05T11:19:55.48835Z",
+      "prints": 0
+    },
+    {
+      "day": "2026-09-05",
+      "event": "KXHIGHNY-26SEP05",
+      "at": 1788609600,
+      "forecast": 80,
+      "available": 1788589560.0,
+      "bulletin_hash": "8e044393954a5a1c1addd7e8d7f4261e6838ebc331926bf6b93683f0c2ec064a",
+      "ticker": "KXHIGHNY-26SEP05-B79.5",
+      "low": 79,
+      "high": 80,
+      "errors": 90,
+      "outside": 58,
+      "bid": 61.0,
+      "ask": 62.0,
+      "gate": true,
+      "candidate": {
+        "side": "no",
+        "cap": 39.0,
+        "through": null,
+        "buyer": {
+          "id": "0721b4a9-6b51-8f8a-e8f0-71dc69520dc2",
+          "ts": "2026-09-05T12:00:13.525604Z",
+          "size": "28.00",
+          "side": "no",
+          "price": 39.0
+        }
+      },
+      "unfiltered": {
+        "side": "no",
+        "cap": 39.0,
+        "through": null,
+        "buyer": {
+          "id": "0721b4a9-6b51-8f8a-e8f0-71dc69520dc2",
+          "ts": "2026-09-05T12:00:13.525604Z",
+          "size": "28.00",
+          "side": "no",
+          "price": 39.0
+        }
+      },
+      "yes_cash": 100.0,
+      "settled": "2026-09-06T11:10:25.48983Z",
+      "prints": 2
+    },
+    {
+      "day": "2026-09-06",
+      "event": "KXHIGHNY-26SEP06",
+      "at": 1788696000,
+      "forecast": 74,
+      "available": 1788676440.0,
+      "bulletin_hash": "27c4e0bcc0eec61f85766dd312c0d33b9816f2d85526297fee1489b9ef296db7",
+      "ticker": "KXHIGHNY-26SEP06-B73.5",
+      "low": 73,
+      "high": 74,
+      "errors": 90,
+      "outside": 57,
+      "bid": 32.0,
+      "ask": 33.0,
+      "gate": false,
+      "candidate": null,
+      "unfiltered": {
+        "side": "no",
+        "cap": 68.0,
+        "through": null,
+        "buyer": null
+      },
+      "yes_cash": 0.0,
+      "settled": "2026-09-07T11:10:35.490963Z",
+      "prints": 0
+    },
+    {
+      "day": "2026-09-07",
+      "event": "KXHIGHNY-26SEP07",
+      "at": 1788782400,
+      "forecast": 80,
+      "available": 1788762120.0,
+      "bulletin_hash": "4eb9806f5da0979e41a41832b429f944e8a82283f0d2ae145b7b1945d7e7ec7d",
+      "ticker": "KXHIGHNY-26SEP07-B79.5",
+      "low": 79,
+      "high": 80,
+      "errors": 90,
+      "outside": 57,
+      "bid": 59.0,
+      "ask": 60.0,
+      "gate": true,
+      "candidate": {
+        "side": "no",
+        "cap": 41.0,
+        "through": {
+          "id": "0721954f-9279-b9d7-edcf-496bdcc44232",
+          "ts": "2026-09-07T12:00:17.347473Z",
+          "size": "3.00",
+          "side": "yes",
+          "price": 40.0
+        },
+        "buyer": null
+      },
+      "unfiltered": {
+        "side": "no",
+        "cap": 41.0,
+        "through": {
+          "id": "0721954f-9279-b9d7-edcf-496bdcc44232",
+          "ts": "2026-09-07T12:00:17.347473Z",
+          "size": "3.00",
+          "side": "yes",
+          "price": 40.0
+        },
+        "buyer": null
+      },
+      "yes_cash": 0.0,
+      "settled": "2026-09-08T11:10:55.491134Z",
+      "prints": 3
+    },
+    {
+      "day": "2026-09-08",
+      "event": "KXHIGHNY-26SEP08",
+      "at": 1788868800,
+      "forecast": 83,
+      "available": 1788863400.0,
+      "bulletin_hash": "d7734435f7189517f289d1c23440a866ca28f0a3f343ae167f566b3ac4879e8d",
+      "ticker": "KXHIGHNY-26SEP08-B82.5",
+      "low": 82,
+      "high": 83,
+      "errors": 90,
+      "outside": 58,
+      "bid": 28.0,
+      "ask": 31.0,
+      "gate": false,
+      "candidate": null,
+      "unfiltered": {
+        "side": "no",
+        "cap": 72.0,
+        "through": {
+          "id": "07228372-4399-bdfc-7d32-2c8852614f96",
+          "ts": "2026-09-08T12:00:41.874984Z",
+          "size": "2.00",
+          "side": "yes",
+          "price": 69.0
+        },
+        "buyer": null
+      },
+      "yes_cash": 0.0,
+      "settled": "2026-09-09T11:19:45.539795Z",
+      "prints": 2
+    },
+    {
+      "day": "2026-09-09",
+      "event": "KXHIGHNY-26SEP09",
+      "at": 1788955200,
+      "forecast": 86,
+      "available": 1788946380.0,
+      "bulletin_hash": "1aa733213714eb2eef503d08ac468fffb838eac5bbdbc34e04f88a93e019a207",
+      "ticker": "KXHIGHNY-26SEP09-B86.5",
+      "low": 86,
+      "high": 87,
+      "errors": 90,
+      "outside": 68,
+      "bid": 5.0,
+      "ask": 6.0,
+      "gate": false,
+      "candidate": null,
+      "unfiltered": {
+        "side": "no",
+        "cap": 95.0,
+        "through": {
+          "id": "07229e2f-c4e9-bc1b-e104-a1848e49e727",
+          "ts": "2026-09-09T12:00:10.054786Z",
+          "size": "10.00",
+          "side": "yes",
+          "price": 93.0
+        },
+        "buyer": null
+      },
+      "yes_cash": 0.0,
+      "settled": "2026-09-10T11:10:13.705574Z",
+      "prints": 11
+    },
+    {
+      "day": "2026-09-10",
+      "event": "KXHIGHNY-26SEP10",
+      "at": 1789041600,
+      "forecast": 88,
+      "available": 1789021260.0,
+      "bulletin_hash": "546aaf2ac857fb26f2ff74959c4349b073f65f2257fca85139427ed206b75849",
+      "ticker": "KXHIGHNY-26SEP10-B87.5",
+      "low": 87,
+      "high": 88,
+      "errors": 90,
+      "outside": 58,
+      "bid": 38.0,
+      "ask": 40.0,
+      "gate": false,
+      "candidate": null,
+      "unfiltered": {
+        "side": "no",
+        "cap": 62.0,
+        "through": null,
+        "buyer": null
+      },
+      "yes_cash": 0.0,
+      "settled": "2026-09-11T11:10:13.70833Z",
+      "prints": 0
+    },
+    {
+      "day": "2026-09-11",
+      "event": "KXHIGHNY-26SEP11",
+      "at": 1789128000,
+      "forecast": 81,
+      "available": 1789112340.0,
+      "bulletin_hash": "43a4bc21c4b429f6859082d2f19b6a7edd45f979e6a26c82c3b2ce17cd6be712",
+      "ticker": "KXHIGHNY-26SEP11-B81.5",
+      "low": 81,
+      "high": 82,
+      "errors": 90,
+      "outside": 68,
+      "bid": 30.0,
+      "ask": 32.0,
+      "gate": false,
+      "candidate": null,
+      "unfiltered": {
+        "side": "no",
+        "cap": 70.0,
+        "through": null,
+        "buyer": null
+      },
+      "yes_cash": 0.0,
+      "settled": "2026-09-12T11:19:28.456406Z",
+      "prints": 0
+    },
+    {
+      "day": "2026-09-12",
+      "event": "KXHIGHNY-26SEP12",
+      "at": 1789214400,
+      "forecast": 79,
+      "available": 1789194060.0,
+      "bulletin_hash": "55e6c9100d9b820cffaa286b434ff59ff91fb41ffa82899ba80e3ba2eb2b88cf",
+      "ticker": "KXHIGHNY-26SEP12-B79.5",
+      "low": 79,
+      "high": 80,
+      "errors": 90,
+      "outside": 68,
+      "bid": 16.0,
+      "ask": 18.0,
+      "gate": false,
+      "candidate": null,
+      "unfiltered": {
+        "side": "no",
+        "cap": 84.0,
+        "through": {
+          "id": "0722c0ad-a0d9-bc5a-ec56-d281b4d4aa8b",
+          "ts": "2026-09-12T12:00:06.204761Z",
+          "size": "11.26",
+          "side": "yes",
+          "price": 82.0
+        },
+        "buyer": null
+      },
+      "yes_cash": 0.0,
+      "settled": "2026-09-13T11:19:28.452231Z",
+      "prints": 4
+    },
+    {
+      "day": "2026-09-13",
+      "event": "KXHIGHNY-26SEP13",
+      "at": 1789300800,
+      "forecast": 80,
+      "available": 1789280340.0,
+      "bulletin_hash": "a5c823936dcab7474296e0b4c5b5d28b4dcd30e89593e8af07798a2c9e00d414",
+      "ticker": "KXHIGHNY-26SEP13-B80.5",
+      "low": 80,
+      "high": 81,
+      "errors": 90,
+      "outside": 68,
+      "bid": 21.0,
+      "ask": 23.0,
+      "gate": false,
+      "candidate": null,
+      "unfiltered": {
+        "side": "no",
+        "cap": 79.0,
+        "through": {
+          "id": "0722f02d-c411-ac6d-8c1e-4f0500f73ed3",
+          "ts": "2026-09-13T12:00:06.367553Z",
+          "size": "14.03",
+          "side": "yes",
+          "price": 77.0
+        },
+        "buyer": null
+      },
+      "yes_cash": 0.0,
+      "settled": "2026-09-14T11:19:18.402784Z",
+      "prints": 10
+    },
+    {
+      "day": "2026-09-14",
+      "event": "KXHIGHNY-26SEP14",
+      "at": 1789387200,
+      "forecast": 75,
+      "available": 1789377960.0,
+      "bulletin_hash": "9eee25dbf55ab82599bbbc2fe427b665465feeed1e51061f697a21111fc4bec2",
+      "ticker": "KXHIGHNY-26SEP14-B74.5",
+      "low": 74,
+      "high": 75,
+      "errors": 90,
+      "outside": 56,
+      "skip": "no exact close"
+    },
+    {
+      "day": "2026-09-15",
+      "event": "KXHIGHNY-26SEP15",
+      "at": 1789473600,
+      "forecast": 72,
+      "available": 1789452360.0,
+      "bulletin_hash": "935e1974fe782b5b3cba53cb2606e0b55f0d88320744e68781f7dcf61224e788",
+      "ticker": "KXHIGHNY-26SEP15-B72.5",
+      "low": 72,
+      "high": 73,
+      "errors": 90,
+      "outside": 67,
+      "bid": 57.0,
+      "ask": 59.0,
+      "gate": true,
+      "candidate": {
+        "side": "no",
+        "cap": 43.0,
+        "through": null,
+        "buyer": {
+          "id": "0722372e-f199-99af-4b9c-ae8ffb1584e2",
+          "ts": "2026-09-15T12:00:14.01616Z",
+          "size": "20.00",
+          "side": "no",
+          "price": 43.0
+        }
+      },
+      "unfiltered": {
+        "side": "no",
+        "cap": 43.0,
+        "through": null,
+        "buyer": {
+          "id": "0722372e-f199-99af-4b9c-ae8ffb1584e2",
+          "ts": "2026-09-15T12:00:14.01616Z",
+          "size": "20.00",
+          "side": "no",
+          "price": 43.0
+        }
+      },
+      "yes_cash": 100.0,
+      "settled": "2026-09-16T11:10:28.404153Z",
+      "prints": 11
+    },
+    {
+      "day": "2026-09-16",
+      "event": "KXHIGHNY-26SEP16",
+      "at": 1789560000,
+      "forecast": 79,
+      "available": 1789538100.0,
+      "bulletin_hash": "695f4251883eca61fc4e816822b07b96d114e38a5edaf65e137add020d61e2bc",
+      "ticker": "KXHIGHNY-26SEP16-B79.5",
+      "low": 79,
+      "high": 80,
+      "errors": 90,
+      "outside": 66,
+      "bid": 24.0,
+      "ask": 26.0,
+      "gate": false,
+      "candidate": null,
+      "unfiltered": {
+        "side": "no",
+        "cap": 76.0,
+        "through": {
+          "id": "0722024d-ddc1-aeb2-efe1-d65920741d55",
+          "ts": "2026-09-16T12:00:20.888149Z",
+          "size": "9.00",
+          "side": "yes",
+          "price": 75.0
+        },
+        "buyer": {
+          "id": "07220251-4e79-b89a-e3be-8bbb3ac734d6",
+          "ts": "2026-09-16T12:00:06.630907Z",
+          "size": "1.00",
+          "side": "no",
+          "price": 76.0
+        }
+      },
+      "yes_cash": 0.0,
+      "settled": "2026-09-17T11:10:14.510856Z",
+      "prints": 6
+    },
+    {
+      "day": "2026-09-17",
+      "event": "KXHIGHNY-26SEP17",
+      "at": 1789646400,
+      "forecast": 81,
+      "available": 1789624500.0,
+      "bulletin_hash": "cf7e8584bdcbaf84df70f35ead0d8c49fee18a9f1f8e97ad7b91a1a3d173bb67",
+      "ticker": "KXHIGHNY-26SEP17-B80.5",
+      "low": 80,
+      "high": 81,
+      "errors": 90,
+      "outside": 55,
+      "bid": 53.0,
+      "ask": 54.0,
+      "gate": true,
+      "candidate": {
+        "side": "no",
+        "cap": 47.0,
+        "through": null,
+        "buyer": null
+      },
+      "unfiltered": {
+        "side": "no",
+        "cap": 47.0,
+        "through": null,
+        "buyer": null
+      },
+      "yes_cash": 0.0,
+      "settled": "2026-09-18T11:10:34.51069Z",
+      "prints": 0
+    },
+    {
+      "day": "2026-09-18",
+      "event": "KXHIGHNY-26SEP18",
+      "at": 1789732800,
+      "forecast": 81,
+      "available": 1789722900.0,
+      "bulletin_hash": "08d246295d17bf7784d1a01d3021d035074d256c9599efc893414e100b613609",
+      "ticker": "KXHIGHNY-26SEP18-B80.5",
+      "low": 80,
+      "high": 81,
+      "errors": 90,
+      "outside": 55,
+      "skip": "no exact close"
+    },
+    {
+      "day": "2026-09-19",
+      "event": "KXHIGHNY-26SEP19",
+      "at": 1789819200,
+      "forecast": 71,
+      "available": 1789815660.0,
+      "bulletin_hash": "3fe95470b99b4e311b566779c45f4b5ac6bb9faeaffd6356098466a0324af039",
+      "ticker": "KXHIGHNY-26SEP19-B71.5",
+      "low": 71,
+      "high": 72,
+      "errors": 90,
+      "outside": 65,
+      "bid": 50.0,
+      "ask": 51.0,
+      "gate": true,
+      "candidate": {
+        "side": "no",
+        "cap": 50.0,
+        "through": null,
+        "buyer": {
+          "id": "07225fae-1579-a162-be95-600377da39b4",
+          "ts": "2026-09-19T12:00:05.212862Z",
+          "size": "7.00",
+          "side": "no",
+          "price": 50.0
+        }
+      },
+      "unfiltered": {
+        "side": "no",
+        "cap": 50.0,
+        "through": null,
+        "buyer": {
+          "id": "07225fae-1579-a162-be95-600377da39b4",
+          "ts": "2026-09-19T12:00:05.212862Z",
+          "size": "7.00",
+          "side": "no",
+          "price": 50.0
+        }
+      },
+      "yes_cash": 0.0,
+      "settled": "2026-09-20T11:09:54.508699Z",
+      "prints": 19
+    },
+    {
+      "day": "2026-09-20",
+      "event": "KXHIGHNY-26SEP20",
+      "at": 1789905600,
+      "forecast": 69,
+      "available": 1789890000.0,
+      "bulletin_hash": "31bf54af1a45fc3d68e39c7da2aa164dd52d7bf1f8910f4d1e4a50eeb49e883f",
+      "skip": "no unique listed two-degree band"
+    },
+    {
+      "day": "2026-09-21",
+      "event": "KXHIGHNY-26SEP21",
+      "at": 1789992000,
+      "forecast": 71,
+      "available": 1789976220.0,
+      "bulletin_hash": "d07b021a07a3b31d8fabaec76015c1200c5c0cfff7cfc9808f750eebf197f0ef",
+      "ticker": "KXHIGHNY-26SEP21-B70.5",
+      "low": 70,
+      "high": 71,
+      "errors": 90,
+      "outside": 55,
+      "bid": 60.0,
+      "ask": 61.0,
+      "gate": true,
+      "candidate": {
+        "side": "no",
+        "cap": 40.0,
+        "through": null,
+        "buyer": null
+      },
+      "unfiltered": {
+        "side": "no",
+        "cap": 40.0,
+        "through": null,
+        "buyer": null
+      },
+      "yes_cash": 0.0,
+      "settled": "2026-09-22T11:10:48.213465Z",
+      "prints": 0
+    },
+    {
+      "day": "2026-09-22",
+      "event": "KXHIGHNY-26SEP22",
+      "at": 1790078400,
+      "forecast": 65,
+      "available": 1790058840.0,
+      "bulletin_hash": "69680419c0a7c772cc7eeee4a50b52812d2bedb3a6dc0ec4512a037a838a340d",
+      "ticker": "KXHIGHNY-26SEP22-B65.5",
+      "low": 65,
+      "high": 66,
+      "errors": 90,
+      "outside": 64,
+      "bid": 55.0,
+      "ask": 58.0,
+      "gate": true,
+      "candidate": {
+        "side": "no",
+        "cap": 45.0,
+        "through": {
+          "id": "0723eb09-4af1-8084-8670-4b1a38409ed5",
+          "ts": "2026-09-22T12:00:12.691595Z",
+          "size": "5.00",
+          "side": "yes",
+          "price": 42.0
+        },
+        "buyer": null
+      },
+      "unfiltered": {
+        "side": "no",
+        "cap": 45.0,
+        "through": {
+          "id": "0723eb09-4af1-8084-8670-4b1a38409ed5",
+          "ts": "2026-09-22T12:00:12.691595Z",
+          "size": "5.00",
+          "side": "yes",
+          "price": 42.0
+        },
+        "buyer": null
+      },
+      "yes_cash": 0.0,
+      "settled": "2026-09-23T14:10:58.216205Z",
+      "prints": 1
+    },
+    {
+      "day": "2026-09-23",
+      "event": "KXHIGHNY-26SEP23",
+      "at": 1790164800,
+      "forecast": 67,
+      "available": 1790145060.0,
+      "bulletin_hash": "112b89ae32e71ef7fd17d8ed66152b664e4a34ed16a7a28ab5c6520884d14451",
+      "ticker": "KXHIGHNY-26SEP23-B67.5",
+      "low": 67,
+      "high": 68,
+      "errors": 90,
+      "outside": 64,
+      "skip": "no exact close"
+    },
+    {
+      "day": "2026-09-24",
+      "event": "KXHIGHNY-26SEP24",
+      "at": 1790251200,
+      "forecast": 68,
+      "available": 1790233500.0,
+      "bulletin_hash": "00b3ca41e635b247e54ef13006388a11cb03c1887256e34fcd3ec7fb3011322c",
+      "ticker": "KXHIGHNY-26SEP24-B68.5",
+      "low": 68,
+      "high": 69,
+      "errors": 90,
+      "outside": 63,
+      "skip": "no exact close"
+    },
+    {
+      "day": "2026-09-25",
+      "event": "KXHIGHNY-26SEP25",
+      "at": 1790337600,
+      "forecast": 71,
+      "available": 1790318160.0,
+      "bulletin_hash": "1ad9f52b7d83b352eaf859a043fec00b1ac1a27ef28d1f6fcd50044f8499ff71",
+      "ticker": "KXHIGHNY-26SEP25-B71.5",
+      "low": 71,
+      "high": 72,
+      "errors": 90,
+      "outside": 63,
+      "bid": 19.0,
+      "ask": 20.0,
+      "gate": false,
+      "candidate": null,
+      "unfiltered": {
+        "side": "no",
+        "cap": 81.0,
+        "through": {
+          "id": "0723b9b1-e8b1-bd68-9020-9a76f500de1f",
+          "ts": "2026-09-25T12:00:44.528436Z",
+          "size": "1.00",
+          "side": "yes",
+          "price": 79.0
+        },
+        "buyer": null
+      },
+      "yes_cash": 0.0,
+      "settled": "2026-09-26T11:19:36.457361Z",
+      "prints": 9
+    },
+    {
+      "day": "2026-09-26",
+      "event": "KXHIGHNY-26SEP26",
+      "at": 1790424000,
+      "forecast": 61,
+      "available": 1790417040.0,
+      "bulletin_hash": "81423d80fa6ead8de1f1aed748859bd7931ce5862fe940ee1e73cb2c6982076d",
+      "skip": "no unique listed two-degree band"
+    },
+    {
+      "day": "2026-09-27",
+      "event": "KXHIGHNY-26SEP27",
+      "at": 1790510400,
+      "forecast": 66,
+      "available": 1790508000.0,
+      "bulletin_hash": "ffb33362c05561b5ac7f14252cc697cfd73b1ebb2e8224cfd23fc2709866e6bc",
+      "ticker": "KXHIGHNY-26SEP27-B65.5",
+      "low": 65,
+      "high": 66,
+      "errors": 90,
+      "outside": 57,
+      "skip": "no exact close"
+    },
+    {
+      "day": "2026-09-28",
+      "event": "KXHIGHNY-26SEP28",
+      "at": 1790596800,
+      "forecast": 64,
+      "available": 1790585640.0,
+      "bulletin_hash": "8a65e6baf06c0b932879197511f8bd3112b8b3e1deff6ec98f030fe28644c90b",
+      "ticker": "KXHIGHNY-26SEP28-B64.5",
+      "low": 64,
+      "high": 65,
+      "errors": 90,
+      "outside": 64,
+      "bid": 15.0,
+      "ask": 16.0,
+      "gate": false,
+      "candidate": null,
+      "unfiltered": {
+        "side": "no",
+        "cap": 85.0,
+        "through": {
+          "id": "0723786b-bcd9-9490-aff1-49c95ce421b2",
+          "ts": "2026-09-28T12:00:08.641862Z",
+          "size": "20.00",
+          "side": "yes",
+          "price": 84.0
+        },
+        "buyer": null
+      },
+      "yes_cash": 0.0,
+      "settled": "2026-09-29T11:10:26.451689Z",
+      "prints": 15
+    },
+    {
+      "day": "2026-09-29",
+      "event": "KXHIGHNY-26SEP29",
+      "at": 1790683200,
+      "forecast": 71,
+      "available": 1790663940.0,
+      "bulletin_hash": "b4a3ff9f53edb393f3f436c985249349a767e0707ba0f6b175096ecade02d956",
+      "ticker": "KXHIGHNY-26SEP29-B71.5",
+      "low": 71,
+      "high": 72,
+      "errors": 90,
+      "outside": 64,
+      "bid": 34.0,
+      "ask": 36.0,
+      "gate": false,
+      "candidate": null,
+      "unfiltered": {
+        "side": "no",
+        "cap": 66.0,
+        "through": {
+          "id": "0723592f-bc29-9199-0441-e3c137315c45",
+          "ts": "2026-09-29T12:00:21.850019Z",
+          "size": "9.00",
+          "side": "yes",
+          "price": 64.0
+        },
+        "buyer": null
+      },
+      "yes_cash": 0.0,
+      "settled": "2026-09-30T11:10:06.454329Z",
+      "prints": 4
+    },
+    {
+      "day": "2026-09-30",
+      "event": "KXHIGHNY-26SEP30",
+      "at": 1790769600,
+      "forecast": 74,
+      "available": 1790750220.0,
+      "bulletin_hash": "f3be4ab4de1180bc7f4e388545e7e395de2eb41b4e6adc42904ae3e76f949ab1",
+      "ticker": "KXHIGHNY-26SEP30-B74.5",
+      "low": 74,
+      "high": 75,
+      "errors": 90,
+      "outside": 64,
+      "skip": "no exact close"
+    },
+    {
+      "day": "2026-10-01",
+      "event": "KXHIGHNY-26OCT01",
+      "at": 1790856000,
+      "forecast": 76,
+      "available": 1790848380.0,
+      "bulletin_hash": "126666863a10fab2ca8d4ec1235da64976d9702c0878009b28fcdb8caf3ce91d",
+      "ticker": "KXHIGHNY-26OCT01-B75.5",
+      "low": 75,
+      "high": 76,
+      "errors": 90,
+      "outside": 56,
+      "bid": 55.0,
+      "ask": 57.0,
+      "gate": true,
+      "candidate": {
+        "side": "no",
+        "cap": 45.0,
+        "through": null,
+        "buyer": {
+          "id": "07232a0d-fb39-9cb5-8259-d812c5aad87b",
+          "ts": "2026-10-01T12:00:04.13023Z",
+          "size": "1.47",
+          "side": "no",
+          "price": 45.0
+        }
+      },
+      "unfiltered": {
+        "side": "no",
+        "cap": 45.0,
+        "through": null,
+        "buyer": {
+          "id": "07232a0d-fb39-9cb5-8259-d812c5aad87b",
+          "ts": "2026-10-01T12:00:04.13023Z",
+          "size": "1.47",
+          "side": "no",
+          "price": 45.0
+        }
+      },
+      "yes_cash": 100.0,
+      "settled": "2026-10-02T11:19:53.975318Z",
+      "prints": 18
+    },
+    {
+      "day": "2026-10-02",
+      "event": "KXHIGHNY-26OCT02",
+      "at": 1790942400,
+      "forecast": 82,
+      "available": 1790941620.0,
+      "bulletin_hash": "8b4a495373323d51b43abd8168babef8fed39ecbe6507778d37fb130bac740c5",
+      "ticker": "KXHIGHNY-26OCT02-B81.5",
+      "low": 81,
+      "high": 82,
+      "errors": 90,
+      "outside": 55,
+      "bid": 18.0,
+      "ask": 19.0,
+      "gate": false,
+      "candidate": null,
+      "unfiltered": {
+        "side": "no",
+        "cap": 82.0,
+        "through": null,
+        "buyer": null
+      },
+      "yes_cash": 0.0,
+      "settled": "2026-10-03T11:10:17.172855Z",
+      "prints": 0
+    },
+    {
+      "day": "2026-10-03",
+      "event": "KXHIGHNY-26OCT03",
+      "at": 1791028800,
+      "forecast": 71,
+      "available": 1791028320.0,
+      "bulletin_hash": "77091467b131ed3c344f1eb9f87e95a2430cbd96ecfc30d2ab8b108e9ee6bec4",
+      "ticker": "KXHIGHNY-26OCT03-B70.5",
+      "low": 70,
+      "high": 71,
+      "errors": 90,
+      "outside": 56,
+      "bid": 56.0,
+      "ask": 59.0,
+      "gate": true,
+      "candidate": {
+        "side": "no",
+        "cap": 44.0,
+        "through": null,
+        "buyer": {
+          "id": "07250729-b291-84f1-34e7-93d4db2bc570",
+          "ts": "2026-10-03T12:00:12.480199Z",
+          "size": "2.00",
+          "side": "no",
+          "price": 43.0
+        }
+      },
+      "unfiltered": {
+        "side": "no",
+        "cap": 44.0,
+        "through": null,
+        "buyer": {
+          "id": "07250729-b291-84f1-34e7-93d4db2bc570",
+          "ts": "2026-10-03T12:00:12.480199Z",
+          "size": "2.00",
+          "side": "no",
+          "price": 43.0
+        }
+      },
+      "yes_cash": 100.0,
+      "settled": "2026-10-04T11:10:27.124832Z",
+      "prints": 5
+    },
+    {
+      "day": "2026-10-04",
+      "event": "KXHIGHNY-26OCT04",
+      "at": 1791115200,
+      "forecast": 64,
+      "available": 1791113880.0,
+      "bulletin_hash": "97f65357761c286568687ad3ddb524d4cceeecda64a4cffce11ad3c8d78ed3b4",
+      "ticker": "KXHIGHNY-26OCT04-B63.5",
+      "low": 63,
+      "high": 64,
+      "errors": 90,
+      "outside": 55,
+      "bid": 25.0,
+      "ask": 26.0,
+      "gate": false,
+      "candidate": null,
+      "unfiltered": {
+        "side": "no",
+        "cap": 75.0,
+        "through": null,
+        "buyer": {
+          "id": "07251de3-be59-832a-8dd3-f86d756d2cb3",
+          "ts": "2026-10-04T12:00:04.854434Z",
+          "size": "15.00",
+          "side": "no",
+          "price": 75.0
+        }
+      },
+      "yes_cash": 0.0,
+      "settled": "2026-10-05T11:10:07.122965Z",
+      "prints": 12
+    },
+    {
+      "day": "2026-10-05",
+      "event": "KXHIGHNY-26OCT05",
+      "at": 1791201600,
+      "forecast": 71,
+      "available": 1791184560.0,
+      "bulletin_hash": "05d85baac157903c0b93d8c07505b36cab99724a1de29a574a383a0f23734617",
+      "ticker": "KXHIGHNY-26OCT05-B70.5",
+      "low": 70,
+      "high": 71,
+      "errors": 90,
+      "outside": 55,
+      "bid": 60.0,
+      "ask": 63.0,
+      "gate": true,
+      "candidate": {
+        "side": "no",
+        "cap": 40.0,
+        "through": null,
+        "buyer": {
+          "id": "07252451-a169-b4d2-746c-0c7e88e8ced2",
+          "ts": "2026-10-05T12:00:10.382286Z",
+          "size": "2.00",
+          "side": "no",
+          "price": 39.0
+        }
+      },
+      "unfiltered": {
+        "side": "no",
+        "cap": 40.0,
+        "through": null,
+        "buyer": {
+          "id": "07252451-a169-b4d2-746c-0c7e88e8ced2",
+          "ts": "2026-10-05T12:00:10.382286Z",
+          "size": "2.00",
+          "side": "no",
+          "price": 39.0
+        }
+      },
+      "yes_cash": 0.0,
+      "settled": "2026-10-06T11:10:27.123243Z",
+      "prints": 13
+    },
+    {
+      "day": "2026-10-06",
+      "event": "KXHIGHNY-26OCT06",
+      "at": 1791288000,
+      "forecast": 63,
+      "available": 1791270360.0,
+      "bulletin_hash": "63f484e5e72d1641910c9878ed368e2e7425ef4df582b3320cb581bda507070a",
+      "ticker": "KXHIGHNY-26OCT06-B63.5",
+      "low": 63,
+      "high": 64,
+      "errors": 90,
+      "outside": 62,
+      "bid": 39.0,
+      "ask": 41.0,
+      "gate": true,
+      "candidate": {
+        "side": "no",
+        "cap": 61.0,
+        "through": null,
+        "buyer": {
+          "id": "0725554e-bd89-9b72-0ac7-0cf4f4c6acd4",
+          "ts": "2026-10-06T12:00:28.818141Z",
+          "size": "34.00",
+          "side": "no",
+          "price": 61.0
+        }
+      },
+      "unfiltered": {
+        "side": "no",
+        "cap": 61.0,
+        "through": null,
+        "buyer": {
+          "id": "0725554e-bd89-9b72-0ac7-0cf4f4c6acd4",
+          "ts": "2026-10-06T12:00:28.818141Z",
+          "size": "34.00",
+          "side": "no",
+          "price": 61.0
+        }
+      },
+      "yes_cash": 0.0,
+      "settled": "2026-10-07T11:09:47.120411Z",
+      "prints": 5
+    },
+    {
+      "day": "2026-10-07",
+      "event": "KXHIGHNY-26OCT07",
+      "at": 1791374400,
+      "forecast": 67,
+      "available": 1791356940.0,
+      "bulletin_hash": "8911efe6b9492dbed9a830ae259465b06e181677870e361520b4fb6a3e8af3aa",
+      "ticker": "KXHIGHNY-26OCT07-B66.5",
+      "low": 66,
+      "high": 67,
+      "errors": 90,
+      "outside": 55,
+      "bid": 62.0,
+      "ask": 63.0,
+      "gate": true,
+      "candidate": {
+        "side": "no",
+        "cap": 38.0,
+        "through": null,
+        "buyer": {
+          "id": "07254ee1-8b69-9ce3-ba66-cf0d646a7d1f",
+          "ts": "2026-10-07T12:00:44.065455Z",
+          "size": "1.00",
+          "side": "no",
+          "price": 38.0
+        }
+      },
+      "unfiltered": {
+        "side": "no",
+        "cap": 38.0,
+        "through": null,
+        "buyer": {
+          "id": "07254ee1-8b69-9ce3-ba66-cf0d646a7d1f",
+          "ts": "2026-10-07T12:00:44.065455Z",
+          "size": "1.00",
+          "side": "no",
+          "price": 38.0
+        }
+      },
+      "yes_cash": 0.0,
+      "settled": "2026-10-08T11:19:08.651906Z",
+      "prints": 31
+    },
+    {
+      "day": "2026-10-08",
+      "event": "KXHIGHNY-26OCT08",
+      "at": 1791460800,
+      "forecast": 75,
+      "available": 1791440700.0,
+      "bulletin_hash": "f7d792aa3490436de8b6fb719d818f5e9b6cb342be596eab2b1ecdd47df83bb0",
+      "ticker": "KXHIGHNY-26OCT08-B74.5",
+      "low": 74,
+      "high": 75,
+      "errors": 90,
+      "outside": 55,
+      "bid": 59.0,
+      "ask": 61.0,
+      "gate": true,
+      "candidate": {
+        "side": "no",
+        "cap": 41.0,
+        "through": null,
+        "buyer": null
+      },
+      "unfiltered": {
+        "side": "no",
+        "cap": 41.0,
+        "through": null,
+        "buyer": null
+      },
+      "yes_cash": 0.0,
+      "settled": "2026-10-09T11:18:18.651451Z",
+      "prints": 0
+    },
+    {
+      "day": "2026-10-09",
+      "event": "KXHIGHNY-26OCT09",
+      "at": 1791547200,
+      "forecast": 71,
+      "available": 1791534480.0,
+      "bulletin_hash": "9400a8c75553645c67a8e0da682f8a0012659466541d339cca65cb9bde484866",
+      "ticker": "KXHIGHNY-26OCT09-B71.5",
+      "low": 71,
+      "high": 72,
+      "errors": 90,
+      "outside": 62,
+      "bid": 47.0,
+      "ask": 48.0,
+      "gate": true,
+      "candidate": {
+        "side": "no",
+        "cap": 53.0,
+        "through": {
+          "id": "0725a2ad-9f21-99bf-dcf5-30cea9cd86dc",
+          "ts": "2026-10-09T12:00:22.785619Z",
+          "size": "1.00",
+          "side": "yes",
+          "price": 52.0
+        },
+        "buyer": null
+      },
+      "unfiltered": {
+        "side": "no",
+        "cap": 53.0,
+        "through": {
+          "id": "0725a2ad-9f21-99bf-dcf5-30cea9cd86dc",
+          "ts": "2026-10-09T12:00:22.785619Z",
+          "size": "1.00",
+          "side": "yes",
+          "price": 52.0
+        },
+        "buyer": null
+      },
+      "yes_cash": 0.0,
+      "settled": "2026-10-10T11:18:13.655747Z",
+      "prints": 5
+    },
+    {
+      "day": "2026-10-10",
+      "event": "KXHIGHNY-26OCT10",
+      "at": 1791633600,
+      "forecast": 67,
+      "available": 1791612600.0,
+      "bulletin_hash": "e4ca4f0b8f75567e9cd096d607e06eb6415d4bbe1e04ad74e4466ee6a69c160a",
+      "ticker": "KXHIGHNY-26OCT10-B66.5",
+      "low": 66,
+      "high": 67,
+      "errors": 90,
+      "outside": 54,
+      "bid": 26.0,
+      "ask": 27.0,
+      "gate": false,
+      "candidate": null,
+      "unfiltered": {
+        "side": "no",
+        "cap": 74.0,
+        "through": null,
+        "buyer": null
+      },
+      "yes_cash": 0.0,
+      "settled": "2026-10-11T11:08:53.648991Z",
+      "prints": 0
+    },
+    {
+      "day": "2026-10-11",
+      "event": "KXHIGHNY-26OCT11",
+      "at": 1791720000,
+      "forecast": 63,
+      "available": 1791711300.0,
+      "bulletin_hash": "90e7b64d2e650bd87a6ea187d16028452f5895da0e4afb633785da41fd14c23e",
+      "ticker": "KXHIGHNY-26OCT11-B62.5",
+      "low": 62,
+      "high": 63,
+      "errors": 90,
+      "outside": 54,
+      "skip": "no exact close"
+    },
+    {
+      "day": "2026-10-12",
+      "event": "KXHIGHNY-26OCT12",
+      "at": 1791806400,
+      "forecast": 72,
+      "available": 1791800760.0,
+      "bulletin_hash": "76d288da1d43467db499ce90267dc66914ac43c589924fcce673301a663362a9",
+      "ticker": "KXHIGHNY-26OCT12-B71.5",
+      "low": 71,
+      "high": 72,
+      "errors": 90,
+      "outside": 55,
+      "bid": 52.0,
+      "ask": 54.0,
+      "gate": true,
+      "candidate": {
+        "side": "no",
+        "cap": 48.0,
+        "through": {
+          "id": "0725900e-2c81-8f3f-f206-b963efcbd09a",
+          "ts": "2026-10-12T12:00:41.999146Z",
+          "size": "1.94",
+          "side": "yes",
+          "price": 46.0
+        },
+        "buyer": {
+          "id": "0725900b-3969-a452-7b8a-81ae00b25fa0",
+          "ts": "2026-10-12T12:00:20.752058Z",
+          "size": "1.00",
+          "side": "no",
+          "price": 48.0
+        }
+      },
+      "unfiltered": {
+        "side": "no",
+        "cap": 48.0,
+        "through": {
+          "id": "0725900e-2c81-8f3f-f206-b963efcbd09a",
+          "ts": "2026-10-12T12:00:41.999146Z",
+          "size": "1.94",
+          "side": "yes",
+          "price": 46.0
+        },
+        "buyer": {
+          "id": "0725900b-3969-a452-7b8a-81ae00b25fa0",
+          "ts": "2026-10-12T12:00:20.752058Z",
+          "size": "1.00",
+          "side": "no",
+          "price": 48.0
+        }
+      },
+      "yes_cash": 0.0,
+      "settled": "2026-10-13T11:09:14.60494Z",
+      "prints": 8
+    },
+    {
+      "day": "2026-10-13",
+      "event": "KXHIGHNY-26OCT13",
+      "at": 1791892800,
+      "forecast": 73,
+      "available": 1791871260.0,
+      "bulletin_hash": "20209bddcc49a1f6c92619244f92dc13bd80f26f23da5f58411a76488d424c01",
+      "ticker": "KXHIGHNY-26OCT13-B73.5",
+      "low": 73,
+      "high": 74,
+      "errors": 90,
+      "outside": 65,
+      "bid": 5.0,
+      "ask": 9.0,
+      "gate": false,
+      "candidate": null,
+      "unfiltered": {
+        "side": "no",
+        "cap": 95.0,
+        "through": {
+          "id": "0725e1ae-58f9-828b-af86-4229c636f8d6",
+          "ts": "2026-10-13T12:00:50.626981Z",
+          "size": "20.00",
+          "side": "yes",
+          "price": 91.0
+        },
+        "buyer": null
+      },
+      "yes_cash": 0.0,
+      "settled": "2026-10-14T11:09:19.109208Z",
+      "prints": 9
+    },
+    {
+      "day": "2026-10-14",
+      "event": "KXHIGHNY-26OCT14",
+      "at": 1791979200,
+      "forecast": 79,
+      "available": 1791976260.0,
+      "bulletin_hash": "ec89737df2b6ce720dcfec64777ce0623efe8c0ae564bcaea9aba924c18b52e6",
+      "ticker": "KXHIGHNY-26OCT14-B78.5",
+      "low": 78,
+      "high": 79,
+      "errors": 90,
+      "outside": 55,
+      "skip": "no exact close"
+    },
+    {
+      "day": "2026-10-15",
+      "event": "KXHIGHNY-26OCT15",
+      "at": 1792065600,
+      "forecast": 64,
+      "available": 1792064760.0,
+      "bulletin_hash": "32c2b09cafc0627b27540c06528531933501d6d3af0a258017e7e78b135720a5",
+      "ticker": "KXHIGHNY-26OCT15-B64.5",
+      "low": 64,
+      "high": 65,
+      "errors": 90,
+      "outside": 65,
+      "bid": 66.0,
+      "ask": 67.0,
+      "gate": true,
+      "candidate": {
+        "side": "no",
+        "cap": 34.0,
+        "through": null,
+        "buyer": null
+      },
+      "unfiltered": {
+        "side": "no",
+        "cap": 34.0,
+        "through": null,
+        "buyer": null
+      },
+      "yes_cash": 100.0,
+      "settled": "2026-10-16T11:08:41.783821Z",
+      "prints": 0
+    },
+    {
+      "day": "2026-10-16",
+      "event": "KXHIGHNY-26OCT16",
+      "at": 1792152000,
+      "forecast": 75,
+      "available": 1792136760.0,
+      "bulletin_hash": "77080bd33e3c13dc284205157577f730cf4d3a6ce18ddce05ebdf54dee789cc8",
+      "ticker": "KXHIGHNY-26OCT16-B75.5",
+      "low": 75,
+      "high": 76,
+      "errors": 90,
+      "outside": 64,
+      "skip": "no exact close"
+    },
+    {
+      "day": "2026-10-17",
+      "event": "KXHIGHNY-26OCT17",
+      "at": 1792238400,
+      "forecast": 53,
+      "available": 1792218000.0,
+      "bulletin_hash": "f4ae7779c0250f3fe400ec2b5b883063f6703d6d4e6653d79769d5f6e568e9a7",
+      "skip": "no unique listed two-degree band"
+    },
+    {
+      "day": "2026-10-18",
+      "event": "KXHIGHNY-26OCT18",
+      "at": 1792324800,
+      "forecast": 57,
+      "available": 1792304460.0,
+      "bulletin_hash": "8c797ae78b6db75256d261fafc9fe7edeb9392cd949d87fe230e4ee52063b8e3",
+      "ticker": "KXHIGHNY-26OCT18-B56.5",
+      "low": 56,
+      "high": 57,
+      "errors": 90,
+      "outside": 55,
+      "bid": 46.0,
+      "ask": 48.0,
+      "gate": true,
+      "candidate": {
+        "side": "no",
+        "cap": 54.0,
+        "through": {
+          "id": "07247569-76f9-8206-41ba-73ec7bcfe142",
+          "ts": "2026-10-18T12:00:14.874858Z",
+          "size": "4.04",
+          "side": "yes",
+          "price": 52.0
+        },
+        "buyer": null
+      },
+      "unfiltered": {
+        "side": "no",
+        "cap": 54.0,
+        "through": {
+          "id": "07247569-76f9-8206-41ba-73ec7bcfe142",
+          "ts": "2026-10-18T12:00:14.874858Z",
+          "size": "4.04",
+          "side": "yes",
+          "price": 52.0
+        },
+        "buyer": null
+      },
+      "yes_cash": 100.0,
+      "settled": "2026-10-19T11:08:56.787092Z",
+      "prints": 3
+    },
+    {
+      "day": "2026-10-19",
+      "event": "KXHIGHNY-26OCT19",
+      "at": 1792411200,
+      "forecast": 64,
+      "available": 1792401660.0,
+      "bulletin_hash": "7a721ccbd84d5340374bb777404145855b6fc85bed9deefeeadf5ea1028aa0fa",
+      "ticker": "KXHIGHNY-26OCT19-B64.5",
+      "low": 64,
+      "high": 65,
+      "errors": 90,
+      "outside": 63,
+      "skip": "no exact close"
+    },
+    {
+      "day": "2026-10-20",
+      "event": "KXHIGHNY-26OCT20",
+      "at": 1792497600,
+      "forecast": 67,
+      "available": 1792477200.0,
+      "bulletin_hash": "8ffb66edd008df1fb7324b7b30c5078ecfdc3064a1f7de0f6c061680809bf5b6",
+      "ticker": "KXHIGHNY-26OCT20-B67.5",
+      "low": 67,
+      "high": 68,
+      "errors": 90,
+      "outside": 64,
+      "bid": 52.0,
+      "ask": 53.0,
+      "gate": true,
+      "candidate": {
+        "side": "no",
+        "cap": 48.0,
+        "through": null,
+        "buyer": null
+      },
+      "unfiltered": {
+        "side": "no",
+        "cap": 48.0,
+        "through": null,
+        "buyer": null
+      },
+      "yes_cash": 100.0,
+      "settled": "2026-10-21T11:08:41.790318Z",
+      "prints": 0
+    },
+    {
+      "day": "2026-10-21",
+      "event": "KXHIGHNY-26OCT21",
+      "at": 1792584000,
+      "forecast": 61,
+      "available": 1792563480.0,
+      "bulletin_hash": "5e407bb9f963805715f402efcf0d323824af7c63635a4013e9cac93fcc06acd4",
+      "ticker": "KXHIGHNY-26OCT21-B61.5",
+      "low": 61,
+      "high": 62,
+      "errors": 90,
+      "outside": 64,
+      "skip": "no exact close"
+    },
+    {
+      "day": "2026-10-22",
+      "event": "KXHIGHNY-26OCT22",
+      "at": 1792670400,
+      "forecast": 65,
+      "available": 1792653000.0,
+      "bulletin_hash": "0cec6f63c788f9cde1e5974a763854540cd453a514208c06d116fe9c053482f1",
+      "ticker": "KXHIGHNY-26OCT22-B65.5",
+      "low": 65,
+      "high": 66,
+      "errors": 90,
+      "outside": 63,
+      "bid": 70.0,
+      "ask": 72.0,
+      "gate": true,
+      "candidate": {
+        "side": "no",
+        "cap": 30.0,
+        "through": null,
+        "buyer": {
+          "id": "0724ee94-ad51-93c2-ac18-849cab5dfcfe",
+          "ts": "2026-10-22T12:00:33.115215Z",
+          "size": "2.00",
+          "side": "no",
+          "price": 30.0
+        }
+      },
+      "unfiltered": {
+        "side": "no",
+        "cap": 30.0,
+        "through": null,
+        "buyer": {
+          "id": "0724ee94-ad51-93c2-ac18-849cab5dfcfe",
+          "ts": "2026-10-22T12:00:33.115215Z",
+          "size": "2.00",
+          "side": "no",
+          "price": 30.0
+        }
+      },
+      "yes_cash": 0.0,
+      "settled": "2026-10-23T11:09:18.491741Z",
+      "prints": 1
+    },
+    {
+      "day": "2026-10-23",
+      "event": "KXHIGHNY-26OCT23",
+      "at": 1792756800,
+      "forecast": 59,
+      "available": 1792748640.0,
+      "bulletin_hash": "8f38ebb15e233b6938d58fef6ba6758208b56a68a95019c1b8e28e9438ceefa1",
+      "ticker": "KXHIGHNY-26OCT23-B59.5",
+      "low": 59,
+      "high": 60,
+      "errors": 90,
+      "outside": 64,
+      "bid": 65.0,
+      "ask": 66.0,
+      "gate": true,
+      "candidate": {
+        "side": "no",
+        "cap": 35.0,
+        "through": {
+          "id": "0724ca15-6971-a2d3-643b-623929d2baef",
+          "ts": "2026-10-23T12:00:10.796953Z",
+          "size": "7.39",
+          "side": "yes",
+          "price": 34.0
+        },
+        "buyer": {
+          "id": "0724ca15-61b9-bf50-80b3-e3ef8ac2ade0",
+          "ts": "2026-10-23T12:00:26.482863Z",
+          "size": "2.00",
+          "side": "no",
+          "price": 35.0
+        }
+      },
+      "unfiltered": {
+        "side": "no",
+        "cap": 35.0,
+        "through": {
+          "id": "0724ca15-6971-a2d3-643b-623929d2baef",
+          "ts": "2026-10-23T12:00:10.796953Z",
+          "size": "7.39",
+          "side": "yes",
+          "price": 34.0
+        },
+        "buyer": {
+          "id": "0724ca15-61b9-bf50-80b3-e3ef8ac2ade0",
+          "ts": "2026-10-23T12:00:26.482863Z",
+          "size": "2.00",
+          "side": "no",
+          "price": 35.0
+        }
+      },
+      "yes_cash": 100.0,
+      "settled": "2026-10-24T11:08:52.399091Z",
+      "prints": 2
+    },
+    {
+      "day": "2026-10-24",
+      "event": "KXHIGHNY-26OCT24",
+      "at": 1792843200,
+      "forecast": 61,
+      "available": 1792823760.0,
+      "bulletin_hash": "3d6874a212d8155a10e4e5a9d48e0c38e4a7b1cd78338d49961c282a159724a6",
+      "ticker": "KXHIGHNY-26OCT24-B61.5",
+      "low": 61,
+      "high": 62,
+      "errors": 90,
+      "outside": 64,
+      "bid": 72.0,
+      "ask": 74.0,
+      "gate": true,
+      "candidate": {
+        "side": "no",
+        "cap": 28.0,
+        "through": null,
+        "buyer": {
+          "id": "0724daea-1e41-8592-4124-8d1b0965878c",
+          "ts": "2026-10-24T12:00:28.084019Z",
+          "size": "1.00",
+          "side": "no",
+          "price": 28.0
+        }
+      },
+      "unfiltered": {
+        "side": "no",
+        "cap": 28.0,
+        "through": null,
+        "buyer": {
+          "id": "0724daea-1e41-8592-4124-8d1b0965878c",
+          "ts": "2026-10-24T12:00:28.084019Z",
+          "size": "1.00",
+          "side": "no",
+          "price": 28.0
+        }
+      },
+      "yes_cash": 0.0,
+      "settled": "2026-10-25T11:18:27.346682Z",
+      "prints": 2
+    },
+    {
+      "day": "2026-10-25",
+      "event": "KXHIGHNY-26OCT25",
+      "at": 1792929600,
+      "forecast": 66,
+      "available": 1792912140.0,
+      "bulletin_hash": "547107489233895de910baadd43f1bd3e792b89e46cc376ee57b51b5d7f19a64",
+      "ticker": "KXHIGHNY-26OCT25-B66.5",
+      "low": 66,
+      "high": 67,
+      "errors": 90,
+      "outside": 64,
+      "bid": 31.0,
+      "ask": 32.0,
+      "gate": false,
+      "candidate": null,
+      "unfiltered": {
+        "side": "no",
+        "cap": 69.0,
+        "through": {
+          "id": "0724b959-5621-a374-cbf5-b2ae7e174e78",
+          "ts": "2026-10-25T12:00:23.753428Z",
+          "size": "5.00",
+          "side": "yes",
+          "price": 68.0
+        },
+        "buyer": null
+      },
+      "yes_cash": 0.0,
+      "settled": "2026-10-26T11:18:24.994033Z",
+      "prints": 2
+    },
+    {
+      "day": "2026-10-26",
+      "event": "KXHIGHNY-26OCT26",
+      "at": 1793016000,
+      "forecast": 69,
+      "available": 1792997760.0,
+      "bulletin_hash": "30e6fb9f70145431a5b7d4cce04253ced7e92f1ad7fa035beef42d32e1e171fb",
+      "ticker": "KXHIGHNY-26OCT26-B68.5",
+      "low": 68,
+      "high": 69,
+      "errors": 90,
+      "outside": 56,
+      "bid": 60.0,
+      "ask": 62.0,
+      "gate": true,
+      "candidate": {
+        "side": "no",
+        "cap": 40.0,
+        "through": null,
+        "buyer": null
+      },
+      "unfiltered": {
+        "side": "no",
+        "cap": 40.0,
+        "through": null,
+        "buyer": null
+      },
+      "yes_cash": 100.0,
+      "settled": "2026-10-27T11:09:25.001036Z",
+      "prints": 0
+    },
+    {
+      "day": "2026-10-27",
+      "event": "KXHIGHNY-26OCT27",
+      "at": 1793102400,
+      "forecast": 60,
+      "available": 1793095140.0,
+      "bulletin_hash": "89001493bef16f34d0da056caa37759f02a709f5b159a28b06a3750795a3828b",
+      "ticker": "KXHIGHNY-26OCT27-B60.5",
+      "low": 60,
+      "high": 61,
+      "errors": 90,
+      "outside": 65,
+      "bid": 76.0,
+      "ask": 78.0,
+      "gate": true,
+      "candidate": {
+        "side": "no",
+        "cap": 24.0,
+        "through": null,
+        "buyer": null
+      },
+      "unfiltered": {
+        "side": "no",
+        "cap": 24.0,
+        "through": null,
+        "buyer": null
+      },
+      "yes_cash": 100.0,
+      "settled": "2026-10-28T11:09:19.999674Z",
+      "prints": 0
+    },
+    {
+      "day": "2026-10-28",
+      "event": "KXHIGHNY-26OCT28",
+      "at": 1793188800,
+      "forecast": 62,
+      "available": 1793181060.0,
+      "bulletin_hash": "319d5e0a6dde46a9509406bcce4bb8439b9968eade5e8ada1b1f36825cfbcaf4",
+      "ticker": "KXHIGHNY-26OCT28-B62.5",
+      "low": 62,
+      "high": 63,
+      "errors": 90,
+      "outside": 65,
+      "skip": "no exact close"
+    },
+    {
+      "day": "2026-10-29",
+      "event": "KXHIGHNY-26OCT29",
+      "at": 1793275200,
+      "forecast": 69,
+      "available": 1793255340.0,
+      "bulletin_hash": "edf033b64c5def979b395dd71edd43d8b6e5455a39243199c6b0c1118e69d219",
+      "ticker": "KXHIGHNY-26OCT29-B69.5",
+      "low": 69,
+      "high": 70,
+      "errors": 90,
+      "outside": 65,
+      "bid": 8.0,
+      "ask": 9.0,
+      "gate": false,
+      "candidate": null,
+      "unfiltered": {
+        "side": "no",
+        "cap": 92.0,
+        "through": null,
+        "buyer": null
+      },
+      "yes_cash": 0.0,
+      "settled": "2026-10-30T11:09:08.510399Z",
+      "prints": 0
+    },
+    {
+      "day": "2026-10-30",
+      "event": "KXHIGHNY-26OCT30",
+      "at": 1793361600,
+      "forecast": 68,
+      "available": 1793341260.0,
+      "bulletin_hash": "9a90c315e9a2057864980b027385b972b5590ff1b19773a9c3765344e75bc267",
+      "skip": "no unique listed two-degree band"
+    },
+    {
+      "day": "2026-10-31",
+      "event": "KXHIGHNY-26OCT31",
+      "at": 1793448000,
+      "forecast": 58,
+      "available": 1793439780.0,
+      "bulletin_hash": "e0856e096a18093064b7b719cd01ff8b02f4fa88071933098231594f2db20787",
+      "skip": "no unique listed two-degree band"
+    }
+  ]
+}

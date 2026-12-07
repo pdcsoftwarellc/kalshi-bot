@@ -1,0 +1,587 @@
+{
+  "inventory_utc": "2026-12-03T03:34:52.750362+00:00",
+  "series": {
+    "KXNBAPTS": {
+      "november": [
+        "KXNBAPTS-26NOV01BKNIND",
+        "KXNBAPTS-26NOV01BOSORL",
+        "KXNBAPTS-26NOV01LACGSW",
+        "KXNBAPTS-26NOV01TORLAL",
+        "KXNBAPTS-26NOV02ATLIND",
+        "KXNBAPTS-26NOV02BKNNYK",
+        "KXNBAPTS-26NOV02BOSHOU",
+        "KXNBAPTS-26NOV02CHIPHI",
+        "KXNBAPTS-26NOV02DETCHA",
+        "KXNBAPTS-26NOV02MIALAL",
+        "KXNBAPTS-26NOV02MILMIN",
+        "KXNBAPTS-26NOV02NOPMEM",
+        "KXNBAPTS-26NOV02OKCCLE",
+        "KXNBAPTS-26NOV02PHXGSW",
+        "KXNBAPTS-26NOV02PORDEN",
+        "KXNBAPTS-26NOV02SACDAL",
+        "KXNBAPTS-26NOV02TORLAC",
+        "KXNBAPTS-26NOV02UTASAS",
+        "KXNBAPTS-26NOV02WASORL",
+        "KXNBAPTS-26NOV04ATLWAS",
+        "KXNBAPTS-26NOV04CHABKN",
+        "KXNBAPTS-26NOV04CHINYK",
+        "KXNBAPTS-26NOV04CLEOKC",
+        "KXNBAPTS-26NOV04DALSAS",
+        "KXNBAPTS-26NOV04INDMEM",
+        "KXNBAPTS-26NOV04LALSAC",
+        "KXNBAPTS-26NOV04MIALAC",
+        "KXNBAPTS-26NOV04MILBOS",
+        "KXNBAPTS-26NOV04MINHOU",
+        "KXNBAPTS-26NOV04PHIDET",
+        "KXNBAPTS-26NOV04PORPHX",
+        "KXNBAPTS-26NOV04TORDEN",
+        "KXNBAPTS-26NOV04UTANOP",
+        "KXNBAPTS-26NOV05MIAGSW",
+        "KXNBAPTS-26NOV05ORLPHX",
+        "KXNBAPTS-26NOV06BOSCHA",
+        "KXNBAPTS-26NOV06MINNOP",
+        "KXNBAPTS-26NOV06OKCMEM",
+        "KXNBAPTS-26NOV06PHICLE",
+        "KXNBAPTS-26NOV06PORLAL",
+        "KXNBAPTS-26NOV06SASSAC",
+        "KXNBAPTS-26NOV06TORMIL",
+        "KXNBAPTS-26NOV06UTADAL",
+        "KXNBAPTS-26NOV06WASATL",
+        "KXNBAPTS-26NOV07BKNATL",
+        "KXNBAPTS-26NOV07DENIND",
+        "KXNBAPTS-26NOV07HOUPHX",
+        "KXNBAPTS-26NOV07NYKCLE",
+        "KXNBAPTS-26NOV07ORLGSW",
+        "KXNBAPTS-26NOV07SASPOR",
+        "KXNBAPTS-26NOV07WASOKC",
+        "KXNBAPTS-26NOV08BKNDAL",
+        "KXNBAPTS-26NOV08BOSMIL",
+        "KXNBAPTS-26NOV08LALDET",
+        "KXNBAPTS-26NOV08MIASAC",
+        "KXNBAPTS-26NOV08NOPLAC",
+        "KXNBAPTS-26NOV08PHICHI",
+        "KXNBAPTS-26NOV08UTAMIN",
+        "KXNBAPTS-26NOV09CLECHA",
+        "KXNBAPTS-26NOV09DENHOU",
+        "KXNBAPTS-26NOV09INDDAL",
+        "KXNBAPTS-26NOV09LALATL",
+        "KXNBAPTS-26NOV09MEMTOR",
+        "KXNBAPTS-26NOV09NOPGSW",
+        "KXNBAPTS-26NOV09SASPHX",
+        "KXNBAPTS-26NOV09WASDET",
+        "KXNBAPTS-26NOV10BOSPHI",
+        "KXNBAPTS-26NOV10LACPHX",
+        "KXNBAPTS-26NOV10MIAUTA",
+        "KXNBAPTS-26NOV10MILNYK",
+        "KXNBAPTS-26NOV10OKCPOR",
+        "KXNBAPTS-26NOV10ORLSAC",
+        "KXNBAPTS-26NOV11BKNNOP",
+        "KXNBAPTS-26NOV11BOSTOR",
+        "KXNBAPTS-26NOV11CLENYK",
+        "KXNBAPTS-26NOV11DENMEM",
+        "KXNBAPTS-26NOV11GSWHOU",
+        "KXNBAPTS-26NOV11LALMIL",
+        "KXNBAPTS-26NOV11OKCPOR",
+        "KXNBAPTS-26NOV11ORLUTA",
+        "KXNBAPTS-26NOV11SASCHI",
+        "KXNBAPTS-26NOV11WASIND",
+        "KXNBAPTS-26NOV12CHAPHX",
+        "KXNBAPTS-26NOV12DALMIN",
+        "KXNBAPTS-26NOV12DETWAS",
+        "KXNBAPTS-26NOV12TORPHI",
+        "KXNBAPTS-26NOV13ATLCHI",
+        "KXNBAPTS-26NOV13CLEMIA",
+        "KXNBAPTS-26NOV13GSWSAS",
+        "KXNBAPTS-26NOV13MEMNOP",
+        "KXNBAPTS-26NOV13MILORL",
+        "KXNBAPTS-26NOV13NYKIND",
+        "KXNBAPTS-26NOV13OKCLAC",
+        "KXNBAPTS-26NOV13PORSAC",
+        "KXNBAPTS-26NOV13UTAHOU",
+        "KXNBAPTS-26NOV14BKNMEM",
+        "KXNBAPTS-26NOV14CHIMIN",
+        "KXNBAPTS-26NOV14DALCLE",
+        "KXNBAPTS-26NOV14DENNOP",
+        "KXNBAPTS-26NOV14DETMIA",
+        "KXNBAPTS-26NOV15ATLMIL",
+        "KXNBAPTS-26NOV15CHALAC",
+        "KXNBAPTS-26NOV15DALBOS",
+        "KXNBAPTS-26NOV15HOUWAS",
+        "KXNBAPTS-26NOV15INDPHI",
+        "KXNBAPTS-26NOV15LALPHX",
+        "KXNBAPTS-26NOV15NYKTOR",
+        "KXNBAPTS-26NOV15OKCSAC",
+        "KXNBAPTS-26NOV15SASUTA",
+        "KXNBAPTS-26NOV16CHICLE",
+        "KXNBAPTS-26NOV16GSWNOP",
+        "KXNBAPTS-26NOV16HOUMIA",
+        "KXNBAPTS-26NOV16MEMWAS",
+        "KXNBAPTS-26NOV16ORLBOS",
+        "KXNBAPTS-26NOV16PHIBKN",
+        "KXNBAPTS-26NOV16PHXDEN",
+        "KXNBAPTS-26NOV16PORMIN",
+        "KXNBAPTS-26NOV17CHALAL",
+        "KXNBAPTS-26NOV17DETSAS",
+        "KXNBAPTS-26NOV17NYKTOR",
+        "KXNBAPTS-26NOV17PORMIN",
+        "KXNBAPTS-26NOV17UTALAC",
+        "KXNBAPTS-26NOV18ATLOKC",
+        "KXNBAPTS-26NOV18BOSDEN",
+        "KXNBAPTS-26NOV18CHIBKN",
+        "KXNBAPTS-26NOV18DETNOP",
+        "KXNBAPTS-26NOV18GSWDAL",
+        "KXNBAPTS-26NOV18HOUIND",
+        "KXNBAPTS-26NOV18MEMCLE",
+        "KXNBAPTS-26NOV18MILMIA",
+        "KXNBAPTS-26NOV18PHIORL",
+        "KXNBAPTS-26NOV18PHXSAC",
+        "KXNBAPTS-26NOV18UTALAL",
+        "KXNBAPTS-26NOV18WASTOR",
+        "KXNBAPTS-26NOV19GSWMEM",
+        "KXNBAPTS-26NOV19LACSAS",
+        "KXNBAPTS-26NOV19NYKMIN",
+        "KXNBAPTS-26NOV19PORMIL",
+        "KXNBAPTS-26NOV20CHAATL",
+        "KXNBAPTS-26NOV20HOUDEN",
+        "KXNBAPTS-26NOV20INDCLE",
+        "KXNBAPTS-26NOV20NOPOKC",
+        "KXNBAPTS-26NOV20ORLBKN",
+        "KXNBAPTS-26NOV20PHXUTA",
+        "KXNBAPTS-26NOV20SACLAL",
+        "KXNBAPTS-26NOV20TORDET",
+        "KXNBAPTS-26NOV20WASCHI",
+        "KXNBAPTS-26NOV21BOSSAC",
+        "KXNBAPTS-26NOV21LACDAL",
+        "KXNBAPTS-26NOV21MEMMIN",
+        "KXNBAPTS-26NOV21MILPHI",
+        "KXNBAPTS-26NOV21NOPSAS",
+        "KXNBAPTS-26NOV21PORNYK",
+        "KXNBAPTS-26NOV22BOSGSW",
+        "KXNBAPTS-26NOV22DALUTA",
+        "KXNBAPTS-26NOV22DENCHI",
+        "KXNBAPTS-26NOV22DETATL",
+        "KXNBAPTS-26NOV22INDNYK",
+        "KXNBAPTS-26NOV22OKCMIA",
+        "KXNBAPTS-26NOV22ORLWAS",
+        "KXNBAPTS-26NOV23BKNMIN",
+        "KXNBAPTS-26NOV23CLECHI",
+        "KXNBAPTS-26NOV23LACHOU",
+        "KXNBAPTS-26NOV23MEMCHA",
+        "KXNBAPTS-26NOV23MILTOR",
+        "KXNBAPTS-26NOV23OKCIND",
+        "KXNBAPTS-26NOV23PHXNOP",
+        "KXNBAPTS-26NOV23PORPHI",
+        "KXNBAPTS-26NOV23SASSAC",
+        "KXNBAPTS-26NOV23UTALAL",
+        "KXNBAPTS-26NOV24BOSWAS",
+        "KXNBAPTS-26NOV24DALDEN",
+        "KXNBAPTS-26NOV24DETORL",
+        "KXNBAPTS-26NOV25BKNMIL",
+        "KXNBAPTS-26NOV25CHICHA",
+        "KXNBAPTS-26NOV25CLENYK",
+        "KXNBAPTS-26NOV25LACMEM",
+        "KXNBAPTS-26NOV25MIAPHI",
+        "KXNBAPTS-26NOV25MINOKC",
+        "KXNBAPTS-26NOV25PHXHOU",
+        "KXNBAPTS-26NOV25SACGSW",
+        "KXNBAPTS-26NOV25SASPOR",
+        "KXNBAPTS-26NOV27ATLBOS",
+        "KXNBAPTS-26NOV27BKNTOR",
+        "KXNBAPTS-26NOV27DALPHX",
+        "KXNBAPTS-26NOV27DENUTA",
+        "KXNBAPTS-26NOV27GSWPOR",
+        "KXNBAPTS-26NOV27LALSAS",
+        "KXNBAPTS-26NOV27MEMMIN",
+        "KXNBAPTS-26NOV27MIANYK",
+        "KXNBAPTS-26NOV27MILDET",
+        "KXNBAPTS-26NOV27NOPLAC",
+        "KXNBAPTS-26NOV27PHIIND",
+        "KXNBAPTS-26NOV28BKNCHA",
+        "KXNBAPTS-26NOV28INDCHI",
+        "KXNBAPTS-26NOV28OKCMIL",
+        "KXNBAPTS-26NOV28ORLWAS",
+        "KXNBAPTS-26NOV28PHIHOU",
+        "KXNBAPTS-26NOV29ATLNYK",
+        "KXNBAPTS-26NOV29BOSSAS",
+        "KXNBAPTS-26NOV29DENTOR",
+        "KXNBAPTS-26NOV29LACGSW",
+        "KXNBAPTS-26NOV29LALMEM",
+        "KXNBAPTS-26NOV29MIACLE",
+        "KXNBAPTS-26NOV29MINSAC",
+        "KXNBAPTS-26NOV29NOPPOR",
+        "KXNBAPTS-26NOV29ORLDET",
+        "KXNBAPTS-26NOV29PHXUTA",
+        "KXNBAPTS-26NOV30BOSDAL",
+        "KXNBAPTS-26NOV30DENDET",
+        "KXNBAPTS-26NOV30LALHOU",
+        "KXNBAPTS-26NOV30NOPSAC",
+        "KXNBAPTS-26NOV30OKCBKN",
+        "KXNBAPTS-26NOV30SASMIL",
+        "KXNBAPTS-26NOV30WASCHA"
+      ],
+      "open": [
+        "KXNBAPTS-26DEC02BKNOKC",
+        "KXNBAPTS-26DEC02INDATL",
+        "KXNBAPTS-26DEC02LALNOP",
+        "KXNBAPTS-26DEC02ORLDAL",
+        "KXNBAPTS-26DEC02TORSAS",
+        "KXNBAPTS-26DEC02SACPHX",
+        "KXNBAPTS-26DEC02MINLAC"
+      ],
+      "latest_settled": "KXNBAPTS-26DEC02SACPHX"
+    },
+    "KXHIGHNY": {
+      "november": [
+        "KXHIGHNY-26NOV01",
+        "KXHIGHNY-26NOV02",
+        "KXHIGHNY-26NOV03",
+        "KXHIGHNY-26NOV04",
+        "KXHIGHNY-26NOV05",
+        "KXHIGHNY-26NOV06",
+        "KXHIGHNY-26NOV07",
+        "KXHIGHNY-26NOV08",
+        "KXHIGHNY-26NOV09",
+        "KXHIGHNY-26NOV10",
+        "KXHIGHNY-26NOV11",
+        "KXHIGHNY-26NOV12",
+        "KXHIGHNY-26NOV13",
+        "KXHIGHNY-26NOV14",
+        "KXHIGHNY-26NOV15",
+        "KXHIGHNY-26NOV16",
+        "KXHIGHNY-26NOV17",
+        "KXHIGHNY-26NOV18",
+        "KXHIGHNY-26NOV19",
+        "KXHIGHNY-26NOV20",
+        "KXHIGHNY-26NOV21",
+        "KXHIGHNY-26NOV22",
+        "KXHIGHNY-26NOV23",
+        "KXHIGHNY-26NOV24",
+        "KXHIGHNY-26NOV25",
+        "KXHIGHNY-26NOV26",
+        "KXHIGHNY-26NOV27",
+        "KXHIGHNY-26NOV28",
+        "KXHIGHNY-26NOV29",
+        "KXHIGHNY-26NOV30"
+      ],
+      "open": [
+        "KXHIGHNY-26DEC02",
+        "KXHIGHNY-26DEC03"
+      ],
+      "latest_settled": "KXHIGHNY-26DEC01"
+    },
+    "KXNETFLIXRANKMOVIE": {
+      "november": [
+        "KXNETFLIXRANKMOVIE-26NOV02",
+        "KXNETFLIXRANKMOVIE-26NOV09",
+        "KXNETFLIXRANKMOVIE-26NOV16",
+        "KXNETFLIXRANKMOVIE-26NOV23",
+        "KXNETFLIXRANKMOVIE-26NOV30"
+      ],
+      "open": [
+        "KXNETFLIXRANKMOVIE-26DEC07"
+      ],
+      "latest_settled": "KXNETFLIXRANKMOVIE-26NOV30"
+    },
+    "KXSPOTIFYW": {
+      "november": [],
+      "open": [],
+      "latest_settled": "KXSPOTIFYW-26JUL02"
+    }
+  },
+  "injury_days": [
+    {
+      "day": "2026-11-24",
+      "first": {
+        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-24_03_00PM.pdf",
+        "sha256": "b9a1ee123b5d9d17e91aee559aeccd5555b04786187f25bc39bf4b48efa8ba58",
+        "parsed": 27
+      },
+      "last": {
+        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-24_06_00PM.pdf",
+        "sha256": "d1566a7e3d14cd73d4b4dcc787e60078fba76d85fa5d1e1b1910c08c36bdf7cd",
+        "parsed": 27
+      },
+      "changes": []
+    },
+    {
+      "day": "2026-11-25",
+      "first": {
+        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-25_03_00PM.pdf",
+        "sha256": "22c73a33a40b858f557d5ffe73d81c2a5276f235274e31a14fa1c92886fa3bf7",
+        "parsed": 77
+      },
+      "last": {
+        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-25_06_00PM.pdf",
+        "sha256": "32b1830341b4fba057d9a9d928fb5e7705a8352561d0bb2b580e14da1e127c83",
+        "parsed": 78
+      },
+      "changes": [
+        {
+          "game": "CHI@CHA",
+          "player": "Smith, Jalen",
+          "team": "Bulls",
+          "tip": "2026-11-26T00:00Z",
+          "minutes": {
+            "401909926": 7,
+            "401909945": 30,
+            "401909969": 30,
+            "401909299": 32,
+            "401909984": 0,
+            "401909995": 28,
+            "401910011": 21,
+            "401909309": 0,
+            "401910032": 34,
+            "401910041": 25
+          },
+          "minutes_per_team_game": 20.7
+        }
+      ]
+    },
+    {
+      "day": "2026-11-26",
+      "first": {
+        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-26_03_00PM.pdf",
+        "sha256": "a6b83948ce4f130963a410087a8e13fac9efad71569df6cec84f33da64cd4f12",
+        "parsed": 0
+      },
+      "last": {
+        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-26_06_00PM.pdf",
+        "sha256": "429d70425b14120287c15bc6fb445efe9e4cfd44e092f60dc0bba4aca8c11a68",
+        "parsed": 0
+      },
+      "changes": []
+    },
+    {
+      "day": "2026-11-27",
+      "first": {
+        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-27_03_00PM.pdf",
+        "sha256": "509b182cfb7be4f346970ec0a48c951b3ee8e49d26be7227b892bdd63a334ad2",
+        "parsed": 110
+      },
+      "last": {
+        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-27_06_00PM.pdf",
+        "sha256": "4ca7a162cde20863a79fa6be6d3290338398e5eb449dbb4581ebe42f4b990081",
+        "parsed": 111
+      },
+      "changes": [
+        {
+          "game": "PHI@IND",
+          "player": "McConnell, T.J.",
+          "team": "Pacers",
+          "tip": "2026-11-28T00:30Z",
+          "minutes": {
+            "401909927": 0,
+            "401909938": 9,
+            "401909956": 8,
+            "401909966": 14,
+            "401909296": 17,
+            "401909985": 19,
+            "401910008": 18,
+            "401909307": 11,
+            "401910034": 0,
+            "401910038": 0
+          },
+          "minutes_per_team_game": 9.6
+        }
+      ]
+    },
+    {
+      "day": "2026-11-28",
+      "first": {
+        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_03_00PM.pdf",
+        "sha256": "838262a4e9086bf5a3ca18149acb9c012c20671ee208c80765e4eb7b684ff4e3",
+        "parsed": 59
+      },
+      "last": {
+        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_06_00PM.pdf",
+        "sha256": "4dcbf62b31f3c2d41a7ab92ffb8417a5935045f6a05ccb0f463534180b9df440",
+        "parsed": 60
+      },
+      "changes": [
+        {
+          "game": "ORL@WAS",
+          "player": "Black, Anthony",
+          "team": "Magic",
+          "tip": "2026-11-28T22:00Z",
+          "minutes": {
+            "401909936": 31,
+            "401909942": 38,
+            "401909964": 33,
+            "401909973": 39,
+            "401909297": 37,
+            "401909994": 33,
+            "401910010": 37,
+            "401909306": 37,
+            "401910031": 35,
+            "401909314": 28
+          },
+          "minutes_per_team_game": 34.8
+        }
+      ]
+    },
+    {
+      "day": "2026-11-29",
+      "first": {
+        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00PM.pdf",
+        "sha256": "e98893085e08407482f0c73fdbc04317e6eb8865beaaa190e547801be3f1feb0",
+        "parsed": 107
+      },
+      "last": {
+        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_06_00PM.pdf",
+        "sha256": "592611a8d889091f23a4b96dbf6decfd7c8c432299e61ee593d74b09421e4127",
+        "parsed": 111
+      },
+      "changes": [
+        {
+          "game": "ATL@NYK",
+          "player": "Hart, Josh",
+          "team": "Knicks",
+          "tip": "2026-11-29T23:00Z",
+          "minutes": {
+            "401909960": 0,
+            "401909967": 26,
+            "401909296": 23,
+            "401909990": 26,
+            "401910002": 31,
+            "401910021": 28,
+            "401910024": 35,
+            "401910034": 39,
+            "401909319": 36,
+            "401909326": 32
+          },
+          "minutes_per_team_game": 27.6
+        },
+        {
+          "game": "LAC@GSW",
+          "player": "Niederhauser, Yanic Konan",
+          "team": "Clippers",
+          "tip": "2026-11-30T01:30Z",
+          "minutes": {
+            "401909950": 0,
+            "401909962": 0,
+            "401909304": 0,
+            "401909987": 0,
+            "401910006": 0,
+            "401910022": 11,
+            "401910025": 16,
+            "401910043": 8,
+            "401909321": 18,
+            "401909335": 10
+          },
+          "minutes_per_team_game": 6.3
+        },
+        {
+          "game": "PHX@UTA",
+          "player": "Mykhailiuk, Svi",
+          "team": "Jazz",
+          "tip": "2026-11-29T22:00Z",
+          "minutes": {
+            "401909963": 21,
+            "401909973": 20,
+            "401909301": 7,
+            "401909988": 21,
+            "401910006": 33,
+            "401910017": 34,
+            "401909311": 28,
+            "401910033": 32,
+            "401910044": 25,
+            "401909334": 28
+          },
+          "minutes_per_team_game": 24.9
+        }
+      ]
+    },
+    {
+      "day": "2026-11-30",
+      "first": {
+        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_00PM.pdf",
+        "sha256": "1b6128be11261cde59e9e0344e061a267ceef0db6fb2806dd5728774332d30b9",
+        "parsed": 59
+      },
+      "last": {
+        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_06_00PM.pdf",
+        "sha256": "34d704db1edd2eccbb1aba08b802e06b3d10c5f158e76bba3091dc640d4ffe7f",
+        "parsed": 72
+      },
+      "changes": []
+    }
+  ],
+  "trace": {
+    "previous": {
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_03_15PM.pdf",
+      "sha256": "f10add647f3866c11697805a6d39775d8072f9066125f007cf16579c7df04241",
+      "parsed": 60
+    },
+    "first_out": {
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_03_30PM.pdf",
+      "sha256": "a2d9c2ec1d2747e94a497d250ab736b7965240867793858f959735e67092cc4e",
+      "parsed": 60
+    },
+    "last_modified": "Sat, 28 Nov 2026 20:30:04 GMT",
+    "tip": "2026-11-28T22:00Z",
+    "teammate": "Franz Wagner",
+    "prior_points": 270,
+    "event": "KXNBAPTS-26NOV28ORLWAS",
+    "quotes": {
+      "KXNBAPTS-26NOV28ORLWAS-ORLFWAGNER22-20": {
+        "pre": [
+          66.0,
+          79.0
+        ],
+        "post": [
+          66.0,
+          81.0
+        ]
+      },
+      "KXNBAPTS-26NOV28ORLWAS-ORLFWAGNER22-25": {
+        "pre": [
+          53.0,
+          56.0
+        ],
+        "post": [
+          54.0,
+          56.0
+        ]
+      },
+      "KXNBAPTS-26NOV28ORLWAS-ORLFWAGNER22-30": {
+        "pre": [
+          25.0,
+          32.0
+        ],
+        "post": [
+          25.0,
+          31.0
+        ]
+      },
+      "KXNBAPTS-26NOV28ORLWAS-ORLFWAGNER22-35": {
+        "pre": [
+          3.0,
+          14.0
+        ],
+        "post": [
+          7.0,
+          14.0
+        ]
+      },
+      "KXNBAPTS-26NOV28ORLWAS-ORLFWAGNER22-15": {
+        "pre": [
+          66.0,
+          92.0
+        ],
+        "post": [
+          88.0,
+          91.0
+        ]
+      }
+    },
+    "selected": "KXNBAPTS-26NOV28ORLWAS-ORLFWAGNER22-25",
+    "price_gate": true,
+    "prints": 0,
+    "tape_check": {
+      "side": "yes",
+      "cap": 56.0,
+      "through": null,
+      "buyer": null
+    }
+  }
+}

@@ -1,0 +1,1872 @@
+{
+  "as_of": "2026-12-05T10:32:39.123810-06:00",
+  "live": {
+    "cbb_dip": {
+      "signals": 96,
+      "events": 96,
+      "days": 13,
+      "fills": 19,
+      "wins": 15,
+      "paid_cents": 1525.32,
+      "net_cents": -25.319999999999936,
+      "lift": -1.659979545275736,
+      "ci95": [
+        -22.888936341851128,
+        24.564025909317387
+      ],
+      "cents_per_signal": -0.2637499999999993,
+      "fill_pct": 19.791666666666668,
+      "worse": -2.8698715292167387,
+      "without_best": -3.1168687371975867
+    },
+    "cbb_underdog": {
+      "signals": 280,
+      "events": 280,
+      "days": 16,
+      "fills": 252,
+      "wins": 115,
+      "paid_cents": 11398.688333333334,
+      "net_cents": 101.3116666666665,
+      "lift": 0.888801094511904,
+      "ci95": [
+        -11.36730587056511,
+        12.924522493385604
+      ],
+      "cents_per_signal": 0.3618273809523804,
+      "fill_pct": 90.0,
+      "worse": -1.2933856697737278,
+      "without_best": 0.3426172259227256
+    },
+    "wcbb_dip": {
+      "signals": 95,
+      "events": 95,
+      "days": 11,
+      "fills": 28,
+      "wins": 21,
+      "paid_cents": 2240.0,
+      "net_cents": -140.0,
+      "lift": -6.25,
+      "ci95": [
+        -17.500000000000004,
+        14.583333333333325
+      ],
+      "cents_per_signal": -1.4736842105263157,
+      "fill_pct": 29.473684210526315,
+      "worse": -7.4074074074074066,
+      "without_best": -7.4074074074074066
+    },
+    "wcbb_low_rel15": {
+      "signals": 33,
+      "events": 33,
+      "days": 13,
+      "fills": 11,
+      "wins": 9,
+      "paid_cents": 773.0,
+      "net_cents": 127.0,
+      "lift": 16.429495472186282,
+      "ci95": [
+        -29.246116997144462,
+        43.603133159268936
+      ],
+      "cents_per_signal": 3.8484848484848486,
+      "fill_pct": 33.333333333333336,
+      "worse": 14.79591836734695,
+      "without_best": 12.994350282485879
+    },
+    "cbb_dip_jit": {
+      "signals": 24,
+      "events": 24,
+      "days": 10,
+      "fills": 3,
+      "wins": 2,
+      "paid_cents": 240.83999999999997,
+      "net_cents": -40.839999999999975,
+      "lift": -16.957316060455064,
+      "ci95": [
+        -100.0,
+        24.56402590931741
+      ],
+      "cents_per_signal": -1.7016666666666656,
+      "fill_pct": 12.5,
+      "worse": -17.979002624671903,
+      "without_best": -37.7179870453413
+    },
+    "tennis_dip": {
+      "signals": 51,
+      "events": 51,
+      "days": 4,
+      "fills": 10,
+      "wins": 8,
+      "paid_cents": 800.0,
+      "net_cents": 0.0,
+      "lift": 0.0,
+      "ci95": [
+        -37.5,
+        25.0
+      ],
+      "cents_per_signal": 0.0,
+      "fill_pct": 19.607843137254903,
+      "worse": -1.2345679012345734,
+      "without_best": -2.777777777777779
+    },
+    "tennis_dip_jit": {
+      "signals": 16,
+      "events": 16,
+      "days": 3,
+      "fills": 0,
+      "wins": 0,
+      "paid_cents": 0,
+      "net_cents": 0,
+      "lift": null,
+      "ci95": null,
+      "cents_per_signal": 0.0,
+      "fill_pct": 0.0,
+      "worse": null,
+      "without_best": null
+    },
+    "tennis_low_rel10": {
+      "signals": 24,
+      "events": 24,
+      "days": 3,
+      "fills": 13,
+      "wins": 8,
+      "paid_cents": 971.0,
+      "net_cents": -171.0,
+      "lift": -17.610710607621005,
+      "ci95": [
+        -100.0,
+        10.13215859030836
+      ],
+      "cents_per_signal": -7.125,
+      "fill_pct": 54.166666666666664,
+      "worse": -18.699186991869922,
+      "without_best": -22.30854605993341
+    },
+    "tennis_low_rel20": {
+      "signals": 24,
+      "events": 24,
+      "days": 3,
+      "fills": 0,
+      "wins": 0,
+      "paid_cents": 0,
+      "net_cents": 0,
+      "lift": null,
+      "ci95": null,
+      "cents_per_signal": 0.0,
+      "fill_pct": 0.0,
+      "worse": null,
+      "without_best": null
+    },
+    "cbb_dip/new": {
+      "signals": 2,
+      "events": 2,
+      "days": 1,
+      "fills": 0,
+      "wins": 0,
+      "paid_cents": 0,
+      "net_cents": 0,
+      "lift": null,
+      "ci95": null,
+      "cents_per_signal": 0.0,
+      "fill_pct": 0.0,
+      "worse": null,
+      "without_best": null
+    },
+    "cbb_underdog/new": {
+      "signals": 57,
+      "events": 57,
+      "days": 4,
+      "fills": 34,
+      "wins": 15,
+      "paid_cents": 1530.155,
+      "net_cents": -30.154999999999973,
+      "lift": -1.9707153850426873,
+      "ci95": [
+        -14.721851104352035,
+        12.785399929979068
+      ],
+      "cents_per_signal": -0.5290350877192977,
+      "fill_pct": 59.64912280701754,
+      "worse": -4.101575611112707,
+      "without_best": -6.072103079157731
+    },
+    "cbb_dip_60": {
+      "signals": 22,
+      "events": 22,
+      "days": 3,
+      "fills": 0,
+      "wins": 0,
+      "paid_cents": 0,
+      "net_cents": 0,
+      "lift": null,
+      "ci95": null,
+      "cents_per_signal": 0.0,
+      "fill_pct": 0.0,
+      "worse": null,
+      "without_best": null
+    },
+    "cbb_dip_60/new": {
+      "signals": 22,
+      "events": 22,
+      "days": 3,
+      "fills": 0,
+      "wins": 0,
+      "paid_cents": 0,
+      "net_cents": 0,
+      "lift": null,
+      "ci95": null,
+      "cents_per_signal": 0.0,
+      "fill_pct": 0.0,
+      "worse": null,
+      "without_best": null
+    },
+    "wcbb_low_rel15/new": {
+      "signals": 13,
+      "events": 13,
+      "days": 3,
+      "fills": 2,
+      "wins": 2,
+      "paid_cents": 140.0,
+      "net_cents": 60.0,
+      "lift": 42.85714285714286,
+      "ci95": [
+        40.8450704225352,
+        44.927536231884105
+      ],
+      "cents_per_signal": 4.615384615384615,
+      "fill_pct": 15.384615384615385,
+      "worse": 40.8450704225352,
+      "without_best": 40.84507042253518
+    }
+  },
+  "paper": {
+    "tennis_dip/main-draw": {
+      "signals": 27,
+      "events": 27,
+      "days": 10,
+      "fills": 9,
+      "wins": 8,
+      "paid_cents": 720.0,
+      "net_cents": 80.0,
+      "lift": 11.111111111111116,
+      "ci95": [
+        -68.75,
+        25.0
+      ],
+      "cents_per_signal": 2.962962962962963,
+      "fill_pct": 33.333333333333336,
+      "worse": 9.739368998628262,
+      "without_best": 9.375
+    },
+    "tennis_dip_rel/main-draw": {
+      "signals": 23,
+      "events": 23,
+      "days": 9,
+      "fills": 11,
+      "wins": 10,
+      "paid_cents": 908.0,
+      "net_cents": 92.0,
+      "lift": 10.13215859030836,
+      "ci95": [
+        -39.63782696177063,
+        21.786197564276044
+      ],
+      "cents_per_signal": 4.0,
+      "fill_pct": 47.82608695652174,
+      "worse": 8.813928182807395,
+      "without_best": 8.827085852478845
+    },
+    "tennis_dip_deep/main-draw": {
+      "signals": 27,
+      "events": 27,
+      "days": 10,
+      "fills": 3,
+      "wins": 2,
+      "paid_cents": 195.0,
+      "net_cents": 5.0,
+      "lift": 2.564102564102555,
+      "ci95": [
+        -100.0,
+        53.846153846153854
+      ],
+      "cents_per_signal": 0.18518518518518517,
+      "fill_pct": 11.11111111111111,
+      "worse": 1.0101010101010166,
+      "without_best": -23.076923076923073
+    },
+    "cbb_dip/validated": {
+      "signals": 118,
+      "events": 118,
+      "days": 16,
+      "fills": 19,
+      "wins": 15,
+      "paid_cents": 1520.0,
+      "net_cents": -20.0,
+      "lift": -1.3157894736842146,
+      "ci95": [
+        -25.0,
+        25.0
+      ],
+      "cents_per_signal": -0.1694915254237288,
+      "fill_pct": 16.10169491525424,
+      "worse": -2.5341130604288553,
+      "without_best": -2.777777777777779
+    },
+    "cbb_dip_rel/validated": {
+      "signals": 102,
+      "events": 102,
+      "days": 16,
+      "fills": 18,
+      "wins": 17,
+      "paid_cents": 1528.0,
+      "net_cents": 172.0,
+      "lift": 11.256544502617793,
+      "ci95": [
+        -2.979902979902982,
+        18.959107806691456
+      ],
+      "cents_per_signal": 1.6862745098039216,
+      "fill_pct": 17.647058823529413,
+      "worse": 9.961190168175937,
+      "without_best": 10.573600552868001
+    },
+    "cbb_dip_deep/validated": {
+      "signals": 118,
+      "events": 118,
+      "days": 16,
+      "fills": 13,
+      "wins": 9,
+      "paid_cents": 845.0,
+      "net_cents": 55.0,
+      "lift": 6.5088757396449815,
+      "ci95": [
+        -28.99408284023669,
+        53.846153846153854
+      ],
+      "cents_per_signal": 0.4661016949152542,
+      "fill_pct": 11.016949152542374,
+      "worse": 4.895104895104896,
+      "without_best": 2.564102564102555
+    },
+    "basket_prematch/cbb": {
+      "signals": 88,
+      "events": 88,
+      "days": 15,
+      "fills": 88,
+      "wins": 84,
+      "paid_cents": 8390.735,
+      "net_cents": 9.264999999999418,
+      "lift": 0.11041940902674074,
+      "ci95": [
+        -5.063739602109946,
+        4.5845328479946295
+      ],
+      "cents_per_signal": 0.10528409090908429,
+      "fill_pct": 100.0,
+      "worse": -0.9286172996325615,
+      "without_best": -0.0012650442374084747
+    },
+    "basket_prematch/wcbb": {
+      "signals": 148,
+      "events": 148,
+      "days": 17,
+      "fills": 148,
+      "wins": 139,
+      "paid_cents": 14119.9206,
+      "net_cents": -219.92059999999947,
+      "lift": -1.5575200897376074,
+      "ci95": [
+        -5.714926379278661,
+        2.584308012846884
+      ],
+      "cents_per_signal": -1.4859499999999963,
+      "fill_pct": 100.0,
+      "worse": -2.5786560656918645,
+      "without_best": -1.640993861307516
+    },
+    "nba_take/validated": {
+      "signals": 83,
+      "events": 83,
+      "days": 16,
+      "fills": 83,
+      "wins": 82,
+      "paid_cents": 8132.2906,
+      "net_cents": 67.70939999999973,
+      "lift": 0.8325993662843256,
+      "ci95": [
+        -1.9166028057089073,
+        2.18434947181324
+      ],
+      "cents_per_signal": 0.8157759036144546,
+      "fill_pct": 100.0,
+      "worse": -0.18612366554630055,
+      "without_best": 0.8078705408898434
+    },
+    "nba_rest_legacy/validated": {
+      "signals": 16,
+      "events": 16,
+      "days": 4,
+      "fills": 10,
+      "wins": 10,
+      "paid_cents": 965.0,
+      "net_cents": 35.0,
+      "lift": 3.626943005181338,
+      "ci95": [
+        3.2448377581120846,
+        3.8961038961038863
+      ],
+      "cents_per_signal": 2.1875,
+      "fill_pct": 62.5,
+      "worse": 2.564102564102555,
+      "without_best": 3.567318757192184
+    },
+    "wcbb_dip/simulated": {
+      "signals": 2,
+      "events": 2,
+      "days": 1,
+      "fills": 0,
+      "wins": 0,
+      "paid_cents": 0,
+      "net_cents": 0,
+      "lift": null,
+      "ci95": null,
+      "cents_per_signal": 0.0,
+      "fill_pct": 0.0,
+      "worse": null,
+      "without_best": null
+    },
+    "wcbb_dip_rel/simulated": {
+      "signals": 2,
+      "events": 2,
+      "days": 1,
+      "fills": 0,
+      "wins": 0,
+      "paid_cents": 0,
+      "net_cents": 0,
+      "lift": null,
+      "ci95": null,
+      "cents_per_signal": 0.0,
+      "fill_pct": 0.0,
+      "worse": null,
+      "without_best": null
+    },
+    "wcbb_dip_deep/simulated": {
+      "signals": 2,
+      "events": 2,
+      "days": 1,
+      "fills": 0,
+      "wins": 0,
+      "paid_cents": 0,
+      "net_cents": 0,
+      "lift": null,
+      "ci95": null,
+      "cents_per_signal": 0.0,
+      "fill_pct": 0.0,
+      "worse": null,
+      "without_best": null
+    },
+    "nba_take/shadow": {
+      "signals": 35,
+      "events": 35,
+      "days": 14,
+      "fills": 35,
+      "wins": 35,
+      "paid_cents": 3445.0481,
+      "net_cents": 54.95190000000002,
+      "lift": 1.5950981932588926,
+      "ci95": [
+        1.3846849917006128,
+        1.760335273672771
+      ],
+      "cents_per_signal": 1.5700542857142863,
+      "fill_pct": 100.0,
+      "worse": 0.5733225353982796,
+      "without_best": 1.5578860236156844
+    },
+    "nba_rest_legacy/shadow": {
+      "signals": 7,
+      "events": 7,
+      "days": 3,
+      "fills": 6,
+      "wins": 6,
+      "paid_cents": 584.0,
+      "net_cents": 16.0,
+      "lift": 2.7397260273972712,
+      "ci95": [
+        2.0408163265306145,
+        3.092783505154628
+      ],
+      "cents_per_signal": 2.2857142857142856,
+      "fill_pct": 85.71428571428571,
+      "worse": 1.6949152542372836,
+      "without_best": 2.6694045174537884
+    },
+    "cbb_underdog/simulated": {
+      "signals": 280,
+      "events": 280,
+      "days": 16,
+      "fills": 280,
+      "wins": 132,
+      "paid_cents": 12663.1623,
+      "net_cents": 536.8377,
+      "lift": 4.239365233437775,
+      "ci95": [
+        -6.828807579835503,
+        15.26636028848113
+      ],
+      "cents_per_signal": 1.9172775000000002,
+      "fill_pct": 100.0,
+      "worse": 1.9843504550661528,
+      "without_best": 3.757860202441088
+    },
+    "tennis_dip/shadow": {
+      "signals": 15,
+      "events": 15,
+      "days": 6,
+      "fills": 4,
+      "wins": 3,
+      "paid_cents": 320.0,
+      "net_cents": -20.0,
+      "lift": -6.25,
+      "ci95": [
+        -68.75,
+        25.0
+      ],
+      "cents_per_signal": -1.3333333333333333,
+      "fill_pct": 26.666666666666668,
+      "worse": -7.4074074074074066,
+      "without_best": -16.666666666666664
+    },
+    "tennis_dip_rel/shadow": {
+      "signals": 15,
+      "events": 15,
+      "days": 6,
+      "fills": 6,
+      "wins": 5,
+      "paid_cents": 503.0,
+      "net_cents": -3.0,
+      "lift": -0.5964214711729587,
+      "ci95": [
+        -17.354912729565825,
+        23.456790123456784
+      ],
+      "cents_per_signal": -0.2,
+      "fill_pct": 40.0,
+      "worse": -1.7681728880157177,
+      "without_best": -5.213270142180093
+    },
+    "tennis_dip_deep/shadow": {
+      "signals": 15,
+      "events": 15,
+      "days": 6,
+      "fills": 2,
+      "wins": 1,
+      "paid_cents": 130.0,
+      "net_cents": -30.0,
+      "lift": -23.076923076923073,
+      "ci95": [
+        -100.0,
+        53.846153846153854
+      ],
+      "cents_per_signal": -2.0,
+      "fill_pct": 13.333333333333334,
+      "worse": -24.242424242424242,
+      "without_best": -100.0
+    },
+    "tennis_dip_75/shadow": {
+      "signals": 15,
+      "events": 15,
+      "days": 6,
+      "fills": 2,
+      "wins": 1,
+      "paid_cents": 150.0,
+      "net_cents": -50.0,
+      "lift": -33.333333333333336,
+      "ci95": [
+        -100.0,
+        33.33333333333333
+      ],
+      "cents_per_signal": -3.3333333333333335,
+      "fill_pct": 13.333333333333334,
+      "worse": -34.210526315789465,
+      "without_best": -100.0
+    },
+    "tennis_dip_70/shadow": {
+      "signals": 15,
+      "events": 15,
+      "days": 6,
+      "fills": 2,
+      "wins": 1,
+      "paid_cents": 140.0,
+      "net_cents": -40.0,
+      "lift": -28.57142857142857,
+      "ci95": [
+        -100.0,
+        42.85714285714286
+      ],
+      "cents_per_signal": -2.6666666666666665,
+      "fill_pct": 13.333333333333334,
+      "worse": -29.5774647887324,
+      "without_best": -100.0
+    },
+    "tennis_dip_60/shadow": {
+      "signals": 15,
+      "events": 15,
+      "days": 6,
+      "fills": 2,
+      "wins": 1,
+      "paid_cents": 120.0,
+      "net_cents": -20.0,
+      "lift": -16.666666666666664,
+      "ci95": [
+        -100.0,
+        66.66666666666667
+      ],
+      "cents_per_signal": -1.3333333333333333,
+      "fill_pct": 13.333333333333334,
+      "worse": -18.032786885245898,
+      "without_best": -100.0
+    },
+    "wcbb_dip/validated": {
+      "signals": 118,
+      "events": 118,
+      "days": 15,
+      "fills": 28,
+      "wins": 21,
+      "paid_cents": 2240.0,
+      "net_cents": -140.0,
+      "lift": -6.25,
+      "ci95": [
+        -19.11764705882353,
+        15.384615384615374
+      ],
+      "cents_per_signal": -1.1864406779661016,
+      "fill_pct": 23.728813559322035,
+      "worse": -7.4074074074074066,
+      "without_best": -7.4074074074074066
+    },
+    "wcbb_dip_rel/validated": {
+      "signals": 113,
+      "events": 113,
+      "days": 15,
+      "fills": 39,
+      "wins": 32,
+      "paid_cents": 3330.0,
+      "net_cents": -130.0,
+      "lift": -3.9039039039039047,
+      "ci95": [
+        -12.966262591315314,
+        11.508939605864779
+      ],
+      "cents_per_signal": -1.1504424778761062,
+      "fill_pct": 34.51327433628319,
+      "worse": -5.016325319085779,
+      "without_best": -4.58602646968298
+    },
+    "wcbb_dip_deep/validated": {
+      "signals": 118,
+      "events": 118,
+      "days": 15,
+      "fills": 15,
+      "wins": 8,
+      "paid_cents": 975.0,
+      "net_cents": -175.0,
+      "lift": -17.948717948717952,
+      "ci95": [
+        -51.417004048583,
+        28.205128205128215
+      ],
+      "cents_per_signal": -1.4830508474576272,
+      "fill_pct": 12.711864406779661,
+      "worse": -19.191919191919194,
+      "without_best": -23.076923076923073
+    },
+    "wcbb_dip_75/validated": {
+      "signals": 118,
+      "events": 118,
+      "days": 15,
+      "fills": 23,
+      "wins": 16,
+      "paid_cents": 1725.0,
+      "net_cents": -125.0,
+      "lift": -7.246376811594201,
+      "ci95": [
+        -25.348148148148137,
+        19.999999999999996
+      ],
+      "cents_per_signal": -1.0593220338983051,
+      "fill_pct": 19.491525423728813,
+      "worse": -8.466819221967958,
+      "without_best": -9.090909090909093
+    },
+    "wcbb_dip_70/validated": {
+      "signals": 118,
+      "events": 118,
+      "days": 15,
+      "fills": 17,
+      "wins": 10,
+      "paid_cents": 1190.0,
+      "net_cents": -190.0,
+      "lift": -15.966386554621847,
+      "ci95": [
+        -36.97899159663866,
+        22.44897959183674
+      ],
+      "cents_per_signal": -1.6101694915254237,
+      "fill_pct": 14.40677966101695,
+      "worse": -17.149958574979284,
+      "without_best": -19.64285714285714
+    },
+    "wcbb_dip_60/validated": {
+      "signals": 118,
+      "events": 118,
+      "days": 15,
+      "fills": 14,
+      "wins": 7,
+      "paid_cents": 840.0,
+      "net_cents": -140.0,
+      "lift": -16.666666666666664,
+      "ci95": [
+        -48.71794871794872,
+        33.33333333333333
+      ],
+      "cents_per_signal": -1.1864406779661016,
+      "fill_pct": 11.864406779661017,
+      "worse": -18.032786885245898,
+      "without_best": -23.076923076923073
+    },
+    "wcbb_low_rel15/simulated": {
+      "signals": 33,
+      "events": 33,
+      "days": 13,
+      "fills": 14,
+      "wins": 11,
+      "paid_cents": 983.0,
+      "net_cents": 117.0,
+      "lift": 11.902339776195326,
+      "ci95": [
+        -22.879177377892034,
+        41.77713469479134
+      ],
+      "cents_per_signal": 3.5454545454545454,
+      "fill_pct": 42.42424242424242,
+      "worse": 10.330992978936804,
+      "without_best": 8.932461873638342
+    },
+    "tennis_dip_jit/shadow": {
+      "signals": 8,
+      "events": 8,
+      "days": 5,
+      "fills": 4,
+      "wins": 3,
+      "paid_cents": 320.0,
+      "net_cents": -20.0,
+      "lift": -6.25,
+      "ci95": [
+        -68.75,
+        25.0
+      ],
+      "cents_per_signal": -2.5,
+      "fill_pct": 50.0,
+      "worse": -7.4074074074074066,
+      "without_best": -16.666666666666664
+    },
+    "wcbb_dip_jit/validated": {
+      "signals": 37,
+      "events": 37,
+      "days": 12,
+      "fills": 28,
+      "wins": 21,
+      "paid_cents": 2240.0,
+      "net_cents": -140.0,
+      "lift": -6.25,
+      "ci95": [
+        -18.918918918918916,
+        16.07142857142858
+      ],
+      "cents_per_signal": -3.7837837837837838,
+      "fill_pct": 75.67567567567568,
+      "worse": -7.4074074074074066,
+      "without_best": -7.4074074074074066
+    },
+    "cbb_dip_75/validated": {
+      "signals": 107,
+      "events": 107,
+      "days": 15,
+      "fills": 12,
+      "wins": 9,
+      "paid_cents": 900.0,
+      "net_cents": 0.0,
+      "lift": 0.0,
+      "ci95": [
+        -33.333333333333336,
+        33.33333333333333
+      ],
+      "cents_per_signal": 0.0,
+      "fill_pct": 11.214953271028037,
+      "worse": -1.3157894736842146,
+      "without_best": -3.0303030303030276
+    },
+    "cbb_dip_70/validated": {
+      "signals": 107,
+      "events": 107,
+      "days": 15,
+      "fills": 11,
+      "wins": 8,
+      "paid_cents": 770.0,
+      "net_cents": 30.0,
+      "lift": 3.8961038961038863,
+      "ci95": [
+        -38.775510204081634,
+        42.85714285714286
+      ],
+      "cents_per_signal": 0.2803738317757009,
+      "fill_pct": 10.280373831775702,
+      "worse": 2.432778489116516,
+      "without_best": 0.0
+    },
+    "cbb_dip_60/validated": {
+      "signals": 107,
+      "events": 107,
+      "days": 15,
+      "fills": 9,
+      "wins": 6,
+      "paid_cents": 540.0,
+      "net_cents": 60.0,
+      "lift": 11.111111111111116,
+      "ci95": [
+        -39.39393939393939,
+        66.66666666666667
+      ],
+      "cents_per_signal": 0.5607476635514018,
+      "fill_pct": 8.411214953271028,
+      "worse": 9.289617486338809,
+      "without_best": 4.166666666666674
+    },
+    "cbb_dip_jit/validated": {
+      "signals": 32,
+      "events": 32,
+      "days": 12,
+      "fills": 16,
+      "wins": 13,
+      "paid_cents": 1280.0,
+      "net_cents": 20.0,
+      "lift": 1.5625,
+      "ci95": [
+        -25.0,
+        25.0
+      ],
+      "cents_per_signal": 0.625,
+      "fill_pct": 50.0,
+      "worse": 0.30864197530864335,
+      "without_best": 0.0
+    },
+    "tennis_prematch/validated": {
+      "signals": 65,
+      "events": 65,
+      "days": 4,
+      "fills": 65,
+      "wins": 61,
+      "paid_cents": 6127.9349999999995,
+      "net_cents": 68.06500000000051,
+      "lift": 1.1107330609740451,
+      "ci95": [
+        -5.684127607771994,
+        6.117492820510528
+      ],
+      "cents_per_signal": 1.047153846153854,
+      "fill_pct": 100.0,
+      "worse": 0.04949188066725174,
+      "without_best": 0.9564079471572784
+    },
+    "tennis_dip/validated": {
+      "signals": 51,
+      "events": 51,
+      "days": 4,
+      "fills": 9,
+      "wins": 7,
+      "paid_cents": 720.0,
+      "net_cents": -20.0,
+      "lift": -2.777777777777779,
+      "ci95": [
+        -37.5,
+        25.0
+      ],
+      "cents_per_signal": -0.39215686274509803,
+      "fill_pct": 17.647058823529413,
+      "worse": -3.978052126200271,
+      "without_best": -6.25
+    },
+    "tennis_dip_rel/validated": {
+      "signals": 50,
+      "events": 50,
+      "days": 4,
+      "fills": 14,
+      "wins": 12,
+      "paid_cents": 1167.0,
+      "net_cents": 33.0,
+      "lift": 2.8277634961439535,
+      "ci95": [
+        -40.828402366863905,
+        22.549019607843146
+      ],
+      "cents_per_signal": 0.66,
+      "fill_pct": 28.0,
+      "worse": 1.608806096528359,
+      "without_best": 1.2891344383057168
+    },
+    "tennis_dip_deep/validated": {
+      "signals": 51,
+      "events": 51,
+      "days": 4,
+      "fills": 6,
+      "wins": 4,
+      "paid_cents": 390.0,
+      "net_cents": 10.0,
+      "lift": 2.564102564102555,
+      "ci95": [
+        -100.0,
+        53.846153846153854
+      ],
+      "cents_per_signal": 0.19607843137254902,
+      "fill_pct": 11.764705882352942,
+      "worse": 1.0101010101010166,
+      "without_best": -7.692307692307687
+    },
+    "tennis_dip_75/validated": {
+      "signals": 51,
+      "events": 51,
+      "days": 4,
+      "fills": 8,
+      "wins": 6,
+      "paid_cents": 600.0,
+      "net_cents": 0.0,
+      "lift": 0.0,
+      "ci95": [
+        -33.333333333333336,
+        33.33333333333333
+      ],
+      "cents_per_signal": 0.0,
+      "fill_pct": 15.686274509803921,
+      "worse": -1.3157894736842146,
+      "without_best": -4.761904761904767
+    },
+    "tennis_dip_70/validated": {
+      "signals": 51,
+      "events": 51,
+      "days": 4,
+      "fills": 6,
+      "wins": 4,
+      "paid_cents": 420.0,
+      "net_cents": -20.0,
+      "lift": -4.761904761904767,
+      "ci95": [
+        -100.0,
+        42.85714285714286
+      ],
+      "cents_per_signal": -0.39215686274509803,
+      "fill_pct": 11.764705882352942,
+      "worse": -6.103286384976525,
+      "without_best": -14.28571428571429
+    },
+    "tennis_dip_60/validated": {
+      "signals": 51,
+      "events": 51,
+      "days": 4,
+      "fills": 5,
+      "wins": 3,
+      "paid_cents": 300.0,
+      "net_cents": 0.0,
+      "lift": 0.0,
+      "ci95": [
+        -100.0,
+        66.66666666666667
+      ],
+      "cents_per_signal": 0.0,
+      "fill_pct": 9.803921568627452,
+      "worse": -1.6393442622950838,
+      "without_best": -16.666666666666664
+    },
+    "tennis_dip_85/validated": {
+      "signals": 51,
+      "events": 51,
+      "days": 4,
+      "fills": 13,
+      "wins": 11,
+      "paid_cents": 1105.0,
+      "net_cents": -5.0,
+      "lift": -0.4524886877828038,
+      "ci95": [
+        -21.568627450980394,
+        17.647058823529417
+      ],
+      "cents_per_signal": -0.09803921568627451,
+      "fill_pct": 25.49019607843137,
+      "worse": -1.610017889087656,
+      "without_best": -1.9607843137254943
+    },
+    "basket_prematch/nba": {
+      "signals": 1,
+      "events": 1,
+      "days": 1,
+      "fills": 1,
+      "wins": 1,
+      "paid_cents": 93.4557,
+      "net_cents": 6.544300000000007,
+      "lift": 7.002569131684866,
+      "ci95": [
+        7.002569131684866,
+        7.002569131684866
+      ],
+      "cents_per_signal": 6.544300000000007,
+      "fill_pct": 100.0,
+      "worse": 5.869735759726535,
+      "without_best": null
+    },
+    "nba_dip/simulated": {
+      "signals": 1,
+      "events": 1,
+      "days": 1,
+      "fills": 0,
+      "wins": 0,
+      "paid_cents": 0,
+      "net_cents": 0,
+      "lift": null,
+      "ci95": null,
+      "cents_per_signal": 0.0,
+      "fill_pct": 0.0,
+      "worse": null,
+      "without_best": null
+    },
+    "nba_dip_rel/simulated": {
+      "signals": 1,
+      "events": 1,
+      "days": 1,
+      "fills": 0,
+      "wins": 0,
+      "paid_cents": 0,
+      "net_cents": 0,
+      "lift": null,
+      "ci95": null,
+      "cents_per_signal": 0.0,
+      "fill_pct": 0.0,
+      "worse": null,
+      "without_best": null
+    },
+    "nba_dip_deep/simulated": {
+      "signals": 1,
+      "events": 1,
+      "days": 1,
+      "fills": 0,
+      "wins": 0,
+      "paid_cents": 0,
+      "net_cents": 0,
+      "lift": null,
+      "ci95": null,
+      "cents_per_signal": 0.0,
+      "fill_pct": 0.0,
+      "worse": null,
+      "without_best": null
+    },
+    "nba_dip_75/simulated": {
+      "signals": 1,
+      "events": 1,
+      "days": 1,
+      "fills": 0,
+      "wins": 0,
+      "paid_cents": 0,
+      "net_cents": 0,
+      "lift": null,
+      "ci95": null,
+      "cents_per_signal": 0.0,
+      "fill_pct": 0.0,
+      "worse": null,
+      "without_best": null
+    },
+    "nba_dip_70/simulated": {
+      "signals": 1,
+      "events": 1,
+      "days": 1,
+      "fills": 0,
+      "wins": 0,
+      "paid_cents": 0,
+      "net_cents": 0,
+      "lift": null,
+      "ci95": null,
+      "cents_per_signal": 0.0,
+      "fill_pct": 0.0,
+      "worse": null,
+      "without_best": null
+    },
+    "nba_dip_60/simulated": {
+      "signals": 1,
+      "events": 1,
+      "days": 1,
+      "fills": 0,
+      "wins": 0,
+      "paid_cents": 0,
+      "net_cents": 0,
+      "lift": null,
+      "ci95": null,
+      "cents_per_signal": 0.0,
+      "fill_pct": 0.0,
+      "worse": null,
+      "without_best": null
+    },
+    "nba_dip_jit/simulated": {
+      "signals": 1,
+      "events": 1,
+      "days": 1,
+      "fills": 0,
+      "wins": 0,
+      "paid_cents": 0,
+      "net_cents": 0,
+      "lift": null,
+      "ci95": null,
+      "cents_per_signal": 0.0,
+      "fill_pct": 0.0,
+      "worse": null,
+      "without_best": null
+    },
+    "tennis_dip_jit/validated": {
+      "signals": 16,
+      "events": 16,
+      "days": 3,
+      "fills": 9,
+      "wins": 7,
+      "paid_cents": 720.0,
+      "net_cents": -20.0,
+      "lift": -2.777777777777779,
+      "ci95": [
+        -37.5,
+        25.0
+      ],
+      "cents_per_signal": -1.25,
+      "fill_pct": 56.25,
+      "worse": -3.978052126200271,
+      "without_best": -6.25
+    },
+    "nba_rest/validated": {
+      "signals": 67,
+      "events": 67,
+      "days": 13,
+      "fills": 31,
+      "wins": 30,
+      "paid_cents": 2992.0,
+      "net_cents": 8.0,
+      "lift": 0.2673796791443861,
+      "ci95": [
+        -6.976744186046513,
+        3.842159916926269
+      ],
+      "cents_per_signal": 0.11940298507462686,
+      "fill_pct": 46.26865671641791,
+      "worse": -0.7608336089976797,
+      "without_best": 0.13812154696133394
+    },
+    "nba_rest/shadow": {
+      "signals": 28,
+      "events": 28,
+      "days": 12,
+      "fills": 17,
+      "wins": 17,
+      "paid_cents": 1653.0,
+      "net_cents": 47.0,
+      "lift": 2.8433151845129956,
+      "ci95": [
+        2.4983984625240208,
+        3.1636863823933936
+      ],
+      "cents_per_signal": 1.6785714285714286,
+      "fill_pct": 60.714285714285715,
+      "worse": 1.7964071856287456,
+      "without_best": 2.7617212588310958
+    },
+    "tennis_low_rel10/simulated": {
+      "signals": 24,
+      "events": 24,
+      "days": 3,
+      "fills": 12,
+      "wins": 7,
+      "paid_cents": 897.0,
+      "net_cents": -197.0,
+      "lift": -21.962095875139354,
+      "ci95": [
+        -100.0,
+        10.13215859030836
+      ],
+      "cents_per_signal": -8.208333333333334,
+      "fill_pct": 50.0,
+      "worse": -22.992299229922995,
+      "without_best": -27.448609431680772
+    },
+    "tennis_low_rel20/simulated": {
+      "signals": 24,
+      "events": 24,
+      "days": 3,
+      "fills": 8,
+      "wins": 3,
+      "paid_cents": 518.0,
+      "net_cents": -218.0,
+      "lift": -42.08494208494209,
+      "ci95": [
+        -100.0,
+        -0.497512437810943
+      ],
+      "cents_per_signal": -9.083333333333334,
+      "fill_pct": 33.333333333333336,
+      "worse": -42.96577946768061,
+      "without_best": -55.654101995565405
+    },
+    "tennis_dip_low/simulated": {
+      "signals": 14,
+      "events": 14,
+      "days": 3,
+      "fills": 9,
+      "wins": 7,
+      "paid_cents": 720.0,
+      "net_cents": -20.0,
+      "lift": -2.777777777777779,
+      "ci95": [
+        -100.0,
+        25.0
+      ],
+      "cents_per_signal": -1.4285714285714286,
+      "fill_pct": 64.28571428571429,
+      "worse": -3.978052126200271,
+      "without_best": -6.25
+    },
+    "tennis_dip/later-qualifying": {
+      "signals": 9,
+      "events": 9,
+      "days": 3,
+      "fills": 5,
+      "wins": 4,
+      "paid_cents": 400.0,
+      "net_cents": 0.0,
+      "lift": 0.0,
+      "ci95": [
+        -16.666666666666664,
+        25.0
+      ],
+      "cents_per_signal": 0.0,
+      "fill_pct": 55.55555555555556,
+      "worse": -1.2345679012345734,
+      "without_best": -6.25
+    },
+    "tennis_dip_rel/later-qualifying": {
+      "signals": 8,
+      "events": 8,
+      "days": 3,
+      "fills": 5,
+      "wins": 4,
+      "paid_cents": 412.0,
+      "net_cents": -12.0,
+      "lift": -2.9126213592232997,
+      "ci95": [
+        -18.699186991869922,
+        21.95121951219512
+      ],
+      "cents_per_signal": -1.5,
+      "fill_pct": 62.5,
+      "worse": -4.076738609112707,
+      "without_best": -9.365558912386707
+    },
+    "tennis_dip_deep/later-qualifying": {
+      "signals": 9,
+      "events": 9,
+      "days": 3,
+      "fills": 2,
+      "wins": 1,
+      "paid_cents": 130.0,
+      "net_cents": -30.0,
+      "lift": -23.076923076923073,
+      "ci95": [
+        -23.076923076923073,
+        -23.076923076923073
+      ],
+      "cents_per_signal": -3.3333333333333335,
+      "fill_pct": 22.22222222222222,
+      "worse": -24.242424242424242,
+      "without_best": -100.0
+    },
+    "tennis_dip_75/later-qualifying": {
+      "signals": 9,
+      "events": 9,
+      "days": 3,
+      "fills": 4,
+      "wins": 3,
+      "paid_cents": 300.0,
+      "net_cents": 0.0,
+      "lift": 0.0,
+      "ci95": [
+        -11.111111111111116,
+        33.33333333333333
+      ],
+      "cents_per_signal": 0.0,
+      "fill_pct": 44.44444444444444,
+      "worse": -1.3157894736842146,
+      "without_best": -11.111111111111116
+    },
+    "tennis_dip_70/later-qualifying": {
+      "signals": 9,
+      "events": 9,
+      "days": 3,
+      "fills": 2,
+      "wins": 1,
+      "paid_cents": 140.0,
+      "net_cents": -40.0,
+      "lift": -28.57142857142857,
+      "ci95": [
+        -28.57142857142857,
+        -28.57142857142857
+      ],
+      "cents_per_signal": -4.444444444444445,
+      "fill_pct": 22.22222222222222,
+      "worse": -29.5774647887324,
+      "without_best": -100.0
+    },
+    "tennis_dip_60/later-qualifying": {
+      "signals": 9,
+      "events": 9,
+      "days": 3,
+      "fills": 2,
+      "wins": 1,
+      "paid_cents": 120.0,
+      "net_cents": -20.0,
+      "lift": -16.666666666666664,
+      "ci95": [
+        -16.666666666666664,
+        -16.666666666666664
+      ],
+      "cents_per_signal": -2.2222222222222223,
+      "fill_pct": 22.22222222222222,
+      "worse": -18.032786885245898,
+      "without_best": -100.0
+    },
+    "tennis_dip_jit/later-qualifying": {
+      "signals": 7,
+      "events": 7,
+      "days": 3,
+      "fills": 5,
+      "wins": 4,
+      "paid_cents": 400.0,
+      "net_cents": 0.0,
+      "lift": 0.0,
+      "ci95": [
+        -16.666666666666664,
+        25.0
+      ],
+      "cents_per_signal": 0.0,
+      "fill_pct": 71.42857142857143,
+      "worse": -1.2345679012345734,
+      "without_best": -6.25
+    },
+    "tennis_dip_75/main-draw": {
+      "signals": 25,
+      "events": 25,
+      "days": 8,
+      "fills": 8,
+      "wins": 7,
+      "paid_cents": 600.0,
+      "net_cents": 100.0,
+      "lift": 16.666666666666675,
+      "ci95": [
+        -55.55555555555556,
+        33.33333333333333
+      ],
+      "cents_per_signal": 4.0,
+      "fill_pct": 32.0,
+      "worse": 15.131578947368428,
+      "without_best": 14.28571428571428
+    },
+    "tennis_dip_70/main-draw": {
+      "signals": 25,
+      "events": 25,
+      "days": 8,
+      "fills": 4,
+      "wins": 3,
+      "paid_cents": 280.0,
+      "net_cents": 20.0,
+      "lift": 7.14285714285714,
+      "ci95": [
+        -100.0,
+        42.85714285714286
+      ],
+      "cents_per_signal": 0.8,
+      "fill_pct": 16.0,
+      "worse": 5.633802816901401,
+      "without_best": -4.761904761904767
+    },
+    "tennis_dip_60/main-draw": {
+      "signals": 25,
+      "events": 25,
+      "days": 8,
+      "fills": 3,
+      "wins": 2,
+      "paid_cents": 180.0,
+      "net_cents": 20.0,
+      "lift": 11.111111111111116,
+      "ci95": [
+        -100.0,
+        66.66666666666667
+      ],
+      "cents_per_signal": 0.8,
+      "fill_pct": 12.0,
+      "worse": 9.289617486338809,
+      "without_best": -16.666666666666664
+    },
+    "tennis_dip_jit/main-draw": {
+      "signals": 12,
+      "events": 12,
+      "days": 6,
+      "fills": 9,
+      "wins": 8,
+      "paid_cents": 720.0,
+      "net_cents": 80.0,
+      "lift": 11.111111111111116,
+      "ci95": [
+        -58.33333333333333,
+        25.0
+      ],
+      "cents_per_signal": 6.666666666666667,
+      "fill_pct": 75.0,
+      "worse": 9.739368998628262,
+      "without_best": 9.375
+    },
+    "mention_no/all non-sports": {
+      "signals": 356,
+      "events": 28,
+      "days": 8,
+      "fills": 345,
+      "wins": 155,
+      "paid_cents": 15574.0,
+      "net_cents": -74.0,
+      "lift": -0.47515089251316533,
+      "ci95": [
+        -12.66424015722333,
+        12.489405963479472
+      ],
+      "cents_per_signal": -0.20786516853932585,
+      "fill_pct": 96.91011235955057,
+      "worse": -2.632074879075319,
+      "without_best": -1.7248295226634625
+    },
+    "mention_mirror/all non-sports": {
+      "signals": 356,
+      "events": 28,
+      "days": 8,
+      "fills": 332,
+      "wins": 167,
+      "paid_cents": 16578.0,
+      "net_cents": 122.0,
+      "lift": 0.7359150681626181,
+      "ci95": [
+        -10.67857618984136,
+        13.858743995730304
+      ],
+      "cents_per_signal": 0.34269662921348315,
+      "fill_pct": 93.25842696629213,
+      "worse": -1.2418687167356612,
+      "without_best": -0.6001500375093727
+    },
+    "mention_no/20-80": {
+      "signals": 182,
+      "events": 27,
+      "days": 8,
+      "fills": 175,
+      "wins": 84,
+      "paid_cents": 7850.0,
+      "net_cents": 550.0,
+      "lift": 7.006369426751591,
+      "ci95": [
+        -11.629098360655743,
+        26.681724442698606
+      ],
+      "cents_per_signal": 3.021978021978022,
+      "fill_pct": 96.15384615384616,
+      "worse": 4.672897196261672,
+      "without_best": 4.463437796771119
+    },
+    "mention_mirror/20-80": {
+      "signals": 182,
+      "events": 27,
+      "days": 8,
+      "fills": 173,
+      "wins": 82,
+      "paid_cents": 8687.0,
+      "net_cents": -487.0,
+      "lift": -5.606078047657414,
+      "ci95": [
+        -24.343469712959745,
+        16.333178222429034
+      ],
+      "cents_per_signal": -2.6758241758241756,
+      "fill_pct": 95.05494505494505,
+      "worse": -7.44920993227991,
+      "without_best": -8.10157194679565
+    },
+    "wide_no/all non-sports": {
+      "signals": 91,
+      "events": 24,
+      "days": 6,
+      "fills": 71,
+      "wins": 41,
+      "paid_cents": 4331.0,
+      "net_cents": -231.0,
+      "lift": -5.333641191410765,
+      "ci95": [
+        -16.436478364452892,
+        -0.09746588693957392
+      ],
+      "cents_per_signal": -2.5384615384615383,
+      "fill_pct": 78.02197802197803,
+      "worse": -6.860517946388001,
+      "without_best": -7.34141126158232
+    },
+    "wide_mirror/all non-sports": {
+      "signals": 91,
+      "events": 24,
+      "days": 6,
+      "fills": 78,
+      "wins": 19,
+      "paid_cents": 2221.0,
+      "net_cents": -321.0,
+      "lift": -14.452949122017111,
+      "ci95": [
+        -36.44741023196695,
+        19.82570806100219
+      ],
+      "cents_per_signal": -3.5274725274725274,
+      "fill_pct": 85.71428571428571,
+      "worse": -17.355371900826444,
+      "without_best": -19.047619047619047
+    },
+    "wide_no/20-80": {
+      "signals": 39,
+      "events": 19,
+      "days": 6,
+      "fills": 35,
+      "wins": 19,
+      "paid_cents": 1938.0,
+      "net_cents": -38.0,
+      "lift": -1.9607843137254943,
+      "ci95": [
+        -36.37327677624602,
+        29.35323383084578
+      ],
+      "cents_per_signal": -0.9743589743589743,
+      "fill_pct": 89.74358974358974,
+      "worse": -3.699949315762796,
+      "without_best": -6.951286261631084
+    },
+    "wide_mirror/20-80": {
+      "signals": 39,
+      "events": 19,
+      "days": 6,
+      "fills": 35,
+      "wins": 12,
+      "paid_cents": 1356.0,
+      "net_cents": -156.0,
+      "lift": -11.504424778761058,
+      "ci95": [
+        -55.811985444346384,
+        42.34875444839859
+      ],
+      "cents_per_signal": -4.0,
+      "fill_pct": 89.74358974358974,
+      "worse": -13.731128684399707,
+      "without_best": -17.29323308270677
+    },
+    "gas/momentum": {
+      "signals": 12,
+      "events": 12,
+      "days": 12,
+      "fills": 4,
+      "wins": 2,
+      "paid_cents": 200.0,
+      "net_cents": 0.0,
+      "lift": 0.0,
+      "ci95": [
+        -100.0,
+        122.22222222222223
+      ],
+      "cents_per_signal": 0.0,
+      "fill_pct": 33.333333333333336,
+      "worse": -1.9607843137254943,
+      "without_best": -35.483870967741936
+    },
+    "gas/favorite": {
+      "signals": 12,
+      "events": 12,
+      "days": 12,
+      "fills": 3,
+      "wins": 2,
+      "paid_cents": 197.0,
+      "net_cents": 3.0,
+      "lift": 1.522842639593902,
+      "ci95": [
+        -100.0,
+        75.43859649122805
+      ],
+      "cents_per_signal": 0.25,
+      "fill_pct": 25.0,
+      "worse": 0.0,
+      "without_best": -28.57142857142857
+    },
+    "road/all confirmed asks": {
+      "signals": 26,
+      "events": 26,
+      "days": 8,
+      "fills": 26,
+      "wins": 8,
+      "paid_cents": 836.0,
+      "net_cents": -36.0,
+      "lift": -4.30622009569378,
+      "ci95": [
+        -42.08494208494209,
+        19.218610946903635
+      ],
+      "cents_per_signal": -1.3846153846153846,
+      "fill_pct": 100.0,
+      "worse": -7.1925754060324865,
+      "without_best": -13.366336633663368
+    },
+    "road underdog": {
+      "signals": 29,
+      "events": 29,
+      "days": 8,
+      "fills": 5,
+      "wins": 1,
+      "paid_cents": 166.0,
+      "net_cents": -66.0,
+      "lift": -39.75903614457831,
+      "ci95": [
+        -100.0,
+        -1.9607843137254943
+      ],
+      "cents_per_signal": -2.2758620689655173,
+      "fill_pct": 17.24137931034483,
+      "worse": -41.52046783625731,
+      "without_best": -100.0
+    }
+  },
+  "live_reasons": {
+    "cbb_dip": {
+      "accepted unfilled": 77,
+      "filled": 19
+    },
+    "cbb_underdog": {
+      "filled": 252,
+      "exposure limit": 8,
+      "insufficient balance": 20
+    },
+    "wcbb_dip": {
+      "accepted unfilled": 67,
+      "filled": 28
+    },
+    "wcbb_low_rel15": {
+      "filled": 11,
+      "accepted unfilled": 12,
+      "insufficient balance": 10
+    },
+    "cbb_dip_jit": {
+      "filled": 3,
+      "exposure limit": 1,
+      "game already has a real order (cbb_dip)": 20
+    },
+    "tennis_dip": {
+      "filled": 10,
+      "accepted unfilled": 41
+    },
+    "tennis_dip_jit": {
+      "game already has a real order (tennis_dip)": 16
+    },
+    "tennis_low_rel10": {
+      "filled": 13,
+      "accepted unfilled": 11
+    },
+    "tennis_low_rel20": {
+      "game already has a real order (tennis_low_rel10)": 24
+    },
+    "cbb_dip_60": {
+      "accepted unfilled": 20,
+      "insufficient balance": 2
+    }
+  },
+  "same_game_paper_by_live_disposition": {
+    "cbb_underdog/accepted": {
+      "signals": 252,
+      "events": 252,
+      "days": 14,
+      "fills": 252,
+      "wins": 115,
+      "paid_cents": 11398.3586,
+      "net_cents": 101.64140000000043,
+      "lift": 0.8917196200512567,
+      "ci95": [
+        -10.679176815860194,
+        12.884244986468396
+      ],
+      "cents_per_signal": 0.4033388888888906,
+      "fill_pct": 100.0,
+      "worse": -1.2905920337937027,
+      "without_best": 0.345524851018153
+    },
+    "wcbb_low_rel15/accepted": {
+      "signals": 23,
+      "events": 23,
+      "days": 12,
+      "fills": 11,
+      "wins": 9,
+      "paid_cents": 773.0,
+      "net_cents": 127.0,
+      "lift": 16.429495472186282,
+      "ci95": [
+        -29.24528301886793,
+        43.62657091561939
+      ],
+      "cents_per_signal": 5.521739130434782,
+      "fill_pct": 47.82608695652174,
+      "worse": 14.79591836734695,
+      "without_best": 12.994350282485879
+    },
+    "cbb_underdog/exposure limit": {
+      "signals": 8,
+      "events": 8,
+      "days": 3,
+      "fills": 8,
+      "wins": 5,
+      "paid_cents": 364.6857,
+      "net_cents": 135.3143,
+      "lift": 37.10436137199786,
+      "ci95": [
+        -100.0,
+        62.26899656097906
+      ],
+      "cents_per_signal": 16.9142875,
+      "fill_pct": 100.0,
+      "worse": 34.16130535730242,
+      "without_best": 25.40722075966051
+    },
+    "cbb_dip_60/accepted": {
+      "signals": 20,
+      "events": 20,
+      "days": 2,
+      "fills": 0,
+      "wins": 0,
+      "paid_cents": 0,
+      "net_cents": 0,
+      "lift": null,
+      "ci95": null,
+      "cents_per_signal": 0.0,
+      "fill_pct": 0.0,
+      "worse": null,
+      "without_best": null
+    },
+    "wcbb_low_rel15/insufficient balance": {
+      "signals": 10,
+      "events": 10,
+      "days": 2,
+      "fills": 3,
+      "wins": 2,
+      "paid_cents": 210.0,
+      "net_cents": -10.0,
+      "lift": -4.761904761904767,
+      "ci95": [
+        -28.057553956834536,
+        40.8450704225352
+      ],
+      "cents_per_signal": -1.0,
+      "fill_pct": 30.0,
+      "worse": -6.103286384976525,
+      "without_best": -29.5774647887324
+    },
+    "cbb_underdog/insufficient balance": {
+      "signals": 20,
+      "events": 20,
+      "days": 2,
+      "fills": 20,
+      "wins": 12,
+      "paid_cents": 900.1179999999999,
+      "net_cents": 299.88200000000006,
+      "lift": 33.31585414356786,
+      "ci95": [
+        26.18223288546211,
+        38.9259082330867
+      ],
+      "cents_per_signal": 14.994100000000003,
+      "fill_pct": 100.0,
+      "worse": 30.41805507554467,
+      "without_best": 27.98842798446035
+    },
+    "cbb_dip_60/insufficient balance": {
+      "signals": 2,
+      "events": 2,
+      "days": 1,
+      "fills": 0,
+      "wins": 0,
+      "paid_cents": 0,
+      "net_cents": 0,
+      "lift": null,
+      "ci95": null,
+      "cents_per_signal": 0.0,
+      "fill_pct": 0.0,
+      "worse": null,
+      "without_best": null
+    }
+  },
+  "actual_pnl_dollars": {
+    "cbb_dip": -10.601999999999999,
+    "cbb_underdog": 5.183999999999999,
+    "wcbb_dip": -15.399999999999999,
+    "wcbb_low_rel15": 3.81,
+    "cbb_dip_jit": -22.9008,
+    "tennis_dip": -60.0,
+    "tennis_low_rel10": -5.130000000000001,
+    "cbb_dip_60": 0.0
+  },
+  "earnings_repeat": {
+    "paper entry": {
+      "quoted": 82,
+      "calls": 8,
+      "finished": 70,
+      "fills": 66,
+      "repeat_cents": -69.0,
+      "yes_cents": 296.0,
+      "no_cents": -318.0
+    },
+    "no prior match": {
+      "quoted": 85,
+      "calls": 16,
+      "finished": 0,
+      "fills": 0,
+      "repeat_cents": 0.0,
+      "yes_cents": 0.0,
+      "no_cents": 0.0
+    },
+    "bear skip": {
+      "quoted": 81,
+      "calls": 9,
+      "finished": 81,
+      "fills": 77,
+      "repeat_cents": 117.0,
+      "yes_cents": -136.0,
+      "no_cents": 74.0
+    },
+    "history unavailable": {
+      "quoted": 11,
+      "calls": 1,
+      "finished": 0,
+      "fills": 0,
+      "repeat_cents": 0.0,
+      "yes_cents": 0.0,
+      "no_cents": 0.0
+    }
+  },
+  "vocabulary_status": {
+    "scheduled": 123,
+    "insufficient quotes": 11,
+    "below threshold": 11
+  }
+}

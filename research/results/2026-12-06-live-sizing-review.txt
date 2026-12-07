@@ -1,0 +1,26 @@
+Kalshi live sizing review, December 6, 2026, 11:28 a.m. Central
+
+Decision: retain the three existing trial sizes and keep the other rules on paper.
+One contract per settled filled entry for lift. Actual account dollars use all contracts and exchange-reported fees.
+Date-clustered intervals use the existing research/current_rule_audit.py metrics function and 5,000 bootstrap samples.
+The 1¢ stress adds 1¢ to all-in entry cost per fill. Expired orders, rejected orders and risk skips earn zero per signal.
+One still-working men's 60¢ order is excluded from completed signals and P&L.
+
+Rule                            Size    Fills/completed signals    Cash P&L    Lift       95% date interval      At +1¢    Without best game
+Women's college 15¢ dip            3           12/38                +$4.62     +18.20%    -22.98% to +43.04%    +16.55%   +15.24%
+Men's college 35–50¢ underdog      3          266/319               +$7.01      +1.35%     -9.56% to +12.42%     -0.84%    +0.83%
+Men's college 60¢ favorite dip     1            1/35                +$0.40     +65.51%    one filled game       +62.81%   undefined
+Active trials, actual size                                         +$12.03
+
+Post-transfer orders (placed after the verified Dec 5, 2:48 p.m. Central transfer):
+Women's dip: one completed fill, +$0.81. Men's underdog: 14 completed fills, +$1.8286. Men's 60¢ dip: one completed fill, +$0.3958, five expired and one still working. All 22 submissions were accepted. This is $3.0344 realized across 16 new filled games.
+Archived one-contract lifts were +8.60%, -7.57% and +24.50%, respectively. The older underdog archive used one team book. Its closer two-book November replay returned +$0.73 across 39 corroborated fills. Historical dip executions inferred from minute prints cannot resolve queue priority.
+The women's live rule won 10 of 12 filled games across 10 dates. Proposed prospective sizing review: score the next 30 newly filled, distinct games once. Reconsider an increase if lift has a positive date-clustered 95% lower bound and remains positive with 1¢ worse execution and after removing the best game.
+
+Paper alternatives
+• Regular non-sports mention NO: select the first five qualifying 20–80¢ terms per event by placement time, before looking at fills. This approximates the live event cap. Among 122 completed paired signals across 27 events, NO earned $4.11 on 116 simulated fills, compared with a $4.71 loss for YES. NO lift +7.92%, date-clustered 95% interval -16.18% to +30.42%, +5.56% at 1¢ worse. Historical execution is paper and this check assumes accepted orders, zero resting fees and no account-level skips. Including the separate Netflix/reality TV cohorts gives 151 NO fills across 46 events, +$3.73, 95% interval -14.20% to +25.79%. The existing review calls for about 300 fills and 30+ events.
+• Men's college heavy-favorite 10¢ relative dip: standalone +$1.19 across 21 simulated fills. On the 105 completed games where both this and the existing 60¢ bid were placed, the relative dip made $0.92 on 19 fills versus $1.20 on eight fills for the 60¢ bid.
+• NBA six-point-lead taker: 85 settled paper entries, +0.85% net lift, -0.17% at 1¢ worse.
+• Road underdogs: eight settled supported fills, -21.26% lift. Gasoline momentum: flat on four fills. Earnings repeat: -$0.69 on 66 fills. NBA injury, Central Park forecast and earnings vocabulary: zero settled candidate fills.
+
+Pinned inputs: data/processed/2026-12-06-promotion-review-112835/. The transfer cutoff is the verified timestamp in data/paper/transfers/2026-12-05-exchange-0-to-3-full.json. Historical comparisons are in research/results/2026-12-05-rule-earnings.txt.

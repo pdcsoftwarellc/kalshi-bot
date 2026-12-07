@@ -1,6 +1,14 @@
 # Trading research
 
+The [December 5 paper enrollment and audit](2026-12-05-paper-and-rules.md) records the NBA injury and Central Park paper workers. The three active college trials had 11, 252 and zero settled live fills for the women's 15¢ dip, men's 35–50¢ underdog and men's 60¢ dip, respectively.
+
 The experiment reports are versioned alongside the code. Raw recordings, API response caches, fitted models, and generated ledgers are local files. Replay examples with dated capture IDs require those local inputs.
+
+The [December 2 NBA and NHL study](2026-12-02-game-edges.md) advanced zero new paper rules. The NBA halftime rest rule lost 3.81¢ per eligible holdout game and trailed the favorite by 6.69¢. The NHL overtime-loss rule lost 6.00¢ per eligible game and beat the favorite by 0.34¢. Its dated game ledger is included for offline replay.
+
+The [NHL follow-up](2026-12-02-nhl-revisit.md) added 79 previously untested games. They earned 68¢ across 32 trade-supported fills. Across all 157 games the rule lost $7.44, or 4.74¢ per eligible game. It remains outside the paper schedule.
+
+The [December 2 web search](2026-12-02-web-ideas.md) found one lead for data collection. A teammate's NBA points ask stayed at 56¢ after an injury announcement, with zero trades during the order window. A Central Park forecast rule earned 2¢ on four October fills and lost 2¢ at 1¢ worse execution. Neither earned a paper slot.
 
 ## Rules worth tracking
 

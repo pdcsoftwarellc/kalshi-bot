@@ -87,6 +87,8 @@ By default (`python bot.py`) the bot simulates fills in `TradingBot._execute_sig
 
 ### Rule-based paper trader
 
+The NBA injury and NYC forecast trials run in separate one-contract paper workers. Read their forward ledgers with `.venv/bin/python -m paper.candidate_trials injury report` and `.venv/bin/python -m paper.candidate_trials forecast report`. Each worker uses `run` to start or resume. [December 5 enrollment, review dates and existing-rule audit](research/2026-12-05-paper-and-rules.md)
+
 `paper/` runs the rules that came out of the [fourth research round](research/parallel-round4.md)
 and the follow-up studies in `research/dip_*.py`, `research/favourite_gap.py` and
 `research/edge_reality.py`. Without `--live` it uses public Kalshi reads only and cannot

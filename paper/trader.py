@@ -10,7 +10,8 @@ few markets with an order) the order book and the trade record.
   tennis dip rel   the same, with the bid 10c below the pre-match price
   tennis dip deep  the same, with the bid at 65c
   tennis dip 85    first-round qualifying only: the bid at 85c
-  ... dip 75/70/60 the lower rungs of a ladder, for every dip family
+  ... dip 75/70/60 the lower rungs of a ladder, for every dip family. The men's
+                   college 60c bid can run as a one-contract live trial.
   ... dip jit      the 80c bid placed only once the ask falls to 88c ("just in time"),
                    which ties up far less cash; filled only by later prints. Also a
                    real order in men's college basketball and qualifying tennis
@@ -85,9 +86,11 @@ DIPS = {"KXWTAMATCH": ("tennis", "validated"), "KXATPCHALLENGERMATCH": ("tennis"
         "KXNCAAMBGAME": ("cbb", "validated"),
         "KXNCAAWBGAME": ("wcbb", "validated"), "KXNBAGAME": ("nba", "simulated"),
         "KXNCAAWVMATCH": ("vball", "simulated")}
-TRIAL_RULES = ("tennis_low_rel10", "tennis_low_rel20", "wcbb_low_rel15", "cbb_underdog")   # real at the smallest size, on their own budget
+DEFAULT_TRIAL_RULES = ("tennis_low_rel10", "tennis_low_rel20", "wcbb_low_rel15", "cbb_underdog")
+CBB_DIP_60 = "cbb_dip_60"                        # opt-in trial, at most one contract per game
+TRIAL_RULES = (*DEFAULT_TRIAL_RULES, CBB_DIP_60)
 OWN_BUDGET = ("cbb_underdog",)                  # trial rules that fire often enough to crowd the others: capped apart
-LIVE_RULES = ("tennis_dip", "cbb_dip", "wcbb_dip", "tennis_dip_jit", "cbb_dip_jit", *TRIAL_RULES)       # sent as real orders unless --live-rules says otherwise
+LIVE_RULES = ("tennis_dip", "cbb_dip", "wcbb_dip", "tennis_dip_jit", "cbb_dip_jit", *DEFAULT_TRIAL_RULES)  # default live selection
 
 
 TERMINAL_ORDER = {"executed", "canceled", "cancelled"}
@@ -104,7 +107,17 @@ def budget_of(rule):
     return "underdog" if rule in OWN_BUDGET else "trial" if rule in TRIAL_RULES else "proven"
 
 
-LADDER = (75, 70, 60)                         # simulated lower rungs; 65c is the "deep" row
+def live_size(broker, rule):
+    sizes = getattr(broker, "sizes", {})
+    size = sizes.get(rule, broker.contracts)
+    if rule == CBB_DIP_60:
+        return min(1, size)
+    if rule not in sizes and budget_of(rule) == "proven":
+        return sizes.get(rule.split("_")[0], size)
+    return size
+
+
+LADDER = (75, 70, 60)                         # 65c is the "deep" row
 WINDOW, SIZED, SHARE = 1200, 300, .25         # fill window after the first print; order size and share of prints for sized returns
 UNDERDOG = (35, 50)                             # men's college basketball underdogs bought on paper before the start
 LOW = {"tennis": (10, 20), "wcbb": (15,)}       # trial rules: cents below the pre-match price, for 80-90c favourites
@@ -253,7 +266,7 @@ class Trader:
         trial = budget != "proven"
         if not self.broker or o["rule"] not in self.broker.rules or not (trial or o["tier"] == "validated"):
             return                                     # all else is simulated
-        size = self.broker.contracts if trial else getattr(self.broker, "sizes", {}).get(o["rule"].split("_")[0], self.broker.contracts)
+        size = live_size(self.broker, o["rule"])
         count = size if available is None else min(size, int(available))
         ceiling = getattr(self.broker, "game_cents", None)
         if ceiling is not None:
@@ -418,8 +431,10 @@ class Trader:
             if near != rules.DIP_BID and book["ask"] > near:
                 self.order(now, rule=f"{prefix}_dip_rel", price=near, **common)
             self.order(now, rule=f"{prefix}_dip_deep", price=rules.DIP_DEEP, **common)   # simulated only: a second, deeper bid
-            for rung in LADDER:                        # simulated only: the rest of a ladder
-                self.order(now, rule=f"{prefix}_dip_{rung}", price=rung, **common)
+            for rung in LADDER:
+                order = self.order(now, rule=f"{prefix}_dip_{rung}", price=rung, **common)
+                if order["rule"] == CBB_DIP_60:
+                    self.send(order)
             if stage == "first" and book["ask"] > rules.DIP_HIGH:
                 self.order(now, rule="tennis_dip_85", price=rules.DIP_HIGH, **common)   # simulated only: fills more often
 
@@ -844,16 +859,16 @@ def main():
     parser.add_argument("--every", type=int, default=20, help="seconds between passes")
     parser.add_argument("--dir", default=str(OUT), help="where state and the journal are kept")
     parser.add_argument("--live", action="store_true", help="also place real orders on the production account")
-    parser.add_argument("--contracts", type=int, default=3, help="contracts per live order")
-    parser.add_argument("--size", action="append", default=[], metavar="FAMILY=N",
-                        help="contracts per live order for one proven family (tennis, cbb, wcbb); trial rules keep --contracts")
+    parser.add_argument("--contracts", type=int, default=3, help="base contracts per live order; cbb_dip_60 is capped at one")
+    parser.add_argument("--size", action="append", default=[], metavar="RULE_OR_FAMILY=N",
+                        help="size for a selected live rule or a proven family (tennis, cbb, wcbb)")
     parser.add_argument("--max-game-exposure", metavar="DOLLARS", help="optional ceiling on entry principal per game across sports rules")
     parser.add_argument("--max-exposure", type=float, default=60, help="dollars in unsettled live orders")
     parser.add_argument("--max-underdog-exposure", type=float, default=20, help="dollars in unsettled live underdog orders")
     parser.add_argument("--max-trial-exposure", type=float, default=20, help="dollars in unsettled live orders of the trial rules")
     parser.add_argument("--max-loss", type=float, default=30, help="settled live loss in dollars in one US Central day that stops new orders until midnight")
     parser.add_argument("--no-stream", action="store_true", help="do not use the live price stream; poll only")
-    parser.add_argument("--live-rules", nargs="+", choices=(*LIVE_RULES, "nba_take"), default=list(LIVE_RULES),
+    parser.add_argument("--live-rules", nargs="+", choices=(*LIVE_RULES, "nba_take", CBB_DIP_60), default=list(LIVE_RULES),
                         help="rules allowed to place real orders; everything else is simulated")
     args = parser.parse_args()
     if args.command == "report":
@@ -875,11 +890,15 @@ def run(args, parser):
             if not dollars.is_finite() or dollars < 0:
                 parser.error("--max-game-exposure requires a nonnegative dollar amount")
             broker.game_cents = int(100*dollars)
-        broker.sizes = {family: int(n) for family, n in (item.split("=") for item in args.size)}
-        if set(broker.sizes) - {"tennis", "cbb", "wcbb"}:
-            parser.error("--size families are tennis, cbb and wcbb")
-        print(f"LIVE ({', '.join(args.live_rules)}): real orders on the production account, balance ${broker.balance():.2f}; {args.contracts} contracts "
-              f"an order{''.join(f', {n} for {f}' for f, n in broker.sizes.items())}, at most ${args.max_exposure:.0f} unsettled (${args.max_trial_exposure:.0f} more for trial rules, ${args.max_underdog_exposure:.0f} more for underdogs), stop after ${args.max_loss:.0f} lost in a day", flush=True)
+        try:
+            broker.sizes = {key: int(n) for key, n in (item.split("=") for item in args.size)}
+        except ValueError:
+            parser.error("--size requires RULE_OR_FAMILY=N with a whole number of contracts")
+        if set(broker.sizes) - {"tennis", "cbb", "wcbb", *args.live_rules} or any(n < 0 for n in broker.sizes.values()):
+            parser.error("--size requires a selected live rule or proven family and a nonnegative count")
+        sizes = ", ".join(f"{rule}={live_size(broker, rule)}" for rule in args.live_rules)
+        print(f"LIVE ({', '.join(args.live_rules)}): real orders on the production account, balance ${broker.balance():.2f}; "
+              f"contracts per order {sizes}, at most ${args.max_exposure:.0f} unsettled (${args.max_trial_exposure:.0f} more for trial rules, ${args.max_underdog_exposure:.0f} more for underdogs), stop after ${args.max_loss:.0f} lost in a day", flush=True)
     stream = None
     if not args.no_stream and config.KALSHI_API_KEY and config.KALSHI_PRIVATE_KEY_PATH:
         stream = Stream()

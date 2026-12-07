@@ -312,9 +312,17 @@ def test_small_nba_leads_are_simulated_only_until_the_lead_grows(tmp_path):
     assert broker.sent == [(ticker, "no", 98, 5, False)]
 
 
-def test_college_basketball_sends_only_the_80c_bid(tmp_path):
+@pytest.mark.parametrize(("enabled", "trial_budget", "expected"), [
+    (("cbb_dip",), 20, [(80, 10)]),
+    (("cbb_dip_60",), .60, [(60, 1)]),
+    (("cbb_dip_60",), .59, []),
+    (("cbb_dip", "cbb_dip_60"), 20, [(80, 10)]),
+])
+def test_college_basketball_routes_live_bids(tmp_path, enabled, trial_budget, expected):
     event, ticker = "KXNCAAMBGAME-26NOV18DUKEUNC", "KXNCAAMBGAME-26NOV18DUKEUNC-DUKE"
     api, broker = FakeApi(), FakeBroker()
+    broker.rules, broker.max_trial = enabled, trial_budget
+    broker.contracts, broker.sizes = 3, {"cbb": 10}
     api.listing[ticker] = market(ticker, 93, 94)
     api.states[event] = dict(status="scheduled")
     trader = Trader(api, tmp_path, broker)
@@ -326,7 +334,11 @@ def test_college_basketball_sends_only_the_80c_bid(tmp_path):
     assert [(o["rule"], o["tier"], o["price"]) for o in trader.state["orders"]] == \
         [("cbb_dip", "validated", 80), ("cbb_dip_rel", "validated", 83), ("cbb_dip_deep", "validated", 65),
          ("cbb_dip_75", "validated", 75), ("cbb_dip_70", "validated", 70), ("cbb_dip_60", "validated", 60)]
-    assert broker.sent == [(ticker, "yes", 80, 5, True)]
+    assert broker.sent == [(ticker, "yes", price, count, True) for price, count in expected]
+    assert trader.exposure("trial") == (.60 if (60, 1) in expected else 0)
+    resumed = Trader(api, tmp_path, broker)
+    resumed.step(T0+280)
+    assert len(broker.sent) == len(expected)
 
 
 def test_dip_bid_rests_on_the_underdogs_market(tmp_path):
@@ -620,6 +632,19 @@ def test_trial_rules_send_real_orders_within_their_own_budget(tmp_path):
     assert live == {"tennis_low_rel10": True, "tennis_low_rel20": False, "tennis_dip_low": False}
     assert broker.sent == [(ticker, "yes", 77, 5, True)]
     assert trader.exposure() == 0 and trader.exposure("trial") == 3.85
+
+
+def test_rule_size_override_only_changes_the_named_trial(tmp_path):
+    broker = FakeBroker()
+    broker.contracts, broker.rules = 3, ("wcbb_low_rel15", "cbb_underdog", "cbb_dip_60")
+    broker.sizes = {"cbb": 10, "wcbb": 10, "wcbb_low_rel15": 4, "cbb_dip_60": 9}
+    broker.max_trial, broker.max_underdog = 20, 20
+    trader = Trader(FakeApi(), tmp_path, broker)
+    for rule, price in zip(broker.rules, (69, 42, 60)):
+        order = trader.order(T0, rule=rule, tier="simulated", kind="rest", event=rule,
+                             ticker=rule+"-A", side="yes", price=price)
+        trader.send(order)
+    assert [order[3] for order in broker.sent] == [4, 3, 1]
 
 
 def test_underdog_draws_on_its_own_budget():

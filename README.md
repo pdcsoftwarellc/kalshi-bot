@@ -101,12 +101,12 @@ place an order.
 | Women's college dip, 80–90¢ | Women's college favourite at 80–90¢ before play: a bid 15¢ below the pre-match price | Yes, trial budget |
 | Tennis pre-match | Buy a qualifying-round favourite at 90¢+ at the ask before play | No |
 | NBA late favourite | With a fourth-quarter or overtime lead of 6+ and an ask of 97–99¢, buy at the ask or rest a paper bid 1¢ below for three minutes | Only the taker order can go live with `nba_take` |
-| College basketball dip | The three tennis dip bids on men's college games | The 80¢ bid only |
+| College basketball dip | The three tennis dip bids on men's college games | The 80¢ bid. The 60¢ ladder trial is opt-in. |
 | Women's college basketball dip | The same three bids on women's college games | The 80¢ bid only |
 | NBA and college volleyball dips | The same three bids on NBA pre-game favourites and women's college volleyball | No |
 | College basketball underdog | In the ten minutes before tip, buy the 35–50¢ underdog at the cheaper available ask across the two team books | Yes, its own trial budget |
 | Men's college road underdog | Ten minutes before tip on a non-neutral court, check both team books for a 25–34¢ road underdog and confirm one minute later | Paper only, one contract |
-| Ladder and just-in-time rows | For every dip family: bids at 75¢, 70¢ and 60¢, and the 80¢ bid placed only once the ask falls to 88¢. `report` also shows the 80¢ bid's return at 300 contracts with fills limited to the first 20 minutes | The just-in-time bid only, in men's college basketball and first-round qualifying tennis, and only when the game has no other real order (see one real order per game) |
+| Ladder and just-in-time rows | For every dip family: bids at 75¢, 70¢ and 60¢, and the 80¢ bid placed only once the ask falls to 88¢. `report` also shows the 80¢ bid's return at 300 contracts with fills limited to the first 20 minutes | Men's college `cbb_dip_60` can be selected with `--live-rules` for one contract per game under the shared trial cap. Just-in-time bids are eligible in men's college basketball and first-round qualifying tennis. |
 | Nightly basket | Buy every 90¢+ basketball favourite at the ask within ten minutes of the start | No |
 
 Main-draw matches, ATP main tour, WTA Challenger and NBA leads under 6 are simulated and
@@ -176,8 +176,9 @@ already on the exchange stay there until the match ends or they are cancelled by
   A higher-priority bid can replace an unfilled order once the exchange confirms it closed empty.
   An unconfirmed submission reserves its stake while the trader looks it up. The optional
   `--max-game-exposure DOLLARS` caps entry principal before fees and rounds the size down to whole contracts.
-- `--contracts` sizes every live order. `--size cbb=30 --size wcbb=10 --size tennis=60` sets a
-  larger size for one proven family; trial rules always keep `--contracts`.
+- `--contracts` sets the base live order size. `--size cbb=30 --size wcbb=10 --size tennis=60`
+  sets the size for each proven family. Trial rules use the base size, capped at one contract for `cbb_dip_60`.
+  An exact rule override such as `--size wcbb_low_rel15=4` applies to that rule alone.
 - `report` also shows the weekly pre-game gap of every 90¢+ favourite the trader priced (the
   mispricing the dip rules depend on) and how many contracts sat ahead of each real bid.
 - `research/live_games.py --every 15 --hours 336` records Kalshi's live scores beside both

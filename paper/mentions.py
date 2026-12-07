@@ -31,6 +31,7 @@ real post-only order (real money) when the market is not a sports broadcast
 and YES is priced 20-80c, for at most five words per event. The mirror is
 never real. New real orders stop at --max-exposure, at --max-loss, or while a
 file named STOP exists in the state folder (the same file stops the trader).
+Use --live-rules mention_no to enable only the regular non-sports mention bid.
 
 The same pair of bids is placed on Netflix chart and reality TV markets
 (rules wide_no and wide_mirror), where research/resting_no_wide.py found the
@@ -54,6 +55,7 @@ import re
 from statistics import mean
 import sys
 import time
+import uuid
 
 import httpx
 
@@ -61,7 +63,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from paper import earnings, rules, vocabulary
 from paper.ledger import ledger_writer
-from paper.broker import Broker, BrokerError
+from paper.broker import Broker, BrokerError, OrderRejected
 from paper.trader import Api, interval, stamp
 
 OUT = ROOT / "data/paper"
@@ -71,6 +73,33 @@ WIDE_FILL_POLL, WIDE_SETTLE_POLL = 6*3600, 3600   # the extra families settle da
 EXTRA = (("Netflix charts", r"NETFLIX"),
          ("reality TV", r"BIGBROTHER|LIUK|LIUSA|LOVEISLAND|TRAITORS|SURVIVOR|DWTS|DANCINGWITH|BACHELOR|VOICE|AGT|AMERICANIDOL|MRBEASTGAMES"))
 LIVE_YES, LIVE_PER_EVENT = (20, 80), 5         # real orders: mid-priced words only, a few per speech
+LIVE_NO_RULES = ("mention_no", "wide_no")
+# Some series have no exchange tags. These reviewed series cover public officials, company speakers and media.
+# Newly listed, unclassified series can still be quoted on paper.
+UNTAGGED_NONSPORTS = frozenset("""
+KXCMAMENTION KXMTPMENTION KXCOOPERMENTION KXHOMANMENTION KXUNMENTION KXBERNIEMENTION
+KXSNLMENTION KXSURVIVORMENTION KXAOCMENTION KXZELENSKYYMENTION KXMAHERMENTION KXBUSHMENTION
+KXJPOWMENTION KXECBMENTION KXFTNMENTION KXFOXSATMENTION KXNYCMDEBMENTION KXMTGMENTION
+KXSOUTHPARKMENTION KXBANNONMENTION KXCANDEBMENTION KXSHIRLEYMENTION KXFEDGOVMENTION
+KXBOWMANMENTION KXDEBATEMENTION KXSCHUMERMENTION KXKIMMELMENTION KXMRBEASTMENTION
+KXGLASERMENTION KXLEAVITTMENTION KXDROZMENTION KXCOSTAMENTION KXBONGINOMENTION
+KXPOLITICSMENTION KXZAKARIAMENTION KXSNOOPMENTION KXJOHNSONMENTION KXCARNEYMENTION
+KXNEWSOMMENTION KXNEWSNATIONMENTION KXBIDENMENTION KXHILTONMENTION KXKINGMENTION
+KXBURNHAMMENTION KXCONGRESSMENTION KXBTCMENTIONULBRICHT KXTALARICOMENTION KXBARRMENTION
+KXRFKMENTION KXSTARMERMENTIONB KXDESANTISMENTION KXKHANNAMENTION KXFNSMENTION KXSTEYERMENTION
+KXKIRKMENTION KXREEVESMENTION KXGUTFELDMENTION KXINGRAHAMMENTION KXGOLDENMENTION
+KXMIRANMENTION KXELONMENTION KXCUOMOMENTION KXTBLAMENTION KXWORLDNEWSMENTION KXGOVERNORMENTION
+KXWARSHMENTION KXBDONMENTION KXWALLERMENTION KXZACHARIAMENTION KXLUTNICKFTNMENTION
+KXLAMMYMENTION KXLEAVITTSMFMENTION KXHBIDENMENTION KXKPAXMENTION KXNYCMAYORDEBATEMENTION
+KXBACHELORETTEMENTION KXPOWELLMENTION KXBONDIMENTION KXZIWEMENTION KXMINAJMENTION
+KXTCRUMENTION KXGABBMENTION KXJEFFRIESMENTION KXWALZMENTION KXVIEWMENTION KXWATTERSMENTION
+KXPORTERMENTION KXALUNMENTION KXBESSENTMTPMENTION KXSTUBBMENTION KXCARLSONMENTION
+KXTRUMPTOPIC KXSPECIALREPORTMENTION KXFREYMENTION KX60MINMENTION KXACOOPERMENTION
+KXCROCKETTMENTION KXSWIFTMENTION KXGREENDAYMENTION KXHARTMENTION KXPELOSIMENTION
+KXKAMALAMENTION KXPEARLMANMENTION KXDWTSMENTION KXSPANBERGERMENTION KXDILLONMENTION
+KXHEGSETHMENTION KXCOLBERTMENTION KXCANDACEMENTION KXBIANCOMENTION KXRUBIOMENTION
+KXROGANMENTION KXBILATERALMENTION KXKARDASHIANMENTION KXSCOTUSMENTION KXTHEBEAT KXTHREADGUYMENTION
+""".split())
 FAMILIES = (("earnings calls", r"EARN"), ("Trump", r"TRUMP|DJT|PRESMENTION"),
             ("TV and media", r"SNL|KIMMEL|COLBERT|FALLON|MADDOW|ROGAN|TUCKER|NEWS|SHOW|WEEKNIGHT|FNS|AWARD|ENTMENTION"),
             ("sports broadcasts", r"NBA|NFL|MLB|NCAA|SNF|TNF|MNF|NHL|CFB|WNBA|UFC"))
@@ -83,6 +112,16 @@ def extra(ticker):
 
 def family(ticker):
     return extra(ticker) or next((name for name, pattern in FAMILIES if re.search(pattern, ticker)), "politicians and officials")
+
+
+def regular_non_sports(series):
+    ticker = series["ticker"]
+    tags = set(series.get("tags") or ())
+    if "Sports" in tags or family(ticker) == "sports broadcasts":
+        return False
+    return (ticker in UNTAGGED_NONSPORTS or ticker.startswith("KXEARNINGSMENTION")
+            or "Companies" in (series.get("categories") or ())
+            or bool(tags & {"Business", "Politicians", "Earnings", "Entertainment", "SOTU", "Leadership"}))
 
 
 def event_day(event):
@@ -116,10 +155,13 @@ class Mentions:
 
     def send(self, o):
         """Place the real NO bid behind a simulated one, when live trading is on and the limits allow."""
-        if (not self.broker or o["family"] == "sports broadcasts"
+        if (not self.broker or o.get("live") or o["rule"] not in self.broker.rules
+                or o["side"] != "no" or o["family"] == "sports broadcasts"
                 or not LIVE_YES[0] <= o["yes_mid"] <= LIVE_YES[1]):
             return
-        sent = [x for x in self.state["orders"] if "order_id" in (x.get("live") or {})]
+        if o["rule"] == "mention_no" and o["ticker"].split("-", 1)[0] not in self.state["non_sports_series"]:
+            return
+        sent = [x for x in self.state["orders"] if "order_id" in x.get("live", {}) or "pending_id" in x.get("live", {})]
         if sum(x["event"] == o["event"] for x in sent) >= LIVE_PER_EVENT:
             return
         count = self.broker.contracts
@@ -130,23 +172,40 @@ class Mentions:
         if why:
             self.log(f'live skip {o["ticker"]}: {why}')
             return
+        key = f"mention-{uuid.uuid4()}"
+        o["live"] = dict(pending_id=key, count=count, filled=0)
+        self.save()
         try:
-            placed = self.broker.buy(o["ticker"], "no", o["price"], count, rest=True, post_only=True)
+            placed = self.broker.buy(o["ticker"], "no", o["price"], count, rest=True, post_only=True, client_order_id=key)
+            o["live"] = dict(order_id=placed["order_id"], count=count, filled=float(placed.get("fill_count") or 0))
         except (BrokerError, httpx.HTTPError, KeyError, ValueError) as exc:
-            o["live"] = dict(error=str(exc)[:200])
+            if isinstance(exc, OrderRejected):
+                o["live"] = {}
+            o["live"]["error"] = str(exc)[:200]
+            self.save()
             self.log(f'live error {o["ticker"]}: {o["live"]["error"]}')
             return
-        o["live"] = dict(order_id=placed["order_id"], count=count, filled=float(placed.get("fill_count") or 0))
+        self.save()
         self.log(f'LIVE order {o["ticker"]} NO bid {o["price"]}c x{count}')
 
-    def refresh(self, o):
+    def refresh(self, o, final=False):
         """Read a real order's fills from the exchange. Returns False when the read failed."""
         live = o.get("live") or {}
-        if "order_id" not in live:
+        if "order_id" not in live and "pending_id" not in live:
             return True
         if not self.broker:
             return False
         try:
+            if "pending_id" in live:
+                found = self.broker.find_order(o["ticker"], live["pending_id"])
+                if not found:
+                    if final:
+                        del live["pending_id"]
+                        live["error"] = "no exchange order found at settlement"
+                    return final
+                live.update(order_id=found["order_id"])
+                del live["pending_id"]
+                self.save()
             seen = self.broker.order(live["order_id"])
         except (BrokerError, httpx.HTTPError, KeyError, ValueError) as exc:
             self.log(f'live error {o["ticker"]}: {str(exc)[:200]}')
@@ -160,10 +219,11 @@ class Mentions:
 
     def sweep(self, now):
         """List the open markets of the next mention series and queue the ones whose event is today or tomorrow."""
-        if not self.state["series"] or now-self.state["listed"] > SERIES_REFRESH:
+        if "non_sports_series" not in self.state or not self.state["series"] or now-self.state["listed"] > SERIES_REFRESH:
             rows = self.api.get("/series", category="Mentions").get("series", [])
             more = [s for s in self.api.get("/series", category="Entertainment").get("series", []) if extra(s["ticker"])]
-            self.state.update(series=sorted({s["ticker"] for s in rows+more}), listed=now, next=0)
+            self.state.update(series=sorted({s["ticker"] for s in rows+more}), listed=now, next=0,
+                              non_sports_series=sorted(s["ticker"] for s in rows if regular_non_sports(s)))
             return
         series = self.state["series"][self.state["next"] % len(self.state["series"])]
         self.state["next"] += 1
@@ -212,15 +272,16 @@ class Mentions:
                                              event=item["event"], day=item["day"], side=side, price=bid, spread=100-yes-no,
                                              yes_mid=(yes+100-no)/2,
                                              placed=now, seen=now, polled=now, checked=0, status="open", size_through=0.0))
-            if rule in ("mention_no", "wide_no"):
+            if side == "no":
                 if signal:
                     self.state["orders"][-1]["earnings_repeat"] = signal
-                self.send(self.state["orders"][-1])
+                no_order = self.state["orders"][-1]
         self.done.add(ticker)
         del self.state["queue"][ticker]
+        self.send(no_order)
         self.log(f'quote {ticker} NO bid {no+1}c, mirror YES bid {yes+1}c, spread {100-yes-no}c')
 
-    def fills(self, ticker, orders, now):
+    def fills(self, ticker, orders, now, final=False):
         trades, cursor = [], ""
         while True:
             page = self.api.get("/markets/trades", ticker=ticker, min_ts=int(min(o["seen"] for o in orders))-1, limit=1000, cursor=cursor)
@@ -234,7 +295,7 @@ class Mentions:
             if o["status"] == "open" and found["filled_at"]:
                 o.update(status="filled", filled_at=found["filled_at"])
                 self.log(f'fill {o["rule"]} {ticker} at {o["price"]}c')
-        return all([self.refresh(o) for o in orders])
+        return all([self.refresh(o, final=final) for o in orders])
 
     def settle(self, ticker, orders, now):
         m = self.api.get(f"/markets/{ticker}").get("market", {})
@@ -246,7 +307,7 @@ class Mentions:
             return
         if m.get("status") not in ("finalized", "settled") or not m.get("settlement_ts"):
             return
-        if not self.fills(ticker, orders, now):        # prints between the last check and the close
+        if not self.fills(ticker, orders, now, final=True):  # prints between the last check and the close
             return                                     # a real order could not be read: try again later
         for o in orders:
             live = o.get("live") or {}
@@ -270,7 +331,9 @@ class Mentions:
                     if now-min(o["polled"] for o in group) > (WIDE_FILL_POLL if extra(t) else FILL_POLL)]
         due_settle = [t for t, group in waiting.items()
                       if now-min(o["checked"] for o in group) > (WIDE_SETTLE_POLL if extra(t) else SETTLE_POLL)]
-        if fresh:
+        if self.broker and "non_sports_series" not in self.state:
+            self.sweep(now)
+        elif fresh:
             self.quote(fresh[0], now)
         elif due_settle:
             ticker = min(due_settle, key=lambda t: min(o["checked"] for o in waiting[t]))
@@ -367,6 +430,8 @@ def main():
     parser.add_argument("--every", type=float, default=4, help="seconds between requests")
     parser.add_argument("--dir", default=str(OUT))
     parser.add_argument("--live", action="store_true", help="also place real NO bids on the production account")
+    parser.add_argument("--live-rules", nargs="+", choices=LIVE_NO_RULES, default=LIVE_NO_RULES,
+                        help="NO rules allowed to submit real orders")
     parser.add_argument("--contracts", type=int, default=3, help="contracts per real order")
     parser.add_argument("--max-exposure", type=float, default=25, help="dollars in unsettled real orders")
     parser.add_argument("--max-loss", type=float, default=15, help="settled real loss in dollars that stops new orders")
@@ -381,8 +446,8 @@ def main():
 def run(args):
     broker = None
     if args.live:
-        broker = Broker(args.contracts, args.max_exposure, args.max_loss, ("mention_no",))
-        print(f"LIVE: real NO bids on the production account, balance ${broker.balance():.2f}; {args.contracts} contracts an order, "
+        broker = Broker(args.contracts, args.max_exposure, args.max_loss, args.live_rules)
+        print(f"LIVE ({', '.join(broker.rules)}): real NO bids on the production account, balance ${broker.balance():.2f}; {args.contracts} contracts an order, "
               f"at most ${args.max_exposure:.0f} unsettled, stop after ${args.max_loss:.0f} lost", flush=True)
     book, stop = Mentions(Api(per_second=1/args.every), args.dir, broker), time.time()+args.hours*3600
     while time.time() < stop:

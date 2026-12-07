@@ -1,6 +1,8 @@
 from datetime import datetime, timezone
+import json
 
-from paper.mentions import Mentions, event_day, family, summary
+from paper.broker import BrokerError
+from paper.mentions import LIVE_NO_RULES, Mentions, event_day, family, regular_non_sports, summary
 
 T0 = datetime(2026, 12, 3, 12, tzinfo=timezone.utc).timestamp()
 
@@ -81,11 +83,12 @@ def test_legacy_midpoint_reconstructed_from_each_sides_bid():
 
 class FakeBroker:
     contracts, max_exposure, max_loss = 3, 4, 15
+    rules = LIVE_NO_RULES
 
     def __init__(self):
         self.sent, self.filled = [], 0
 
-    def buy(self, ticker, side, price, count, rest, post_only=False):
+    def buy(self, ticker, side, price, count, rest, post_only=False, client_order_id=None):
         self.sent.append((ticker, side, price, count, rest, post_only))
         return dict(order_id=f"o{len(self.sent)}", fill_count="0")
 
@@ -134,3 +137,47 @@ def test_netflix_and_reality_tv_markets_are_bid_whatever_their_date(tmp_path):
         [("wide_no", "Netflix charts"), ("wide_mirror", "Netflix charts")]
     assert len(broker.sent) == 1 and broker.sent[0][:2] == (ticker, "no")   # the NO bid is real, the mirror never
     assert family("KXSURVIVORELIMINATION-26DEC03-X") == "reality TV" and family("KXSURVIVORMENTION-26DEC03-X") != "reality TV"
+
+
+def test_regular_only_uses_series_classification_and_real_event_cap(tmp_path):
+    api, broker = FakeApi(), FakeBroker()
+    broker.rules, broker.contracts, broker.max_exposure = ("mention_no",), 1, 25
+    series = "KXEARNINGSMENTIONKR"
+    event = series + "-26DEC03"
+    api.book = dict(orderbook_fp=dict(yes_dollars=[["0.40", "50"]], no_dollars=[["0.52", "80"]]))
+    book = Mentions(api, tmp_path, broker)
+    book.step(T0)
+    assert not regular_non_sports(dict(ticker="KXATPMENTION", tags=["Sports"]))
+    assert not regular_non_sports(dict(ticker="KXGAMEDAYMENTION"))
+    assert regular_non_sports(dict(ticker="KXBARRMENTION"))
+    for ticker in ["KXATPMENTION-26DEC03-X", "KXNETFLIXRANKSHOW-26DEC03-X",
+                   *(event+"-"+x for x in "ABCDEF")]:
+        book.state["queue"][ticker] = dict(event=ticker.rsplit("-",1)[0], day="2026-12-03")
+        book.quote(ticker, T0)
+    assert len(book.state["orders"]) == 16
+    assert broker.sent == [(event+"-"+x, "no", 53, 1, True, True) for x in "ABCDE"]
+
+
+def test_live_mention_recovers_interrupted_post_without_submitting_again(tmp_path):
+    api, broker = FakeApi(), FakeBroker()
+    event = "KXEARNINGSMENTIONKR-26DEC03"
+    ticker = event+"-A"
+    api.markets = [dict(event_ticker=event, ticker=ticker)]
+    api.book = dict(orderbook_fp=dict(yes_dollars=[["0.40", "50"]], no_dollars=[["0.52", "80"]]))
+    ids = []
+    def interrupted(*args, client_order_id, **kwargs):
+        state = json.loads((tmp_path/"mentions.json").read_text())
+        assert state["orders"][0]["live"]["pending_id"] == client_order_id
+        assert len(state["orders"]) == 2 and ticker not in state["queue"] and ticker in state["done"]
+        ids.append(client_order_id)
+        raise BrokerError("response unavailable")
+    broker.buy = interrupted
+    book = Mentions(api, tmp_path, broker)
+    for i in range(3):
+        book.step(T0+4*i)
+    resumed = Mentions(api, tmp_path, broker)
+    broker.find_order = lambda t, key: {"order_id":"accepted"} if (t, key)==(ticker, ids[0]) else None
+    pending = resumed.state["orders"][0]
+    assert resumed.refresh(pending)
+    resumed.send(pending)
+    assert len(ids) == 1 and pending["live"]["order_id"] == "accepted"

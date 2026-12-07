@@ -144,6 +144,8 @@ already on the exchange stay there until the match ends or they are cancelled by
   --max-loss 15` by default). The `STOP` file stops it too.
   It places the same pair on Netflix chart and reality TV markets (`wide_no`,
   `wide_mirror`); the NO bid is real under the same limits, the mirror never is.
+  The December 6 service selects `--live-rules mention_no --contracts 1` for
+  regular non-sports mentions. Sports-tagged and unclassified series stay on paper.
 - The paper earnings trial tracks the side that won on the same phrase at the issuer's previous call.
   Five consecutive S&P 500 closes below their respective 200-session averages pause new entries.
   Five above resume them. Missing or stale index data skips the entry. The report tracks the

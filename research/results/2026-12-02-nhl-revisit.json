@@ -1,0 +1,4024 @@
+{
+  "original_protocol": "9de2f15ca5d7f47d17fee0e846ae74b6e3097313b9c8a53b62c4d6c863d1ec96",
+  "revisit_protocol": "d72feda8f6dfa78ed30334daf9f941fae7ee2adf11591e0d7ea0bfabd0c79b92",
+  "cutoff": {
+    "market_positions_last_updated_ts": "2026-10-03T00:00:00Z",
+    "market_settled_ts": "2026-10-03T00:00:00Z",
+    "orders_updated_ts": "2026-11-18T00:00:00Z",
+    "trades_created_ts": "2026-10-03T00:00:00Z"
+  },
+  "blocks": {
+    "autumn_2025": {
+      "coverage": {
+        "scheduled_games": 631,
+        "matched_games": 631
+      },
+      "games": [
+        {
+          "day": "2025-10-11",
+          "fixture": 2025020031,
+          "start": 1760223600,
+          "at": 1760223000,
+          "team": "CHI",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25OCT09CHIBOS",
+              "settled": "2025-10-10T02:46:39.665803Z",
+              "winner": "BOS",
+              "finish": "OT"
+            },
+            {
+              "event": "KXNHLGAME-25OCT09MTLDET",
+              "settled": "2025-10-10T02:14:16.644029Z",
+              "winner": "MTL",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-25OCT11MTLCHI",
+          "ticker": "KXNHLGAME-25OCT11MTLCHI-CHI",
+          "yes": "CHI",
+          "skip": "missing minute close"
+        },
+        {
+          "day": "2025-10-11",
+          "fixture": 2025020035,
+          "start": 1760234400,
+          "at": 1760233800,
+          "team": "EDM",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25OCT08CGYEDM",
+              "settled": "2025-10-09T05:29:28.965888Z",
+              "winner": "CGY",
+              "finish": "SO"
+            },
+            {
+              "event": "KXNHLGAME-25OCT09CGYVAN",
+              "settled": "2025-10-10T05:29:22.609325Z",
+              "winner": "VAN",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-25OCT11VANEDM",
+          "ticker": "KXNHLGAME-25OCT11VANEDM-EDM",
+          "yes": "EDM",
+          "skip": "missing minute close"
+        },
+        {
+          "day": "2025-10-13",
+          "fixture": 2025020044,
+          "start": 1760396400,
+          "at": 1760395800,
+          "team": "PHI",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25OCT11PHICAR",
+              "settled": "2025-10-12T02:31:59.796256Z",
+              "winner": "CAR",
+              "finish": "OT"
+            },
+            {
+              "event": "KXNHLGAME-25OCT11OTTFLA",
+              "settled": "2025-10-12T02:15:52.577999Z",
+              "winner": "FLA",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-25OCT13FLAPHI",
+          "ticker": "KXNHLGAME-25OCT13FLAPHI-FLA",
+          "yes": "FLA",
+          "bid": 58.0,
+          "ask": 59.0,
+          "candidate": {
+            "side": "no",
+            "cap": 42.0,
+            "through": {
+              "id": "e222a83f-d35c-7dac-8271-7e32d36b22bb",
+              "ts": "2025-10-13T22:50:05.86565Z",
+              "size": "40.00",
+              "side": "yes",
+              "price": 41.0
+            },
+            "buyer": null
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 59.0,
+            "through": null,
+            "buyer": {
+              "id": "e222a83f-d35c-7dac-8271-7e32d36b22bb",
+              "ts": "2025-10-13T22:50:05.86565Z",
+              "size": "40.00",
+              "side": "yes",
+              "price": 59.0
+            }
+          },
+          "window_end": 1760395860,
+          "prints": 1,
+          "yes_cash": 0.0,
+          "settled": "2025-10-14T02:19:24.940862Z"
+        },
+        {
+          "day": "2025-10-17",
+          "fixture": 2025020072,
+          "start": 1760742000,
+          "at": 1760741400,
+          "team": "TB",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25OCT15FLADET",
+              "settled": "2025-10-16T02:21:14.991774Z",
+              "winner": "DET",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-25OCT14TBWSH",
+              "settled": "2025-10-15T02:29:27.214064Z",
+              "winner": "WAS",
+              "finish": "OT"
+            }
+          ],
+          "event": "KXNHLGAME-25OCT17TBDET",
+          "ticker": "KXNHLGAME-25OCT17TBDET-DET",
+          "yes": "DET",
+          "bid": 43.0,
+          "ask": 44.0,
+          "candidate": {
+            "side": "no",
+            "cap": 57.0,
+            "through": {
+              "id": "6e69277a-e04c-6462-1462-481a3592cb28",
+              "ts": "2025-10-17T22:50:52.58318Z",
+              "size": "300.00",
+              "side": "yes",
+              "price": 56.0
+            },
+            "buyer": null
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 57.0,
+            "through": {
+              "id": "6e69277a-e04c-6462-1462-481a3592cb28",
+              "ts": "2025-10-17T22:50:52.58318Z",
+              "size": "300.00",
+              "side": "yes",
+              "price": 56.0
+            },
+            "buyer": null
+          },
+          "window_end": 1760741460,
+          "prints": 2,
+          "yes_cash": 100.0,
+          "settled": "2025-10-18T02:24:56.136139Z"
+        },
+        {
+          "day": "2025-10-18",
+          "fixture": 2025020084,
+          "start": 1760828400,
+          "at": 1760827800,
+          "team": "NSH",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25OCT16WPGPHI",
+              "settled": "2025-10-17T02:08:23.037682Z",
+              "winner": "WPG",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-25OCT16NSHMTL",
+              "settled": "2025-10-17T02:09:49.720506Z",
+              "winner": "MTL",
+              "finish": "OT"
+            }
+          ],
+          "event": "KXNHLGAME-25OCT18NSHWPG",
+          "ticker": "KXNHLGAME-25OCT18NSHWPG-NSH",
+          "yes": "NSH",
+          "bid": 38.0,
+          "ask": 39.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 39.0,
+            "through": null,
+            "buyer": null
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 62.0,
+            "through": null,
+            "buyer": null
+          },
+          "window_end": 1760827860,
+          "prints": 0,
+          "yes_cash": 0.0,
+          "settled": "2025-10-19T02:28:18.988491Z"
+        },
+        {
+          "day": "2025-10-20",
+          "fixture": 2025020093,
+          "start": 1761001200,
+          "at": 1761000600,
+          "team": "MIN",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25OCT18NYRMTL",
+              "settled": "2025-10-19T02:28:18.92727Z",
+              "winner": "NYR",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-25OCT18MINPHI",
+              "settled": "2025-10-19T02:28:18.949367Z",
+              "winner": "PHI",
+              "finish": "OT"
+            }
+          ],
+          "event": "KXNHLGAME-25OCT20MINNYR",
+          "ticker": "KXNHLGAME-25OCT20MINNYR-MIN",
+          "yes": "MIN",
+          "bid": 41.0,
+          "ask": 42.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 42.0,
+            "through": null,
+            "buyer": {
+              "id": "8a0aa8a2-8062-772b-7b74-4cc27ad4c8de",
+              "ts": "2025-10-20T22:50:10.37705Z",
+              "size": "5.00",
+              "side": "yes",
+              "price": 42.0
+            }
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 59.0,
+            "through": {
+              "id": "8a0aa8a2-8062-772b-7b74-4cc27ad4c8de",
+              "ts": "2025-10-20T22:50:10.37705Z",
+              "size": "5.00",
+              "side": "yes",
+              "price": 58.0
+            },
+            "buyer": null
+          },
+          "window_end": 1761000660,
+          "prints": 4,
+          "yes_cash": 100.0,
+          "settled": "2025-10-21T02:44:14.828883Z"
+        },
+        {
+          "day": "2025-10-21",
+          "fixture": 2025020098,
+          "start": 1761087600,
+          "at": 1761087000,
+          "team": "TOR",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25OCT18SEATOR",
+              "settled": "2025-10-19T02:28:18.973691Z",
+              "winner": "SEA",
+              "finish": "OT"
+            },
+            {
+              "event": "KXNHLGAME-25OCT18EDMNJ",
+              "settled": "2025-10-18T23:30:26.257623Z",
+              "winner": "NJ",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-25OCT21NJTOR",
+          "ticker": "KXNHLGAME-25OCT21NJTOR-NJ",
+          "yes": "NJ",
+          "bid": 47.0,
+          "ask": 49.0,
+          "candidate": {
+            "side": "no",
+            "cap": 53.0,
+            "through": null,
+            "buyer": null
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 53.0,
+            "through": null,
+            "buyer": null
+          },
+          "window_end": 1761087060,
+          "prints": 0,
+          "yes_cash": 100.0,
+          "settled": "2025-10-22T02:09:32.086157Z"
+        },
+        {
+          "day": "2025-10-21",
+          "fixture": 2025020104,
+          "start": 1761091200,
+          "at": 1761090600,
+          "team": "LA",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25OCT18DALSTL",
+              "settled": "2025-10-19T01:59:24.886796Z",
+              "winner": "STL",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-25OCT18CARLA",
+              "settled": "2025-10-19T04:19:40.883222Z",
+              "winner": "CAR",
+              "finish": "OT"
+            }
+          ],
+          "event": "KXNHLGAME-25OCT21LASTL",
+          "ticker": "KXNHLGAME-25OCT21LASTL-LA",
+          "yes": "LA",
+          "bid": 46.0,
+          "ask": 47.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 47.0,
+            "through": null,
+            "buyer": {
+              "id": "5b95e65e-1f46-6517-b06d-ccc3655fa026",
+              "ts": "2025-10-21T23:50:09.421039Z",
+              "size": "500.00",
+              "side": "yes",
+              "price": 47.0
+            }
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 54.0,
+            "through": {
+              "id": "5b95e65e-1f46-6517-b06d-ccc3655fa026",
+              "ts": "2025-10-21T23:50:09.421039Z",
+              "size": "500.00",
+              "side": "yes",
+              "price": 53.0
+            },
+            "buyer": null
+          },
+          "window_end": 1761090660,
+          "prints": 2,
+          "yes_cash": 100.0,
+          "settled": "2025-10-22T03:09:14.744667Z"
+        },
+        {
+          "day": "2025-10-23",
+          "fixture": 2025020112,
+          "start": 1761260400,
+          "at": 1761259800,
+          "team": "OTT",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25OCT21EDMOTT",
+              "settled": "2025-10-22T02:04:13.707484Z",
+              "winner": "EDM",
+              "finish": "OT"
+            },
+            {
+              "event": "KXNHLGAME-25OCT20SEAPHI",
+              "settled": "2025-10-21T02:19:15.806982Z",
+              "winner": "PHI",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-25OCT23PHIOTT",
+          "ticker": "KXNHLGAME-25OCT23PHIOTT-OTT",
+          "yes": "OTT",
+          "bid": 59.0,
+          "ask": 60.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 60.0,
+            "through": null,
+            "buyer": {
+              "id": "01085e02-7da9-7313-2fdf-10ee5f374a26",
+              "ts": "2025-10-23T22:50:02.89209Z",
+              "size": "4.00",
+              "side": "yes",
+              "price": 60.0
+            }
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 60.0,
+            "through": null,
+            "buyer": {
+              "id": "01085e02-7da9-7313-2fdf-10ee5f374a26",
+              "ts": "2025-10-23T22:50:02.89209Z",
+              "size": "4.00",
+              "side": "yes",
+              "price": 60.0
+            }
+          },
+          "window_end": 1761259860,
+          "prints": 1,
+          "yes_cash": 100.0,
+          "settled": "2025-10-24T02:20:05.326978Z"
+        },
+        {
+          "day": "2025-10-26",
+          "fixture": 2025020144,
+          "start": 1761519600,
+          "at": 1761519000,
+          "team": "LA",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25OCT23CHITB",
+              "settled": "2025-10-24T01:59:51.365555Z",
+              "winner": "CHI",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-25OCT25LANSH",
+              "settled": "2025-10-26T04:36:37.81818Z",
+              "winner": "NSH",
+              "finish": "SO"
+            }
+          ],
+          "event": "KXNHLGAME-25OCT26LACHI",
+          "ticker": "KXNHLGAME-25OCT26LACHI-CHI",
+          "yes": "CHI",
+          "bid": 41.0,
+          "ask": 42.0,
+          "candidate": {
+            "side": "no",
+            "cap": 59.0,
+            "through": {
+              "id": "7073e08b-1fb3-7946-cafe-ae4951b7038e",
+              "ts": "2025-10-26T22:50:14.866627Z",
+              "size": "11.00",
+              "side": "yes",
+              "price": 58.0
+            },
+            "buyer": null
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 59.0,
+            "through": {
+              "id": "7073e08b-1fb3-7946-cafe-ae4951b7038e",
+              "ts": "2025-10-26T22:50:14.866627Z",
+              "size": "11.00",
+              "side": "yes",
+              "price": 58.0
+            },
+            "buyer": null
+          },
+          "window_end": 1761519060,
+          "prints": 1,
+          "yes_cash": 0.0,
+          "settled": "2025-10-27T02:20:08.453449Z"
+        },
+        {
+          "day": "2025-10-28",
+          "fixture": 2025020162,
+          "start": 1761701400,
+          "at": 1761700800,
+          "team": "EDM",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25OCT26EDMVAN",
+              "settled": "2025-10-27T07:15:21.55037Z",
+              "winner": "VAN",
+              "finish": "OT"
+            },
+            {
+              "event": "KXNHLGAME-25OCT26UTAWPG",
+              "settled": "2025-10-27T01:15:25.420519Z",
+              "winner": "UTA",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-25OCT28UTAEDM",
+          "ticker": "KXNHLGAME-25OCT28UTAEDM-EDM",
+          "yes": "EDM",
+          "bid": 56.0,
+          "ask": 58.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 58.0,
+            "through": null,
+            "buyer": {
+              "id": "7aec05e7-9840-7605-908f-9261f33c473d",
+              "ts": "2025-10-29T01:20:07.592793Z",
+              "size": "167.00",
+              "side": "yes",
+              "price": 58.0
+            }
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 58.0,
+            "through": null,
+            "buyer": {
+              "id": "7aec05e7-9840-7605-908f-9261f33c473d",
+              "ts": "2025-10-29T01:20:07.592793Z",
+              "size": "167.00",
+              "side": "yes",
+              "price": 58.0
+            }
+          },
+          "window_end": 1761700860,
+          "prints": 1,
+          "yes_cash": 100.0,
+          "settled": "2025-10-29T04:58:06.196318Z"
+        },
+        {
+          "day": "2025-10-30",
+          "fixture": 2025020167,
+          "start": 1761865200,
+          "at": 1761864600,
+          "team": "BUF",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25OCT28NYIBOS",
+              "settled": "2025-10-29T02:34:55.50842Z",
+              "winner": "BOS",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-25OCT28CBJBUF",
+              "settled": "2025-10-29T02:16:00.58092Z",
+              "winner": "CBJ",
+              "finish": "OT"
+            }
+          ],
+          "event": "KXNHLGAME-25OCT30BUFBOS",
+          "ticker": "KXNHLGAME-25OCT30BUFBOS-BOS",
+          "yes": "BOS",
+          "bid": 45.0,
+          "ask": 46.0,
+          "candidate": {
+            "side": "no",
+            "cap": 55.0,
+            "through": {
+              "id": "814c9b65-544a-7483-395d-c58c16072c2d",
+              "ts": "2025-10-30T22:50:27.214666Z",
+              "size": "15.00",
+              "side": "yes",
+              "price": 54.0
+            },
+            "buyer": null
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 55.0,
+            "through": {
+              "id": "814c9b65-544a-7483-395d-c58c16072c2d",
+              "ts": "2025-10-30T22:50:27.214666Z",
+              "size": "15.00",
+              "side": "yes",
+              "price": 54.0
+            },
+            "buyer": null
+          },
+          "window_end": 1761864660,
+          "prints": 1,
+          "yes_cash": 100.0,
+          "settled": "2025-10-31T02:50:14.932766Z"
+        },
+        {
+          "day": "2025-11-01",
+          "fixture": 2025020189,
+          "start": 1762038000,
+          "at": 1762037400,
+          "team": "STL",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25OCT29TORCBJ",
+              "settled": "2025-10-30T02:59:32.1241Z",
+              "winner": "CBJ",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-25OCT30VANSTL",
+              "settled": "2025-10-31T03:39:42.920422Z",
+              "winner": "VAN",
+              "finish": "SO"
+            }
+          ],
+          "event": "KXNHLGAME-25NOV01STLCBJ",
+          "ticker": "KXNHLGAME-25NOV01STLCBJ-CBJ",
+          "yes": "CBJ",
+          "bid": 56.0,
+          "ask": 57.0,
+          "candidate": {
+            "side": "no",
+            "cap": 44.0,
+            "through": {
+              "id": "96faf82f-d031-6918-a518-7a004a5e340a",
+              "ts": "2025-11-01T22:50:21.82405Z",
+              "size": "180.00",
+              "side": "yes",
+              "price": 43.0
+            },
+            "buyer": null
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 57.0,
+            "through": null,
+            "buyer": {
+              "id": "96faf82f-d031-6918-a518-7a004a5e340a",
+              "ts": "2025-11-01T22:50:21.82405Z",
+              "size": "180.00",
+              "side": "yes",
+              "price": 57.0
+            }
+          },
+          "window_end": 1762037460,
+          "prints": 2,
+          "yes_cash": 100.0,
+          "settled": "2025-11-02T02:19:45.154551Z"
+        },
+        {
+          "day": "2025-11-04",
+          "fixture": 2025020208,
+          "start": 1762304400,
+          "at": 1762303800,
+          "team": "NSH",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25NOV01VANMIN",
+              "settled": "2025-11-02T02:59:42.931458Z",
+              "winner": "MIN",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-25NOV03VANNSH",
+              "settled": "2025-11-04T05:10:28.508951Z",
+              "winner": "VAN",
+              "finish": "OT"
+            }
+          ],
+          "event": "KXNHLGAME-25NOV04NSHMIN",
+          "ticker": "KXNHLGAME-25NOV04NSHMIN-MIN",
+          "yes": "MIN",
+          "bid": 65.0,
+          "ask": 67.0,
+          "candidate": {
+            "side": "no",
+            "cap": 35.0,
+            "through": null,
+            "buyer": null
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 67.0,
+            "through": null,
+            "buyer": null
+          },
+          "window_end": 1762303860,
+          "prints": 0,
+          "yes_cash": 100.0,
+          "settled": "2025-11-05T04:25:28.300589Z"
+        },
+        {
+          "day": "2025-11-04",
+          "fixture": 2025020209,
+          "start": 1762309800,
+          "at": 1762309200,
+          "team": "COL",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25NOV01COLSJ",
+              "settled": "2025-11-02T00:00:23.943753Z",
+              "winner": "SJ",
+              "finish": "OT"
+            },
+            {
+              "event": "KXNHLGAME-25NOV02TBUTA",
+              "settled": "2025-11-02T23:51:08.961255Z",
+              "winner": "TB",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-25NOV04TBCOL",
+          "ticker": "KXNHLGAME-25NOV04TBCOL-COL",
+          "yes": "COL",
+          "bid": 58.0,
+          "ask": 59.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 59.0,
+            "through": null,
+            "buyer": {
+              "id": "2e2f9e2d-261b-6594-d4b7-25eecbb21e08",
+              "ts": "2025-11-05T02:20:22.756269Z",
+              "size": "20.00",
+              "side": "yes",
+              "price": 59.0
+            }
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 59.0,
+            "through": null,
+            "buyer": {
+              "id": "2e2f9e2d-261b-6594-d4b7-25eecbb21e08",
+              "ts": "2025-11-05T02:20:22.756269Z",
+              "size": "20.00",
+              "side": "yes",
+              "price": 59.0
+            }
+          },
+          "window_end": 1762309260,
+          "prints": 2,
+          "yes_cash": 100.0,
+          "settled": "2025-11-05T06:19:28.496525Z"
+        },
+        {
+          "day": "2025-11-05",
+          "fixture": 2025020214,
+          "start": 1762389000,
+          "at": 1762388400,
+          "team": "WAS",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25NOV01WSHBUF",
+              "settled": "2025-11-02T02:44:39.933624Z",
+              "winner": "BUF",
+              "finish": "SO"
+            },
+            {
+              "event": "KXNHLGAME-25NOV03EDMSTL",
+              "settled": "2025-11-04T04:25:13.334558Z",
+              "winner": "STL",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-25NOV05STLWSH",
+          "ticker": "KXNHLGAME-25NOV05STLWSH-STL",
+          "yes": "STL",
+          "bid": 42.0,
+          "ask": 43.0,
+          "candidate": {
+            "side": "no",
+            "cap": 58.0,
+            "through": {
+              "id": "4ba87c4f-a22d-524d-3cd4-04ccd6d83f2b",
+              "ts": "2025-11-06T00:20:25.98678Z",
+              "size": "20.00",
+              "side": "yes",
+              "price": 57.0
+            },
+            "buyer": null
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 58.0,
+            "through": {
+              "id": "4ba87c4f-a22d-524d-3cd4-04ccd6d83f2b",
+              "ts": "2025-11-06T00:20:25.98678Z",
+              "size": "20.00",
+              "side": "yes",
+              "price": 57.0
+            },
+            "buyer": null
+          },
+          "window_end": 1762388460,
+          "prints": 1,
+          "yes_cash": 0.0,
+          "settled": "2025-11-06T03:44:44.871221Z"
+        },
+        {
+          "day": "2025-11-05",
+          "fixture": 2025020217,
+          "start": 1762398000,
+          "at": 1762397400,
+          "team": "SJ",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25NOV03CHISEA",
+              "settled": "2025-11-04T06:19:28.51585Z",
+              "winner": "SEA",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-25NOV02DETSJ",
+              "settled": "2025-11-03T04:49:22.021832Z",
+              "winner": "DET",
+              "finish": "SO"
+            }
+          ],
+          "event": "KXNHLGAME-25NOV05SJSEA",
+          "ticker": "KXNHLGAME-25NOV05SJSEA-SEA",
+          "yes": "SEA",
+          "bid": 60.0,
+          "ask": 62.0,
+          "candidate": {
+            "side": "no",
+            "cap": 40.0,
+            "through": {
+              "id": "f906d059-e0a2-4099-37d5-d5e1c3f8f8bd",
+              "ts": "2025-11-06T02:50:13.215332Z",
+              "size": "23.00",
+              "side": "yes",
+              "price": 38.0
+            },
+            "buyer": null
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 62.0,
+            "through": null,
+            "buyer": {
+              "id": "f906d059-e0a2-4099-37d5-d5e1c3f8f8bd",
+              "ts": "2025-11-06T02:50:13.215332Z",
+              "size": "23.00",
+              "side": "yes",
+              "price": 62.0
+            }
+          },
+          "window_end": 1762397460,
+          "prints": 3,
+          "yes_cash": 0.0,
+          "settled": "2025-11-06T06:34:17.892714Z"
+        },
+        {
+          "day": "2025-11-08",
+          "fixture": 2025020232,
+          "start": 1762624800,
+          "at": 1762624200,
+          "team": "OTT",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25NOV06PHINSH",
+              "settled": "2025-11-07T04:15:05.712174Z",
+              "winner": "PHI",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-25NOV06OTTBOS",
+              "settled": "2025-11-07T03:30:12.749991Z",
+              "winner": "BOS",
+              "finish": "OT"
+            }
+          ],
+          "event": "KXNHLGAME-25NOV08OTTPHI",
+          "ticker": "KXNHLGAME-25NOV08OTTPHI-OTT",
+          "yes": "OTT",
+          "bid": 52.0,
+          "ask": 53.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 53.0,
+            "through": null,
+            "buyer": null
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 53.0,
+            "through": null,
+            "buyer": null
+          },
+          "window_end": 1762624260,
+          "prints": 0,
+          "yes_cash": 100.0,
+          "settled": "2025-11-08T21:44:08.783935Z"
+        },
+        {
+          "day": "2025-11-08",
+          "fixture": 2025020240,
+          "start": 1762657200,
+          "at": 1762656600,
+          "team": "EDM",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25NOV04EDMDAL",
+              "settled": "2025-11-05T04:54:46.702568Z",
+              "winner": "DAL",
+              "finish": "SO"
+            },
+            {
+              "event": "KXNHLGAME-25NOV04TBCOL",
+              "settled": "2025-11-05T06:19:28.496525Z",
+              "winner": "COL",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-25NOV08COLEDM",
+          "ticker": "KXNHLGAME-25NOV08COLEDM-COL",
+          "yes": "COL",
+          "bid": 53.0,
+          "ask": 55.0,
+          "candidate": {
+            "side": "no",
+            "cap": 47.0,
+            "through": {
+              "id": "3a391ed9-5540-6276-70e7-940f17625a57",
+              "ts": "2025-11-09T02:50:29.107156Z",
+              "size": "100.00",
+              "side": "yes",
+              "price": 45.0
+            },
+            "buyer": null
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 55.0,
+            "through": null,
+            "buyer": {
+              "id": "3a391ed9-5540-6276-70e7-940f17625a57",
+              "ts": "2025-11-09T02:50:29.107156Z",
+              "size": "100.00",
+              "side": "yes",
+              "price": 55.0
+            }
+          },
+          "window_end": 1762656660,
+          "prints": 3,
+          "yes_cash": 100.0,
+          "settled": "2025-11-09T06:24:06.378722Z"
+        },
+        {
+          "day": "2025-11-12",
+          "fixture": 2025020268,
+          "start": 1763001000,
+          "at": 1763000400,
+          "team": "NJ",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25NOV09CHIDET",
+              "settled": "2025-11-09T22:14:08.706319Z",
+              "winner": "CHI",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-25NOV10NYINJ",
+              "settled": "2025-11-11T03:33:54.187159Z",
+              "winner": "NYI",
+              "finish": "OT"
+            }
+          ],
+          "event": "KXNHLGAME-25NOV12NJCHI",
+          "ticker": "KXNHLGAME-25NOV12NJCHI-CHI",
+          "yes": "CHI",
+          "bid": 42.0,
+          "ask": 43.0,
+          "candidate": {
+            "side": "no",
+            "cap": 58.0,
+            "through": null,
+            "buyer": null
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 58.0,
+            "through": null,
+            "buyer": null
+          },
+          "window_end": 1763000460,
+          "prints": 0,
+          "yes_cash": 0.0,
+          "settled": "2025-11-13T05:53:57.2956Z"
+        },
+        {
+          "day": "2025-11-13",
+          "fixture": 2025020271,
+          "start": 1763078400,
+          "at": 1763077800,
+          "team": "OTT",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25NOV11DALOTT",
+              "settled": "2025-11-12T03:09:20.093985Z",
+              "winner": "DAL",
+              "finish": "OT"
+            },
+            {
+              "event": "KXNHLGAME-25NOV11TORBOS",
+              "settled": "2025-11-12T03:39:08.262435Z",
+              "winner": "BOS",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-25NOV13BOSOTT",
+          "ticker": "KXNHLGAME-25NOV13BOSOTT-BOS",
+          "yes": "BOS",
+          "bid": 40.0,
+          "ask": 41.0,
+          "candidate": {
+            "side": "no",
+            "cap": 60.0,
+            "through": {
+              "id": "07eddad3-64cd-4623-a918-78705be9fd11",
+              "ts": "2025-11-13T23:50:41.258137Z",
+              "size": "50.00",
+              "side": "yes",
+              "price": 59.0
+            },
+            "buyer": null
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 60.0,
+            "through": {
+              "id": "07eddad3-64cd-4623-a918-78705be9fd11",
+              "ts": "2025-11-13T23:50:41.258137Z",
+              "size": "50.00",
+              "side": "yes",
+              "price": 59.0
+            },
+            "buyer": null
+          },
+          "window_end": 1763077860,
+          "prints": 1,
+          "yes_cash": 0.0,
+          "settled": "2025-11-14T03:24:12.082033Z"
+        },
+        {
+          "day": "2025-11-13",
+          "fixture": 2025020278,
+          "start": 1763089200,
+          "at": 1763088600,
+          "team": "SEA",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25NOV11CBJSEA",
+              "settled": "2025-11-12T06:28:56.285668Z",
+              "winner": "CBJ",
+              "finish": "SO"
+            },
+            {
+              "event": "KXNHLGAME-25NOV11WPGVAN",
+              "settled": "2025-11-12T06:13:55.250736Z",
+              "winner": "WPG",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-25NOV13WPGSEA",
+          "ticker": "KXNHLGAME-25NOV13WPGSEA-SEA",
+          "yes": "SEA",
+          "bid": 41.0,
+          "ask": 42.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 42.0,
+            "through": null,
+            "buyer": {
+              "id": "33421005-480f-4a7d-d54c-12d8cadd2871",
+              "ts": "2025-11-14T02:50:19.040603Z",
+              "size": "75.00",
+              "side": "yes",
+              "price": 42.0
+            }
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 59.0,
+            "through": {
+              "id": "33421005-480f-4a7d-d54c-12d8cadd2871",
+              "ts": "2025-11-14T02:50:19.040603Z",
+              "size": "75.00",
+              "side": "yes",
+              "price": 58.0
+            },
+            "buyer": null
+          },
+          "window_end": 1763088660,
+          "prints": 2,
+          "yes_cash": 100.0,
+          "settled": "2025-11-14T06:43:52.933364Z"
+        },
+        {
+          "day": "2025-11-14",
+          "fixture": 2025020280,
+          "start": 1763168400,
+          "at": 1763167800,
+          "team": "PHI",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25NOV11CGYSTL",
+              "settled": "2025-11-12T04:23:55.241523Z",
+              "winner": "STL",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-25NOV12EDMPHI",
+              "settled": "2025-11-13T03:58:59.274763Z",
+              "winner": "EDM",
+              "finish": "OT"
+            }
+          ],
+          "event": "KXNHLGAME-25NOV14PHISTL",
+          "ticker": "KXNHLGAME-25NOV14PHISTL-PHI",
+          "yes": "PHI",
+          "bid": 45.0,
+          "ask": 46.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 46.0,
+            "through": null,
+            "buyer": null
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 55.0,
+            "through": null,
+            "buyer": null
+          },
+          "window_end": 1763167860,
+          "prints": 0,
+          "yes_cash": 100.0,
+          "settled": "2025-11-15T04:49:01.203509Z"
+        },
+        {
+          "day": "2025-11-16",
+          "fixture": 2025020297,
+          "start": 1763330400,
+          "at": 1763329800,
+          "team": "VAN",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25NOV15TBFLA",
+              "settled": "2025-11-16T01:29:31.197465Z",
+              "winner": "TB",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-25NOV14VANCAR",
+              "settled": "2025-11-15T03:29:03.209804Z",
+              "winner": "CAR",
+              "finish": "OT"
+            }
+          ],
+          "event": "KXNHLGAME-25NOV16VANTB",
+          "ticker": "KXNHLGAME-25NOV16VANTB-TB",
+          "yes": "TB",
+          "bid": 59.0,
+          "ask": 60.0,
+          "candidate": {
+            "side": "no",
+            "cap": 41.0,
+            "through": {
+              "id": "28edb91c-7dec-5d9c-4105-2cc55428faf5",
+              "ts": "2025-11-16T21:50:12.601076Z",
+              "size": "15.00",
+              "side": "yes",
+              "price": 40.0
+            },
+            "buyer": null
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 60.0,
+            "through": null,
+            "buyer": {
+              "id": "28edb91c-7dec-5d9c-4105-2cc55428faf5",
+              "ts": "2025-11-16T21:50:12.601076Z",
+              "size": "15.00",
+              "side": "yes",
+              "price": 60.0
+            }
+          },
+          "window_end": 1763329860,
+          "prints": 5,
+          "yes_cash": 0.0,
+          "settled": "2025-11-17T01:33:56.336942Z"
+        },
+        {
+          "day": "2025-11-17",
+          "fixture": 2025020301,
+          "start": 1763424000,
+          "at": 1763423400,
+          "team": "CAR",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25NOV15BOSMTL",
+              "settled": "2025-11-16T03:24:18.1725Z",
+              "winner": "BOS",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-25NOV15EDMCAR",
+              "settled": "2025-11-16T03:24:18.20859Z",
+              "winner": "EDM",
+              "finish": "OT"
+            }
+          ],
+          "event": "KXNHLGAME-25NOV17CARBOS",
+          "ticker": "KXNHLGAME-25NOV17CARBOS-BOS",
+          "yes": "BOS",
+          "bid": 36.0,
+          "ask": 37.0,
+          "candidate": {
+            "side": "no",
+            "cap": 64.0,
+            "through": {
+              "id": "9fcedd00-15cb-692a-5aac-fc8e83dceeab",
+              "ts": "2025-11-17T23:50:21.249022Z",
+              "size": "2.00",
+              "side": "yes",
+              "price": 63.0
+            },
+            "buyer": null
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 64.0,
+            "through": {
+              "id": "9fcedd00-15cb-692a-5aac-fc8e83dceeab",
+              "ts": "2025-11-17T23:50:21.249022Z",
+              "size": "2.00",
+              "side": "yes",
+              "price": 63.0
+            },
+            "buyer": null
+          },
+          "window_end": 1763423460,
+          "prints": 4,
+          "yes_cash": 0.0,
+          "settled": "2025-11-18T03:34:04.470124Z"
+        },
+        {
+          "day": "2025-11-17",
+          "fixture": 2025020304,
+          "start": 1763424000,
+          "at": 1763423400,
+          "team": "WAS",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25NOV15NJWSH",
+              "settled": "2025-11-16T04:14:00.218372Z",
+              "winner": "NJ",
+              "finish": "SO"
+            },
+            {
+              "event": "KXNHLGAME-25NOV15LAOTT",
+              "settled": "2025-11-16T03:24:09.174921Z",
+              "winner": "LA",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-25NOV17LAWSH",
+          "ticker": "KXNHLGAME-25NOV17LAWSH-LA",
+          "yes": "LA",
+          "bid": 49.0,
+          "ask": 50.0,
+          "candidate": {
+            "side": "no",
+            "cap": 51.0,
+            "through": {
+              "id": "91050b60-77bf-67ab-c4b9-f09db5871558",
+              "ts": "2025-11-17T23:50:07.518984Z",
+              "size": "500.00",
+              "side": "yes",
+              "price": 50.0
+            },
+            "buyer": null
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 51.0,
+            "through": {
+              "id": "91050b60-77bf-67ab-c4b9-f09db5871558",
+              "ts": "2025-11-17T23:50:07.518984Z",
+              "size": "500.00",
+              "side": "yes",
+              "price": 50.0
+            },
+            "buyer": null
+          },
+          "window_end": 1763423460,
+          "prints": 5,
+          "yes_cash": 0.0,
+          "settled": "2025-11-18T03:14:08.654741Z"
+        },
+        {
+          "day": "2025-11-18",
+          "fixture": 2025020312,
+          "start": 1763515800,
+          "at": 1763515200,
+          "team": "CGY",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25NOV15TORCHI",
+              "settled": "2025-11-16T03:24:11.172877Z",
+              "winner": "CHI",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-25NOV15WPGCGY",
+              "settled": "2025-11-16T06:33:49.199258Z",
+              "winner": "WPG",
+              "finish": "SO"
+            }
+          ],
+          "event": "KXNHLGAME-25NOV18CGYCHI",
+          "ticker": "KXNHLGAME-25NOV18CGYCHI-CGY",
+          "yes": "CGY",
+          "bid": 52.0,
+          "ask": 53.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 53.0,
+            "through": null,
+            "buyer": {
+              "id": "6fea6263-830c-6128-222c-c49fbf1148a9",
+              "ts": "2025-11-19T01:20:16.640632Z",
+              "size": "5.00",
+              "side": "yes",
+              "price": 53.0
+            }
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 53.0,
+            "through": null,
+            "buyer": {
+              "id": "6fea6263-830c-6128-222c-c49fbf1148a9",
+              "ts": "2025-11-19T01:20:16.640632Z",
+              "size": "5.00",
+              "side": "yes",
+              "price": 53.0
+            }
+          },
+          "window_end": 1763515260,
+          "prints": 1,
+          "yes_cash": 0.0,
+          "settled": "2025-11-19T05:03:58.429735Z"
+        },
+        {
+          "day": "2025-11-20",
+          "fixture": 2025020320,
+          "start": 1763683200,
+          "at": 1763682600,
+          "team": "MTL",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25NOV17MTLCBJ",
+              "settled": "2025-11-18T03:54:04.250797Z",
+              "winner": "CBJ",
+              "finish": "SO"
+            },
+            {
+              "event": "KXNHLGAME-25NOV19EDMWSH",
+              "settled": "2025-11-20T03:24:17.29297Z",
+              "winner": "WAS",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-25NOV20WSHMTL",
+          "ticker": "KXNHLGAME-25NOV20WSHMTL-MTL",
+          "yes": "MTL",
+          "bid": 54.0,
+          "ask": 55.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 55.0,
+            "through": null,
+            "buyer": null
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 55.0,
+            "through": null,
+            "buyer": null
+          },
+          "window_end": 1763682660,
+          "prints": 0,
+          "yes_cash": 0.0,
+          "settled": "2025-11-21T03:44:15.183343Z"
+        },
+        {
+          "day": "2025-11-20",
+          "fixture": 2025020327,
+          "start": 1763690400,
+          "at": 1763689800,
+          "team": "UTA",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25NOV18UTASJ",
+              "settled": "2025-11-19T06:29:04.432745Z",
+              "winner": "SJ",
+              "finish": "OT"
+            },
+            {
+              "event": "KXNHLGAME-25NOV18NYRVGK",
+              "settled": "2025-11-19T05:59:05.421183Z",
+              "winner": "VGK",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-25NOV20VGKUTA",
+          "ticker": "KXNHLGAME-25NOV20VGKUTA-UTA",
+          "yes": "UTA",
+          "bid": 49.0,
+          "ask": 50.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 50.0,
+            "through": null,
+            "buyer": {
+              "id": "cf31445d-19d0-5f02-eba7-b488c138ceb5",
+              "ts": "2025-11-21T01:50:02.499564Z",
+              "size": "8.00",
+              "side": "yes",
+              "price": 50.0
+            }
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 51.0,
+            "through": {
+              "id": "cf31445d-19d0-5f02-eba7-b488c138ceb5",
+              "ts": "2025-11-21T01:50:02.499564Z",
+              "size": "8.00",
+              "side": "yes",
+              "price": 50.0
+            },
+            "buyer": null
+          },
+          "window_end": 1763689860,
+          "prints": 1,
+          "yes_cash": 0.0,
+          "settled": "2025-11-21T05:29:08.219999Z"
+        },
+        {
+          "day": "2025-11-21",
+          "fixture": 2025020333,
+          "start": 1763773200,
+          "at": 1763772600,
+          "team": "CAR",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25NOV18CBJWPG",
+              "settled": "2025-11-19T04:19:14.387992Z",
+              "winner": "WPG",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-25NOV19CARMIN",
+              "settled": "2025-11-20T06:09:12.244895Z",
+              "winner": "MIN",
+              "finish": "SO"
+            }
+          ],
+          "event": "KXNHLGAME-25NOV21CARWPG",
+          "ticker": "KXNHLGAME-25NOV21CARWPG-CAR",
+          "yes": "CAR",
+          "bid": 60.0,
+          "ask": 61.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 61.0,
+            "through": null,
+            "buyer": null
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 61.0,
+            "through": null,
+            "buyer": null
+          },
+          "window_end": 1763772660,
+          "prints": 0,
+          "yes_cash": 100.0,
+          "settled": "2025-11-22T04:19:14.924094Z"
+        },
+        {
+          "day": "2025-11-22",
+          "fixture": 2025020336,
+          "start": 1763843400,
+          "at": 1763842800,
+          "team": "STL",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25NOV20NYIDET",
+              "settled": "2025-11-21T03:24:37.562709Z",
+              "winner": "NYI",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-25NOV20STLPHI",
+              "settled": "2025-11-21T03:24:31.183035Z",
+              "winner": "PHI",
+              "finish": "OT"
+            }
+          ],
+          "event": "KXNHLGAME-25NOV22STLNYI",
+          "ticker": "KXNHLGAME-25NOV22STLNYI-NYI",
+          "yes": "NYI",
+          "bid": 55.0,
+          "ask": 56.0,
+          "candidate": {
+            "side": "no",
+            "cap": 45.0,
+            "through": {
+              "id": "1ba2e48a-f239-4716-e4cf-1722c87f0091",
+              "ts": "2025-11-22T20:20:38.400359Z",
+              "size": "10.00",
+              "side": "yes",
+              "price": 44.0
+            },
+            "buyer": null
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 56.0,
+            "through": null,
+            "buyer": {
+              "id": "1ba2e48a-f239-4716-e4cf-1722c87f0091",
+              "ts": "2025-11-22T20:20:38.400359Z",
+              "size": "10.00",
+              "side": "yes",
+              "price": 56.0
+            }
+          },
+          "window_end": 1763842860,
+          "prints": 1,
+          "yes_cash": 0.0,
+          "settled": "2025-11-23T00:09:56.72512Z"
+        },
+        {
+          "day": "2025-11-22",
+          "fixture": 2025020338,
+          "start": 1763856000,
+          "at": 1763855400,
+          "team": "EDM",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25NOV20NJFLA",
+              "settled": "2025-11-21T03:24:31.242638Z",
+              "winner": "FLA",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-25NOV20EDMTB",
+              "settled": "2025-11-21T03:54:16.175457Z",
+              "winner": "TB",
+              "finish": "OT"
+            }
+          ],
+          "event": "KXNHLGAME-25NOV22EDMFLA",
+          "ticker": "KXNHLGAME-25NOV22EDMFLA-EDM",
+          "yes": "EDM",
+          "bid": 45.0,
+          "ask": 46.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 46.0,
+            "through": null,
+            "buyer": {
+              "id": "e6167c95-590c-7fed-2c12-36a3139e4489",
+              "ts": "2025-11-22T23:50:10.492151Z",
+              "size": "209.00",
+              "side": "yes",
+              "price": 46.0
+            }
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 55.0,
+            "through": {
+              "id": "e6167c95-590c-7fed-2c12-36a3139e4489",
+              "ts": "2025-11-22T23:50:10.492151Z",
+              "size": "209.00",
+              "side": "yes",
+              "price": 54.0
+            },
+            "buyer": null
+          },
+          "window_end": 1763855460,
+          "prints": 3,
+          "yes_cash": 100.0,
+          "settled": "2025-11-23T03:29:37.827511Z"
+        },
+        {
+          "day": "2025-11-24",
+          "fixture": 2025020358,
+          "start": 1764036000,
+          "at": 1764035400,
+          "team": "VGK",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25NOV22NYRUTA",
+              "settled": "2025-11-23T05:44:15.154561Z",
+              "winner": "UTA",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-25NOV22VGKANA",
+              "settled": "2025-11-23T06:19:09.133157Z",
+              "winner": "ANA",
+              "finish": "OT"
+            }
+          ],
+          "event": "KXNHLGAME-25NOV24VGKUTA",
+          "ticker": "KXNHLGAME-25NOV24VGKUTA-UTA",
+          "yes": "UTA",
+          "bid": 50.0,
+          "ask": 51.0,
+          "candidate": {
+            "side": "no",
+            "cap": 50.0,
+            "through": null,
+            "buyer": null
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 51.0,
+            "through": null,
+            "buyer": null
+          },
+          "window_end": 1764035460,
+          "prints": 0,
+          "yes_cash": 100.0,
+          "settled": "2025-11-25T05:19:24.083387Z"
+        },
+        {
+          "day": "2025-11-24",
+          "fixture": 2025020359,
+          "start": 1764036000,
+          "at": 1764035400,
+          "team": "LA",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25NOV21BOSLA",
+              "settled": "2025-11-22T06:59:08.798941Z",
+              "winner": "BOS",
+              "finish": "OT"
+            },
+            {
+              "event": "KXNHLGAME-25NOV22OTTSJ",
+              "settled": "2025-11-23T03:34:29.223Z",
+              "winner": "OTT",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-25NOV24OTTLA",
+          "ticker": "KXNHLGAME-25NOV24OTTLA-LA",
+          "yes": "LA",
+          "bid": 60.0,
+          "ask": 61.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 61.0,
+            "through": null,
+            "buyer": null
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 61.0,
+            "through": null,
+            "buyer": null
+          },
+          "window_end": 1764035460,
+          "prints": 0,
+          "yes_cash": 100.0,
+          "settled": "2025-11-25T05:19:24.148545Z"
+        },
+        {
+          "day": "2025-11-25",
+          "fixture": 2025020360,
+          "start": 1764122400,
+          "at": 1764121800,
+          "team": "DAL",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25NOV22EDMFLA",
+              "settled": "2025-11-23T03:29:37.827511Z",
+              "winner": "EDM",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-25NOV22DALCGY",
+              "settled": "2025-11-23T06:24:10.121306Z",
+              "winner": "CGY",
+              "finish": "SO"
+            }
+          ],
+          "event": "KXNHLGAME-25NOV25DALEDM",
+          "ticker": "KXNHLGAME-25NOV25DALEDM-DAL",
+          "yes": "DAL",
+          "bid": 44.0,
+          "ask": 46.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 46.0,
+            "through": null,
+            "buyer": {
+              "id": "0298b04b-ea3d-68f4-0de9-17cd9d318c21",
+              "ts": "2025-11-26T01:50:03.10044Z",
+              "size": "48.00",
+              "side": "yes",
+              "price": 46.0
+            }
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 56.0,
+            "through": {
+              "id": "0298b04b-ea3d-68f4-0de9-17cd9d318c21",
+              "ts": "2025-11-26T01:50:03.10044Z",
+              "size": "48.00",
+              "side": "yes",
+              "price": 54.0
+            },
+            "buyer": null
+          },
+          "window_end": 1764121860,
+          "prints": 8,
+          "yes_cash": 100.0,
+          "settled": "2025-11-26T05:29:09.188044Z"
+        },
+        {
+          "day": "2025-11-26",
+          "fixture": 2025020366,
+          "start": 1764201600,
+          "at": 1764201000,
+          "team": "PIT",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25NOV22SEAPIT",
+              "settled": "2025-11-23T03:19:22.232925Z",
+              "winner": "SEA",
+              "finish": "OT"
+            },
+            {
+              "event": "KXNHLGAME-25NOV23CARBUF",
+              "settled": "2025-11-23T21:24:48.108021Z",
+              "winner": "BUF",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-25NOV26BUFPIT",
+          "ticker": "KXNHLGAME-25NOV26BUFPIT-BUF",
+          "yes": "BUF",
+          "bid": 47.0,
+          "ask": 48.0,
+          "candidate": {
+            "side": "no",
+            "cap": 53.0,
+            "through": null,
+            "buyer": null
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 53.0,
+            "through": null,
+            "buyer": null
+          },
+          "window_end": 1764201060,
+          "prints": 0,
+          "yes_cash": 0.0,
+          "settled": "2025-11-27T03:14:43.218637Z"
+        },
+        {
+          "day": "2025-11-26",
+          "fixture": 2025020375,
+          "start": 1764212400,
+          "at": 1764211800,
+          "team": "SEA",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25NOV23SEANYI",
+              "settled": "2025-11-24T01:24:16.184789Z",
+              "winner": "NYI",
+              "finish": "SO"
+            },
+            {
+              "event": "KXNHLGAME-25NOV25DALEDM",
+              "settled": "2025-11-26T05:29:09.188044Z",
+              "winner": "DAL",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-25NOV26DALSEA",
+          "ticker": "KXNHLGAME-25NOV26DALSEA-DAL",
+          "yes": "DAL",
+          "bid": 53.0,
+          "ask": 55.0,
+          "candidate": {
+            "side": "no",
+            "cap": 47.0,
+            "through": null,
+            "buyer": null
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 55.0,
+            "through": null,
+            "buyer": null
+          },
+          "window_end": 1764211860,
+          "prints": 0,
+          "yes_cash": 100.0,
+          "settled": "2025-11-27T06:04:15.174808Z"
+        },
+        {
+          "day": "2025-11-28",
+          "fixture": 2025020383,
+          "start": 1764363600,
+          "at": 1764363000,
+          "team": "VGK",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25NOV26OTTVGK",
+              "settled": "2025-11-27T06:49:22.150648Z",
+              "winner": "OTT",
+              "finish": "SO"
+            },
+            {
+              "event": "KXNHLGAME-25NOV26MTLUTA",
+              "settled": "2025-11-27T05:54:09.153917Z",
+              "winner": "MTL",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-25NOV28MTLVGK",
+          "ticker": "KXNHLGAME-25NOV28MTLVGK-MTL",
+          "yes": "MTL",
+          "bid": 36.0,
+          "ask": 37.0,
+          "candidate": {
+            "side": "no",
+            "cap": 64.0,
+            "through": {
+              "id": "715d7b24-d271-74b2-ebb3-c1585ef1e084",
+              "ts": "2025-11-28T20:50:32.13187Z",
+              "size": "129.00",
+              "side": "yes",
+              "price": 63.0
+            },
+            "buyer": null
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 64.0,
+            "through": {
+              "id": "715d7b24-d271-74b2-ebb3-c1585ef1e084",
+              "ts": "2025-11-28T20:50:32.13187Z",
+              "size": "129.00",
+              "side": "yes",
+              "price": 63.0
+            },
+            "buyer": null
+          },
+          "window_end": 1764363060,
+          "prints": 2,
+          "yes_cash": 100.0,
+          "settled": "2025-11-29T00:24:38.150718Z"
+        },
+        {
+          "day": "2025-11-28",
+          "fixture": 2025020388,
+          "start": 1764374400,
+          "at": 1764373800,
+          "team": "CBJ",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25NOV26TORCBJ",
+              "settled": "2025-11-27T03:24:54.127756Z",
+              "winner": "TOR",
+              "finish": "OT"
+            },
+            {
+              "event": "KXNHLGAME-25NOV26BUFPIT",
+              "settled": "2025-11-27T03:14:43.218637Z",
+              "winner": "PIT",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-25NOV28PITCBJ",
+          "ticker": "KXNHLGAME-25NOV28PITCBJ-CBJ",
+          "yes": "CBJ",
+          "bid": 55.0,
+          "ask": 57.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 57.0,
+            "through": {
+              "id": "00cd33a3-a58a-5481-1f62-31c303a69639",
+              "ts": "2025-11-28T23:50:09.27916Z",
+              "size": "100.00",
+              "side": "no",
+              "price": 55.0
+            },
+            "buyer": null
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 57.0,
+            "through": {
+              "id": "00cd33a3-a58a-5481-1f62-31c303a69639",
+              "ts": "2025-11-28T23:50:09.27916Z",
+              "size": "100.00",
+              "side": "no",
+              "price": 55.0
+            },
+            "buyer": null
+          },
+          "window_end": 1764373860,
+          "prints": 1,
+          "yes_cash": 0.0,
+          "settled": "2025-11-29T03:14:11.095644Z"
+        },
+        {
+          "day": "2025-11-28",
+          "fixture": 2025020389,
+          "start": 1764378000,
+          "at": 1764377400,
+          "team": "CHI",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25NOV26MINCHI",
+              "settled": "2025-11-27T04:54:13.179641Z",
+              "winner": "MIN",
+              "finish": "OT"
+            },
+            {
+              "event": "KXNHLGAME-25NOV26NSHDET",
+              "settled": "2025-11-27T03:24:54.191741Z",
+              "winner": "NSH",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-25NOV28NSHCHI",
+          "ticker": "KXNHLGAME-25NOV28NSHCHI-CHI",
+          "yes": "CHI",
+          "bid": 46.0,
+          "ask": 47.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 47.0,
+            "through": null,
+            "buyer": {
+              "id": "bfed64de-6f4b-6b78-4389-5a19c5c8e540",
+              "ts": "2025-11-29T00:50:13.883873Z",
+              "size": "20.00",
+              "side": "yes",
+              "price": 47.0
+            }
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 54.0,
+            "through": {
+              "id": "bfed64de-6f4b-6b78-4389-5a19c5c8e540",
+              "ts": "2025-11-29T00:50:13.883873Z",
+              "size": "20.00",
+              "side": "yes",
+              "price": 53.0
+            },
+            "buyer": null
+          },
+          "window_end": 1764377460,
+          "prints": 4,
+          "yes_cash": 0.0,
+          "settled": "2025-11-29T04:04:17.125823Z"
+        },
+        {
+          "day": "2025-11-29",
+          "fixture": 2025020392,
+          "start": 1764446400,
+          "at": 1764445800,
+          "team": "COL",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25NOV28COLMIN",
+              "settled": "2025-11-28T23:54:51.048008Z",
+              "winner": "MIN",
+              "finish": "SO"
+            },
+            {
+              "event": "KXNHLGAME-25NOV28MTLVGK",
+              "settled": "2025-11-29T00:24:38.150718Z",
+              "winner": "MTL",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-25NOV29MTLCOL",
+          "ticker": "KXNHLGAME-25NOV29MTLCOL-COL",
+          "yes": "COL",
+          "bid": 70.0,
+          "ask": 71.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 71.0,
+            "through": null,
+            "buyer": {
+              "id": "f1ae8ca4-ae2e-6674-f680-ec545f012cc8",
+              "ts": "2025-11-29T19:50:58.701277Z",
+              "size": "13.00",
+              "side": "yes",
+              "price": 71.0
+            }
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 71.0,
+            "through": null,
+            "buyer": {
+              "id": "f1ae8ca4-ae2e-6674-f680-ec545f012cc8",
+              "ts": "2025-11-29T19:50:58.701277Z",
+              "size": "13.00",
+              "side": "yes",
+              "price": 71.0
+            }
+          },
+          "window_end": 1764445860,
+          "prints": 1,
+          "yes_cash": 100.0,
+          "settled": "2025-11-29T23:34:35.919322Z"
+        },
+        {
+          "day": "2025-11-30",
+          "fixture": 2025020402,
+          "start": 1764525600,
+          "at": 1764525000,
+          "team": "NYI",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25NOV28PHINYI",
+              "settled": "2025-11-29T00:19:37.152461Z",
+              "winner": "PHI",
+              "finish": "SO"
+            },
+            {
+              "event": "KXNHLGAME-25NOV28TORWSH",
+              "settled": "2025-11-29T01:29:21.712436Z",
+              "winner": "WAS",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-25NOV30WSHNYI",
+          "ticker": "KXNHLGAME-25NOV30WSHNYI-NYI",
+          "yes": "NYI",
+          "bid": 44.0,
+          "ask": 45.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 45.0,
+            "through": null,
+            "buyer": {
+              "id": "d9d7e528-eff4-6eb0-3ab2-1ef91e410952",
+              "ts": "2025-11-30T17:50:07.757911Z",
+              "size": "10.00",
+              "side": "yes",
+              "price": 45.0
+            }
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 56.0,
+            "through": {
+              "id": "d9d7e528-eff4-6eb0-3ab2-1ef91e410952",
+              "ts": "2025-11-30T17:50:07.757911Z",
+              "size": "10.00",
+              "side": "yes",
+              "price": 55.0
+            },
+            "buyer": null
+          },
+          "window_end": 1764525060,
+          "prints": 4,
+          "yes_cash": 0.0,
+          "settled": "2025-11-30T21:49:45.587208Z"
+        },
+        {
+          "day": "2025-12-02",
+          "fixture": 2025020417,
+          "start": 1764727200,
+          "at": 1764726600,
+          "team": "VAN",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25NOV29MTLCOL",
+              "settled": "2025-11-29T23:34:35.919322Z",
+              "winner": "COL",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-25NOV29VANLA",
+              "settled": "2025-11-30T06:34:02.041441Z",
+              "winner": "LA",
+              "finish": "OT"
+            }
+          ],
+          "event": "KXNHLGAME-25DEC02VANCOL",
+          "ticker": "KXNHLGAME-25DEC02VANCOL-COL",
+          "yes": "COL",
+          "bid": 75.0,
+          "ask": 76.0,
+          "candidate": {
+            "side": "no",
+            "cap": 25.0,
+            "through": null,
+            "buyer": null
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 76.0,
+            "through": null,
+            "buyer": null
+          },
+          "window_end": 1764726660,
+          "prints": 0,
+          "yes_cash": 100.0,
+          "settled": "2025-12-03T05:14:05.119589Z"
+        },
+        {
+          "day": "2025-12-02",
+          "fixture": 2025020418,
+          "start": 1764727200,
+          "at": 1764726600,
+          "team": "MIN",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25NOV29EDMSEA",
+              "settled": "2025-11-30T00:29:34.928604Z",
+              "winner": "EDM",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-25NOV29BUFMIN",
+              "settled": "2025-11-30T04:14:17.182495Z",
+              "winner": "BUF",
+              "finish": "SO"
+            }
+          ],
+          "event": "KXNHLGAME-25DEC02MINEDM",
+          "ticker": "KXNHLGAME-25DEC02MINEDM-EDM",
+          "yes": "EDM",
+          "bid": 57.0,
+          "ask": 58.0,
+          "candidate": {
+            "side": "no",
+            "cap": 43.0,
+            "through": null,
+            "buyer": null
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 58.0,
+            "through": null,
+            "buyer": null
+          },
+          "window_end": 1764726660,
+          "prints": 0,
+          "yes_cash": 0.0,
+          "settled": "2025-12-03T05:14:00.257037Z"
+        },
+        {
+          "day": "2025-12-07",
+          "fixture": 2025020458,
+          "start": 1765152000,
+          "at": 1765151400,
+          "team": "NYR",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25DEC06COLNYR",
+              "settled": "2025-12-06T21:24:50.384307Z",
+              "winner": "COL",
+              "finish": "OT"
+            },
+            {
+              "event": "KXNHLGAME-25DEC05VGKNJ",
+              "settled": "2025-12-06T03:19:42.47729Z",
+              "winner": "VGK",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-25DEC07VGKNYR",
+          "ticker": "KXNHLGAME-25DEC07VGKNYR-NYR",
+          "yes": "NYR",
+          "bid": 40.0,
+          "ask": 41.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 41.0,
+            "through": null,
+            "buyer": {
+              "id": "f633054a-12b2-4098-1993-9f0b6e282d25",
+              "ts": "2025-12-07T23:50:29.44722Z",
+              "size": "100.00",
+              "side": "yes",
+              "price": 41.0
+            }
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 60.0,
+            "through": {
+              "id": "f633054a-12b2-4098-1993-9f0b6e282d25",
+              "ts": "2025-12-07T23:50:29.44722Z",
+              "size": "100.00",
+              "side": "yes",
+              "price": 59.0
+            },
+            "buyer": null
+          },
+          "window_end": 1765151460,
+          "prints": 2,
+          "yes_cash": 0.0,
+          "settled": "2025-12-08T04:34:14.216063Z"
+        },
+        {
+          "day": "2025-12-09",
+          "fixture": 2025020470,
+          "start": 1765324800,
+          "at": 1765324200,
+          "team": "PIT",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25DEC07PITDAL",
+              "settled": "2025-12-08T02:14:23.292405Z",
+              "winner": "DAL",
+              "finish": "SO"
+            },
+            {
+              "event": "KXNHLGAME-25DEC07CHIANA",
+              "settled": "2025-12-08T04:19:35.270473Z",
+              "winner": "ANA",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-25DEC09ANAPIT",
+          "ticker": "KXNHLGAME-25DEC09ANAPIT-ANA",
+          "yes": "ANA",
+          "bid": 51.0,
+          "ask": 52.0,
+          "candidate": {
+            "side": "no",
+            "cap": 49.0,
+            "through": {
+              "id": "24ad6716-d695-68b2-6d68-1d231f793b42",
+              "ts": "2025-12-09T23:50:22.302682Z",
+              "size": "70.00",
+              "side": "yes",
+              "price": 48.0
+            },
+            "buyer": null
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 52.0,
+            "through": null,
+            "buyer": {
+              "id": "24ad6716-d695-68b2-6d68-1d231f793b42",
+              "ts": "2025-12-09T23:50:22.302682Z",
+              "size": "70.00",
+              "side": "yes",
+              "price": 52.0
+            }
+          },
+          "window_end": 1765324260,
+          "prints": 8,
+          "yes_cash": 100.0,
+          "settled": "2025-12-10T03:19:27.564067Z"
+        },
+        {
+          "day": "2025-12-11",
+          "fixture": 2025020483,
+          "start": 1765497600,
+          "at": 1765497000,
+          "team": "VGK",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25DEC09SJPHI",
+              "settled": "2025-12-10T03:09:43.551791Z",
+              "winner": "PHI",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-25DEC09VGKNYI",
+              "settled": "2025-12-10T03:34:05.574272Z",
+              "winner": "NYI",
+              "finish": "SO"
+            }
+          ],
+          "event": "KXNHLGAME-25DEC11VGKPHI",
+          "ticker": "KXNHLGAME-25DEC11VGKPHI-PHI",
+          "yes": "PHI",
+          "bid": 43.0,
+          "ask": 44.0,
+          "candidate": {
+            "side": "no",
+            "cap": 57.0,
+            "through": {
+              "id": "f18377ec-1d1b-4169-09c3-245e39d35ec0",
+              "ts": "2025-12-11T23:50:28.625178Z",
+              "size": "500.00",
+              "side": "yes",
+              "price": 56.0
+            },
+            "buyer": null
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 57.0,
+            "through": {
+              "id": "f18377ec-1d1b-4169-09c3-245e39d35ec0",
+              "ts": "2025-12-11T23:50:28.625178Z",
+              "size": "500.00",
+              "side": "yes",
+              "price": 56.0
+            },
+            "buyer": null
+          },
+          "window_end": 1765497060,
+          "prints": 3,
+          "yes_cash": 0.0,
+          "settled": "2025-12-12T03:46:14.205629Z"
+        },
+        {
+          "day": "2025-12-11",
+          "fixture": 2025020491,
+          "start": 1765504800,
+          "at": 1765504200,
+          "team": "EDM",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25DEC09BUFEDM",
+              "settled": "2025-12-10T05:54:14.5766Z",
+              "winner": "BUF",
+              "finish": "OT"
+            },
+            {
+              "event": "KXNHLGAME-25DEC10DETCGY",
+              "settled": "2025-12-11T05:10:31.627793Z",
+              "winner": "DET",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-25DEC11DETEDM",
+          "ticker": "KXNHLGAME-25DEC11DETEDM-DET",
+          "yes": "DET",
+          "bid": 37.0,
+          "ask": 39.0,
+          "candidate": {
+            "side": "no",
+            "cap": 63.0,
+            "through": {
+              "id": "dcefcd8c-1322-5cf6-6e90-1395ba1d6ca7",
+              "ts": "2025-12-12T01:50:10.627888Z",
+              "size": "100.00",
+              "side": "yes",
+              "price": 61.0
+            },
+            "buyer": null
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 63.0,
+            "through": {
+              "id": "dcefcd8c-1322-5cf6-6e90-1395ba1d6ca7",
+              "ts": "2025-12-12T01:50:10.627888Z",
+              "size": "100.00",
+              "side": "yes",
+              "price": 61.0
+            },
+            "buyer": null
+          },
+          "window_end": 1765504260,
+          "prints": 1,
+          "yes_cash": 0.0,
+          "settled": "2025-12-12T05:04:22.306784Z"
+        },
+        {
+          "day": "2025-12-11",
+          "fixture": 2025020490,
+          "start": 1765506600,
+          "at": 1765506000,
+          "team": "COL",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25DEC09COLNSH",
+              "settled": "2025-12-10T06:43:59.700634Z",
+              "winner": "NSH",
+              "finish": "SO"
+            },
+            {
+              "event": "KXNHLGAME-25DEC10FLAUTA",
+              "settled": "2025-12-11T05:24:18.644001Z",
+              "winner": "FLA",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-25DEC11FLACOL",
+          "ticker": "KXNHLGAME-25DEC11FLACOL-COL",
+          "yes": "COL",
+          "bid": 68.0,
+          "ask": 69.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 69.0,
+            "through": null,
+            "buyer": {
+              "id": "f7cd6824-d2df-6ccf-43df-45c39085f64e",
+              "ts": "2025-12-12T02:20:07.835424Z",
+              "size": "229.00",
+              "side": "yes",
+              "price": 69.0
+            }
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 69.0,
+            "through": null,
+            "buyer": {
+              "id": "f7cd6824-d2df-6ccf-43df-45c39085f64e",
+              "ts": "2025-12-12T02:20:07.835424Z",
+              "size": "229.00",
+              "side": "yes",
+              "price": 69.0
+            }
+          },
+          "window_end": 1765506060,
+          "prints": 2,
+          "yes_cash": 100.0,
+          "settled": "2025-12-12T06:19:21.693713Z"
+        },
+        {
+          "day": "2025-12-13",
+          "fixture": 2025020499,
+          "start": 1765670400,
+          "at": 1765669800,
+          "team": "TOR",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25DEC11SJTOR",
+              "settled": "2025-12-12T03:46:20.700558Z",
+              "winner": "SJ",
+              "finish": "OT"
+            },
+            {
+              "event": "KXNHLGAME-25DEC11DETEDM",
+              "settled": "2025-12-12T05:04:22.306784Z",
+              "winner": "EDM",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-25DEC13EDMTOR",
+          "ticker": "KXNHLGAME-25DEC13EDMTOR-EDM",
+          "yes": "EDM",
+          "bid": 55.0,
+          "ask": 56.0,
+          "candidate": {
+            "side": "no",
+            "cap": 45.0,
+            "through": {
+              "id": "17a9dda8-2246-47f8-6754-aee02ad8522e",
+              "ts": "2025-12-13T23:50:26.373505Z",
+              "size": "13.00",
+              "side": "yes",
+              "price": 44.0
+            },
+            "buyer": null
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 56.0,
+            "through": null,
+            "buyer": {
+              "id": "17a9dda8-2246-47f8-6754-aee02ad8522e",
+              "ts": "2025-12-13T23:50:26.373505Z",
+              "size": "13.00",
+              "side": "yes",
+              "price": 56.0
+            }
+          },
+          "window_end": 1765669860,
+          "prints": 6,
+          "yes_cash": 100.0,
+          "settled": "2025-12-14T03:24:44.260346Z"
+        },
+        {
+          "day": "2025-12-14",
+          "fixture": 2025020509,
+          "start": 1765742400,
+          "at": 1765741800,
+          "team": "PIT",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25DEC13SJPIT",
+              "settled": "2025-12-14T00:24:44.361319Z",
+              "winner": "SJ",
+              "finish": "OT"
+            },
+            {
+              "event": "KXNHLGAME-25DEC12SEAUTA",
+              "settled": "2025-12-13T05:44:13.444692Z",
+              "winner": "UTA",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-25DEC14UTAPIT",
+          "ticker": "KXNHLGAME-25DEC14UTAPIT-PIT",
+          "yes": "PIT",
+          "bid": 45.0,
+          "ask": 47.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 47.0,
+            "through": null,
+            "buyer": null
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 55.0,
+            "through": null,
+            "buyer": null
+          },
+          "window_end": 1765741860,
+          "prints": 0,
+          "yes_cash": 0.0,
+          "settled": "2025-12-15T00:50:15.024705Z"
+        },
+        {
+          "day": "2025-12-14",
+          "fixture": 2025020512,
+          "start": 1765756800,
+          "at": 1765756200,
+          "team": "MTL",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25DEC13MTLNYR",
+              "settled": "2025-12-14T03:59:39.276796Z",
+              "winner": "NYR",
+              "finish": "OT"
+            },
+            {
+              "event": "KXNHLGAME-25DEC13EDMTOR",
+              "settled": "2025-12-14T03:24:44.260346Z",
+              "winner": "EDM",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-25DEC14EDMMTL",
+          "ticker": "KXNHLGAME-25DEC14EDMMTL-EDM",
+          "yes": "EDM",
+          "bid": 56.0,
+          "ask": 57.0,
+          "candidate": {
+            "side": "no",
+            "cap": 44.0,
+            "through": null,
+            "buyer": null
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 57.0,
+            "through": null,
+            "buyer": null
+          },
+          "window_end": 1765756260,
+          "prints": 0,
+          "yes_cash": 0.0,
+          "settled": "2025-12-15T03:24:14.850517Z"
+        },
+        {
+          "day": "2025-12-15",
+          "fixture": 2025020514,
+          "start": 1765843200,
+          "at": 1765842600,
+          "team": "TB",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25DEC13TBNYI",
+              "settled": "2025-12-14T00:20:02.594402Z",
+              "winner": "NYI",
+              "finish": "SO"
+            },
+            {
+              "event": "KXNHLGAME-25DEC13FLADAL",
+              "settled": "2025-12-14T04:19:32.809548Z",
+              "winner": "FLA",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-25DEC15FLATB",
+          "ticker": "KXNHLGAME-25DEC15FLATB-FLA",
+          "yes": "FLA",
+          "bid": 47.0,
+          "ask": 48.0,
+          "candidate": {
+            "side": "no",
+            "cap": 53.0,
+            "through": {
+              "id": "635f1460-8319-77d8-e25d-e79aa4000725",
+              "ts": "2025-12-15T23:50:16.542875Z",
+              "size": "10.00",
+              "side": "yes",
+              "price": 52.0
+            },
+            "buyer": null
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 53.0,
+            "through": {
+              "id": "635f1460-8319-77d8-e25d-e79aa4000725",
+              "ts": "2025-12-15T23:50:16.542875Z",
+              "size": "10.00",
+              "side": "yes",
+              "price": 52.0
+            },
+            "buyer": null
+          },
+          "window_end": 1765842660,
+          "prints": 6,
+          "yes_cash": 100.0,
+          "settled": "2025-12-16T03:24:42.001113Z"
+        },
+        {
+          "day": "2025-12-16",
+          "fixture": 2025020521,
+          "start": 1765929600,
+          "at": 1765929000,
+          "team": "PHI",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25DEC14EDMMTL",
+              "settled": "2025-12-15T03:24:14.850517Z",
+              "winner": "MTL",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-25DEC14PHICAR",
+              "settled": "2025-12-15T01:48:33.333112Z",
+              "winner": "CAR",
+              "finish": "SO"
+            }
+          ],
+          "event": "KXNHLGAME-25DEC16PHIMTL",
+          "ticker": "KXNHLGAME-25DEC16PHIMTL-MTL",
+          "yes": "MTL",
+          "bid": 52.0,
+          "ask": 54.0,
+          "candidate": {
+            "side": "no",
+            "cap": 48.0,
+            "through": {
+              "id": "723a3c94-e224-5da2-ea57-c321dc7ff74b",
+              "ts": "2025-12-16T23:50:09.29256Z",
+              "size": "444.00",
+              "side": "yes",
+              "price": 46.0
+            },
+            "buyer": null
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 54.0,
+            "through": null,
+            "buyer": {
+              "id": "723a3c94-e224-5da2-ea57-c321dc7ff74b",
+              "ts": "2025-12-16T23:50:09.29256Z",
+              "size": "444.00",
+              "side": "yes",
+              "price": 54.0
+            }
+          },
+          "window_end": 1765929060,
+          "prints": 3,
+          "yes_cash": 0.0,
+          "settled": "2025-12-17T03:29:31.351871Z"
+        },
+        {
+          "day": "2025-12-19",
+          "fixture": 2025020548,
+          "start": 1766199600,
+          "at": 1766199000,
+          "team": "ANA",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25DEC16ANACBJ",
+              "settled": "2025-12-17T03:44:27.988501Z",
+              "winner": "CBJ",
+              "finish": "OT"
+            },
+            {
+              "event": "KXNHLGAME-25DEC18DALSJ",
+              "settled": "2025-12-19T06:24:11.291108Z",
+              "winner": "DAL",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-25DEC19DALANA",
+          "ticker": "KXNHLGAME-25DEC19DALANA-ANA",
+          "yes": "ANA",
+          "bid": 51.0,
+          "ask": 53.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 53.0,
+            "through": null,
+            "buyer": {
+              "id": "d43b1f0a-543d-6111-dffa-bc23867a92c1",
+              "ts": "2025-12-20T02:50:02.805683Z",
+              "size": "182.00",
+              "side": "yes",
+              "price": 53.0
+            }
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 53.0,
+            "through": null,
+            "buyer": {
+              "id": "d43b1f0a-543d-6111-dffa-bc23867a92c1",
+              "ts": "2025-12-20T02:50:02.805683Z",
+              "size": "182.00",
+              "side": "yes",
+              "price": 53.0
+            }
+          },
+          "window_end": 1766199060,
+          "prints": 4,
+          "yes_cash": 0.0,
+          "settled": "2025-12-20T07:19:31.28669Z"
+        },
+        {
+          "day": "2025-12-20",
+          "fixture": 2025020559,
+          "start": 1766286000,
+          "at": 1766285400,
+          "team": "VGK",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25DEC18SEACGY",
+              "settled": "2025-12-19T05:14:41.218663Z",
+              "winner": "CGY",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-25DEC17NJVGK",
+              "settled": "2025-12-18T06:34:30.672853Z",
+              "winner": "NJ",
+              "finish": "SO"
+            }
+          ],
+          "event": "KXNHLGAME-25DEC20VGKCGY",
+          "ticker": "KXNHLGAME-25DEC20VGKCGY-CGY",
+          "yes": "CGY",
+          "bid": 45.0,
+          "ask": 47.0,
+          "candidate": {
+            "side": "no",
+            "cap": 55.0,
+            "through": null,
+            "buyer": null
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 55.0,
+            "through": null,
+            "buyer": null
+          },
+          "window_end": 1766285460,
+          "prints": 0,
+          "yes_cash": 100.0,
+          "settled": "2025-12-21T06:29:19.252995Z"
+        },
+        {
+          "day": "2025-12-21",
+          "fixture": 2025020564,
+          "start": 1766361600,
+          "at": 1766361000,
+          "team": "BOS",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25DEC20VANBOS",
+              "settled": "2025-12-21T03:39:29.080124Z",
+              "winner": "VAN",
+              "finish": "SO"
+            },
+            {
+              "event": "KXNHLGAME-25DEC20CHIOTT",
+              "settled": "2025-12-21T00:10:09.165369Z",
+              "winner": "OTT",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-25DEC21OTTBOS",
+          "ticker": "KXNHLGAME-25DEC21OTTBOS-BOS",
+          "yes": "BOS",
+          "bid": 43.0,
+          "ask": 44.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 44.0,
+            "through": null,
+            "buyer": {
+              "id": "88612f41-37e5-41bc-9a72-05b87256a31b",
+              "ts": "2025-12-21T23:50:53.519797Z",
+              "size": "1.00",
+              "side": "yes",
+              "price": 44.0
+            }
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 57.0,
+            "through": {
+              "id": "88612f41-37e5-41bc-9a72-05b87256a31b",
+              "ts": "2025-12-21T23:50:53.519797Z",
+              "size": "1.00",
+              "side": "yes",
+              "price": 56.0
+            },
+            "buyer": null
+          },
+          "window_end": 1766361060,
+          "prints": 1,
+          "yes_cash": 0.0,
+          "settled": "2025-12-22T04:39:29.183353Z"
+        },
+        {
+          "day": "2025-12-27",
+          "fixture": 2025020590,
+          "start": 1766880000,
+          "at": 1766879400,
+          "team": "OTT",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25DEC23PITTOR",
+              "settled": "2025-12-24T00:29:59.634079Z",
+              "winner": "TOR",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-25DEC23BUFOTT",
+              "settled": "2025-12-24T03:39:39.630725Z",
+              "winner": "BUF",
+              "finish": "OT"
+            }
+          ],
+          "event": "KXNHLGAME-25DEC27OTTTOR",
+          "ticker": "KXNHLGAME-25DEC27OTTTOR-OTT",
+          "yes": "OTT",
+          "bid": 55.0,
+          "ask": 56.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 56.0,
+            "through": null,
+            "buyer": {
+              "id": "512532a7-afa2-5607-bedd-e0b45ca4f802",
+              "ts": "2025-12-27T23:50:20.185542Z",
+              "size": "103.00",
+              "side": "yes",
+              "price": 56.0
+            }
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 56.0,
+            "through": null,
+            "buyer": {
+              "id": "512532a7-afa2-5607-bedd-e0b45ca4f802",
+              "ts": "2025-12-27T23:50:20.185542Z",
+              "size": "103.00",
+              "side": "yes",
+              "price": 56.0
+            }
+          },
+          "window_end": 1766879460,
+          "prints": 2,
+          "yes_cash": 0.0,
+          "settled": "2025-12-28T03:25:01.683519Z"
+        },
+        {
+          "day": "2025-12-30",
+          "fixture": 2025020618,
+          "start": 1767139200,
+          "at": 1767138600,
+          "team": "MTL",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25DEC29WSHFLA",
+              "settled": "2025-12-30T03:25:01.719573Z",
+              "winner": "FLA",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-25DEC28MTLTB",
+              "settled": "2025-12-29T01:34:02.385005Z",
+              "winner": "TB",
+              "finish": "SO"
+            }
+          ],
+          "event": "KXNHLGAME-25DEC30MTLFLA",
+          "ticker": "KXNHLGAME-25DEC30MTLFLA-FLA",
+          "yes": "FLA",
+          "bid": 53.0,
+          "ask": 54.0,
+          "candidate": {
+            "side": "no",
+            "cap": 47.0,
+            "through": {
+              "id": "80288875-aa4d-6f65-dda4-facd8a9ecc5d",
+              "ts": "2025-12-30T23:50:08.661136Z",
+              "size": "7.00",
+              "side": "yes",
+              "price": 46.0
+            },
+            "buyer": null
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 54.0,
+            "through": null,
+            "buyer": {
+              "id": "80288875-aa4d-6f65-dda4-facd8a9ecc5d",
+              "ts": "2025-12-30T23:50:08.661136Z",
+              "size": "7.00",
+              "side": "yes",
+              "price": 54.0
+            }
+          },
+          "window_end": 1767138660,
+          "prints": 6,
+          "yes_cash": 0.0,
+          "settled": "2025-12-31T03:39:31.729111Z"
+        },
+        {
+          "day": "2025-12-31",
+          "fixture": 2025020628,
+          "start": 1767229200,
+          "at": 1767228600,
+          "team": "DAL",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25DEC27CHIDAL",
+              "settled": "2025-12-28T04:29:32.613019Z",
+              "winner": "CHI",
+              "finish": "SO"
+            },
+            {
+              "event": "KXNHLGAME-25DEC29BUFSTL",
+              "settled": "2025-12-30T04:24:21.569259Z",
+              "winner": "BUF",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-25DEC31BUFDAL",
+          "ticker": "KXNHLGAME-25DEC31BUFDAL-BUF",
+          "yes": "BUF",
+          "bid": 42.0,
+          "ask": 43.0,
+          "candidate": {
+            "side": "no",
+            "cap": 58.0,
+            "through": {
+              "id": "5abdc183-7423-7aca-0d2f-64c52882c1a3",
+              "ts": "2026-01-01T00:50:18.603947Z",
+              "size": "33.00",
+              "side": "yes",
+              "price": 57.0
+            },
+            "buyer": null
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 58.0,
+            "through": {
+              "id": "5abdc183-7423-7aca-0d2f-64c52882c1a3",
+              "ts": "2026-01-01T00:50:18.603947Z",
+              "size": "33.00",
+              "side": "yes",
+              "price": 57.0
+            },
+            "buyer": null
+          },
+          "window_end": 1767228660,
+          "prints": 3,
+          "yes_cash": 100.0,
+          "settled": "2026-01-01T04:09:46.426625Z"
+        },
+        {
+          "day": "2025-12-31",
+          "fixture": 2025020631,
+          "start": 1767234600,
+          "at": 1767234000,
+          "team": "BOS",
+          "prior": [
+            {
+              "event": "KXNHLGAME-25DEC29EDMWPG",
+              "settled": "2025-12-30T03:50:15.632745Z",
+              "winner": "EDM",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-25DEC29BOSCGY",
+              "settled": "2025-12-30T05:24:41.624519Z",
+              "winner": "CGY",
+              "finish": "OT"
+            }
+          ],
+          "event": "KXNHLGAME-25DEC31BOSEDM",
+          "ticker": "KXNHLGAME-25DEC31BOSEDM-BOS",
+          "yes": "BOS",
+          "bid": 37.0,
+          "ask": 38.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 38.0,
+            "through": {
+              "id": "289feaf7-1cc2-47ef-148f-db6bd36698f1",
+              "ts": "2026-01-01T02:20:09.386572Z",
+              "size": "15.00",
+              "side": "no",
+              "price": 37.0
+            },
+            "buyer": {
+              "id": "ff2f8388-599a-417c-21a8-72c18227f24b",
+              "ts": "2026-01-01T02:20:10.863355Z",
+              "size": "10.00",
+              "side": "yes",
+              "price": 38.0
+            }
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 63.0,
+            "through": {
+              "id": "ff2f8388-599a-417c-21a8-72c18227f24b",
+              "ts": "2026-01-01T02:20:10.863355Z",
+              "size": "10.00",
+              "side": "yes",
+              "price": 62.0
+            },
+            "buyer": {
+              "id": "289feaf7-1cc2-47ef-148f-db6bd36698f1",
+              "ts": "2026-01-01T02:20:09.386572Z",
+              "size": "15.00",
+              "side": "no",
+              "price": 63.0
+            }
+          },
+          "window_end": 1767234060,
+          "prints": 5,
+          "yes_cash": 100.0,
+          "settled": "2026-01-01T05:59:16.458226Z"
+        }
+      ]
+    },
+    "spring_2026": {
+      "coverage": {
+        "scheduled_games": 125,
+        "matched_games": 125
+      },
+      "games": [
+        {
+          "day": "2026-04-01",
+          "fixture": 2025021190,
+          "start": 1775091600,
+          "at": 1775091000,
+          "team": "ANA",
+          "prior": [
+            {
+              "event": "KXNHLGAME-26MAR30STLSJ",
+              "settled": "2026-03-31T05:02:08.365562Z",
+              "winner": "SJ",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-26MAR30TORANA",
+              "settled": "2026-03-31T06:06:38.277131Z",
+              "winner": "TOR",
+              "finish": "OT"
+            }
+          ],
+          "event": "KXNHLGAME-26APR01ANASJ",
+          "ticker": "KXNHLGAME-26APR01ANASJ-ANA",
+          "yes": "ANA",
+          "bid": 49.0,
+          "ask": 50.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 50.0,
+            "through": null,
+            "buyer": {
+              "id": "4821fe26-9322-4727-d33d-eb42d31a8cc0",
+              "ts": "2026-04-02T00:50:11.193644Z",
+              "size": "17.00",
+              "side": "yes",
+              "price": 50.0
+            }
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 51.0,
+            "through": {
+              "id": "4821fe26-9322-4727-d33d-eb42d31a8cc0",
+              "ts": "2026-04-02T00:50:11.193644Z",
+              "size": "17.00",
+              "side": "yes",
+              "price": 50.0
+            },
+            "buyer": null
+          },
+          "window_end": 1775091060,
+          "prints": 8,
+          "yes_cash": 0.0,
+          "settled": "2026-04-02T04:06:17.951993Z"
+        },
+        {
+          "day": "2026-04-02",
+          "fixture": 2025021200,
+          "start": 1775178000,
+          "at": 1775177400,
+          "team": "CHI",
+          "prior": [
+            {
+              "event": "KXNHLGAME-26MAR31SEAEDM",
+              "settled": "2026-04-01T03:46:38.001288Z",
+              "winner": "EDM",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-26MAR31WPGCHI",
+              "settled": "2026-04-01T03:21:57.957781Z",
+              "winner": "WPG",
+              "finish": "OT"
+            }
+          ],
+          "event": "KXNHLGAME-26APR02CHIEDM",
+          "ticker": "KXNHLGAME-26APR02CHIEDM-CHI",
+          "yes": "CHI",
+          "bid": 34.0,
+          "ask": 35.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 35.0,
+            "through": {
+              "id": "86acc700-573b-71ba-a53e-8907b634bac9",
+              "ts": "2026-04-03T00:50:11.203414Z",
+              "size": "1.00",
+              "side": "no",
+              "price": 34.0
+            },
+            "buyer": {
+              "id": "27f296e6-c166-73b4-3346-463dad6c2239",
+              "ts": "2026-04-03T00:50:18.429565Z",
+              "size": "405.00",
+              "side": "yes",
+              "price": 35.0
+            }
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 66.0,
+            "through": {
+              "id": "27f296e6-c166-73b4-3346-463dad6c2239",
+              "ts": "2026-04-03T00:50:18.429565Z",
+              "size": "405.00",
+              "side": "yes",
+              "price": 65.0
+            },
+            "buyer": {
+              "id": "86acc700-573b-71ba-a53e-8907b634bac9",
+              "ts": "2026-04-03T00:50:11.203414Z",
+              "size": "1.00",
+              "side": "no",
+              "price": 66.0
+            }
+          },
+          "window_end": 1775177460,
+          "prints": 4,
+          "yes_cash": 0.0,
+          "settled": "2026-04-03T04:06:23.602325Z"
+        },
+        {
+          "day": "2026-04-08",
+          "fixture": 2025021246,
+          "start": 1775700000,
+          "at": 1775699400,
+          "team": "EDM",
+          "prior": [
+            {
+              "event": "KXNHLGAME-26APR06CHISJ",
+              "settled": "2026-04-07T05:02:11.377396Z",
+              "winner": "SJ",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-26APR07EDMUTA",
+              "settled": "2026-04-08T04:32:12.368447Z",
+              "winner": "UTA",
+              "finish": "OT"
+            }
+          ],
+          "event": "KXNHLGAME-26APR08EDMSJ",
+          "ticker": "KXNHLGAME-26APR08EDMSJ-EDM",
+          "yes": "EDM",
+          "bid": 49.0,
+          "ask": 50.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 50.0,
+            "through": null,
+            "buyer": {
+              "id": "52e81632-79e0-7091-6ea0-2a97478462f7",
+              "ts": "2026-04-09T01:50:02.392492Z",
+              "size": "107.00",
+              "side": "yes",
+              "price": 50.0
+            }
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 51.0,
+            "through": {
+              "id": "52e81632-79e0-7091-6ea0-2a97478462f7",
+              "ts": "2026-04-09T01:50:02.392492Z",
+              "size": "107.00",
+              "side": "yes",
+              "price": 50.0
+            },
+            "buyer": null
+          },
+          "window_end": 1775699460,
+          "prints": 11,
+          "yes_cash": 100.0,
+          "settled": "2026-04-09T04:52:12.748639Z"
+        },
+        {
+          "day": "2026-04-09",
+          "fixture": 2025021249,
+          "start": 1775775600,
+          "at": 1775775000,
+          "team": "FLA",
+          "prior": [
+            {
+              "event": "KXNHLGAME-26APR07TBOTT",
+              "settled": "2026-04-08T02:12:03.754933Z",
+              "winner": "OTT",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-26APR07FLAMTL",
+              "settled": "2026-04-08T02:16:42.409445Z",
+              "winner": "MTL",
+              "finish": "SO"
+            }
+          ],
+          "event": "KXNHLGAME-26APR09FLAOTT",
+          "ticker": "KXNHLGAME-26APR09FLAOTT-FLA",
+          "yes": "FLA",
+          "bid": 22.0,
+          "ask": 23.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 23.0,
+            "through": null,
+            "buyer": null
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 78.0,
+            "through": null,
+            "buyer": null
+          },
+          "window_end": 1775775060,
+          "prints": 0,
+          "yes_cash": 0.0,
+          "settled": "2026-04-10T02:22:14.533883Z"
+        },
+        {
+          "day": "2026-04-09",
+          "fixture": 2025021250,
+          "start": 1775775600,
+          "at": 1775775000,
+          "team": "DET",
+          "prior": [
+            {
+              "event": "KXNHLGAME-26APR07CBJDET",
+              "settled": "2026-04-08T02:22:12.360662Z",
+              "winner": "CBJ",
+              "finish": "SO"
+            },
+            {
+              "event": "KXNHLGAME-26APR07PHINJ",
+              "settled": "2026-04-08T02:02:52.472879Z",
+              "winner": "PHI",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-26APR09PHIDET",
+          "ticker": "KXNHLGAME-26APR09PHIDET-DET",
+          "yes": "DET",
+          "bid": 52.0,
+          "ask": 53.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 53.0,
+            "through": null,
+            "buyer": null
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 53.0,
+            "through": null,
+            "buyer": null
+          },
+          "window_end": 1775775060,
+          "prints": 0,
+          "yes_cash": 100.0,
+          "settled": "2026-04-10T02:52:04.616242Z"
+        },
+        {
+          "day": "2026-04-09",
+          "fixture": 2025021256,
+          "start": 1775782800,
+          "at": 1775782200,
+          "team": "CGY",
+          "prior": [
+            {
+              "event": "KXNHLGAME-26APR07COLSTL",
+              "settled": "2026-04-08T02:56:22.366321Z",
+              "winner": "COL",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-26APR07CGYDAL",
+              "settled": "2026-04-08T03:12:08.02368Z",
+              "winner": "DAL",
+              "finish": "OT"
+            }
+          ],
+          "event": "KXNHLGAME-26APR09CGYCOL",
+          "ticker": "KXNHLGAME-26APR09CGYCOL-CGY",
+          "yes": "CGY",
+          "bid": 25.0,
+          "ask": 26.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 26.0,
+            "through": null,
+            "buyer": null
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 75.0,
+            "through": null,
+            "buyer": null
+          },
+          "window_end": 1775782260,
+          "prints": 0,
+          "yes_cash": 0.0,
+          "settled": "2026-04-10T04:06:34.555025Z"
+        },
+        {
+          "day": "2026-04-11",
+          "fixture": 2025021274,
+          "start": 1775952000,
+          "at": 1775951400,
+          "team": "VGK",
+          "prior": [
+            {
+              "event": "KXNHLGAME-26APR09CGYCOL",
+              "settled": "2026-04-10T04:06:34.555025Z",
+              "winner": "COL",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-26APR09VGKSEA",
+              "settled": "2026-04-10T05:26:44.561484Z",
+              "winner": "SEA",
+              "finish": "SO"
+            }
+          ],
+          "event": "KXNHLGAME-26APR11VGKCOL",
+          "ticker": "KXNHLGAME-26APR11VGKCOL-COL",
+          "yes": "COL",
+          "bid": 55.0,
+          "ask": 56.0,
+          "candidate": {
+            "side": "no",
+            "cap": 45.0,
+            "through": {
+              "id": "687d1d5f-7532-7b8c-3361-1719c3e81fa6",
+              "ts": "2026-04-11T23:50:03.356855Z",
+              "size": "103.00",
+              "side": "yes",
+              "price": 44.0
+            },
+            "buyer": null
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 56.0,
+            "through": null,
+            "buyer": {
+              "id": "687d1d5f-7532-7b8c-3361-1719c3e81fa6",
+              "ts": "2026-04-11T23:50:03.356855Z",
+              "size": "103.00",
+              "side": "yes",
+              "price": 56.0
+            }
+          },
+          "window_end": 1775951460,
+          "prints": 8,
+          "yes_cash": 0.0,
+          "settled": "2026-04-12T03:26:39.9859Z"
+        },
+        {
+          "day": "2026-04-13",
+          "fixture": 2025021287,
+          "start": 1776124800,
+          "at": 1776124200,
+          "team": "SJ",
+          "prior": [
+            {
+              "event": "KXNHLGAME-26APR11MINNSH",
+              "settled": "2026-04-12T00:02:39.958369Z",
+              "winner": "NSH",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-26APR11VANSJ",
+              "settled": "2026-04-12T05:21:49.974205Z",
+              "winner": "VAN",
+              "finish": "SO"
+            }
+          ],
+          "event": "KXNHLGAME-26APR13SJNSH",
+          "ticker": "KXNHLGAME-26APR13SJNSH-NSH",
+          "yes": "NSH",
+          "bid": 56.0,
+          "ask": 57.0,
+          "candidate": {
+            "side": "no",
+            "cap": 44.0,
+            "through": null,
+            "buyer": null
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 57.0,
+            "through": null,
+            "buyer": null
+          },
+          "window_end": 1776124260,
+          "prints": 0,
+          "yes_cash": 0.0,
+          "settled": "2026-04-14T02:56:29.95065Z"
+        },
+        {
+          "day": "2026-04-15",
+          "fixture": 2025021303,
+          "start": 1776294000,
+          "at": 1776293400,
+          "team": "DET",
+          "prior": [
+            {
+              "event": "KXNHLGAME-26APR13NYRFLA",
+              "settled": "2026-04-14T02:21:59.901791Z",
+              "winner": "FLA",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-26APR13DETTB",
+              "settled": "2026-04-14T02:46:49.962979Z",
+              "winner": "TB",
+              "finish": "OT"
+            }
+          ],
+          "event": "KXNHLGAME-26APR15DETFLA",
+          "ticker": "KXNHLGAME-26APR15DETFLA-DET",
+          "yes": "DET",
+          "bid": 62.0,
+          "ask": 63.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 63.0,
+            "through": null,
+            "buyer": {
+              "id": "77a156d9-fe22-7d5f-e42b-7351f21297a0",
+              "ts": "2026-04-15T22:50:25.812741Z",
+              "size": "1.00",
+              "side": "yes",
+              "price": 63.0
+            }
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 63.0,
+            "through": null,
+            "buyer": {
+              "id": "77a156d9-fe22-7d5f-e42b-7351f21297a0",
+              "ts": "2026-04-15T22:50:25.812741Z",
+              "size": "1.00",
+              "side": "yes",
+              "price": 63.0
+            }
+          },
+          "window_end": 1776293460,
+          "prints": 2,
+          "yes_cash": 0.0,
+          "settled": "2026-04-16T02:02:40.074264Z"
+        }
+      ]
+    },
+    "autumn_2026": {
+      "coverage": {
+        "scheduled_games": 140,
+        "matched_games": 140
+      },
+      "games": [
+        {
+          "day": "2026-10-04",
+          "fixture": 2026020037,
+          "start": 1791158400,
+          "at": 1791157800,
+          "team": "FLA",
+          "prior": [
+            {
+              "event": "KXNHLGAME-26OCT02ANAVGK",
+              "settled": "2026-10-03T04:45:07.155847Z",
+              "winner": "ANA",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-26OCT01FLASJ",
+              "settled": "2026-10-02T04:57:14.011837Z",
+              "winner": "SJ",
+              "finish": "OT"
+            }
+          ],
+          "event": "KXNHLGAME-26OCT04FLAANA",
+          "ticker": "KXNHLGAME-26OCT04FLAANA-ANA",
+          "yes": "ANA",
+          "bid": 44.0,
+          "ask": 45.0,
+          "candidate": {
+            "side": "no",
+            "cap": 56.0,
+            "through": {
+              "id": "07252dc7-4b61-a180-1416-39e11adb3d0f",
+              "ts": "2026-10-04T23:50:10.310517Z",
+              "size": "21.39",
+              "side": "yes",
+              "price": 55.0
+            },
+            "buyer": null
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 56.0,
+            "through": {
+              "id": "07252dc7-4b61-a180-1416-39e11adb3d0f",
+              "ts": "2026-10-04T23:50:10.310517Z",
+              "size": "21.39",
+              "side": "yes",
+              "price": 55.0
+            },
+            "buyer": null
+          },
+          "window_end": 1791157860,
+          "prints": 12,
+          "yes_cash": 100.0,
+          "settled": "2026-10-05T02:57:07.148311Z"
+        },
+        {
+          "day": "2026-10-05",
+          "fixture": 2026020040,
+          "start": 1791241200,
+          "at": 1791240600,
+          "team": "PHI",
+          "prior": [
+            {
+              "event": "KXNHLGAME-26OCT03WSHTB",
+              "settled": "2026-10-04T01:47:27.131781Z",
+              "winner": "TB",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-26OCT03CARPHI",
+              "settled": "2026-10-04T01:51:37.138968Z",
+              "winner": "CAR",
+              "finish": "OT"
+            }
+          ],
+          "event": "KXNHLGAME-26OCT05PHITB",
+          "ticker": "KXNHLGAME-26OCT05PHITB-PHI",
+          "yes": "PHI",
+          "bid": 32.0,
+          "ask": 33.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 33.0,
+            "through": null,
+            "buyer": {
+              "id": "07253724-d879-a339-bd4f-c1ccd099c16e",
+              "ts": "2026-10-05T22:50:02.139113Z",
+              "size": "1.00",
+              "side": "yes",
+              "price": 33.0
+            }
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 68.0,
+            "through": {
+              "id": "07253724-d879-a339-bd4f-c1ccd099c16e",
+              "ts": "2026-10-05T22:50:02.139113Z",
+              "size": "1.00",
+              "side": "yes",
+              "price": 67.0
+            },
+            "buyer": null
+          },
+          "window_end": 1791240660,
+          "prints": 2,
+          "yes_cash": 0.0,
+          "settled": "2026-10-06T01:51:37.137893Z"
+        },
+        {
+          "day": "2026-10-08",
+          "fixture": 2026020060,
+          "start": 1791500400,
+          "at": 1791499800,
+          "team": "MIN",
+          "prior": [
+            {
+              "event": "KXNHLGAME-26OCT05PHITB",
+              "settled": "2026-10-06T01:51:37.137893Z",
+              "winner": "TB",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-26OCT06MINBUF",
+              "settled": "2026-10-07T01:45:17.141694Z",
+              "winner": "BUF",
+              "finish": "OT"
+            }
+          ],
+          "event": "KXNHLGAME-26OCT08MINTB",
+          "ticker": "KXNHLGAME-26OCT08MINTB-MIN",
+          "yes": "MIN",
+          "bid": 43.0,
+          "ask": 44.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 44.0,
+            "through": null,
+            "buyer": {
+              "id": "07256a70-bed9-a962-c026-fe29a64c23eb",
+              "ts": "2026-10-08T22:50:12.404246Z",
+              "size": "52.70",
+              "side": "yes",
+              "price": 44.0
+            }
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 57.0,
+            "through": {
+              "id": "07256a70-bed9-a962-c026-fe29a64c23eb",
+              "ts": "2026-10-08T22:50:12.404246Z",
+              "size": "52.70",
+              "side": "yes",
+              "price": 56.0
+            },
+            "buyer": null
+          },
+          "window_end": 1791499860,
+          "prints": 9,
+          "yes_cash": 0.0,
+          "settled": "2026-10-09T01:41:18.664747Z"
+        },
+        {
+          "day": "2026-10-10",
+          "fixture": 2026020077,
+          "start": 1791673200,
+          "at": 1791672600,
+          "team": "PIT",
+          "prior": [
+            {
+              "event": "KXNHLGAME-26OCT09PITCBJ",
+              "settled": "2026-10-10T01:51:28.672091Z",
+              "winner": "CBJ",
+              "finish": "SO"
+            },
+            {
+              "event": "KXNHLGAME-26OCT08DALBUF",
+              "settled": "2026-10-09T01:39:08.656453Z",
+              "winner": "DAL",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-26OCT10DALPIT",
+          "ticker": "KXNHLGAME-26OCT10DALPIT-DAL",
+          "yes": "DAL",
+          "bid": 62.0,
+          "ask": 63.0,
+          "candidate": {
+            "side": "no",
+            "cap": 38.0,
+            "through": {
+              "id": "072586fe-6d49-809a-c00b-bde31800a183",
+              "ts": "2026-10-10T22:50:09.257782Z",
+              "size": "1.52",
+              "side": "yes",
+              "price": 37.0
+            },
+            "buyer": null
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 63.0,
+            "through": null,
+            "buyer": {
+              "id": "072586fe-6d49-809a-c00b-bde31800a183",
+              "ts": "2026-10-10T22:50:09.257782Z",
+              "size": "1.52",
+              "side": "yes",
+              "price": 63.0
+            }
+          },
+          "window_end": 1791672660,
+          "prints": 2,
+          "yes_cash": 0.0,
+          "settled": "2026-10-11T01:55:13.662836Z"
+        },
+        {
+          "day": "2026-10-10",
+          "fixture": 2026020080,
+          "start": 1791673200,
+          "at": 1791672600,
+          "team": "TOR",
+          "prior": [
+            {
+              "event": "KXNHLGAME-26OCT08COLCGY",
+              "settled": "2026-10-09T03:47:08.659997Z",
+              "winner": "COL",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-26OCT08TORVGK",
+              "settled": "2026-10-09T05:01:33.702159Z",
+              "winner": "VGK",
+              "finish": "SO"
+            }
+          ],
+          "event": "KXNHLGAME-26OCT10TORCOL",
+          "ticker": "KXNHLGAME-26OCT10TORCOL-COL",
+          "yes": "COL",
+          "bid": 66.0,
+          "ask": 67.0,
+          "candidate": {
+            "side": "no",
+            "cap": 34.0,
+            "through": {
+              "id": "072587b1-23f9-90d2-c7df-454b9e616f93",
+              "ts": "2026-10-10T22:50:39.931036Z",
+              "size": "14.58",
+              "side": "yes",
+              "price": 33.0
+            },
+            "buyer": null
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 67.0,
+            "through": null,
+            "buyer": {
+              "id": "072587b1-23f9-90d2-c7df-454b9e616f93",
+              "ts": "2026-10-10T22:50:39.931036Z",
+              "size": "14.58",
+              "side": "yes",
+              "price": 67.0
+            }
+          },
+          "window_end": 1791672660,
+          "prints": 2,
+          "yes_cash": 0.0,
+          "settled": "2026-10-11T01:51:33.658804Z"
+        },
+        {
+          "day": "2026-10-13",
+          "fixture": 2026020104,
+          "start": 1791945000,
+          "at": 1791944400,
+          "team": "LA",
+          "prior": [
+            {
+              "event": "KXNHLGAME-26OCT10LAVGK",
+              "settled": "2026-10-11T04:55:03.671747Z",
+              "winner": "VGK",
+              "finish": "OT"
+            },
+            {
+              "event": "KXNHLGAME-26OCT10EDMSJ",
+              "settled": "2026-10-10T22:45:13.659716Z",
+              "winner": "EDM",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-26OCT13EDMLA",
+          "ticker": "KXNHLGAME-26OCT13EDMLA-EDM",
+          "yes": "EDM",
+          "bid": 54.0,
+          "ask": 55.0,
+          "candidate": {
+            "side": "no",
+            "cap": 46.0,
+            "through": {
+              "id": "0725d629-f731-804b-dc91-2ac9d5bf1c4f",
+              "ts": "2026-10-14T02:20:02.15661Z",
+              "size": "294.36",
+              "side": "yes",
+              "price": 45.0
+            },
+            "buyer": null
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 55.0,
+            "through": null,
+            "buyer": {
+              "id": "0725d629-f731-804b-dc91-2ac9d5bf1c4f",
+              "ts": "2026-10-14T02:20:02.15661Z",
+              "size": "294.36",
+              "side": "yes",
+              "price": 55.0
+            }
+          },
+          "window_end": 1791944460,
+          "prints": 14,
+          "yes_cash": 100.0,
+          "settled": "2026-10-14T05:17:14.571319Z"
+        },
+        {
+          "day": "2026-10-17",
+          "fixture": 2026020122,
+          "start": 1792265400,
+          "at": 1792264800,
+          "team": "WPG",
+          "prior": [
+            {
+              "event": "KXNHLGAME-26OCT15WPGCHI",
+              "settled": "2026-10-16T02:45:06.797196Z",
+              "winner": "CHI",
+              "finish": "OT"
+            },
+            {
+              "event": "KXNHLGAME-26OCT13WSHCAR",
+              "settled": "2026-10-14T01:30:39.623847Z",
+              "winner": "CAR",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-26OCT17CARWPG",
+          "ticker": "KXNHLGAME-26OCT17CARWPG-CAR",
+          "yes": "CAR",
+          "bid": 64.0,
+          "ask": 65.0,
+          "candidate": {
+            "side": "no",
+            "cap": 36.0,
+            "through": {
+              "id": "07246606-eb61-a356-5b8e-5740131a755a",
+              "ts": "2026-10-17T19:20:15.020857Z",
+              "size": "75.08",
+              "side": "yes",
+              "price": 35.0
+            },
+            "buyer": null
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 65.0,
+            "through": null,
+            "buyer": {
+              "id": "07246606-eb61-a356-5b8e-5740131a755a",
+              "ts": "2026-10-17T19:20:15.020857Z",
+              "size": "75.08",
+              "side": "yes",
+              "price": 65.0
+            }
+          },
+          "window_end": 1792264860,
+          "prints": 2,
+          "yes_cash": 100.0,
+          "settled": "2026-10-17T22:22:36.789813Z"
+        }
+      ]
+    },
+    "december_1": {
+      "coverage": {
+        "scheduled_games": 9,
+        "matched_games": 9
+      },
+      "games": [
+        {
+          "day": "2026-12-01",
+          "fixture": 2026020439,
+          "start": 1796169600,
+          "at": 1796169000,
+          "team": "VAN",
+          "prior": [
+            {
+              "event": "KXNHLGAME-26NOV28WSHSTL",
+              "settled": "2026-11-29T02:36:30.878603Z",
+              "winner": "WAS",
+              "finish": "REG"
+            },
+            {
+              "event": "KXNHLGAME-26NOV29VANBOS",
+              "settled": "2026-11-30T00:55:15.900355Z",
+              "winner": "BOS",
+              "finish": "OT"
+            }
+          ],
+          "event": "KXNHLGAME-26DEC01VANWSH",
+          "ticker": "KXNHLGAME-26DEC01VANWSH-VAN",
+          "yes": "VAN",
+          "bid": 22.0,
+          "ask": 23.0,
+          "candidate": {
+            "side": "yes",
+            "cap": 23.0,
+            "through": null,
+            "buyer": {
+              "id": "072ae2ff-6d29-9a0a-1ffc-6c81378e74fb",
+              "ts": "2026-12-01T23:50:17.417281Z",
+              "size": "21.00",
+              "side": "yes",
+              "price": 23.0
+            }
+          },
+          "favorite": {
+            "side": "no",
+            "cap": 78.0,
+            "through": {
+              "id": "072ae2ff-6d29-9a0a-1ffc-6c81378e74fb",
+              "ts": "2026-12-01T23:50:17.417281Z",
+              "size": "21.00",
+              "side": "yes",
+              "price": 77.0
+            },
+            "buyer": null
+          },
+          "window_end": 1796169060,
+          "prints": 1,
+          "yes_cash": 0.0,
+          "settled": "2026-12-02T02:38:21.138529Z"
+        },
+        {
+          "day": "2026-12-01",
+          "fixture": 2026020442,
+          "start": 1796179200,
+          "at": 1796178600,
+          "team": "SEA",
+          "prior": [
+            {
+              "event": "KXNHLGAME-26NOV28EDMSEA",
+              "settled": "2026-11-29T05:47:05.896169Z",
+              "winner": "EDM",
+              "finish": "OT"
+            },
+            {
+              "event": "KXNHLGAME-26NOV28UTADAL",
+              "settled": "2026-11-29T03:59:00.866931Z",
+              "winner": "DAL",
+              "finish": "REG"
+            }
+          ],
+          "event": "KXNHLGAME-26DEC01DALSEA",
+          "ticker": "KXNHLGAME-26DEC01DALSEA-DAL",
+          "yes": "DAL",
+          "bid": 64.0,
+          "ask": 65.0,
+          "candidate": {
+            "side": "no",
+            "cap": 36.0,
+            "through": {
+              "id": "072ae6cb-db39-be20-ca10-a86fa763980f",
+              "ts": "2026-12-02T02:30:12.26558Z",
+              "size": "1090.21",
+              "side": "yes",
+              "price": 35.0
+            },
+            "buyer": null
+          },
+          "favorite": {
+            "side": "yes",
+            "cap": 65.0,
+            "through": null,
+            "buyer": {
+              "id": "072ae6cb-db39-be20-ca10-a86fa763980f",
+              "ts": "2026-12-02T02:30:12.26558Z",
+              "size": "1090.21",
+              "side": "yes",
+              "price": 65.0
+            }
+          },
+          "window_end": 1796178660,
+          "prints": 2,
+          "yes_cash": 100.0,
+          "settled": "2026-12-02T05:22:31.13654Z"
+        }
+      ]
+    }
+  }
+}

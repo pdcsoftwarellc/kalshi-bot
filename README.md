@@ -420,6 +420,58 @@ scripts/
 
 ---
 
+## Kalshi SSD backups and backtests
+
+The Mac keeps recording locally. A user LaunchAgent snapshots the data and research to the
+paired external SSD at 3:15 a.m. local time, at login, and on volume mounts. It checks the
+volume UUID before writing. Disconnecting the SSD skips scheduled backups until it returns.
+Restic compresses the data and reuses matching chunks across snapshots, including matching
+chunks in growing recordings. Each snapshot remains individually readable.
+
+From the project root, list snapshots or run an extra backup with:
+
+```sh
+python3 scripts/ssd_backup.py snapshots --compact
+python3 scripts/ssd_backup.py backup
+```
+
+Stream the archived game ledger into the existing offline NBA/NHL replay. This reads one file
+from the SSD and needs no working copy. Substitute a snapshot ID for `latest` to pin a run.
+
+```sh
+set -o pipefail
+python3 scripts/ssd_backup.py dump latest /research/results/2026-12-01-game-edges.jsonl |
+  .venv/bin/python research/game_edges.py report --ledger /dev/stdin
+```
+
+For a backtest that opens several files, restore just its inputs to a scratch directory.
+This example extracts the archived research code, ledgers and imports, then runs the report
+with the project's installed dependencies.
+
+```sh
+work=$(mktemp -d)
+python3 scripts/ssd_backup.py restore latest --target "$work" --verify \
+  --include /research --include /paper --include /config.py
+.venv/bin/python "$work/research/game_edges.py" report
+```
+
+The snapshots cover raw and processed data, paper and live ledgers, model artifacts,
+research results, source code and dependency lists. Root-level SQLite databases in `data/`
+use SQLite's backup API and appear under `/data/.backup-sqlite/` in the archive.
+Use closed recording days for complete sessions. The current day includes data written by
+the time the backup read each file. Credentials, the virtual environment and runtime logs
+are excluded.
+
+Anyone with the SSD can read the backups using Restic. On another Mac, install Restic
+with `brew install restic`, connect the drive, and list the snapshots without a password:
+
+```sh
+restic --repo "/Volumes/Extreme Pro/KalshiBackup" --insecure-no-password snapshots --compact
+```
+
+To reinstall the scheduled job, run `python3 scripts/ssd_backup.py install "/Volumes/Extreme Pro"`.
+Backup logs are under `~/Library/Logs/KalshiBackup/`.
+
 ## Key design decisions
 
 **Production prices for paper mode.** `KalshiClient` reads public production prices

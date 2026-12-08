@@ -9,7 +9,10 @@ LATENCY_SECONDS = 2
 
 
 def timestamp(value):
-    return datetime.fromisoformat(value).timestamp()
+    when = datetime.fromisoformat(value)
+    if when.tzinfo is None:
+        raise ValueError("public timestamp has no UTC offset")
+    return when.timestamp()
 
 
 def pages(api, path, field, **params):

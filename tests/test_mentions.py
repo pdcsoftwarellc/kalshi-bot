@@ -301,7 +301,7 @@ def test_actual_settled_loss_persists_when_paper_evidence_fails(tmp_path):
                 raise RuntimeError("public response unavailable")
             return super().get(path, **params)
 
-    for failure in ("/historical/cutoff", "/markets/trades", "/series/fee_changes"):
+    for failure in ("/historical/cutoff", "/markets/trades", "/series/fee_changes", "invalid-close"):
         api = IncompleteApi()
         api.failure = failure
         sim = Mentions(api, tmp_path / failure.rsplit("/", 1)[-1], broker)
@@ -310,7 +310,7 @@ def test_actual_settled_loss_persists_when_paper_evidence_fails(tmp_path):
              "fill_model": mention_execution.MODEL, "live": {"order_id": "known", "filled": 0}}
         sim.state["orders"] = [o]
         api.settled = dict(status="finalized", settlement_value_dollars="1", settlement_ts=iso(T0+100),
-                           close_time=iso(T0+60))
+                           close_time="malformed" if failure == "invalid-close" else iso(T0+60))
         api.tape = [dict(ticker=o["ticker"], trade_id="one", created_time=iso(T0+10), no_price_dollars=".51",
                          count_fp="1", is_block_trade=False, taker_side="yes")]
         sim.settle(o["ticker"], [o], T0+200)

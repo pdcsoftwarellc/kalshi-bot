@@ -359,17 +359,23 @@ class Mentions:
             if exc.response.status_code != 404 or not self.strict_mention(orders[0]):
                 raise
             m = self.api.get(f"/historical/markets/{ticker}").get("market", {})
+        strict = self.strict_mention(orders[0])
+        close = None
+        if strict and m.get("close_time"):
+            try:
+                close = mention_execution.timestamp(m["close_time"])
+            except (TypeError, ValueError, OverflowError):
+                pass  # The close bounds the simulated tape. A confirmed account settlement can still be graded.
         for o in orders:
             o["checked"] = now
-            if m.get("close_time") and self.strict_mention(o):
-                o["market_close"] = stamp(m["close_time"])
+            if close is not None:
+                o["market_close"] = close
         try:
             value = float(m["settlement_value_dollars"])
         except (KeyError, TypeError, ValueError):
             return
         if m.get("status") not in ("finalized", "settled") or not m.get("settlement_ts"):
             return
-        strict = self.strict_mention(orders[0])
         if strict:
             if not 0 <= value <= 1 or stamp(m["settlement_ts"]) > now:
                 return
@@ -387,9 +393,9 @@ class Mentions:
                     live["pnl"] = pnl
             if cash_changed:
                 self.save()  # Exchange cash and existing risk limits are independent of paper-tape availability.
-            if not m.get("close_time"):
+            if close is None:
                 for o in orders:
-                    o["paper_evidence_error"] = "settled listing missing actual close time"
+                    o["paper_evidence_error"] = "settled listing has no valid actual close time"
                 return
             if not self.mention_fills(ticker, orders, now) or not refreshed:
                 return

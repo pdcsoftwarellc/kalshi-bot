@@ -16,6 +16,14 @@ class FakeApi:
         self.markets, self.book, self.tape, self.settled = [], {}, [], {}
 
     def get(self, path, **params):
+        if path == "/historical/cutoff":
+            return {"trades_created_ts": iso(T0 - 86400)}
+        if path == "/events/fee_changes":
+            return {"event_fee_changes": []}
+        if path == "/series/fee_changes":
+            return {"series_fee_change_arr": []}
+        if path.startswith("/series/"):
+            return {"series": {"fee_type": "quadratic", "fee_multiplier": 1}}
         if path == "/series":
             return dict(series=[dict(ticker="KXEARNINGSMENTIONKR")])
         if path == "/markets":
@@ -50,8 +58,9 @@ def test_mention_market_from_quote_to_settlement(tmp_path):
         ("mention_no", "no", 53, "mention_mirror", "yes", 41)
 
     # A buyer lifts YES at 48c: that is NO at 52c, strictly below our 53c bid, so the NO bid fills. The mirror does not.
-    api.tape = [dict(created_time=iso(T0+100), yes_price_dollars="0.4800", no_price_dollars="0.5200", count_fp="25")]
-    api.settled = dict(status="finalized", settlement_value_dollars="0.0000", settlement_ts=iso(T0+5000))
+    api.tape = [dict(ticker=ticker, trade_id="id1", is_block_trade=False, taker_outcome_side="yes",
+                     created_time=iso(T0+100), yes_price_dollars="0.4800", no_price_dollars="0.5200", count_fp="25")]
+    api.settled = dict(status="finalized", settlement_value_dollars="0.0000", settlement_ts=iso(T0+1950), close_time=iso(T0+1800))
     book.step(T0+2000)                               # settlement check, which also reads the last prints
     assert (no["status"], no["net"], mirror["status"]) == ("settled", 47, "expired")
     table = summary(book.state["orders"])
@@ -109,8 +118,9 @@ def test_live_sends_only_the_no_bid_within_the_limits(tmp_path):
     first = book.state["orders"][0]
 
     broker.filled = 3
-    api.tape = [dict(created_time=iso(T0+100), yes_price_dollars="0.4800", no_price_dollars="0.5200", count_fp="25")]
-    api.settled = dict(status="finalized", settlement_value_dollars="0.0000", settlement_ts=iso(T0+5000))
+    api.tape = [dict(ticker=first["ticker"], trade_id="id1", is_block_trade=False, taker_outcome_side="yes",
+                     created_time=iso(T0+100), yes_price_dollars="0.4800", no_price_dollars="0.5200", count_fp="25")]
+    api.settled = dict(status="finalized", settlement_value_dollars="0.0000", settlement_ts=iso(T0+1950), close_time=iso(T0+1800))
     book.step(T0+2000)
     assert first["status"] == "settled" and abs(first["live"]["pnl"]-(3-1.59)) < 1e-9
 
@@ -181,3 +191,155 @@ def test_live_mention_recovers_interrupted_post_without_submitting_again(tmp_pat
     assert resumed.refresh(pending)
     resumed.send(pending)
     assert len(ids) == 1 and pending["live"]["order_id"] == "accepted"
+
+
+def test_whole_contract_resting_evidence_restarts_and_cash(tmp_path):
+    ticker = "KXEARNINGSMENTIONKR-26DEC03-A"
+    api = FakeApi()
+    api.markets = [dict(ticker=ticker, event_ticker=ticker.rsplit("-", 1)[0],
+                        close_time=iso(T0+1000))]
+    api.book = {"orderbook_fp": {"yes_dollars": [["0.40", "50"]], "no_dollars": [["0.52", "80"]]}}
+    sim = Mentions(api, tmp_path)
+    for tick in (T0, T0+4, T0+8):
+        sim.step(tick)
+    no, mirror = sim.state["orders"]
+
+    def trade(key, delta, size, no_price=".5200", **changes):
+        item = dict(trade_id=key, created_time=iso(no["placed"]+delta), ticker=ticker,
+                    count_fp=size, yes_price_dollars=".4800", no_price_dollars=no_price,
+                    taker_outcome_side="yes", is_block_trade=False)
+        return item | changes
+
+    api.tape = [trade("early", 1, "20"), trade("touch", 15, "10", ".5300"),
+                trade("wrong", 15, "50", taker_outcome_side="no"),
+                trade("block", 15, "10", is_block_trade=True),
+                trade("fraction", 10, "0.50"), trade("fraction", 10, "0.50"),
+                trade("late-fraction", 20, "0.12", ".5299")]
+    # A legacy open-position file credited the first fractional print. Recover on its normal poll.
+    no.update(status="filled", filled_at=T0+19, size_through=50, seen=T0+400)
+    no.pop("fill_model")
+    assert sim.fills(ticker, [no, mirror], T0+600)
+    assert (no["status"], no["size_through"], no.get("filled_at")) == ("open", .62, None)
+    sim.save()
+    sim = Mentions(api, tmp_path)
+    no, mirror = sim.state["orders"]
+    api.tape.extend([trade("last", 20, ".38", ".5299"),
+                     trade("after-close", 1001, "100"),
+                     trade("close", 500, "1", created_time=iso(T0+1000))])
+    api.settled = dict(status="finalized", settlement_value_dollars=".125",
+                       settlement_ts=iso(T0+1100), close_time=iso(T0+1000))
+    sim.settle(ticker, [no, mirror], T0+1200)
+    assert no["status"] == "settled" and no["size_through"] == 1
+    assert no["fill_trade_id"] == "late-fraction"  # deterministic tie ordering at the same UTC timestamp
+    assert no["filled_at"] == datetime.fromisoformat(api.tape[-3]["created_time"]).timestamp()
+    assert no["payout"] == .875 and no["net"] == 34.5
+    assert mirror["status"] == "expired"
+
+
+def test_ambiguous_tape_does_not_grade_a_miss(tmp_path):
+    from paper import mention_execution
+
+    api = FakeApi()
+    sim = Mentions(api, tmp_path)
+    t = "KXEARNINGSMENTIONKR-26DEC03-FOOD"
+    o = {"event": t.rsplit("-", 1)[0], "ticker": t, "side": "no", "rule": "mention_no",
+         "family": "earnings calls", "status": "open", "placed": T0, "price": 50,
+         "fill_model": mention_execution.MODEL}
+    api.settled = dict(status="finalized", settlement_value_dollars="0",
+                       settlement_ts=iso(T0+200), close_time=iso(T0+190))
+    api.tape = [dict(ticker=t, trade_id="unknown", created_time=iso(T0+10), no_price_dollars=".49",
+                     count_fp="20", is_block_trade=False)]
+    sim.settle(t, [o], T0+202)
+    assert o["status"] == "open" and "aggressor" in o["paper_evidence_error"] and "net" not in o
+    api.tape[0]["taker_side"] = "yes"
+    sim.settle(t, [o], T0+204)
+    assert o["status"] == "settled" and "paper_evidence_error" not in o
+
+
+def test_same_trade_on_cutoff_and_across_pages_counts_once():
+    from paper import mention_execution
+
+    t = "TICKER"
+    item = dict(ticker=t, trade_id="one", created_time=iso(T0+10), count_fp="0.62",
+                no_price_dollars=".2299", taker_side="yes", is_block_trade=False)
+    requests = []
+
+    class Pages:
+        def get(self, path, **params):
+            requests.append((path, params.get("cursor")))
+            return {"trades": [item], "cursor": "" if params.get("cursor") else "next"}
+
+    tape = mention_execution.trade_window(Pages(), t, T0, T0+20, T0+10)
+    assert len(requests) == 4 and len(tape) == 1
+    volume, when, _ = mention_execution.supported_lot(tape, "no", 23, T0, T0+20)
+    assert str(volume) == "0.62" and when is None
+
+
+def test_maker_fee_uses_effective_override_and_whole_contract_rounding():
+    from paper.mention_execution import maker_fee_cents
+
+    terms = ({"fee_type": "quadratic", "fee_multiplier": 1}, [], [
+        {"scheduled_ts": iso(T0-1), "fee_type_override": "quadratic_with_maker_fees", "fee_multiplier_override": 2},
+        {"scheduled_ts": iso(T0+1), "fee_type_override": "quadratic"},
+    ])
+    assert maker_fee_cents(terms, T0, 23) == .62
+    assert maker_fee_cents(terms, T0+2, 23) == 0
+
+
+def test_actual_settled_loss_persists_when_paper_evidence_fails(tmp_path):
+    from paper import mention_execution
+
+    event = "KXEARNINGSMENTIONKR-26DEC03"
+    broker = FakeBroker()
+    broker.filled = 1
+
+    class IncompleteApi(FakeApi):
+        failure = ""
+
+        def get(self, path, **params):
+            if path == self.failure:
+                raise RuntimeError("public response unavailable")
+            return super().get(path, **params)
+
+    for failure in ("/historical/cutoff", "/markets/trades", "/series/fee_changes"):
+        api = IncompleteApi()
+        api.failure = failure
+        sim = Mentions(api, tmp_path / failure.rsplit("/", 1)[-1], broker)
+        o = {"id": 1, "ticker": event+"-FOOD", "side": "no", "rule": "mention_no", "event": event,
+             "family": "earnings calls", "status": "open", "placed": T0, "price": 53,
+             "fill_model": mention_execution.MODEL, "live": {"order_id": "known", "filled": 0}}
+        sim.state["orders"] = [o]
+        api.settled = dict(status="finalized", settlement_value_dollars="1", settlement_ts=iso(T0+100),
+                           close_time=iso(T0+60))
+        api.tape = [dict(ticker=o["ticker"], trade_id="one", created_time=iso(T0+10), no_price_dollars=".51",
+                         count_fp="1", is_block_trade=False, taker_side="yes")]
+        sim.settle(o["ticker"], [o], T0+200)
+        assert o["live"]["pnl"] == -.53 and o["paper_evidence_error"]
+        assert json.loads(sim.file.read_text())["orders"][0]["live"]["pnl"] == -.53
+        assert (o["status"], o.get("net")) == ("filled" if failure.endswith("fee_changes") else "open", None)
+        assert not broker.sent
+
+
+def test_legacy_paper_only_resume_refreshes_regular_series_before_settling(tmp_path):
+    api = FakeApi()
+    sim = Mentions(api, tmp_path)
+    sim.state["orders"] = [dict(ticker="KXEARNINGSMENTIONKR-26DEC03-A", event="KXEARNINGSMENTIONKR-26DEC03",
+                                rule="mention_no", family="earnings calls", side="no", placed=T0,
+                                status="filled", checked=0, polled=0, seen=T0, size_through=.5, price=53)]
+    sim.save()
+    sim = Mentions(api, tmp_path)
+    sim.step(T0+2000)
+    assert "KXEARNINGSMENTIONKR" in sim.state["non_sports_series"]
+    assert sim.strict_mention(sim.state["orders"][0])
+    assert sim.state["orders"][0]["checked"] == 0
+
+
+def test_conflicting_aggressor_cannot_support_a_lot():
+    import pytest
+    from paper.mention_execution import supported_lot
+
+    print_ = dict(created_time=iso(T0+3), trade_id="a", count_fp="10", no_price_dollars=".10",
+                  is_block_trade=False, taker_side="yes", taker_outcome_side="yes", taker_book_side="bid")
+    for disagree in ({"taker_side": "no"}, {"taker_book_side": "ask"}):
+        with pytest.raises(ValueError, match="conflicting aggressor"):
+            supported_lot([print_ | disagree], "no", 20, T0, T0+4)

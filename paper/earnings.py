@@ -151,7 +151,8 @@ def trial_summary(orders):
                     or any(o["status"] not in ("settled", "expired") for o in pair.values())):
                 continue
             row["finished"] += 1
-            nets = {side: o["net"] - FEE_CENTS if o["status"] == "settled" else 0. for side, o in pair.items()}
+            nets = {side: o["net"] + o.get("maker_fee_cents", 0) - FEE_CENTS
+                    if o["status"] == "settled" else 0. for side, o in pair.items()}
             row["fills"] += pair[signal["side"]]["status"] == "settled"
             row["repeat_cents"] += nets[signal["side"]]
             row["yes_cents"] += nets["yes"]

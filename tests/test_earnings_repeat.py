@@ -75,8 +75,9 @@ def test_paper_selection_and_same_market_controls_survive_restart(tmp_path, monk
                                          regime=regime, as_of="2026-12-02")
     assert len(broker.sent) == 1 and broker.sent[0][1] == "no"
     book = Mentions(api, tmp_path, broker)
-    api.tape = [dict(created_time=iso(T0+100), yes_price_dollars="0.39", no_price_dollars="0.61", count_fp="10")]
-    api.settled = dict(status="finalized", settlement_value_dollars="1", settlement_ts=iso(T0+500))
+    api.tape = [dict(ticker=EVENT+"-FRSH", trade_id="id1", is_block_trade=False, taker_outcome_side="no",
+                     created_time=iso(T0+100), yes_price_dollars="0.39", no_price_dollars="0.61", count_fp="10")]
+    api.settled = dict(status="finalized", settlement_value_dollars="1", settlement_ts=iso(T0+500), close_time=iso(T0+450))
     book.step(T0+2000)
     summary = earnings.trial_summary(book.state["orders"])
     assert summary == {expected: dict(quoted=1, calls=1, finished=1, fills=1,
@@ -101,3 +102,12 @@ def test_unusable_index_skips_trial_but_preserves_both_controls(tmp_path, monkey
     assert len(orders) == 2 and orders[0]["earnings_repeat"]["status"] == "index unavailable"
     assert earnings.trial_summary(orders)["index unavailable"]["finished"] == 0
     assert not earnings.trial_summary([dict(orders[0], earnings_repeat=None), orders[1]])
+
+
+def test_earnings_trial_applies_its_original_flat_fee_once():
+    common = dict(event=EVENT, ticker=EVENT+"-FOOD", status="settled", payout=1)
+    rows = [common | dict(rule="mention_no", side="no", net=45.60, maker_fee_cents=.40,
+                          earnings_repeat={"status": "paper entry", "side": "no"}),
+            common | dict(rule="mention_mirror", side="yes", net=-52.30, maker_fee_cents=.30)]
+    result = earnings.trial_summary(rows)["paper entry"]
+    assert result["repeat_cents"] == result["no_cents"] == 45 and result["yes_cents"] == -53

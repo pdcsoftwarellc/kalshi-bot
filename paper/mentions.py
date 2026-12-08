@@ -22,8 +22,9 @@ after five S&P 500 closes below their 200-session averages, until five close
 above. Missing or stale index data also skips the trial. The existing pair
 of bids provides a same-market control and records what skipped signals did.
 
-Both rest until the market closes and are held to settlement. A bid counts as
-filled only when a trade prints strictly below it. If YES is overpriced the NO
+Both rest until the market closes and are held to settlement. Regular non-sports
+paper bids require a full contract of opposite-aggressor, non-block trades below
+the bid after two seconds of latency. If YES is overpriced the NO
 side should win and the mirror lose; a wide book alone would pay both.
 
 With `--live`, the NO bid is also sent to the production Kalshi account as a
@@ -61,7 +62,7 @@ import httpx
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from paper import earnings, rules, vocabulary
+from paper import earnings, mention_execution, rules, vocabulary
 from paper.ledger import ledger_writer
 from paper.broker import Broker, BrokerError, OrderRejected
 from paper.trader import Api, interval, stamp
@@ -74,6 +75,7 @@ EXTRA = (("Netflix charts", r"NETFLIX"),
          ("reality TV", r"BIGBROTHER|LIUK|LIUSA|LOVEISLAND|TRAITORS|SURVIVOR|DWTS|DANCINGWITH|BACHELOR|VOICE|AGT|AMERICANIDOL|MRBEASTGAMES"))
 LIVE_YES, LIVE_PER_EVENT = (20, 80), 5         # real orders: mid-priced words only, a few per speech
 LIVE_NO_RULES = ("mention_no", "wide_no")
+PAPER_DATA_ERRORS = (httpx.HTTPError, RuntimeError, KeyError, TypeError, ValueError, ArithmeticError)
 # Some series have no exchange tags. These reviewed series cover public officials, company speakers and media.
 # Newly listed, unclassified series can still be quoted on paper.
 UNTAGGED_NONSPORTS = frozenset("""
@@ -141,6 +143,9 @@ class Mentions:
                       else dict(series=[], listed=0, next=0, queue={}, done=[], orders=[]))
         self.done = set(self.state["done"])
         self.earnings = earnings.EarningsTrial(api)
+        self.trade_cutoff = None
+        self.cutoff_checked = 0
+        self.event_fees = {}
 
     def save(self):
         self.state["done"] = sorted(self.done)
@@ -211,7 +216,7 @@ class Mentions:
             self.log(f'live error {o["ticker"]}: {str(exc)[:200]}')
             return False
         if seen["filled"] > live["filled"]:
-            self.log(f'LIVE fill {o["ticker"]} {seen["filled"]:.0f} contracts, paid ${seen["cost"]:.2f}')
+            self.log(f'LIVE fill {o["ticker"]} {seen["filled"]:g} contracts, paid ${seen["cost"]:.2f}')
         live.update(filled=seen["filled"], cost=seen["cost"], fees=seen["fees"], exchange_status=seen["status"])
         return True
 
@@ -239,6 +244,8 @@ class Mentions:
                 self.state["queue"][m["ticker"]] = dict(event=m["event_ticker"], day=str(day or ""), looks=0, look_at=0)
             elif day is not None and today <= day <= today+timedelta(days=1):
                 item = dict(event=m["event_ticker"], day=str(day), looks=0, look_at=0)
+                if m.get("close_time"):
+                    item["market_close"] = stamp(m["close_time"])
                 if is_earnings:
                     term = earnings.phrase(m.get("yes_sub_title"))
                     item["earnings_repeat"] = ({"status": "ambiguous phrase"} if term and terms[(m["event_ticker"], term)] > 1
@@ -272,6 +279,11 @@ class Mentions:
                                              event=item["event"], day=item["day"], side=side, price=bid, spread=100-yes-no,
                                              yes_mid=(yes+100-no)/2,
                                              placed=now, seen=now, polled=now, checked=0, status="open", size_through=0.0))
+            o = self.state["orders"][-1]
+            if self.strict_mention(o):
+                o["fill_model"] = mention_execution.MODEL
+                if "market_close" in item:
+                    o["market_close"] = item["market_close"]
             if side == "no":
                 if signal:
                     self.state["orders"][-1]["earnings_repeat"] = signal
@@ -281,7 +293,50 @@ class Mentions:
         self.send(no_order)
         self.log(f'quote {ticker} NO bid {no+1}c, mirror YES bid {yes+1}c, spread {100-yes-no}c')
 
+    def strict_mention(self, order):
+        return order.get("fill_model") == mention_execution.MODEL or (
+            order["rule"] in ("mention_no", "mention_mirror")
+            and order["family"] != "sports broadcasts"
+            and order["ticker"].partition("-")[0] in self.state.get("non_sports_series", ())
+        )
+
+    def mention_fills(self, ticker, orders, now):
+        """Recompute from placement to recover late prints, old counters and interrupted polls."""
+        start = min(o["placed"] for o in orders) + mention_execution.LATENCY_SECONDS
+        ends = [min(now, o.get("market_close") or now) for o in orders]
+        try:
+            if self.trade_cutoff is None or now - self.cutoff_checked >= 3600:
+                cutoff = self.api.get("/historical/cutoff")
+                self.trade_cutoff = stamp(cutoff["trades_created_ts"])
+                self.cutoff_checked = now
+            tape = mention_execution.trade_window(self.api, ticker, start, max(ends), self.trade_cutoff)
+            results = [mention_execution.supported_lot(tape, o["side"], o["price"], o["placed"], end)
+                       for o, end in zip(orders, ends)]
+        except PAPER_DATA_ERRORS as exc:
+            for o in orders:
+                o.update(polled=now, paper_evidence_error=str(exc))
+            self.log(f"paper fill evidence incomplete for {ticker}: {exc}")
+            return False
+        last_trade = mention_execution.timestamp(tape[-1]["created_time"]) if tape else None
+        for o, end, (quantity, when, trade_id) in zip(orders, ends, results):
+            was_filled = o.get("filled_at")
+            o.update(fill_model=mention_execution.MODEL, size_through=float(quantity),
+                     polled=now, seen=max(o["placed"], last_trade or o["placed"]), paper_tape_end=end,
+                     status="filled" if when is not None else "open")
+            o.pop("paper_evidence_error", None)
+            if when is None:
+                o.pop("filled_at", None)
+                o.pop("fill_trade_id", None)
+            else:
+                o.update(filled_at=when, fill_trade_id=trade_id)
+                if when != was_filled:
+                    self.log(f'full paper fill {o["rule"]} {ticker} at {o["price"]}c')
+        return True
+
     def fills(self, ticker, orders, now, final=False):
+        if self.strict_mention(orders[0]):
+            refreshed = all([self.refresh(o, final=final) for o in orders])
+            return self.mention_fills(ticker, orders, now) and refreshed
         trades, cursor = [], ""
         while True:
             page = self.api.get("/markets/trades", ticker=ticker, min_ts=int(min(o["seen"] for o in orders))-1, limit=1000, cursor=cursor)
@@ -298,24 +353,66 @@ class Mentions:
         return all([self.refresh(o, final=final) for o in orders])
 
     def settle(self, ticker, orders, now):
-        m = self.api.get(f"/markets/{ticker}").get("market", {})
+        try:
+            m = self.api.get(f"/markets/{ticker}").get("market", {})
+        except httpx.HTTPStatusError as exc:
+            if exc.response.status_code != 404 or not self.strict_mention(orders[0]):
+                raise
+            m = self.api.get(f"/historical/markets/{ticker}").get("market", {})
         for o in orders:
             o["checked"] = now
+            if m.get("close_time") and self.strict_mention(o):
+                o["market_close"] = stamp(m["close_time"])
         try:
             value = float(m["settlement_value_dollars"])
         except (KeyError, TypeError, ValueError):
             return
         if m.get("status") not in ("finalized", "settled") or not m.get("settlement_ts"):
             return
-        if not self.fills(ticker, orders, now, final=True):  # prints between the last check and the close
-            return                                     # a real order could not be read: try again later
+        strict = self.strict_mention(orders[0])
+        if strict:
+            if not 0 <= value <= 1 or stamp(m["settlement_ts"]) > now:
+                return
+            refreshed = True
+            cash_changed = False
+            for o in orders:
+                if not self.refresh(o, final=True):
+                    refreshed = False
+                    continue
+                live = o.get("live") or {}
+                if "order_id" in live:
+                    payout = value if o["side"] == "yes" else 1-value
+                    pnl = live["filled"]*payout-live["cost"]-live["fees"]
+                    cash_changed |= pnl != live.get("pnl")
+                    live["pnl"] = pnl
+            if cash_changed:
+                self.save()  # Exchange cash and existing risk limits are independent of paper-tape availability.
+            if not m.get("close_time"):
+                for o in orders:
+                    o["paper_evidence_error"] = "settled listing missing actual close time"
+                return
+            if not self.mention_fills(ticker, orders, now) or not refreshed:
+                return
+        elif not self.fills(ticker, orders, now, final=True):
+            return
         for o in orders:
             live = o.get("live") or {}
-            if "order_id" in live:                     # the exchange's own record decides the real result
+            if not strict and "order_id" in live:
                 live["pnl"] = live["filled"]*(1-value)-live["cost"]-live["fees"]
             o["payout"] = value if o["side"] == "yes" else 1-value
             if o["status"] == "filled":
-                o["net"] = rules.net(o["price"], o["payout"], taker=False)
+                fee = 0
+                if strict:
+                    try:
+                        event = o["event"]
+                        if event not in self.event_fees or now - self.event_fees[event][0] >= 3600:
+                            self.event_fees[event] = (now, mention_execution.fee_terms(self.api, event))
+                        fee = mention_execution.maker_fee_cents(self.event_fees[event][1], o["filled_at"], o["price"])
+                    except PAPER_DATA_ERRORS as exc:
+                        o["paper_evidence_error"] = str(exc)
+                        continue
+                    o["maker_fee_cents"] = fee
+                o["net"] = rules.net(o["price"], o["payout"], taker=False) - fee
             o["status"] = "settled" if o["status"] == "filled" else "expired"
         self.log(f'settle {ticker} value {value}')
 
@@ -331,7 +428,7 @@ class Mentions:
                     if now-min(o["polled"] for o in group) > (WIDE_FILL_POLL if extra(t) else FILL_POLL)]
         due_settle = [t for t, group in waiting.items()
                       if now-min(o["checked"] for o in group) > (WIDE_SETTLE_POLL if extra(t) else SETTLE_POLL)]
-        if self.broker and "non_sports_series" not in self.state:
+        if "non_sports_series" not in self.state:
             self.sweep(now)
         elif fresh:
             self.quote(fresh[0], now)
@@ -373,7 +470,7 @@ def summary(orders):
         if won:
             nets = [o["net"] for o in won]
             row.update(net_cents=mean(nets), ci95=interval(nets), win_rate=mean(o["payout"] for o in won),
-                       return_on_price=sum(nets)/sum(o["price"] for o in won))
+                       return_on_price=sum(nets)/sum(o["price"] + o.get("maker_fee_cents", 0) for o in won))
         unfilled = [100*o["payout"]-o["price"] for o in done if o["status"] == "expired"]
         if unfilled:
             row["unfilled_would_have_made_cents"] = mean(unfilled)
@@ -391,16 +488,24 @@ def report(out=OUT):
     table = summary(state["orders"])
     print(f'{len(state["orders"])//2} mention markets quoted; {len(state["queue"])} waiting for a usable book; '
           f'{len(state["series"])} mention series watched')
+    legacy = sum(o["rule"] in ("mention_no", "mention_mirror") and o["family"] != "sports broadcasts"
+                 and o["ticker"].partition("-")[0] in state.get("non_sports_series", ())
+                 and o["status"] in ("settled", "expired") and o.get("fill_model") != mention_execution.MODEL
+                 for o in state["orders"])
+    if legacy:
+        print(f"{legacy} completed regular non-sports orders in these totals used the legacy first-print rule.")
     print("Target from research: the NO side nets above +1.5c a fill and beats the mirror, judged after about 300 fills over 30+ events.")
     sent = [o for o in state["orders"] if "order_id" in (o.get("live") or {})]
     if sent:
         closed = [o["live"] for o in sent if "pnl" in o["live"]]
         paid = sum(l["cost"]+l["fees"] for l in closed)
-        agree = sum((o["live"]["filled"] > 0) == (o["status"] in ("filled", "settled")) for o in sent)
+        comparable = [o for o in sent if "pnl" in o["live"] and o["status"] in ("settled", "expired")
+                      and o.get("fill_model") == mention_execution.MODEL and not o.get("paper_evidence_error")]
+        agree = sum((o["live"]["filled"] >= 1) == (o["status"] == "settled") for o in comparable)
         print(f'LIVE: {len(sent)} real NO bids, {sum(o["live"]["filled"] > 0 for o in sent)} with fills, {len(closed)} settled: '
               f'paid ${paid:.2f}, profit ${sum(l["pnl"] for l in closed):+.2f}'
               +(f' ({sum(l["pnl"] for l in closed)/paid:+.1%})' if paid else "")
-              +f'; simulated fill agreed with the exchange on {agree} of {len(sent)}')
+              +f'; whole-contract fills agree on {agree} of {len(comparable)} strictly replayed finalized orders')
     for name, r in table.items():
         line = f'  {name:48} orders {r["orders"]:4} finished {r["finished"]:4} fills {r["fills"]:4} events {r["events"]:3}'
         if "net_cents" in r:

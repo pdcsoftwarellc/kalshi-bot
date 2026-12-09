@@ -1,0 +1,215 @@
+[
+  {
+    "event": "KXNCAAWBGAME-26NOV19JMUUVA",
+    "control": 31.0,
+    "candidate": 31.0,
+    "reason": "same order until fill or close"
+  },
+  {
+    "event": "KXNCAAWBGAME-26NOV19LINWUIC",
+    "control": 0,
+    "candidate": 0,
+    "reason": "same order until fill or close"
+  },
+  {
+    "event": "KXNCAAWBGAME-26NOV20RIDWAG",
+    "control": 0,
+    "candidate": 0,
+    "reason": "same order until fill or close"
+  },
+  {
+    "event": "KXNCAAWBGAME-26NOV20STANWASH",
+    "control": 0,
+    "candidate": 0,
+    "reason": "same order until fill or close"
+  },
+  {
+    "event": "KXNCAAWBGAME-26NOV20IDSTLMU",
+    "control": 28.0,
+    "candidate": 28.0,
+    "reason": "same order until fill or close"
+  },
+  {
+    "event": "KXNCAAWBGAME-26NOV21GONZHAW",
+    "control": 30.0,
+    "candidate": 30.0,
+    "reason": "same order until fill or close"
+  },
+  {
+    "event": "KXNCAAWBGAME-26NOV22PEPPRICE",
+    "control": 0,
+    "candidate": 0,
+    "reason": "same order until fill or close"
+  },
+  {
+    "event": "KXNCAAWBGAME-26NOV23UVAOKLA",
+    "control": 0,
+    "candidate": 0,
+    "reason": "same order until fill or close"
+  },
+  {
+    "event": "KXNCAAWBGAME-26NOV23GONZCAL",
+    "control": 33.0,
+    "candidate": 33.0,
+    "reason": "whole opposing print through bid after return",
+    "witness": [
+      "072a203d-6e89-881f-af60-3215e55649f3",
+      "2026-11-23T23:03:11.755346Z"
+    ],
+    "size": "72.35"
+  },
+  {
+    "event": "KXNCAAWBGAME-26NOV24GMULONG",
+    "control": -73.0,
+    "candidate": -73.0,
+    "reason": "same order until fill or close"
+  },
+  {
+    "event": "KXNCAAWBGAME-26NOV24NEBC",
+    "control": 0,
+    "candidate": 0,
+    "reason": "same order until fill or close"
+  },
+  {
+    "event": "KXNCAAWBGAME-26NOV26GRAMCSU",
+    "control": 0,
+    "candidate": 0,
+    "reason": "original resting order never filled"
+  },
+  {
+    "event": "KXNCAAWBGAME-26NOV27SJURICH",
+    "control": -70.0,
+    "candidate": -70.0,
+    "reason": "whole opposing print through bid after return",
+    "witness": [
+      "072a644f-4c49-9c47-e4ef-8747d2f27b6a",
+      "2026-11-27T20:40:30.543176Z"
+    ],
+    "size": "4.69"
+  },
+  {
+    "event": "KXNCAAWBGAME-26NOV27BELISU",
+    "control": 0,
+    "candidate": 0,
+    "reason": "same order until fill or close"
+  },
+  {
+    "event": "KXNCAAWBGAME-26NOV28TCUMSST",
+    "control": 0,
+    "candidate": 0,
+    "reason": "same order until fill or close"
+  },
+  {
+    "event": "KXNCAAWBGAME-26NOV28NDSUMCNS",
+    "control": 0,
+    "candidate": 0,
+    "reason": "original resting order never filled"
+  },
+  {
+    "event": "KXNCAAWBGAME-26NOV28AAMUNCCU",
+    "control": 27.0,
+    "candidate": 27.0,
+    "reason": "same order until fill or close"
+  },
+  {
+    "event": "KXNCAAWBGAME-26NOV28BSUMIZZ",
+    "control": 26.0,
+    "candidate": 26.0,
+    "reason": "same order until fill or close"
+  },
+  {
+    "event": "KXNCAAWBGAME-26NOV28FRESUTA",
+    "control": 35.0,
+    "candidate": 35.0,
+    "reason": "same order until fill or close"
+  },
+  {
+    "event": "KXNCAAWBGAME-26NOV29VCUFSU",
+    "control": 0,
+    "candidate": 0,
+    "reason": "original resting order never filled"
+  },
+  {
+    "event": "KXNCAAWBGAME-26DEC02LSUUNC",
+    "control": 0,
+    "candidate": 0,
+    "reason": "same order until fill or close"
+  },
+  {
+    "event": "KXNCAAWBGAME-26DEC02SMCNMSU",
+    "control": 29.0,
+    "candidate": 29.0,
+    "reason": "same order until fill or close"
+  },
+  {
+    "event": "KXNCAAWBGAME-26DEC03MRSHTNTC",
+    "control": 31.0,
+    "candidate": 31.0,
+    "reason": "same order until fill or close"
+  },
+  {
+    "event": "KXNCAAWBGAME-26DEC05MDCONN",
+    "control": 27.0,
+    "candidate": 27.0,
+    "reason": "same order until fill or close"
+  },
+  {
+    "event": "KXNCAAWBGAME-26DEC06WICHMTU",
+    "control": 0,
+    "candidate": 0,
+    "reason": "same order until fill or close"
+  },
+  {
+    "event": "KXNCAAWBGAME-26DEC06WRSTPFW",
+    "control": -69.0,
+    "candidate": -69.0,
+    "reason": "whole opposing print through bid after return",
+    "witness": [
+      "072b791c-4ff9-8f48-c5d7-e2e98fcf4531",
+      "2026-12-06T20:23:25.214364Z"
+    ],
+    "size": "1.00"
+  },
+  {
+    "event": "KXNCAAWBGAME-26DEC06CARKMOSU",
+    "control": 33.0,
+    "candidate": 33.0,
+    "reason": "same order until fill or close"
+  },
+  {
+    "event": "KXNCAAWBGAME-26DEC06WKUEVAN",
+    "control": 28.0,
+    "candidate": 28.0,
+    "reason": "same order until fill or close"
+  },
+  {
+    "event": "KXNCAAWBGAME-26DEC06GONZASU",
+    "control": 0,
+    "candidate": 0,
+    "reason": "same order until fill or close"
+  },
+  {
+    "event": "KXNCAAWBGAME-26DEC06UCLAORE",
+    "control": 0,
+    "candidate": 0,
+    "reason": "same order until fill or close"
+  },
+  {
+    "event": "KXNCAAWBGAME-26DEC07HCMASS",
+    "control": 0,
+    "candidate": 0,
+    "reason": "same order until fill or close"
+  },
+  {
+    "event": "KXNCAAWBGAME-26DEC07PROVURI",
+    "control": 0,
+    "candidate": 0,
+    "reason": "same order until fill or close"
+  },
+  {
+    "event": "KXNCAAWBGAME-26DEC07CALLMU",
+    "control": 0,
+    "candidate": 0,
+    "reason": "same order until fill or close"
+  }
+]

@@ -1,0 +1,514 @@
+[
+  {
+    "day": "2026-10-19",
+    "ticker": "KXTSAD-26OCT19-T2800000",
+    "parent_side": "yes",
+    "parent_net": 0,
+    "break_even_capacity_ratio": 0.9830832439780884,
+    "seat_snapshot": null,
+    "yes": {
+      "fill": null,
+      "cash": 0
+    },
+    "no": {
+      "fill": null,
+      "cash": 0
+    }
+  },
+  {
+    "day": "2026-10-20",
+    "ticker": "KXTSAD-26OCT20-T2400000",
+    "parent_side": "no",
+    "parent_net": 0,
+    "break_even_capacity_ratio": 1.0117199323159365,
+    "seat_snapshot": null,
+    "yes": {
+      "fill": null,
+      "cash": 0
+    },
+    "no": {
+      "fill": null,
+      "cash": 0
+    }
+  },
+  {
+    "day": "2026-10-21",
+    "ticker": "KXTSAD-26OCT21-T2400000",
+    "parent_side": "no",
+    "parent_net": 0,
+    "break_even_capacity_ratio": 1.0370714140339097,
+    "seat_snapshot": null,
+    "yes": {
+      "fill": null,
+      "cash": 0
+    },
+    "no": {
+      "fill": null,
+      "cash": 0
+    }
+  },
+  {
+    "day": "2026-10-22",
+    "ticker": "KXTSAD-26OCT22-T2800000",
+    "parent_side": "no",
+    "parent_net": 0,
+    "break_even_capacity_ratio": 1.031354274981887,
+    "seat_snapshot": null,
+    "yes": {
+      "fill": null,
+      "cash": 0
+    },
+    "no": {
+      "fill": null,
+      "cash": 0
+    }
+  },
+  {
+    "day": "2026-10-23",
+    "ticker": "KXTSAD-26OCT23-T2800000",
+    "parent_side": "no",
+    "parent_net": 0,
+    "break_even_capacity_ratio": 1.0441827275022442,
+    "seat_snapshot": null,
+    "yes": {
+      "fill": null,
+      "cash": 0
+    },
+    "no": {
+      "fill": null,
+      "cash": 0
+    }
+  },
+  {
+    "day": "2026-10-24",
+    "ticker": "KXTSAD-26OCT24-T2300000",
+    "parent_side": "no",
+    "parent_net": 0,
+    "break_even_capacity_ratio": 1.0529833765972156,
+    "seat_snapshot": null,
+    "yes": {
+      "fill": null,
+      "cash": 0
+    },
+    "no": {
+      "fill": null,
+      "cash": 0
+    }
+  },
+  {
+    "day": "2026-10-25",
+    "ticker": "KXTSAD-26OCT25-T2900000",
+    "parent_side": "no",
+    "parent_net": 0,
+    "break_even_capacity_ratio": 1.023482572385805,
+    "seat_snapshot": null,
+    "yes": {
+      "fill": null,
+      "cash": 0
+    },
+    "no": {
+      "fill": null,
+      "cash": 0
+    }
+  },
+  {
+    "day": "2026-10-26",
+    "ticker": "KXTSAD-26OCT26-T2700000",
+    "parent_side": "no",
+    "parent_net": 0,
+    "break_even_capacity_ratio": 1.02664680802199,
+    "seat_snapshot": null,
+    "yes": {
+      "fill": null,
+      "cash": 0
+    },
+    "no": {
+      "fill": null,
+      "cash": 0
+    }
+  },
+  {
+    "day": "2026-10-27",
+    "ticker": "KXTSAD-26OCT27-T2200000",
+    "parent_side": "no",
+    "parent_net": 0,
+    "break_even_capacity_ratio": 1.079031716175421,
+    "seat_snapshot": null,
+    "yes": {
+      "fill": null,
+      "cash": 0
+    },
+    "no": {
+      "fill": null,
+      "cash": 0
+    }
+  },
+  {
+    "day": "2026-10-28",
+    "ticker": "KXTSAD-26OCT28-T2300000",
+    "parent_side": "no",
+    "parent_net": 0,
+    "break_even_capacity_ratio": 1.0426767597777014,
+    "seat_snapshot": null,
+    "yes": {
+      "fill": null,
+      "cash": 0
+    },
+    "no": {
+      "fill": null,
+      "cash": 0
+    }
+  },
+  {
+    "day": "2026-10-29",
+    "ticker": "KXTSAD-26OCT29-T2800000",
+    "parent_side": "no",
+    "parent_net": 0,
+    "break_even_capacity_ratio": 1.0769930814733726,
+    "seat_snapshot": null,
+    "yes": {
+      "fill": null,
+      "cash": 0
+    },
+    "no": {
+      "fill": null,
+      "cash": 0
+    }
+  },
+  {
+    "day": "2026-10-30",
+    "ticker": "KXTSAD-26OCT30-T2700000",
+    "parent_side": "no",
+    "parent_net": 0,
+    "break_even_capacity_ratio": 1.0671059454400587,
+    "seat_snapshot": null,
+    "yes": {
+      "fill": null,
+      "cash": 0
+    },
+    "no": {
+      "fill": null,
+      "cash": 0
+    }
+  },
+  {
+    "day": "2026-10-31",
+    "ticker": "KXTSAD-26OCT31-T2100000",
+    "parent_side": "no",
+    "parent_net": 0,
+    "break_even_capacity_ratio": 1.0946513769932429,
+    "seat_snapshot": null,
+    "yes": {
+      "fill": null,
+      "cash": 0
+    },
+    "no": {
+      "fill": null,
+      "cash": 0
+    }
+  },
+  {
+    "day": "2026-11-01",
+    "ticker": "KXTSAD-26NOV01-T2800000",
+    "parent_side": "no",
+    "parent_net": 0,
+    "break_even_capacity_ratio": 1.0612488397328534,
+    "seat_snapshot": null,
+    "yes": {
+      "fill": null,
+      "cash": 0
+    },
+    "no": {
+      "fill": null,
+      "cash": 0
+    }
+  },
+  {
+    "day": "2026-11-02",
+    "ticker": "KXTSAD-26NOV02-T2600000",
+    "parent_side": "no",
+    "parent_net": 0,
+    "break_even_capacity_ratio": 1.1667370448435384,
+    "seat_snapshot": null,
+    "yes": {
+      "fill": null,
+      "cash": 0
+    },
+    "no": {
+      "fill": null,
+      "cash": 0
+    }
+  },
+  {
+    "day": "2026-11-03",
+    "ticker": "KXTSAD-26NOV03-T2000000",
+    "parent_side": "no",
+    "parent_net": 0,
+    "break_even_capacity_ratio": 1.2004384001037178,
+    "seat_snapshot": null,
+    "yes": {
+      "fill": null,
+      "cash": 0
+    },
+    "no": {
+      "fill": null,
+      "cash": 0
+    }
+  },
+  {
+    "day": "2026-11-04",
+    "ticker": "KXTSAD-26NOV04-T2100000",
+    "parent_side": "no",
+    "parent_net": 0,
+    "break_even_capacity_ratio": 1.072776109582547,
+    "seat_snapshot": null,
+    "yes": {
+      "fill": null,
+      "cash": 0
+    },
+    "no": {
+      "fill": null,
+      "cash": 0
+    }
+  },
+  {
+    "day": "2026-11-05",
+    "ticker": "KXTSAD-26NOV05-T2500000",
+    "parent_side": "yes",
+    "parent_net": 0,
+    "break_even_capacity_ratio": 0.9993560149839443,
+    "seat_snapshot": null,
+    "yes": {
+      "fill": null,
+      "cash": 0
+    },
+    "no": {
+      "fill": null,
+      "cash": 0
+    }
+  },
+  {
+    "day": "2026-11-06",
+    "ticker": "KXTSAD-26NOV06-T2300000",
+    "parent_side": "yes",
+    "parent_net": 0,
+    "break_even_capacity_ratio": 0.9818636968278118,
+    "seat_snapshot": null,
+    "yes": {
+      "fill": null,
+      "cash": 0
+    },
+    "no": {
+      "fill": null,
+      "cash": 0
+    }
+  },
+  {
+    "day": "2026-11-07",
+    "ticker": "KXTSAD-26NOV07-T1800000",
+    "parent_side": "no",
+    "parent_net": -62.0,
+    "break_even_capacity_ratio": 1.0712557676708103,
+    "seat_snapshot": null,
+    "yes": {
+      "fill": null,
+      "cash": 0
+    },
+    "no": {
+      "fill": "072756b0-ce11-a4d0-64a8-c4069a7a068e",
+      "cash": -62
+    }
+  },
+  {
+    "day": "2026-11-08",
+    "ticker": "KXTSAD-26NOV08-T2500000",
+    "parent_side": "yes",
+    "parent_net": 0,
+    "break_even_capacity_ratio": 0.9904182972253234,
+    "seat_snapshot": null,
+    "yes": {
+      "fill": null,
+      "cash": 0
+    },
+    "no": {
+      "fill": null,
+      "cash": 0
+    }
+  },
+  {
+    "day": "2026-11-09",
+    "ticker": "KXTSAD-26NOV09-T2400000",
+    "parent_side": "yes",
+    "parent_net": 0,
+    "break_even_capacity_ratio": 0.8903500522524187,
+    "seat_snapshot": null,
+    "yes": {
+      "fill": null,
+      "cash": 0
+    },
+    "no": {
+      "fill": "0726c8f8-82c9-8588-665d-852fd2fc7678",
+      "cash": -62
+    }
+  },
+  {
+    "day": "2026-11-10",
+    "ticker": "KXTSAD-26NOV10-T2000000",
+    "parent_side": "yes",
+    "parent_net": 0,
+    "break_even_capacity_ratio": 0.915169715935896,
+    "seat_snapshot": null,
+    "yes": {
+      "fill": null,
+      "cash": 0
+    },
+    "no": {
+      "fill": "0726dab5-77c9-86d1-d461-88bfe31cf2df",
+      "cash": 38
+    }
+  },
+  {
+    "day": "2026-11-11",
+    "ticker": "KXTSAD-26NOV11-T2100000",
+    "parent_side": "yes",
+    "parent_net": 0,
+    "break_even_capacity_ratio": 0.9027249397108701,
+    "seat_snapshot": null,
+    "yes": {
+      "fill": null,
+      "cash": 0
+    },
+    "no": {
+      "fill": "0726f882-7219-be69-9e5f-6f5ed4affcb9",
+      "cash": -62
+    }
+  },
+  {
+    "day": "2026-11-12",
+    "ticker": "KXTSAD-26NOV12-T2600000",
+    "parent_side": "yes",
+    "parent_net": -62.0,
+    "break_even_capacity_ratio": 0.9624831472902767,
+    "seat_snapshot": null,
+    "yes": {
+      "fill": "072699f7-8e11-8262-94dc-00271008119b",
+      "cash": -62
+    },
+    "no": {
+      "fill": null,
+      "cash": 0
+    }
+  },
+  {
+    "day": "2026-11-13",
+    "ticker": "KXTSAD-26NOV13-T2600000",
+    "parent_side": "yes",
+    "parent_net": 0,
+    "break_even_capacity_ratio": 0.9979928827753721,
+    "seat_snapshot": null,
+    "yes": {
+      "fill": null,
+      "cash": 0
+    },
+    "no": {
+      "fill": null,
+      "cash": 0
+    }
+  },
+  {
+    "day": "2026-11-14",
+    "ticker": "KXTSAD-26NOV14-T2000000",
+    "parent_side": "yes",
+    "parent_net": 0,
+    "break_even_capacity_ratio": 0.9949214235932682,
+    "seat_snapshot": null,
+    "yes": {
+      "fill": null,
+      "cash": 0
+    },
+    "no": {
+      "fill": null,
+      "cash": 0
+    }
+  },
+  {
+    "day": "2026-11-15",
+    "ticker": "KXTSAD-26NOV15-T2700000",
+    "parent_side": "yes",
+    "parent_net": 0,
+    "break_even_capacity_ratio": 0.9800903715921895,
+    "seat_snapshot": null,
+    "yes": {
+      "fill": null,
+      "cash": 0
+    },
+    "no": {
+      "fill": null,
+      "cash": 0
+    }
+  },
+  {
+    "day": "2026-11-16",
+    "ticker": "KXTSAD-26NOV16-T2500000",
+    "parent_side": "no",
+    "parent_net": 0,
+    "break_even_capacity_ratio": 1.003885035085782,
+    "seat_snapshot": null,
+    "yes": {
+      "fill": "07267eb5-40a1-8b7b-2c69-4dbd0f5ed3a7",
+      "cash": 38
+    },
+    "no": {
+      "fill": null,
+      "cash": 0
+    }
+  },
+  {
+    "day": "2026-11-17",
+    "ticker": "KXTSAD-26NOV17-T2000000",
+    "parent_side": "no",
+    "parent_net": 38.0,
+    "break_even_capacity_ratio": 1.0187402360115505,
+    "seat_snapshot": null,
+    "yes": {
+      "fill": null,
+      "cash": 0
+    },
+    "no": {
+      "fill": "07265a1c-4531-9c07-f170-28cc1ff8d956",
+      "cash": 38
+    }
+  },
+  {
+    "day": "2026-11-18",
+    "ticker": "KXTSAD-26NOV18-T2200000",
+    "parent_side": "no",
+    "parent_net": 0,
+    "break_even_capacity_ratio": 1.0032011235852585,
+    "seat_snapshot": null,
+    "yes": {
+      "fill": null,
+      "cash": 0
+    },
+    "no": {
+      "fill": null,
+      "cash": 0
+    }
+  },
+  {
+    "day": "2026-11-19",
+    "ticker": "KXTSAD-26NOV19-T2500000",
+    "parent_side": "no",
+    "parent_net": -62.0,
+    "break_even_capacity_ratio": 1.0122104976755597,
+    "seat_snapshot": null,
+    "yes": {
+      "fill": null,
+      "cash": 0
+    },
+    "no": {
+      "fill": "07262e2d-1ae9-9d9a-1881-fa7c6fe0ee95",
+      "cash": -62
+    }
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "day": "2026-11-28",
+    "injured": "Anthony Black",
+    "control": "Franz Wagner",
+    "role_samples": 3,
+    "candidate": "Tristan da Silva",
+    "ticker": "KXNBAPTS-26NOV28ORLWAS-ORLTDASILVA23-10",
+    "eligible_strikes": 1,
+    "listed_strikes": 3,
+    "pre_ask": 72.0,
+    "cap": 74.0,
+    "decision": "no prints in either order window",
+    "control_cap": 56.0,
+    "candidate_fills": 0,
+    "control_fills": 0
+  },
+  {
+    "day": "2026-12-05",
+    "injured": "Jrue Holiday",
+    "control": "Deni Avdija",
+    "role_samples": 0,
+    "candidate": null,
+    "decision": "no prior absence",
+    "control_cap": 51.0,
+    "candidate_fills": 0,
+    "control_fills": 0
+  },
+  {
+    "day": "2026-12-06",
+    "injured": "Jaden McDaniels",
+    "control": "Ayo Dosunmu",
+    "role_samples": 0,
+    "candidate": null,
+    "decision": "no prior absence",
+    "control_cap": 54.0,
+    "candidate_fills": 0,
+    "control_fills": 0
+  }
+]

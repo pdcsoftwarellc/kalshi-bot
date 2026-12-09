@@ -1,0 +1,741 @@
+[
+  {
+    "day": "2026-10-01",
+    "forecast": 76,
+    "latest_forecast_utc": 1790848380.0,
+    "high": 71.0,
+    "obs_n": 10,
+    "cloud": 1.0,
+    "target": 76,
+    "target_published": 1790924700.0,
+    "control": {
+      "expected": 75.23170731707317,
+      "outside": 0.5,
+      "buy": false,
+      "fill": false,
+      "net": 0
+    },
+    "market_state": "priced",
+    "candidate": {
+      "expected": 75.32411394648706,
+      "outside": 0.5,
+      "buy": false,
+      "fill": false,
+      "net": 0
+    }
+  },
+  {
+    "day": "2026-10-02",
+    "forecast": 84,
+    "latest_forecast_utc": 1790950620.0,
+    "high": 75.0,
+    "obs_n": 10,
+    "cloud": 0.9846153846153847,
+    "target": 83,
+    "target_published": 1791010140.0,
+    "control": {
+      "expected": 81.90650406504065,
+      "outside": 0.5333333333333333,
+      "buy": false,
+      "fill": false,
+      "net": 0
+    },
+    "market_state": "priced",
+    "candidate": {
+      "expected": 81.99417163311493,
+      "outside": 0.5333333333333333,
+      "buy": false,
+      "fill": false,
+      "net": 0
+    }
+  },
+  {
+    "day": "2026-10-03",
+    "forecast": 71,
+    "latest_forecast_utc": 1791028320.0,
+    "high": 67.0,
+    "obs_n": 10,
+    "cloud": 0.0,
+    "target": 70,
+    "target_published": 1791094740.0,
+    "control": {
+      "expected": 70.5630081300813,
+      "outside": 0.5333333333333333,
+      "buy": true,
+      "fill": false,
+      "net": 0
+    },
+    "market_state": "priced",
+    "candidate": {
+      "expected": 70.38550528715108,
+      "outside": 0.5666666666666667,
+      "buy": true,
+      "fill": false,
+      "net": 0
+    }
+  },
+  {
+    "day": "2026-10-04",
+    "forecast": 64,
+    "latest_forecast_utc": 1791123240.0,
+    "high": 62.0,
+    "obs_n": 15,
+    "cloud": 1.0,
+    "target": 62,
+    "target_published": 1791181260.0,
+    "control": {
+      "expected": 64.22560975609755,
+      "outside": 0.5333333333333333
+    },
+    "market_state": "no exact noon candle",
+    "candidate": {
+      "expected": 64.3184546557957,
+      "outside": 0.6
+    }
+  },
+  {
+    "day": "2026-10-05",
+    "forecast": 71,
+    "latest_forecast_utc": 1791205920.0,
+    "high": 65.0,
+    "obs_n": 22,
+    "cloud": 0.42769230769230765,
+    "target": 68,
+    "target_published": 1791267480.0,
+    "control": {
+      "expected": 69.90040650406505,
+      "outside": 0.5333333333333333,
+      "buy": false,
+      "fill": false,
+      "net": 0
+    },
+    "market_state": "priced",
+    "candidate": {
+      "expected": 69.83811216764992,
+      "outside": 0.5666666666666667,
+      "buy": false,
+      "fill": false,
+      "net": 0
+    }
+  },
+  {
+    "day": "2026-10-06",
+    "forecast": 63,
+    "latest_forecast_utc": 1791270360.0,
+    "high": 54.0,
+    "obs_n": 10,
+    "cloud": 0.0,
+    "target": 60,
+    "target_published": 1791353820.0,
+    "control": {
+      "expected": 60.90650406504065,
+      "outside": 0.8333333333333334,
+      "buy": false,
+      "fill": false,
+      "net": 0
+    },
+    "market_state": "priced",
+    "candidate": {
+      "expected": 60.728270771636666,
+      "outside": 0.8333333333333334,
+      "buy": false,
+      "fill": false,
+      "net": 0
+    }
+  },
+  {
+    "day": "2026-10-07",
+    "forecast": 67,
+    "latest_forecast_utc": 1791356940.0,
+    "high": 59.0,
+    "obs_n": 10,
+    "cloud": 0.0,
+    "target": 65,
+    "target_published": 1791440460.0,
+    "control": {
+      "expected": 65.23780487804878,
+      "outside": 0.6666666666666666,
+      "buy": true,
+      "fill": true,
+      "net": 55.0
+    },
+    "market_state": "priced",
+    "candidate": {
+      "expected": 65.05971767473955,
+      "outside": 0.6666666666666666,
+      "buy": true,
+      "fill": true,
+      "net": 55.0
+    }
+  },
+  {
+    "day": "2026-10-08",
+    "forecast": 75,
+    "latest_forecast_utc": 1791440700.0,
+    "high": 66.0,
+    "obs_n": 10,
+    "cloud": 0.0,
+    "target": 73,
+    "target_published": 1791527520.0,
+    "control": {
+      "expected": 72.90650406504065,
+      "outside": 0.6666666666666666,
+      "buy": true,
+      "fill": false,
+      "net": 0
+    },
+    "market_state": "priced",
+    "candidate": {
+      "expected": 72.72827077163666,
+      "outside": 0.7333333333333333,
+      "buy": true,
+      "fill": false,
+      "net": 0
+    }
+  },
+  {
+    "day": "2026-10-09",
+    "forecast": 71,
+    "latest_forecast_utc": 1791534480.0,
+    "high": 64.0,
+    "obs_n": 10,
+    "cloud": 0.0,
+    "target": 70,
+    "target_published": 1791613200.0,
+    "control": {
+      "expected": 69.5691056910569,
+      "outside": 0.8,
+      "buy": true,
+      "fill": true,
+      "net": 60.0
+    },
+    "market_state": "priced",
+    "candidate": {
+      "expected": 69.39116457784243,
+      "outside": 0.8,
+      "buy": true,
+      "fill": true,
+      "net": 60.0
+    }
+  },
+  {
+    "day": "2026-10-10",
+    "forecast": 67,
+    "latest_forecast_utc": 1791612600.0,
+    "high": 63.0,
+    "obs_n": 10,
+    "cloud": 1.0,
+    "target": 69,
+    "target_published": 1791699780.0,
+    "control": {
+      "expected": 66.5630081300813,
+      "outside": 0.5333333333333333,
+      "buy": false,
+      "fill": false,
+      "net": 0
+    },
+    "market_state": "priced",
+    "candidate": {
+      "expected": 66.65556084958993,
+      "outside": 0.5666666666666667,
+      "buy": false,
+      "fill": false,
+      "net": 0
+    }
+  },
+  {
+    "day": "2026-10-11",
+    "forecast": 63,
+    "latest_forecast_utc": 1791731640.0,
+    "high": 59.0,
+    "obs_n": 11,
+    "cloud": 1.0,
+    "target": 60,
+    "target_published": 1791786120.0,
+    "control": {
+      "expected": 62.5630081300813,
+      "outside": 0.5333333333333333,
+      "buy": false,
+      "fill": false,
+      "net": 0
+    },
+    "market_state": "priced",
+    "candidate": {
+      "expected": 62.65556084958994,
+      "outside": 0.5666666666666667,
+      "buy": false,
+      "fill": false,
+      "net": 0
+    }
+  },
+  {
+    "day": "2026-10-12",
+    "forecast": 72,
+    "latest_forecast_utc": 1791800760.0,
+    "high": 61.0,
+    "obs_n": 22,
+    "cloud": 0.12615384615384617,
+    "target": 70,
+    "target_published": 1791876300.0,
+    "control": {
+      "expected": 69.2439024390244,
+      "outside": 0.8666666666666667,
+      "buy": true,
+      "fill": false,
+      "net": 0
+    },
+    "market_state": "priced",
+    "candidate": {
+      "expected": 69.0994455133078,
+      "outside": 0.8333333333333334,
+      "buy": true,
+      "fill": false,
+      "net": 0
+    }
+  },
+  {
+    "day": "2026-10-13",
+    "forecast": 73,
+    "latest_forecast_utc": 1791871260.0,
+    "high": 68.0,
+    "obs_n": 10,
+    "cloud": 0.4184615384615385,
+    "target": 71,
+    "target_published": 1791959520.0,
+    "control": {
+      "expected": 72.23170731707317,
+      "outside": 0.6666666666666666,
+      "buy": false,
+      "fill": false,
+      "net": 0
+    },
+    "market_state": "priced",
+    "candidate": {
+      "expected": 72.16706625017646,
+      "outside": 0.6,
+      "buy": false,
+      "fill": false,
+      "net": 0
+    }
+  },
+  {
+    "day": "2026-10-14",
+    "forecast": 79,
+    "latest_forecast_utc": 1791989160.0,
+    "high": 73.0,
+    "obs_n": 10,
+    "cloud": 1.0,
+    "target": 77,
+    "target_published": 1792048860.0,
+    "control": {
+      "expected": 77.90040650406505,
+      "outside": 0.5333333333333333,
+      "buy": false,
+      "fill": false,
+      "net": 0
+    },
+    "market_state": "priced",
+    "candidate": {
+      "expected": 77.99266704338417,
+      "outside": 0.5333333333333333,
+      "buy": false,
+      "fill": false,
+      "net": 0
+    }
+  },
+  {
+    "day": "2026-10-15",
+    "forecast": 64,
+    "latest_forecast_utc": 1792064760.0,
+    "high": 62.0,
+    "obs_n": 10,
+    "cloud": 0.0,
+    "target": 64,
+    "target_published": 1792131360.0,
+    "control": {
+      "expected": 64.22560975609755,
+      "outside": 0.5,
+      "buy": true,
+      "fill": true,
+      "net": -17.0
+    },
+    "market_state": "priced",
+    "candidate": {
+      "expected": 64.04839909335684,
+      "outside": 0.5333333333333333,
+      "buy": true,
+      "fill": true,
+      "net": -17.0
+    }
+  },
+  {
+    "day": "2026-10-16",
+    "forecast": 75,
+    "latest_forecast_utc": 1792136760.0,
+    "high": 64.0,
+    "obs_n": 21,
+    "cloud": 1.0,
+    "target": 72,
+    "target_published": 1792217820.0,
+    "control": {
+      "expected": 72.2439024390244,
+      "outside": 0.9333333333333333,
+      "buy": false,
+      "fill": false,
+      "net": 0
+    },
+    "market_state": "priced",
+    "candidate": {
+      "expected": 72.33543252786976,
+      "outside": 0.9333333333333333,
+      "buy": false,
+      "fill": false,
+      "net": 0
+    }
+  },
+  {
+    "day": "2026-10-17",
+    "forecast": 53,
+    "latest_forecast_utc": 1792243200.0,
+    "high": 58.0,
+    "obs_n": 10,
+    "cloud": 1.0,
+    "target": 62,
+    "target_published": 1792304220.0,
+    "control": {
+      "expected": 58.0
+    },
+    "market_state": "no original band",
+    "candidate": {
+      "expected": 58.0
+    }
+  },
+  {
+    "day": "2026-10-18",
+    "forecast": 57,
+    "latest_forecast_utc": 1792304460.0,
+    "high": 50.0,
+    "obs_n": 10,
+    "cloud": 0.0,
+    "target": 57,
+    "target_published": 1792390560.0,
+    "control": {
+      "expected": 55.56910569105691,
+      "outside": 0.6
+    },
+    "market_state": "no exact noon candle",
+    "candidate": {
+      "expected": 55.39116457784243,
+      "outside": 0.6
+    }
+  },
+  {
+    "day": "2026-10-19",
+    "forecast": 64,
+    "latest_forecast_utc": 1792401660.0,
+    "high": 55.0,
+    "obs_n": 10,
+    "cloud": 0.0,
+    "target": 62,
+    "target_published": 1792477080.0,
+    "control": {
+      "expected": 61.90650406504065,
+      "outside": 0.8333333333333334,
+      "buy": false,
+      "fill": false,
+      "net": 0
+    },
+    "market_state": "priced",
+    "candidate": {
+      "expected": 61.728270771636666,
+      "outside": 0.8333333333333334,
+      "buy": false,
+      "fill": false,
+      "net": 0
+    }
+  },
+  {
+    "day": "2026-10-20",
+    "forecast": 67,
+    "latest_forecast_utc": 1792477200.0,
+    "high": 61.0,
+    "obs_n": 11,
+    "cloud": 0.0,
+    "target": 67,
+    "target_published": 1792564020.0,
+    "control": {
+      "expected": 65.90040650406505,
+      "outside": 0.6666666666666666,
+      "buy": true,
+      "fill": true,
+      "net": -37.0
+    },
+    "market_state": "priced",
+    "candidate": {
+      "expected": 65.72261148094532,
+      "outside": 0.7333333333333333,
+      "buy": true,
+      "fill": true,
+      "net": -37.0
+    }
+  },
+  {
+    "day": "2026-10-21",
+    "forecast": 63,
+    "latest_forecast_utc": 1792594080.0,
+    "high": 54.0,
+    "obs_n": 10,
+    "cloud": 0.5015384615384615,
+    "target": 62,
+    "target_published": 1792649820.0,
+    "control": {
+      "expected": 60.90650406504065,
+      "outside": 0.5333333333333333,
+      "buy": true,
+      "fill": false,
+      "net": 0
+    },
+    "market_state": "priced",
+    "candidate": {
+      "expected": 60.86371402295215,
+      "outside": 0.5333333333333333,
+      "buy": true,
+      "fill": false,
+      "net": 0
+    }
+  },
+  {
+    "day": "2026-10-22",
+    "forecast": 65,
+    "latest_forecast_utc": 1792683660.0,
+    "high": 57.0,
+    "obs_n": 10,
+    "cloud": 0.0,
+    "target": 67,
+    "target_published": 1792737000.0,
+    "control": {
+      "expected": 63.23780487804878,
+      "outside": 0.8666666666666667,
+      "buy": true,
+      "fill": true,
+      "net": 56.0
+    },
+    "market_state": "priced",
+    "candidate": {
+      "expected": 63.059717674739545,
+      "outside": 0.8333333333333334,
+      "buy": true,
+      "fill": true,
+      "net": 56.0
+    }
+  },
+  {
+    "day": "2026-10-23",
+    "forecast": 59,
+    "latest_forecast_utc": 1792762320.0,
+    "high": 55.0,
+    "obs_n": 10,
+    "cloud": 0.0,
+    "target": 59,
+    "target_published": 1792824360.0,
+    "control": {
+      "expected": 58.5630081300813,
+      "outside": 0.6,
+      "buy": true,
+      "fill": true,
+      "net": -37.0
+    },
+    "market_state": "priced",
+    "candidate": {
+      "expected": 58.38550528715108,
+      "outside": 0.6,
+      "buy": true,
+      "fill": true,
+      "net": -37.0
+    }
+  },
+  {
+    "day": "2026-10-24",
+    "forecast": 61,
+    "latest_forecast_utc": 1792823760.0,
+    "high": 54.0,
+    "obs_n": 10,
+    "cloud": 0.4061538461538462,
+    "target": 60,
+    "target_published": 1792909260.0,
+    "control": {
+      "expected": 59.56910569105691,
+      "outside": 0.8,
+      "buy": true,
+      "fill": false,
+      "net": 0
+    },
+    "market_state": "priced",
+    "candidate": {
+      "expected": 59.500848683202214,
+      "outside": 0.7333333333333333,
+      "buy": true,
+      "fill": false,
+      "net": 0
+    }
+  },
+  {
+    "day": "2026-10-25",
+    "forecast": 66,
+    "latest_forecast_utc": 1792933620.0,
+    "high": 53.0,
+    "obs_n": 10,
+    "cloud": 0.0,
+    "target": 64,
+    "target_published": 1792996560.0,
+    "control": {
+      "expected": 62.58130081300813,
+      "outside": 0.9666666666666667,
+      "buy": true,
+      "fill": true,
+      "net": 35.0
+    },
+    "market_state": "priced",
+    "candidate": {
+      "expected": 62.402483159225135,
+      "outside": 0.9666666666666667,
+      "buy": true,
+      "fill": true,
+      "net": 35.0
+    }
+  },
+  {
+    "day": "2026-10-26",
+    "forecast": 69,
+    "latest_forecast_utc": 1792997760.0,
+    "high": 57.0,
+    "obs_n": 10,
+    "cloud": 0.0,
+    "target": 69,
+    "target_published": 1793081940.0,
+    "control": {
+      "expected": 65.91260162601625,
+      "outside": 0.8333333333333334,
+      "buy": true,
+      "fill": false,
+      "net": 0
+    },
+    "market_state": "priced",
+    "candidate": {
+      "expected": 65.73393006232801,
+      "outside": 0.8333333333333334,
+      "buy": true,
+      "fill": false,
+      "net": 0
+    }
+  },
+  {
+    "day": "2026-10-27",
+    "forecast": 60,
+    "latest_forecast_utc": 1793095140.0,
+    "high": 59.0,
+    "obs_n": 10,
+    "cloud": 0.0,
+    "target": 61,
+    "target_published": 1793168160.0,
+    "control": {
+      "expected": 60.55691056910569,
+      "outside": 0.5333333333333333,
+      "buy": true,
+      "fill": false,
+      "net": 0
+    },
+    "market_state": "priced",
+    "candidate": {
+      "expected": 60.37984599645972,
+      "outside": 0.5666666666666667,
+      "buy": true,
+      "fill": false,
+      "net": 0
+    }
+  },
+  {
+    "day": "2026-10-28",
+    "forecast": 62,
+    "latest_forecast_utc": 1793181060.0,
+    "high": 52.0,
+    "obs_n": 10,
+    "cloud": 0.02769230769230769,
+    "target": 61,
+    "target_published": 1793254560.0,
+    "control": {
+      "expected": 59.57520325203252,
+      "outside": 0.9,
+      "buy": false,
+      "fill": false,
+      "net": 0
+    },
+    "market_state": "priced",
+    "candidate": {
+      "expected": 59.40430233026286,
+      "outside": 0.9333333333333333,
+      "buy": false,
+      "fill": false,
+      "net": 0
+    }
+  },
+  {
+    "day": "2026-10-29",
+    "forecast": 69,
+    "latest_forecast_utc": 1793255340.0,
+    "high": 60.0,
+    "obs_n": 10,
+    "cloud": 0.0,
+    "target": 66,
+    "target_published": 1793340960.0,
+    "control": {
+      "expected": 66.90650406504065,
+      "outside": 0.8333333333333334,
+      "buy": false,
+      "fill": false,
+      "net": 0
+    },
+    "market_state": "priced",
+    "candidate": {
+      "expected": 66.72827077163666,
+      "outside": 0.8333333333333334,
+      "buy": false,
+      "fill": false,
+      "net": 0
+    }
+  },
+  {
+    "day": "2026-10-30",
+    "forecast": 68,
+    "latest_forecast_utc": 1793366160.0,
+    "high": 66.0,
+    "obs_n": 10,
+    "cloud": 0.0,
+    "target": 70,
+    "target_published": 1793427540.0,
+    "control": {
+      "expected": 68.22560975609755
+    },
+    "market_state": "no original band",
+    "candidate": {
+      "expected": 68.04839909335684
+    }
+  },
+  {
+    "day": "2026-10-31",
+    "forecast": 58,
+    "latest_forecast_utc": 1793451960.0,
+    "high": 53.0,
+    "obs_n": 10,
+    "cloud": 0.003076923076923077,
+    "target": 58,
+    "target_published": 1793515200.0,
+    "control": {
+      "expected": 57.23170731707317
+    },
+    "market_state": "no original band",
+    "candidate": {
+      "expected": 57.054889324240314
+    }
+  }
+]

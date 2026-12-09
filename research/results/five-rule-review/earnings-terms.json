@@ -1,0 +1,537 @@
+[
+  {
+    "ticker": "KXEARNINGSMENTIONHPE-26NOV23-SELF",
+    "issuer": "HPE",
+    "previous": "KXEARNINGSMENTIONHPE-26SEP02",
+    "word": "self driving",
+    "entry_utc": "2026-11-22T00:02:32.675745+00:00",
+    "filings": [
+      "0001645590-26-000092"
+    ],
+    "prior_yes": true,
+    "prior_market_open": "2026-08-26",
+    "prior_settlement": "2026-09-03T14:08:45.032196Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONHPE-26NOV23-PCAI",
+    "issuer": "HPE",
+    "previous": "KXEARNINGSMENTIONHPE-26SEP02",
+    "word": "private cloud ai",
+    "entry_utc": "2026-11-22T00:02:49.247872+00:00",
+    "filings": [
+      "0001645590-26-000092"
+    ],
+    "prior_yes": true,
+    "prior_market_open": "2026-08-26",
+    "prior_settlement": "2026-09-03T14:08:45.032196Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONHPE-26NOV23-ARUB",
+    "issuer": "HPE",
+    "previous": "KXEARNINGSMENTIONHPE-26SEP02",
+    "word": "aruba",
+    "entry_utc": "2026-11-22T00:03:18.213678+00:00",
+    "filings": [
+      "0001645590-26-000092"
+    ],
+    "prior_yes": true,
+    "prior_market_open": "2026-08-26",
+    "prior_settlement": "2026-09-03T14:08:45.032196Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONHPE-26NOV23-ALLE",
+    "issuer": "HPE",
+    "previous": "KXEARNINGSMENTIONHPE-26SEP02",
+    "word": "alletra",
+    "entry_utc": "2026-11-22T00:03:22.358612+00:00",
+    "filings": [
+      "0001645590-26-000092"
+    ],
+    "prior_yes": true,
+    "prior_market_open": "2026-08-26",
+    "prior_settlement": "2026-09-03T14:08:45.032196Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONZM-26NOV23-AGEN",
+    "issuer": "ZM",
+    "previous": "KXEARNINGSMENTIONZM-26AUG25",
+    "word": "agentic",
+    "entry_utc": "2026-11-22T00:12:58.559846+00:00",
+    "filings": [
+      "0001585521-26-000126"
+    ],
+    "prior_yes": true,
+    "prior_market_open": "2026-08-19",
+    "prior_settlement": "2026-08-26T13:54:47.048723Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONANF-26NOV24-TACO",
+    "issuer": "ANF",
+    "previous": "KXEARNINGSMENTIONANF-26JUN30",
+    "word": "taco bell",
+    "entry_utc": "2026-11-23T00:37:42.789018+00:00",
+    "filings": [
+      "0001018840-26-000039"
+    ],
+    "prior_yes": true,
+    "prior_market_open": "2026-03-03",
+    "prior_settlement": "2026-03-04T16:15:56.718746Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONANF-26NOV24-NFL",
+    "issuer": "ANF",
+    "previous": "KXEARNINGSMENTIONANF-26JUN30",
+    "word": "nfl",
+    "entry_utc": "2026-11-23T00:37:50.922838+00:00",
+    "filings": [
+      "0001018840-26-000039"
+    ],
+    "prior_yes": true,
+    "prior_market_open": "2026-03-03",
+    "prior_settlement": "2026-03-04T16:15:56.718746Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONANF-26NOV24-HEAD",
+    "issuer": "ANF",
+    "previous": "KXEARNINGSMENTIONANF-26JUN30",
+    "word": "headwind",
+    "entry_utc": "2026-11-23T00:38:03.150904+00:00",
+    "filings": [
+      "0001018840-26-000039"
+    ],
+    "prior_yes": true,
+    "prior_market_open": "2026-03-03",
+    "prior_settlement": "2026-03-04T16:15:56.718746Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONANF-26NOV24-CONS",
+    "issuer": "ANF",
+    "previous": "KXEARNINGSMENTIONANF-26JUN30",
+    "word": "consecutive",
+    "entry_utc": "2026-11-23T00:38:11.288765+00:00",
+    "filings": [
+      "0001018840-26-000039"
+    ],
+    "prior_yes": true,
+    "prior_market_open": "2026-03-03",
+    "prior_settlement": "2026-03-04T16:15:56.718746Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONANF-26NOV24-CLOS",
+    "issuer": "ANF",
+    "previous": "KXEARNINGSMENTIONANF-26JUN30",
+    "word": "closure",
+    "entry_utc": "2026-11-23T00:38:15.362823+00:00",
+    "filings": [
+      "0001018840-26-000039"
+    ],
+    "prior_yes": true,
+    "prior_market_open": "2026-03-03",
+    "prior_settlement": "2026-03-04T16:15:56.718746Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONANF-26NOV24-BABY",
+    "issuer": "ANF",
+    "previous": "KXEARNINGSMENTIONANF-26JUN30",
+    "word": "baby / toddler",
+    "entry_utc": "2026-11-23T00:38:19.419788+00:00",
+    "filings": [
+      "0001018840-26-000039"
+    ],
+    "prior_yes": true,
+    "prior_market_open": "2026-03-03",
+    "prior_settlement": "2026-03-04T16:15:56.718746Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONANF-26NOV24-AI",
+    "issuer": "ANF",
+    "previous": "KXEARNINGSMENTIONANF-26JUN30",
+    "word": "ai / artificial intelligence",
+    "entry_utc": "2026-11-23T00:38:23.561735+00:00",
+    "filings": [
+      "0001018840-26-000039"
+    ],
+    "prior_yes": true,
+    "prior_market_open": "2026-03-03",
+    "prior_settlement": "2026-03-04T16:15:56.718746Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONDELL-26NOV24-TAIL",
+    "issuer": "DELL",
+    "previous": "KXEARNINGSMENTIONDELL-26SEP03",
+    "word": "tailwind",
+    "entry_utc": "2026-11-23T00:43:37.880174+00:00",
+    "filings": [
+      "0001193125-26-427920"
+    ],
+    "prior_yes": true,
+    "prior_market_open": "2026-07-31",
+    "prior_settlement": "2026-09-02T14:18:01.096534Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONDELL-26NOV24-POWES",
+    "issuer": "DELL",
+    "previous": "KXEARNINGSMENTIONDELL-26SEP03",
+    "word": "powerscale",
+    "entry_utc": "2026-11-23T00:43:46.171477+00:00",
+    "filings": [
+      "0001193125-26-427920"
+    ],
+    "prior_yes": true,
+    "prior_market_open": "2026-07-31",
+    "prior_settlement": "2026-09-02T14:18:01.096534Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONDELL-26NOV24-POWE",
+    "issuer": "DELL",
+    "previous": "KXEARNINGSMENTIONDELL-26SEP03",
+    "word": "poweredge / power edge",
+    "entry_utc": "2026-11-23T00:43:50.317633+00:00",
+    "filings": [
+      "0001193125-26-427920"
+    ],
+    "prior_yes": true,
+    "prior_market_open": "2026-07-31",
+    "prior_settlement": "2026-09-02T14:18:01.096534Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONDELL-26NOV24-NVID",
+    "issuer": "DELL",
+    "previous": "KXEARNINGSMENTIONDELL-26SEP03",
+    "word": "nvidia",
+    "entry_utc": "2026-11-23T00:43:54.454108+00:00",
+    "filings": [
+      "0001193125-26-427920"
+    ],
+    "prior_yes": true,
+    "prior_market_open": "2026-07-31",
+    "prior_settlement": "2026-09-02T14:18:01.096534Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONDELL-26NOV24-LIGH",
+    "issuer": "DELL",
+    "previous": "KXEARNINGSMENTIONDELL-26SEP03",
+    "word": "lightning",
+    "entry_utc": "2026-11-23T00:44:02.817896+00:00",
+    "filings": [
+      "0001193125-26-427920"
+    ],
+    "prior_yes": true,
+    "prior_market_open": "2026-07-31",
+    "prior_settlement": "2026-09-02T14:18:01.096534Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONDELL-26NOV24-INFL",
+    "issuer": "DELL",
+    "previous": "KXEARNINGSMENTIONDELL-26SEP03",
+    "word": "inflation / inflationary",
+    "entry_utc": "2026-11-23T00:44:06.878745+00:00",
+    "filings": [
+      "0001193125-26-427920"
+    ],
+    "prior_yes": true,
+    "prior_market_open": "2026-07-31",
+    "prior_settlement": "2026-09-02T14:18:01.096534Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONDELL-26NOV24-DIVI",
+    "issuer": "DELL",
+    "previous": "KXEARNINGSMENTIONDELL-26SEP03",
+    "word": "dividend (3+ times)",
+    "entry_utc": "2026-11-23T00:44:15.150990+00:00",
+    "filings": [
+      "0001193125-26-427920"
+    ],
+    "prior_yes": true,
+    "prior_market_open": "2026-07-31",
+    "prior_settlement": "2026-09-02T14:18:01.096534Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONDELL-26NOV24-DATA",
+    "issuer": "DELL",
+    "previous": "KXEARNINGSMENTIONDELL-26SEP03",
+    "word": "data center",
+    "entry_utc": "2026-11-23T00:44:19.299025+00:00",
+    "filings": [
+      "0001193125-26-427920"
+    ],
+    "prior_yes": true,
+    "prior_market_open": "2026-07-31",
+    "prior_settlement": "2026-09-02T14:18:01.096534Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONDELL-26NOV24-CONF",
+    "issuer": "DELL",
+    "previous": "KXEARNINGSMENTIONDELL-26SEP03",
+    "word": "confidence",
+    "entry_utc": "2026-11-23T00:44:23.417162+00:00",
+    "filings": [
+      "0001193125-26-427920"
+    ],
+    "prior_yes": true,
+    "prior_market_open": "2026-07-31",
+    "prior_settlement": "2026-09-02T14:18:01.096534Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONDELL-26NOV24-AI",
+    "issuer": "DELL",
+    "previous": "KXEARNINGSMENTIONDELL-26SEP03",
+    "word": "ai factory",
+    "entry_utc": "2026-11-23T00:44:31.689826+00:00",
+    "filings": [
+      "0001193125-26-427920"
+    ],
+    "prior_yes": true,
+    "prior_market_open": "2026-07-31",
+    "prior_settlement": "2026-09-02T14:18:01.096534Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONDELL-26NOV24-AGEN",
+    "issuer": "DELL",
+    "previous": "KXEARNINGSMENTIONDELL-26SEP03",
+    "word": "agentic",
+    "entry_utc": "2026-11-23T00:44:35.697258+00:00",
+    "filings": [
+      "0001193125-26-427920"
+    ],
+    "prior_yes": true,
+    "prior_market_open": "2026-07-31",
+    "prior_settlement": "2026-09-02T14:18:01.096534Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONDKS-26NOV24-NIKE",
+    "issuer": "DKS",
+    "previous": "KXEARNINGSMENTIONDKS-26AUG25",
+    "word": "nike",
+    "entry_utc": "2026-11-23T00:46:52.054714+00:00",
+    "filings": [],
+    "prior_yes": true,
+    "prior_market_open": "2026-08-19",
+    "prior_settlement": "2026-08-25T14:23:37.04806Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONDKS-26NOV24-FAST",
+    "issuer": "DKS",
+    "previous": "KXEARNINGSMENTIONDKS-26AUG25",
+    "word": "fast break",
+    "entry_utc": "2026-11-23T00:47:08.625593+00:00",
+    "filings": [],
+    "prior_yes": true,
+    "prior_market_open": "2026-08-19",
+    "prior_settlement": "2026-08-25T14:23:37.04806Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONURBN-26NOV24-TARI",
+    "issuer": "URBN",
+    "previous": "KXEARNINGSMENTIONURBN-26AUG26",
+    "word": "tariff",
+    "entry_utc": "2026-11-23T01:02:15.965999+00:00",
+    "filings": [],
+    "prior_yes": true,
+    "prior_market_open": "2026-07-24",
+    "prior_settlement": "2026-08-27T00:52:07.044653Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONURBN-26NOV24-SUPP",
+    "issuer": "URBN",
+    "previous": "KXEARNINGSMENTIONURBN-26AUG26",
+    "word": "supply chain",
+    "entry_utc": "2026-11-23T01:02:20.161774+00:00",
+    "filings": [],
+    "prior_yes": true,
+    "prior_market_open": "2026-07-24",
+    "prior_settlement": "2026-08-27T00:52:07.044653Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONURBN-26NOV24-REFU",
+    "issuer": "URBN",
+    "previous": "KXEARNINGSMENTIONURBN-26AUG26",
+    "word": "refund",
+    "entry_utc": "2026-11-23T01:02:28.377473+00:00",
+    "filings": [],
+    "prior_yes": true,
+    "prior_market_open": "2026-07-24",
+    "prior_settlement": "2026-08-27T00:52:07.044653Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONURBN-26NOV24-MIDD",
+    "issuer": "URBN",
+    "previous": "KXEARNINGSMENTIONURBN-26AUG26",
+    "word": "middle east",
+    "entry_utc": "2026-11-23T01:02:32.521509+00:00",
+    "filings": [],
+    "prior_yes": true,
+    "prior_market_open": "2026-07-24",
+    "prior_settlement": "2026-08-27T00:52:07.044653Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONURBN-26NOV24-INTE",
+    "issuer": "URBN",
+    "previous": "KXEARNINGSMENTIONURBN-26AUG26",
+    "word": "international / internationally",
+    "entry_utc": "2026-11-23T01:02:36.666530+00:00",
+    "filings": [],
+    "prior_yes": true,
+    "prior_market_open": "2026-07-24",
+    "prior_settlement": "2026-08-27T00:52:07.044653Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONURBN-26NOV24-IEEP",
+    "issuer": "URBN",
+    "previous": "KXEARNINGSMENTIONURBN-26AUG26",
+    "word": "ieepa",
+    "entry_utc": "2026-11-23T01:02:40.807765+00:00",
+    "filings": [],
+    "prior_yes": true,
+    "prior_market_open": "2026-07-24",
+    "prior_settlement": "2026-08-27T00:52:07.044653Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONURBN-26NOV24-HOLI",
+    "issuer": "URBN",
+    "previous": "KXEARNINGSMENTIONURBN-26AUG26",
+    "word": "holiday",
+    "entry_utc": "2026-11-23T01:02:44.836591+00:00",
+    "filings": [],
+    "prior_yes": true,
+    "prior_market_open": "2026-07-24",
+    "prior_settlement": "2026-08-27T00:52:07.044653Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONURBN-26NOV24-HEAD",
+    "issuer": "URBN",
+    "previous": "KXEARNINGSMENTIONURBN-26AUG26",
+    "word": "headwind",
+    "entry_utc": "2026-11-23T01:02:48.991628+00:00",
+    "filings": [],
+    "prior_yes": true,
+    "prior_market_open": "2026-07-24",
+    "prior_settlement": "2026-08-27T00:52:07.044653Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONURBN-26NOV24-BEAU",
+    "issuer": "URBN",
+    "previous": "KXEARNINGSMENTIONURBN-26AUG26",
+    "word": "beauty",
+    "entry_utc": "2026-11-23T01:03:05.377271+00:00",
+    "filings": [],
+    "prior_yes": true,
+    "prior_market_open": "2026-07-24",
+    "prior_settlement": "2026-08-27T00:52:07.044653Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONURBN-26NOV24-BACK",
+    "issuer": "URBN",
+    "previous": "KXEARNINGSMENTIONURBN-26AUG26",
+    "word": "back to school",
+    "entry_utc": "2026-11-23T01:03:09.525848+00:00",
+    "filings": [],
+    "prior_yes": true,
+    "prior_market_open": "2026-07-24",
+    "prior_settlement": "2026-08-27T00:52:07.044653Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONDE-26NOV25-TARI",
+    "issuer": "DE",
+    "previous": "KXEARNINGSMENTIONDE-26AUG20",
+    "word": "tariff",
+    "entry_utc": "2026-11-24T02:55:47.924827+00:00",
+    "filings": [
+      "0001104659-26-120813"
+    ],
+    "prior_yes": true,
+    "prior_market_open": "2026-08-11",
+    "prior_settlement": "2026-08-20T16:25:07.081607Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONDE-26NOV25-TAIL",
+    "issuer": "DE",
+    "previous": "KXEARNINGSMENTIONDE-26AUG20",
+    "word": "tailwind",
+    "entry_utc": "2026-11-24T02:55:52.003424+00:00",
+    "filings": [
+      "0001104659-26-120813"
+    ],
+    "prior_yes": true,
+    "prior_market_open": "2026-08-11",
+    "prior_settlement": "2026-08-20T16:25:07.081607Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONDE-26NOV25-REPA",
+    "issuer": "DE",
+    "previous": "KXEARNINGSMENTIONDE-26AUG20",
+    "word": "repair",
+    "entry_utc": "2026-11-24T02:55:56.141576+00:00",
+    "filings": [
+      "0001104659-26-120813"
+    ],
+    "prior_yes": true,
+    "prior_market_open": "2026-08-11",
+    "prior_settlement": "2026-08-20T16:25:07.081607Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONDE-26NOV25-OIL",
+    "issuer": "DE",
+    "previous": "KXEARNINGSMENTIONDE-26AUG20",
+    "word": "oil / gas / gasoline",
+    "entry_utc": "2026-11-24T02:56:00.271980+00:00",
+    "filings": [
+      "0001104659-26-120813"
+    ],
+    "prior_yes": true,
+    "prior_market_open": "2026-08-11",
+    "prior_settlement": "2026-08-20T16:25:07.081607Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONDE-26NOV25-HEAD",
+    "issuer": "DE",
+    "previous": "KXEARNINGSMENTIONDE-26AUG20",
+    "word": "headwind",
+    "entry_utc": "2026-11-24T02:56:12.708629+00:00",
+    "filings": [
+      "0001104659-26-120813"
+    ],
+    "prior_yes": true,
+    "prior_market_open": "2026-08-11",
+    "prior_settlement": "2026-08-20T16:25:07.081607Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONDE-26NOV25-FERT",
+    "issuer": "DE",
+    "previous": "KXEARNINGSMENTIONDE-26AUG20",
+    "word": "fertilizer",
+    "entry_utc": "2026-11-24T02:56:16.811896+00:00",
+    "filings": [
+      "0001104659-26-120813"
+    ],
+    "prior_yes": true,
+    "prior_market_open": "2026-08-11",
+    "prior_settlement": "2026-08-20T16:25:07.081607Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONDE-26NOV25-EXCA",
+    "issuer": "DE",
+    "previous": "KXEARNINGSMENTIONDE-26AUG20",
+    "word": "excavator",
+    "entry_utc": "2026-11-24T02:56:20.974012+00:00",
+    "filings": [
+      "0001104659-26-120813"
+    ],
+    "prior_yes": true,
+    "prior_market_open": "2026-08-11",
+    "prior_settlement": "2026-08-20T16:25:07.081607Z"
+  },
+  {
+    "ticker": "KXEARNINGSMENTIONDE-26NOV25-AI",
+    "issuer": "DE",
+    "previous": "KXEARNINGSMENTIONDE-26AUG20",
+    "word": "ai / artificial intelligence",
+    "entry_utc": "2026-11-24T02:56:33.394789+00:00",
+    "filings": [
+      "0001104659-26-120813"
+    ],
+    "prior_yes": true,
+    "prior_market_open": "2026-08-11",
+    "prior_settlement": "2026-08-20T16:25:07.081607Z"
+  }
+]

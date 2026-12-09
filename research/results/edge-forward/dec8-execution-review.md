@@ -8,7 +8,7 @@ Across the ten original first-five AutoZone and Toll Brothers terms, the actual 
 
 AutoZone lost 16¢ and Toll Brothers lost 10¢. Execution 1¢ worse on each of 18 filled legs gives −22¢ per event. Removing the better event leaves −16¢ on AutoZone. The YES orders were never submitted, so their account-level fills remain unknown. Depending on which of those unsubmitted orders would have filled at the recorded bids, actual-NO-plus-YES cash spans −112¢ to +317¢ total. Both events were already excluded and settled on the same date. None of the ten terms passed the original prior-volume flow screen or had the original two-sided depth needed to grade the newer rule. [Terminal tape, fixed account projection and term-level replay](mention-accepted-pair-terminal/report.md) · [Earlier archived prefixes](mention-accepted-pair/report.md)
 
-The remaining 22 earlier acknowledged terms belong to five events. At 14:16 Central, 11 NO orders had filled and 11 were still resting. An hourly check follows only these original orders through settlement or December 23 at 00:00 UTC. It compares actual NO cash to the completed public YES mirror and identifies two pairs whose improved bids meet at the same price. These old events have their own ledger. [Settlement follow-through](mention-accepted-followthrough/status.json)
+The remaining 22 earlier acknowledged terms belong to five events. At 14:16 Central, 11 NO orders had filled and 11 were still resting. An hourly check follows only these original orders through settlement or December 23 at 00:00 UTC. It compares actual NO cash to the completed public YES mirror and identifies two pairs whose improved bids meet at the same price. These old events have their own ledger. [Settlement follow-through](published/mention-accepted-followthrough/status.json)
 
 ## NBA player points
 
@@ -28,4 +28,4 @@ At a hypothetical constant 97¢ all-in entry, a binary winner makes 3¢ and a lo
 
 The unscored Boston–Atlanta snapshot had 59 displayed one-contract offers. The first archive read contained only 17 preceding-minute candles. In two excluded mentions batches, the direct books showed 51 one-contract offers across 72 observations and the archive returned no preceding candle. All 59 NBA listings received 0.479 seconds before the direct books also indicated a one-contract offer, but the exact ask size agreed on only 49 strikes. For Texas, the listing returned a nominal 100¢ ask with zero size and the direct book returned an empty offer side. A repeat of the same candle requests 30 minutes later reproduced the presence and content of every bar. Individual-market requests agreed with the batch on all five tickers checked. [Source comparison and offline replay](book-candle-check/report.md)
 
-[Current collector status and checkpoints](progress.md)
+[Current collector status and checkpoints](README.md)

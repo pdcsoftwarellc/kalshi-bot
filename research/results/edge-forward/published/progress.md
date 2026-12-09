@@ -1,6 +1,6 @@
 # Kalshi forward study
 
-Checked 2026-12-09T00:16:56+00:00.
+Checked 2026-12-09T00:46:21+00:00.
 
 [December 8 execution and market-data review](/Users/hyperionpett/code/kalshi-bot/research/results/edge-forward/dec8-execution-review.md)
 
@@ -12,7 +12,7 @@ On 712 completed paper orders, the original ledger earned +48¢ and the correcte
 
 ## NBA player-points ladder
 
-1 of 30 priceable games across 1 of at least 10 fixture dates. The recorder last checked in at 2026-12-09T00:16:55.952Z.
+1 of 30 priceable games across 1 of at least 10 fixture dates. The recorder last checked in at 2026-12-09T00:46:10.557Z.
 
 0 games selected, 0 with controls, and 0 candidates with an executable one-contract ask. 0 arrival checks and 0 settlements pending. Next scheduled decision is 2026-12-09T02:00:00.000Z.
 
@@ -20,7 +20,7 @@ On 712 completed paper orders, the original ledger earned +48¢ and the correcte
 
 ## Non-sports mentions
 
-0 of 30 new event pairs complete. 0 registered events, 0 supported candidate fills. The latest collection was 2026-12-09T00:10:55.505130+00:00.
+0 of 30 new event pairs complete. 2 registered events, 0 supported candidate fills. The latest collection was 2026-12-09T00:41:00.996344+00:00.
 
 Collector health is ok. [Coverage and status](/Users/hyperionpett/code/kalshi-bot/research/results/edge-forward/mentions-forward/status.json)
 
@@ -28,13 +28,13 @@ Collector health is ok. [Coverage and status](/Users/hyperionpett/code/kalshi-bo
 
 [Historical spread and unmatched-inventory results](/Users/hyperionpett/code/kalshi-bot/research/results/edge-forward/mention-inventory-economics/report.md)
 
-0 of the first 30 events registered, 0 with closed windows, 0 with complete paired data. 0 eligible terms have a matching pre-entry book and 0 are missing one. Collector health is ok as of 2026-12-09T00:15:18.490800+00:00. [Coverage and status](/Users/hyperionpett/code/kalshi-bot/research/results/edge-forward/mention-depth/status.json)
+2 of the first 30 events registered, 0 with closed windows, 0 with complete paired data. 9 eligible terms have a matching pre-entry book and 0 are missing one. Collector health is ok as of 2026-12-09T00:45:20.724113+00:00. [Coverage and status](/Users/hyperionpett/code/kalshi-bot/research/results/edge-forward/mention-depth/status.json)
 
 ## Texas grid demand
 
 [Historical check of 608 strike payouts](/Users/hyperionpett/code/kalshi-bot/research/results/edge-forward/ercot-settlements/report.md)
 
-0 of 30 operating days complete, 0 with both source editions, 0 with a selected strike and 0 with a qualifying one-contract offer. 0 days missing data. The collector last checked in at 2026-12-09T00:16:42.384Z. [Coverage and status](/Users/hyperionpett/code/kalshi-bot/research/results/edge-forward/ercot/status.json)
+0 of 30 operating days complete, 0 with both source editions, 0 with a selected strike and 0 with a qualifying one-contract offer. 0 days missing data. The collector last checked in at 2026-12-09T00:46:10.739Z. [Coverage and status](/Users/hyperionpett/code/kalshi-bot/research/results/edge-forward/ercot/status.json)
 
 The next scheduled check is 2026-12-09T07:20:00.000Z (official hourly edition).
 

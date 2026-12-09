@@ -64,7 +64,7 @@
   },
   "executable_days": 0,
   "first_operating_day": "2026-12-09",
-  "last_heartbeat_utc": "2026-12-09T00:39:53.281Z",
+  "last_heartbeat_utc": "2026-12-09T00:46:10.739Z",
   "last_operating_day": "2027-01-07",
   "missing_days": 0,
   "missing_settlement_days": 0,
@@ -80,5 +80,5 @@
     "pending": 30
   },
   "target_days": 30,
-  "updated_utc": "2026-12-09T00:39:53.287Z"
+  "updated_utc": "2026-12-09T00:46:10.742Z"
 }

@@ -9,4 +9,4 @@ Neither of these rules earned a prospective one-contract paper test. Net cash pe
 
 The federal release was available on 66 dates. The four-week forecast missed by 9,326 claims on average, versus 7,803 for the latest weekly count. The October 2, 2025 release was suspended. For the NBA comparison, 158 of 170 games had identical open contracts, and the rest had incompatible terms or a board that opened after the checkpoint.
 
-The already scheduled mortgage observation and other research checkpoints are listed in the [forward study tracker](progress.md).
+The already scheduled mortgage observation and other research checkpoints are listed in the [forward study tracker](README.md).

@@ -1,0 +1,14 @@
+# Rolling collector outputs. Keep exact, root-relative paths for snapshot publication.
+/ercot/event_ledger.csv
+/ercot/status.json
+/mention-accepted-followthrough/events.csv
+/mention-accepted-followthrough/status.json
+/mention-accepted-followthrough/terms.csv
+/mention-depth/coverage-events.csv
+/mention-depth/coverage-terms.csv
+/mention-depth/status.json
+/mentions-forward/coverage-events.csv
+/mentions-forward/coverage-terms.csv
+/mentions-forward/status.json
+/mortgage-dec10/status.json
+/progress.md

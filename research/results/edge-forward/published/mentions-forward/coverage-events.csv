@@ -1,2 +1,3 @@
 event,date,placement_ordinal,first_placement,terms,paired_complete,completion_ordinal,first_observed_complete,status,first_id,flow_passes,skipped_terms,closed_opportunity_set,opportunity_set_close,latest_term_settlement,complete_by_market_clock
 KXEARNINGSMENTIONCIEN-26DEC10,2026-12-10,1,1796775753.481174,4,False,,,"waiting for complete settlement, tape or eligible set",1323,0,4,False,1804685400.0,,
+KXEARNINGSMENTIONCOST-26DEC10,2026-12-10,2,1796776000.3222325,5,False,,,"waiting for complete settlement, tape or eligible set",1341,0,5,True,1796776032.6629348,,

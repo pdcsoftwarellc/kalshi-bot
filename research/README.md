@@ -2,7 +2,7 @@
 
 ## December 7–8 edge studies
 
-The [original comparison](results/edge-discovery-2026-12-07/report.md) covers the NBA points ladder and non-sports mentions. The [eight-rule ranking](results/edge-search-120/report.md) and [forward tracker](results/edge-forward/progress.md) record the subsequent studies. The [rule inventory](../outputs/01a252f2-5235-7bc3-8f2b-4cdeebf81167/kalshi-rules-2026-12-08.xlsx) gives the December 8 live settings and fee-inclusive P&L percentages.
+The [original comparison](results/edge-discovery-2026-12-07/report.md) covers the NBA points ladder and non-sports mentions. The [eight-rule ranking](results/edge-search-120/report.md) and [forward tracker](results/edge-forward/README.md) record the subsequent studies. The [rule inventory](../outputs/01a252f2-5235-7bc3-8f2b-4cdeebf81167/kalshi-rules-2026-12-08.xlsx) gives the December 8 live settings and fee-inclusive P&L percentages.
 
 From the repository root, replay the eight-rule study offline using its archived code and data. Its source manifest pins the versions of `paper/earnings.py` and `paper/mentions.py` in use when the study closed.
 

@@ -1,6 +1,6 @@
 # Prospective non-sports mentions monitoring
 
-A separate macOS LaunchAgent reads the existing mentions ledger every 15 minutes. Its only exchange operation is anonymous public GET. The canonical status and completed review live under the main checkout even if the research worktree is removed. [Live status](/Users/hyperionpett/code/kalshi-bot/research/results/edge-forward/mentions-forward/status.json) · [Event coverage](coverage-events.csv) · [Term coverage](coverage-terms.csv) · [Frozen protocol](protocol.md)
+A separate macOS LaunchAgent reads the existing mentions ledger every 15 minutes. Its only exchange operation is anonymous public GET. The canonical status and completed review live under the main checkout even if the research worktree is removed. [Published status](../published/mentions-forward/status.json) · [Event coverage](../published/mentions-forward/coverage-events.csv) · [Term coverage](../published/mentions-forward/coverage-terms.csv) · [Frozen protocol](protocol.md)
 
 The freeze excludes 76 entire events with placements by **December 8, 2026 at 18:46:36 UTC**. This covers all 1,282 pre-boundary recorder entries and all 31 events in the original first-five study, including pre-existing events with future call dates. Additional pre-boundary placements found in subsequent reads exclude their entire event. The compact provenance file contains only the identity and time of the original placements. [Boundary manifest](freeze.json) · [Original placement keys](baseline-placement-keys.json.gz)
 

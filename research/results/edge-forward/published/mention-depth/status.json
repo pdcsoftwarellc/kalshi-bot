@@ -17,10 +17,10 @@
       "status": 200,
       "usable_books": 13
     },
-    "last_source_read": "2026-12-09T00:30:07.143148+00:00",
-    "observed_at": "2026-12-09T00:30:08.897310+00:00",
+    "last_source_read": "2026-12-09T00:45:07.032965+00:00",
+    "observed_at": "2026-12-09T00:45:07.032965+00:00",
     "pid": 36923,
-    "source_mtime": 1796776206.9997926
+    "source_mtime": 1796777106.993912
   },
   "capture_requests": {
     "all_book_gets": 27,
@@ -34,7 +34,7 @@
   "milestone_reached": false,
   "missing_preplacement_books": 0,
   "new_eligible_terms": 9,
-  "observed_at": "2026-12-09T00:30:19.085491+00:00",
+  "observed_at": "2026-12-09T00:45:20.724113+00:00",
   "queue_first_seen_after_placement": 0,
   "queue_never_seen": 0,
   "registered_events": 2,

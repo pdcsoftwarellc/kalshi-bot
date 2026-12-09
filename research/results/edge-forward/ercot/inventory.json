@@ -1,0 +1,69 @@
+{
+  "study_registered_utc": "2026-12-08T19:32:00Z",
+  "operating_days": 30,
+  "start": "2026-12-09",
+  "end": "2027-01-07",
+  "protocol_sha256": "b2ab950111b81629864c943ce431a60e931048eb1e34ce2dead43264b47af166",
+  "historic_complete_first_csv_and_listing_dates": 32,
+  "min_median_max_minutes_after_close": [
+    355.0,
+    355.0,
+    355.0
+  ],
+  "historic_market_days": [
+    "2026-11-05",
+    "2026-11-06",
+    "2026-11-07",
+    "2026-11-08",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-14",
+    "2026-11-15",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-21",
+    "2026-11-22",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07"
+  ],
+  "dec7_known_listed_strikes": 19,
+  "direct_depth_before_final_days": [
+    "2026-12-07"
+  ],
+  "historic_vintage_fields": [
+    "archive_index",
+    "checked_canonical_day_files",
+    "dated_intraday_clock_before_market_close",
+    "documents",
+    "interpretation",
+    "revision_estimate"
+  ],
+  "historic_receipts_sha256": {
+    "research/results/edge-search-120/c_inventory/ercot_release_clock.json": "991eefdae0b81b31d1bdea11dd14ab7824c39320310e7f1be9640bad718ac0ee",
+    "research/results/edge-search-120/c_inventory/ercot_vintage_coverage.json": "fe2a32310d23f0e71303e5079f72929a0a8a2e4204f92fc5e0979d4d9293de47",
+    "research/results/edge-search-120/c_ercot/receipts.json.gz": "b48b335bb3819ec116b8711f3ee6f51b79d996fc7700886697e5281ec686914f",
+    "research/results/edge-search-120/c_ercot/same_evening_receipts.json.gz": "395b7763ba5284cc7c1150db324007909001830dfdfb7bda39d280656ecf44d4",
+    "research/results/edge-search-120/c_ercot/selection.json": "0028622c6985fd6386d3a55b7f33a3bc4442c26eb424a452c40da2d025e36172"
+  },
+  "operational_drain_deadline": "2027-01-15T06:00:00-06:00",
+  "amendments_sha256": "9cf12f5f5d27c1499c3c2a8ecabbf9acadfcfb8aea2d637be2e89177b8d0eaf0"
+}

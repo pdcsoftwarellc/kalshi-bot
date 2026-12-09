@@ -1,0 +1,155 @@
+{
+  "development": {
+    "universe": 100,
+    "eligible": 99,
+    "paired_known": 99,
+    "days": 32,
+    "pairable_terms": 99,
+    "same_fresh_minute": 2,
+    "switches": 0,
+    "switched_candidate_fill": 0,
+    "candidate_fills": 0,
+    "default_fills": 0,
+    "switched_dispositions": {},
+    "candidate_net": 0.0,
+    "candidate_net_bounds": [
+      0.0,
+      0.0
+    ],
+    "control_net": 0.0,
+    "paired": 0.0,
+    "paired_bounds": [
+      0.0,
+      0.0
+    ],
+    "paired_ci": [
+      0.0,
+      0.0
+    ],
+    "candidate_ci": [
+      0.0,
+      0.0
+    ],
+    "worse_paired": 0.0,
+    "all_candidate_fills_one_cent_worse": 0.0,
+    "without_best_absolute_candidate": 0.0,
+    "absolute_best_game": "26AUG21ARSCOV",
+    "worse_candidate": 0.0,
+    "without_best_paired": 0.0,
+    "without_best_candidate": 0.0,
+    "best": "26AUG21ARSCOV",
+    "fee_inclusive_cost": 0.0,
+    "fee_inclusive_return": null,
+    "by_month": {
+      "2026-08": {
+        "eligible": 20,
+        "strict_candidate_fills": 0,
+        "supported_switched": 0
+      },
+      "2026-09": {
+        "eligible": 30,
+        "strict_candidate_fills": 0,
+        "supported_switched": 0
+      },
+      "2026-10": {
+        "eligible": 37,
+        "strict_candidate_fills": 0,
+        "supported_switched": 0
+      },
+      "2026-11": {
+        "eligible": 12,
+        "strict_candidate_fills": 0,
+        "supported_switched": 0
+      }
+    },
+    "statuses": {
+      "no_qualifying_print": 99
+    },
+    "reason": {
+      "no_active_matched_minute": 97,
+      "below_one_cent": 2,
+      "no_default_listing": 1
+    },
+    "settlement_disagreements": 0,
+    "observed_fractional_pairs": 0,
+    "one_adverse_grading_penalty_per_intent_if_one_new_switch": 1.010101,
+    "direct_order_overlap": 0,
+    "arrival_quote_observed": 45,
+    "tape_windows_observed": 99,
+    "unknown_payout": 1
+  },
+  "holdout": {
+    "universe": 40,
+    "eligible": 40,
+    "paired_known": 40,
+    "days": 11,
+    "pairable_terms": 37,
+    "same_fresh_minute": 1,
+    "switches": 0,
+    "switched_candidate_fill": 0,
+    "candidate_fills": 1,
+    "default_fills": 1,
+    "switched_dispositions": {},
+    "candidate_net": 0.187,
+    "candidate_net_bounds": [
+      0.187,
+      0.187
+    ],
+    "control_net": 0.187,
+    "paired": 0.0,
+    "paired_bounds": [
+      0.0,
+      0.0
+    ],
+    "paired_ci": [
+      0.0,
+      0.0
+    ],
+    "candidate_ci": [
+      0.0,
+      0.759497
+    ],
+    "worse_paired": 0.0,
+    "all_candidate_fills_one_cent_worse": 0.1635,
+    "without_best_absolute_candidate": 0.0,
+    "absolute_best_game": "26NOV29SUNTOT",
+    "worse_candidate": 0.187,
+    "without_best_paired": 0.0,
+    "without_best_candidate": 0.191795,
+    "best": "26DEC01COVIPS",
+    "fee_inclusive_cost": 92.52,
+    "fee_inclusive_return": 0.080847,
+    "by_month": {
+      "2026-11": {
+        "eligible": 20,
+        "strict_candidate_fills": 1,
+        "supported_switched": 0
+      },
+      "2026-12": {
+        "eligible": 20,
+        "strict_candidate_fills": 0,
+        "supported_switched": 0
+      }
+    },
+    "statuses": {
+      "no_qualifying_print": 39,
+      "tape_and_candle": 1
+    },
+    "reason": {
+      "no_active_matched_minute": 36,
+      "different_listing_terms": 3,
+      "below_one_cent": 1
+    },
+    "settlement_disagreements": 0,
+    "observed_fractional_pairs": 0,
+    "one_adverse_grading_penalty_per_intent_if_one_new_switch": 2.5,
+    "direct_order_overlap": 0,
+    "arrival_quote_observed": 13,
+    "tape_windows_observed": 40,
+    "unknown_payout": 0
+  },
+  "power": {
+    "estimate": null,
+    "reason": "no observed paired dispersion; power not identifiable"
+  }
+}

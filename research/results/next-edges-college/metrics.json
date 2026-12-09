@@ -1,0 +1,795 @@
+{
+  "archive_trade_rows": 619,
+  "benchmark": {
+    "cents_per_signal": 0.5086677115987442,
+    "ci95": [
+      -9.559642074115745,
+      12.42312656138232
+    ],
+    "days": 17,
+    "events": 319,
+    "fill_pct": 83.38557993730407,
+    "fills": 266,
+    "lift": 1.347969530812887,
+    "net_cents": 162.26499999999942,
+    "paid_cents": 12037.735,
+    "signals": 319,
+    "wins": 122,
+    "without_best": 0.8323110057356198,
+    "worse": -0.8431179637727992
+  },
+  "cutoff": {
+    "market_positions_last_updated_ts": "2026-10-08T00:00:00Z",
+    "market_settled_ts": "2026-10-08T00:00:00Z",
+    "orders_updated_ts": "2026-11-23T00:00:00Z",
+    "trades_created_ts": "2026-10-08T00:00:00Z"
+  },
+  "development": {
+    "all through acceptance unknown": {
+      "lower": {
+        "delta": -0.5625274725274727,
+        "delta_ci": [
+          -9.04714464889885,
+          7.772464842904548
+        ],
+        "net_ci": [
+          -1.0279799054373522,
+          0.0
+        ],
+        "net_per_game": -0.26615384615384613
+      },
+      "upper": {
+        "delta": -0.00208791208791218,
+        "delta_ci": [
+          -8.651335148874365,
+          8.40008197929521
+        ],
+        "net_ci": [
+          0.0,
+          0.9215161684179363
+        ],
+        "net_per_game": 0.2942857142857143
+      }
+    },
+    "dates": 10,
+    "envelope conditional": {
+      "lower": {
+        "delta": -0.5625274725274727,
+        "delta_ci": [
+          -9.04714464889885,
+          7.772464842904548
+        ],
+        "net_ci": [
+          -1.0279799054373522,
+          0.0
+        ],
+        "net_per_game": -0.26615384615384613
+      },
+      "upper": {
+        "delta": -0.00208791208791218,
+        "delta_ci": [
+          -8.651335148874365,
+          8.40008197929521
+        ],
+        "net_ci": [
+          0.0,
+          0.9215161684179363
+        ],
+        "net_per_game": 0.2942857142857143
+      }
+    },
+    "n": 182,
+    "queue sensitivity including touches": {
+      "lower": {
+        "delta": -8.092087912087912,
+        "delta_ci": [
+          -15.971436962779643,
+          0.27131387225548176
+        ],
+        "net_ci": [
+          -12.164111675126904,
+          -4.129579152915292
+        ],
+        "net_per_game": -7.795714285714285
+      },
+      "upper": {
+        "delta": 8.128736263736265,
+        "delta_ci": [
+          1.2939158650240032,
+          14.594608820038822
+        ],
+        "net_ci": [
+          5.020235707070706,
+          12.705831356307238
+        ],
+        "net_per_game": 8.425109890109889
+      }
+    },
+    "status": {
+      "indeterminate post, through-print": 2,
+      "no qualifying through-print": 180
+    },
+    "supported only": {
+      "delta": -0.2963736263736263,
+      "development_effective_sd": 51.54117776024445,
+      "eligible": 182,
+      "fee_saved": 0,
+      "fills": 0,
+      "fills_by_month": {},
+      "gross_cost": 0,
+      "missed_games": 182,
+      "missed_losers": 99,
+      "missed_taker_net": 53.93999999999999,
+      "missed_winners": 83,
+      "net": 0,
+      "net_per_game": 0.0,
+      "power_games_for_1_cent": 25251,
+      "price_saved": 0,
+      "removed_game": "KXNCAAMBGAME-26NOV21ALBYCAN",
+      "return_pct": null,
+      "stressed_delta": 0.7036263736263736,
+      "stressed_return_pct": null,
+      "taker_net": 53.93999999999999,
+      "without_best_delta": 0.01300184162062622,
+      "without_best_return_pct": null
+    },
+    "taker_net": 53.94000000000002,
+    "taker_per_game": 0.29637362637362646,
+    "unknown accepted": {
+      "delta": -0.26824175824175817,
+      "development_effective_sd": 53.79019003616486,
+      "eligible": 182,
+      "fee_saved": 2.616666666666667,
+      "fills": 2,
+      "fills_by_month": {
+        "2026-11": 2
+      },
+      "gross_cost": 94.88,
+      "missed_games": 180,
+      "missed_losers": 98,
+      "missed_taker_net": 53.43666666666666,
+      "missed_winners": 82,
+      "net": 5.1200000000000045,
+      "net_per_game": 0.028131868131868156,
+      "power_games_for_1_cent": 27502,
+      "price_saved": 2.0,
+      "removed_game": "KXNCAAMBGAME-26NOV24BAYALA",
+      "return_pct": 5.396290050590224,
+      "stressed_delta": 0.7207692307692308,
+      "stressed_return_pct": 3.2204789430223006,
+      "taker_net": 53.93999999999999,
+      "without_best_delta": -0.28246777163904235,
+      "without_best_return_pct": -100.0
+    }
+  },
+  "exploratory replication": {
+    "all through acceptance unknown": {
+      "lower": {
+        "delta": -2.672861635220127,
+        "delta_ci": [
+          -9.451236559139785,
+          2.7933333333333317
+        ],
+        "net_ci": [
+          -2.2083050847457626,
+          0.0
+        ],
+        "net_per_game": -0.8194339622641509
+      },
+      "upper": {
+        "delta": -1.8534276729559758,
+        "delta_ci": [
+          -9.451236559139785,
+          5.001638418079095
+        ],
+        "net_ci": [
+          0.0,
+          0.0
+        ],
+        "net_per_game": 0.0
+      }
+    },
+    "dates": 4,
+    "envelope conditional": {
+      "lower": {
+        "delta": -2.672861635220127,
+        "delta_ci": [
+          -9.451236559139785,
+          2.7933333333333317
+        ],
+        "net_ci": [
+          -2.2083050847457626,
+          0.0
+        ],
+        "net_per_game": -0.8194339622641509
+      },
+      "upper": {
+        "delta": -1.8534276729559758,
+        "delta_ci": [
+          -9.451236559139785,
+          5.001638418079095
+        ],
+        "net_ci": [
+          0.0,
+          0.0
+        ],
+        "net_per_game": 0.0
+      }
+    },
+    "n": 53,
+    "queue sensitivity including touches": {
+      "lower": {
+        "delta": -10.905314465408807,
+        "delta_ci": [
+          -13.667327044025157,
+          -6.6520903954802275
+        ],
+        "net_ci": [
+          -11.909411764705881,
+          -4.138387096774193
+        ],
+        "net_per_game": -9.05188679245283
+      },
+      "upper": {
+        "delta": 3.596761006289307,
+        "delta_ci": [
+          -6.919425287356322,
+          10.856214689265535
+        ],
+        "net_ci": [
+          2.1582758620689657,
+          6.795909090909091
+        ],
+        "net_per_game": 5.450188679245283
+      }
+    },
+    "status": {
+      "indeterminate post, through-print": 1,
+      "no qualifying through-print": 52
+    },
+    "supported only": {
+      "delta": -1.8534276729559758,
+      "eligible": 53,
+      "fee_saved": 0,
+      "fills": 0,
+      "fills_by_month": {},
+      "gross_cost": 0,
+      "missed_games": 53,
+      "missed_losers": 28,
+      "missed_taker_net": 98.23166666666671,
+      "missed_winners": 25,
+      "net": 0,
+      "net_per_game": 0.0,
+      "price_saved": 0,
+      "removed_game": "KXNCAAMBGAME-26DEC01ARKUNC",
+      "return_pct": null,
+      "stressed_delta": -0.8534276729559757,
+      "stressed_return_pct": null,
+      "taker_net": 98.23166666666671,
+      "without_best_delta": -2.8265064102564113,
+      "without_best_return_pct": null
+    },
+    "taker_net": 98.23166666666671,
+    "taker_per_game": 1.8534276729559758,
+    "unknown accepted": {
+      "delta": -2.672861635220127,
+      "eligible": 53,
+      "fee_saved": 1.2966666666666666,
+      "fills": 1,
+      "fills_by_month": {
+        "2026-12": 1
+      },
+      "gross_cost": 43.43,
+      "missed_games": 52,
+      "missed_losers": 27,
+      "missed_taker_net": 143.95833333333337,
+      "missed_winners": 25,
+      "net": -43.43,
+      "net_per_game": -0.8194339622641509,
+      "price_saved": 1.0,
+      "removed_game": "KXNCAAMBGAME-26DEC01ARKUNC",
+      "return_pct": -100.0,
+      "stressed_delta": -1.6917295597484288,
+      "stressed_return_pct": -100.0,
+      "taker_net": 98.23166666666671,
+      "without_best_delta": -3.661698717948719,
+      "without_best_return_pct": -100.0
+    }
+  },
+  "fees": {
+    "KXNCAAMBGAME": {
+      "changes": [
+        {
+          "fee_multiplier": 1,
+          "fee_type": "quadratic_with_maker_fees",
+          "id": "1992d9ba-9916-42f0-91ca-f457e27a6ae1",
+          "scheduled_ts": "2025-11-15T08:00:00Z",
+          "series_ticker": "KXNCAAMBGAME"
+        }
+      ],
+      "fee_multiplier": 1,
+      "fee_type": "quadratic_with_maker_fees"
+    },
+    "overrides": []
+  },
+  "mechanical_queue_sensitivity": {
+    "all_at_or_below_delta_per_game": -0.9723900709219855,
+    "all_at_or_below_games": 75,
+    "all_at_or_below_net": -76.3399999999999,
+    "touch_only_games": 72,
+    "touch_only_net": -38.02999999999991
+  },
+  "partial holdout": {
+    "n": 0
+  },
+  "resting_fee_check": [
+    {
+      "actual_filled_orders": 1,
+      "fee_cents": 0.42,
+      "paper_status": "settled",
+      "price": 60
+    },
+    {
+      "actual_filled_orders": 1,
+      "fee_cents": 0.28,
+      "paper_status": "expired",
+      "price": 80
+    },
+    {
+      "actual_filled_orders": 21,
+      "fee_cents": 0.28,
+      "paper_status": "settled",
+      "price": 80
+    }
+  ],
+  "snapshot_accessible": {
+    "all through acceptance unknown": {
+      "lower": {
+        "delta": -4.153831488314883,
+        "delta_ci": [
+          -11.841751552339835,
+          3.1259289456198465
+        ],
+        "net_ci": [
+          -8.588671505900894,
+          -0.13080458933253508
+        ],
+        "net_per_game": -3.3062361623616234
+      },
+      "upper": {
+        "delta": 2.9061316113161144,
+        "delta_ci": [
+          -4.3645847063836225,
+          10.773067059199153
+        ],
+        "net_ci": [
+          0.0,
+          9.951007643007776
+        ],
+        "net_per_game": 3.7537269372693727
+      }
+    },
+    "dates": 16,
+    "envelope conditional": {
+      "lower": {
+        "delta": -4.153831488314883,
+        "delta_ci": [
+          -11.841751552339835,
+          3.1259289456198465
+        ],
+        "net_ci": [
+          -8.588671505900894,
+          -0.13080458933253508
+        ],
+        "net_per_game": -3.3062361623616234
+      },
+      "upper": {
+        "delta": 2.9061316113161144,
+        "delta_ci": [
+          -4.3645847063836225,
+          10.773067059199153
+        ],
+        "net_ci": [
+          0.0,
+          9.951007643007776
+        ],
+        "net_per_game": 3.7537269372693727
+      }
+    },
+    "n": 271,
+    "queue sensitivity including touches": {
+      "lower": {
+        "delta": -10.820621156211562,
+        "delta_ci": [
+          -17.06584833414962,
+          -4.203536206251629
+        ],
+        "net_ci": [
+          -14.262237661426164,
+          -6.19299678719668
+        ],
+        "net_per_game": -9.973025830258301
+      },
+      "upper": {
+        "delta": 9.432589175891758,
+        "delta_ci": [
+          3.519225953802507,
+          15.347177654423035
+        ],
+        "net_ci": [
+          6.068289819958708,
+          15.366779919196325
+        ],
+        "net_per_game": 10.280184501845017
+      }
+    },
+    "status": {
+      "indeterminate post, through-print": 3,
+      "missing placement clock or predecision schedule": 36,
+      "no qualifying through-print": 232
+    },
+    "taker_net": 229.69833333333332,
+    "taker_per_game": 0.8475953259532595
+  },
+  "snapshot_actual_account": {
+    "all through acceptance unknown": {
+      "lower": {
+        "delta": -3.47434670781893,
+        "delta_ci": [
+          -10.004065840543138,
+          2.467471038053942
+        ],
+        "net_ci": [
+          -7.307530633223683,
+          -0.11898630136986302
+        ],
+        "net_per_game": -2.765401234567901
+      },
+      "upper": {
+        "delta": 2.4307458847736636,
+        "delta_ci": [
+          -3.8806686258152587,
+          9.084499997143999
+        ],
+        "net_ci": [
+          0.0,
+          8.506998448656919
+        ],
+        "net_per_game": 3.1396913580246912
+      }
+    },
+    "dates": 18,
+    "envelope conditional": {
+      "lower": {
+        "delta": -3.47434670781893,
+        "delta_ci": [
+          -10.004065840543138,
+          2.467471038053942
+        ],
+        "net_ci": [
+          -7.307530633223683,
+          -0.11898630136986302
+        ],
+        "net_per_game": -2.765401234567901
+      },
+      "upper": {
+        "delta": 2.4307458847736636,
+        "delta_ci": [
+          -3.8806686258152587,
+          9.084499997143999
+        ],
+        "net_ci": [
+          0.0,
+          8.506998448656919
+        ],
+        "net_per_game": 3.1396913580246912
+      }
+    },
+    "n": 324,
+    "queue sensitivity including touches": {
+      "lower": {
+        "delta": -9.050581275720164,
+        "delta_ci": [
+          -14.770568833322113,
+          -3.3665626966007114
+        ],
+        "net_ci": [
+          -12.48103512959681,
+          -4.968059594192407
+        ],
+        "net_per_game": -8.341635802469137
+      },
+      "upper": {
+        "delta": 7.889603909465022,
+        "delta_ci": [
+          2.6014645963732614,
+          13.33397888020407
+        ],
+        "net_ci": [
+          4.651968920972645,
+          13.579834280776504
+        ],
+        "net_per_game": 8.59854938271605
+      }
+    },
+    "status": {
+      "fixed account skip": 53,
+      "indeterminate post, through-print": 3,
+      "missing placement clock or predecision schedule": 36,
+      "no qualifying through-print": 232
+    },
+    "taker_net": 229.69833333333332,
+    "taker_per_game": 0.7089454732510287
+  },
+  "timed_accessible": {
+    "all through acceptance unknown": {
+      "lower": {
+        "delta": -1.038475177304965,
+        "delta_ci": [
+          -7.590326397601068,
+          5.658721323529407
+        ],
+        "net_ci": [
+          -1.0452691452183565,
+          0.0
+        ],
+        "net_per_game": -0.390936170212766
+      },
+      "upper": {
+        "delta": -0.41962411347517753,
+        "delta_ci": [
+          -7.069689583333333,
+          6.295545049857546
+        ],
+        "net_ci": [
+          0.0,
+          0.7438888888888889
+        ],
+        "net_per_game": 0.22791489361702127
+      }
+    },
+    "dates": 14,
+    "envelope conditional": {
+      "lower": {
+        "delta": -1.038475177304965,
+        "delta_ci": [
+          -7.590326397601068,
+          5.658721323529407
+        ],
+        "net_ci": [
+          -1.0452691452183565,
+          0.0
+        ],
+        "net_per_game": -0.390936170212766
+      },
+      "upper": {
+        "delta": -0.41962411347517753,
+        "delta_ci": [
+          -7.069689583333333,
+          6.295545049857546
+        ],
+        "net_ci": [
+          0.0,
+          0.7438888888888889
+        ],
+        "net_per_game": 0.22791489361702127
+      }
+    },
+    "n": 235,
+    "queue sensitivity including touches": {
+      "lower": {
+        "delta": -8.726560283687943,
+        "delta_ci": [
+          -14.506870861742426,
+          -1.8733957835145065
+        ],
+        "net_ci": [
+          -11.401105260663506,
+          -4.972581429193728
+        ],
+        "net_per_game": -8.079021276595745
+      },
+      "upper": {
+        "delta": 7.106631205673759,
+        "delta_ci": [
+          1.538675375124722,
+          12.241306249999997
+        ],
+        "net_ci": [
+          4.939615011608273,
+          11.000312143424992
+        ],
+        "net_per_game": 7.754170212765957
+      }
+    },
+    "status": {
+      "indeterminate post, through-print": 3,
+      "no qualifying through-print": 232
+    },
+    "supported only": {
+      "delta": -0.6475390070921987,
+      "eligible": 235,
+      "fee_saved": 0,
+      "fills": 0,
+      "fills_by_month": {},
+      "gross_cost": 0,
+      "missed_games": 235,
+      "missed_losers": 127,
+      "missed_taker_net": 152.17166666666668,
+      "missed_winners": 108,
+      "net": 0,
+      "net_per_game": 0.0,
+      "price_saved": 0,
+      "removed_game": "KXNCAAMBGAME-26DEC01ARKUNC",
+      "return_pct": null,
+      "stressed_delta": 0.35246099290780136,
+      "stressed_return_pct": null,
+      "taker_net": 152.17166666666668,
+      "without_best_delta": -0.8586253561253562,
+      "without_best_return_pct": null
+    },
+    "taker_net": 152.17166666666674,
+    "taker_per_game": 0.6475390070921989,
+    "unknown accepted": {
+      "delta": -0.8105602836879433,
+      "eligible": 235,
+      "fee_saved": 3.9133333333333336,
+      "fills": 3,
+      "fills_by_month": {
+        "2026-11": 2,
+        "2026-12": 1
+      },
+      "gross_cost": 138.31,
+      "missed_games": 232,
+      "missed_losers": 125,
+      "missed_taker_net": 197.39500000000004,
+      "missed_winners": 107,
+      "net": -38.309999999999995,
+      "net_per_game": -0.16302127659574467,
+      "price_saved": 3.0,
+      "removed_game": "KXNCAAMBGAME-26NOV24BAYALA",
+      "return_pct": -27.698647964716937,
+      "stressed_delta": 0.1766737588652482,
+      "stressed_return_pct": -29.233599886773753,
+      "taker_net": 152.17166666666668,
+      "without_best_delta": -0.8238817663817665,
+      "without_best_return_pct": -100.0
+    }
+  },
+  "timed_fixed_account": {
+    "all through acceptance unknown": {
+      "lower": {
+        "delta": -0.847366898148148,
+        "delta_ci": [
+          -6.405497929105162,
+          4.755673900897596
+        ],
+        "net_ci": [
+          -0.9141012283857586,
+          0.0
+        ],
+        "net_per_game": -0.31899305555555557
+      },
+      "upper": {
+        "delta": -0.3424016203703702,
+        "delta_ci": [
+          -6.098746862310815,
+          5.16688136707539
+        ],
+        "net_ci": [
+          0.0,
+          0.6077958247489051
+        ],
+        "net_per_game": 0.18597222222222223
+      }
+    },
+    "dates": 16,
+    "envelope conditional": {
+      "lower": {
+        "delta": -0.847366898148148,
+        "delta_ci": [
+          -6.405497929105162,
+          4.755673900897596
+        ],
+        "net_ci": [
+          -0.9141012283857586,
+          0.0
+        ],
+        "net_per_game": -0.31899305555555557
+      },
+      "upper": {
+        "delta": -0.3424016203703702,
+        "delta_ci": [
+          -6.098746862310815,
+          5.16688136707539
+        ],
+        "net_ci": [
+          0.0,
+          0.6077958247489051
+        ],
+        "net_per_game": 0.18597222222222223
+      }
+    },
+    "n": 288,
+    "queue sensitivity including touches": {
+      "lower": {
+        "delta": -7.120630787037038,
+        "delta_ci": [
+          -12.615672775013152,
+          -1.5154209318797747
+        ],
+        "net_ci": [
+          -9.623870437739562,
+          -3.9870932986802807
+        ],
+        "net_per_game": -6.592256944444444
+      },
+      "upper": {
+        "delta": 5.798813657407408,
+        "delta_ci": [
+          1.075422434720921,
+          10.549818218380718
+        ],
+        "net_ci": [
+          3.568250996308415,
+          9.530242582188631
+        ],
+        "net_per_game": 6.3271875
+      }
+    },
+    "status": {
+      "fixed account skip": 53,
+      "indeterminate post, through-print": 3,
+      "no qualifying through-print": 232
+    },
+    "supported only": {
+      "delta": -0.5283738425925927,
+      "eligible": 288,
+      "fee_saved": 0,
+      "fills": 0,
+      "fills_by_month": {},
+      "gross_cost": 0,
+      "missed_games": 235,
+      "missed_losers": 127,
+      "missed_taker_net": 152.17166666666668,
+      "missed_winners": 108,
+      "net": 0,
+      "net_per_game": 0.0,
+      "price_saved": 0,
+      "removed_game": "KXNCAAMBGAME-26DEC01ARKUNC",
+      "return_pct": null,
+      "stressed_delta": 0.2875983796296296,
+      "stressed_return_pct": null,
+      "taker_net": 152.17166666666668,
+      "without_best_delta": -0.7000638792102207,
+      "without_best_return_pct": null
+    },
+    "taker_net": 152.17166666666662,
+    "taker_per_game": 0.5283738425925925,
+    "unknown accepted": {
+      "delta": -0.6613946759259259,
+      "eligible": 288,
+      "fee_saved": 3.9133333333333336,
+      "fills": 3,
+      "fills_by_month": {
+        "2026-11": 2,
+        "2026-12": 1
+      },
+      "gross_cost": 138.31,
+      "missed_games": 232,
+      "missed_losers": 125,
+      "missed_taker_net": 197.39500000000004,
+      "missed_winners": 107,
+      "net": -38.309999999999995,
+      "net_per_game": -0.1330208333333333,
+      "price_saved": 3.0,
+      "removed_game": "KXNCAAMBGAME-26NOV24BAYALA",
+      "return_pct": -27.698647964716937,
+      "stressed_delta": 0.1441608796296296,
+      "stressed_return_pct": -29.233599886773753,
+      "taker_net": 152.17166666666668,
+      "without_best_delta": -0.6717363530778165,
+      "without_best_return_pct": -100.0
+    }
+  }
+}

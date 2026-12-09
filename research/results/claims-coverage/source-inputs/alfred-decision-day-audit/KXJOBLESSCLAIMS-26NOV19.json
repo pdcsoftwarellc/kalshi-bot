@@ -1,0 +1,8 @@
+{
+  "http_date": "Tue, 08 Dec 2026 21:34:45 GMT",
+  "http_status": 200,
+  "raw_sha256": "e2e5c9b741096428e6cf4c03d1e4f737a5f5dadef6a1026046b2e515bf336fd2",
+  "received": 1796765685.714709,
+  "sent": 1796765684.430072,
+  "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=ICSA%2CIC4WSA&vintage_date=2026-11-18%2C2026-11-18&cosd=2026-07-25&coed=2026-11-13"
+}

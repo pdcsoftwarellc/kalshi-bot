@@ -1,0 +1,11 @@
+{
+  "http_date": "Tue, 08 Dec 2026 21:39:32 GMT",
+  "http_status": 404,
+  "matched": false,
+  "raw_file": "data/raw/claims-first-prints-20261208/dol/KXJOBLESSCLAIMS-25OCT02.gz",
+  "reason": "no dated DOL release document at this endpoint",
+  "received": 1796765972.674937,
+  "sent": 1796765972.566903,
+  "sha256": "9448f8a1159c9b14e3e1b9d8eab1a6ddf88d26e1f888a34cef430c756e4e6e1e",
+  "url": "https://oui.doleta.gov/press/2025/100225.pdf"
+}

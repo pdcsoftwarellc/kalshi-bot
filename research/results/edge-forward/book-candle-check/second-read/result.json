@@ -1,0 +1,89 @@
+{
+  "availability_by_group": {
+    "Dec 7 ERCOT": {
+      "containing - absent both times": 3,
+      "preceding - absent both times": 3
+    },
+    "Dec 8 ERCOT startup": {
+      "containing - absent both times": 2,
+      "preceding - absent both times": 1,
+      "preceding - present and unchanged": 1
+    },
+    "Mentions initial check": {
+      "containing - absent both times": 12,
+      "preceding - absent both times": 12
+    },
+    "Mentions second check": {
+      "containing - absent both times": 60,
+      "preceding - absent both times": 60
+    },
+    "NBA startup": {
+      "containing - absent both times": 11,
+      "containing - present and unchanged": 48,
+      "preceding - absent both times": 42,
+      "preceding - present and unchanged": 17
+    }
+  },
+  "single_endpoint_checks": [
+    {
+      "containing_agrees_with_batch": true,
+      "group": "Dec 7 ERCOT",
+      "last_ask_cents": "100.0000",
+      "last_bid_cents": "99.0000",
+      "last_candle_end": 1796694660,
+      "prior_agrees_with_batch": true,
+      "seconds_before_direct_book": 136.112,
+      "single_containing_present": false,
+      "single_prior_present": false,
+      "ticker": "KXTXERCOTPEAKD-26DEC08-T54000"
+    },
+    {
+      "containing_agrees_with_batch": true,
+      "group": "Dec 8 ERCOT startup",
+      "last_ask_cents": "100.0000",
+      "last_bid_cents": "99.0000",
+      "last_candle_end": 1796758800,
+      "prior_agrees_with_batch": true,
+      "seconds_before_direct_book": 80.588,
+      "single_containing_present": false,
+      "single_prior_present": false,
+      "ticker": "KXTXERCOTPEAKD-26DEC09-T58000"
+    },
+    {
+      "containing_agrees_with_batch": true,
+      "group": "Mentions initial check",
+      "last_ask_cents": "72.0000",
+      "last_bid_cents": "71.0000",
+      "last_candle_end": 1796757660,
+      "prior_agrees_with_batch": true,
+      "seconds_before_direct_book": 1156.157,
+      "single_containing_present": false,
+      "single_prior_present": false,
+      "ticker": "KXEARNINGSMENTIONCHWY-26DEC09-AUTO"
+    },
+    {
+      "containing_agrees_with_batch": true,
+      "group": "Mentions second check",
+      "last_ask_cents": "66.0000",
+      "last_bid_cents": "59.0000",
+      "last_candle_end": 1796757900,
+      "prior_agrees_with_batch": true,
+      "seconds_before_direct_book": 1155.118,
+      "single_containing_present": false,
+      "single_prior_present": false,
+      "ticker": "KXEARNINGSMENTIONADBE-26DEC09-3D"
+    },
+    {
+      "containing_agrees_with_batch": true,
+      "group": "NBA startup",
+      "last_ask_cents": "49.0000",
+      "last_bid_cents": "48.0000",
+      "last_candle_end": 1796756220,
+      "prior_agrees_with_batch": true,
+      "seconds_before_direct_book": 166.082,
+      "single_containing_present": true,
+      "single_prior_present": false,
+      "ticker": "KXNBAPTS-26DEC08BOSATL-ATLAWIGGINS2-15"
+    }
+  ]
+}

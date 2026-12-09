@@ -1,0 +1,1544 @@
+{
+  "catalog_pages": [
+    "1ce1f6aa57768f61d4b06238668fd2da7cf302fcd28e6e3ff7faa0580fafc981"
+  ],
+  "cutoff_key": "e41422ae310e2b78043fa88c229872ad20fa2ceae2f0adb68f04681539d92152",
+  "eligible_events": 67,
+  "events": {
+    "KXJOBLESSCLAIMS-25AUG07": {
+      "catalog_subtitle": "For the week ending Aug 2, 2025",
+      "catalog_title": "How many initial jobless claims for the week ending Aug 2, 2025?",
+      "date": "2025-08-07",
+      "decision_utc": "2025-08-06T14:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-25AUG14": {
+      "catalog_subtitle": "For the week ending Aug 9, 2025",
+      "catalog_title": "How many initial jobless claims for the week ending Aug 9, 2025?",
+      "date": "2025-08-14",
+      "decision_utc": "2025-08-13T14:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-25AUG21": {
+      "catalog_subtitle": "For the week ending Aug 16, 2025",
+      "catalog_title": "How many initial jobless claims for the week ending Aug 16, 2025?",
+      "date": "2025-08-21",
+      "decision_utc": "2025-08-20T14:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-25AUG28": {
+      "catalog_subtitle": "For the week ending Aug 23, 2025",
+      "catalog_title": "How many initial jobless claims for the week ending Aug 23, 2025?",
+      "date": "2025-08-28",
+      "decision_utc": "2025-08-27T14:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-25DEC18": {
+      "catalog_subtitle": "For the week ending Dec 13, 2025",
+      "catalog_title": "Jobless claims for the week ending Dec 13, 2025?",
+      "date": "2025-12-18",
+      "decision_utc": "2025-12-17T15:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-25DEC24": {
+      "catalog_subtitle": "For the week ending Dec 20, 2025",
+      "catalog_title": "How many initial jobless claims for the week ending Dec 20, 2025?",
+      "date": "2025-12-24",
+      "decision_utc": "2025-12-23T15:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-25DEC31": {
+      "catalog_subtitle": "For the week ending Dec 27, 2025",
+      "catalog_title": "How many initial jobless claims for the week ending Dec 27, 2025?",
+      "date": "2025-12-31",
+      "decision_utc": "2025-12-30T15:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-25JUL03": {
+      "catalog_subtitle": "For the week ending Jun 28, 2025",
+      "catalog_title": "How many initial jobless claims will there be the week ending Jun 28, 2025?",
+      "date": "2025-07-03",
+      "decision_utc": "2025-07-02T14:00:00+00:00",
+      "markets": 6,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-25JUL10": {
+      "catalog_subtitle": "For the week ending Jul 5, 2025",
+      "catalog_title": "How many initial jobless claims will there be the week ending Jul 5, 2025?",
+      "date": "2025-07-10",
+      "decision_utc": "2025-07-09T14:00:00+00:00",
+      "markets": 6,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-25JUL17": {
+      "catalog_subtitle": "For the week ending Jul 12, 2025",
+      "catalog_title": "How many initial jobless claims will there be the week ending Jul 12, 2025?",
+      "date": "2025-07-17",
+      "decision_utc": "2025-07-16T14:00:00+00:00",
+      "markets": 7,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-25JUL24": {
+      "catalog_subtitle": "For the week ending Jul 19, 2025",
+      "catalog_title": "How many initial jobless claims for the week ending Jul 19, 2025?",
+      "date": "2025-07-24",
+      "decision_utc": "2025-07-23T14:00:00+00:00",
+      "markets": 7,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-25JUL31": {
+      "catalog_subtitle": "For the week ending Jul 26, 2025",
+      "catalog_title": "How many initial jobless claims for the week ending Jul 26, 2025?",
+      "date": "2025-07-31",
+      "decision_utc": "2025-07-30T14:00:00+00:00",
+      "markets": 7,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-25JUN12": {
+      "catalog_subtitle": "For the week ending Jun 12, 2025",
+      "catalog_title": "How many initial jobless claims will there be the week ending Jun 12, 2025?",
+      "date": "2025-06-12",
+      "decision_utc": "2025-06-11T14:00:00+00:00",
+      "markets": 5,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-25JUN26": {
+      "catalog_subtitle": "For the week ending Jun 21, 2025",
+      "catalog_title": "How many initial jobless claims will there be the week ending Jun 21, 2025?",
+      "date": "2025-06-26",
+      "decision_utc": "2025-06-25T14:00:00+00:00",
+      "markets": 4,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-25OCT02": {
+      "catalog_subtitle": "For the week ending Sep 27, 2025",
+      "catalog_title": "How many initial jobless claims for the week ending Sep 27, 2025?",
+      "date": "2025-10-02",
+      "decision_utc": "2025-10-01T14:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-25SEP04": {
+      "catalog_subtitle": "For the week ending Aug 30, 2025",
+      "catalog_title": "How many initial jobless claims for the week ending Aug 30, 2025?",
+      "date": "2025-09-04",
+      "decision_utc": "2025-09-03T14:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-25SEP11": {
+      "catalog_subtitle": "For the week ending Sep 6, 2025",
+      "catalog_title": "How many initial jobless claims for the week ending Sep 6, 2025?",
+      "date": "2025-09-11",
+      "decision_utc": "2025-09-10T14:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-25SEP18": {
+      "catalog_subtitle": "For the week ending Sep 13, 2025",
+      "catalog_title": "How many initial jobless claims for the week ending Sep 13, 2025?",
+      "date": "2025-09-18",
+      "decision_utc": "2025-09-17T14:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-25SEP25": {
+      "catalog_subtitle": "For the week ending Sep 20, 2025",
+      "catalog_title": "How many initial jobless claims for the week ending Sep 20, 2025?",
+      "date": "2025-09-25",
+      "decision_utc": "2025-09-24T14:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26APR02": {
+      "catalog_subtitle": "For the week ending Mar 28, 2026",
+      "catalog_title": "Initial jobless claims for the week ending March 28, 2026",
+      "date": "2026-04-02",
+      "decision_utc": "2026-04-01T14:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26APR09": {
+      "catalog_subtitle": "For the week ending Apr 4, 2026",
+      "catalog_title": "Initial jobless claims for the week ending April 4, 2026",
+      "date": "2026-04-09",
+      "decision_utc": "2026-04-08T14:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26APR16": {
+      "catalog_subtitle": "For the week ending Apr 11, 2026",
+      "catalog_title": "Initial jobless claims for the week ending April 11, 2026",
+      "date": "2026-04-16",
+      "decision_utc": "2026-04-15T14:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26APR23": {
+      "catalog_subtitle": "For the week ending Apr 18, 2026",
+      "catalog_title": "Initial jobless claims for the week ending April 18, 2026",
+      "date": "2026-04-23",
+      "decision_utc": "2026-04-22T14:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26APR30": {
+      "catalog_subtitle": "For the week ending Apr 25, 2026",
+      "catalog_title": "Initial jobless claims for the week ending April 25, 2026",
+      "date": "2026-04-30",
+      "decision_utc": "2026-04-29T14:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26AUG06": {
+      "catalog_subtitle": "For the week ending Aug 1, 2026",
+      "catalog_title": "Initial jobless claims for the week ending August 1, 2026",
+      "date": "2026-08-06",
+      "decision_utc": "2026-08-05T14:00:00+00:00",
+      "markets": 9,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26AUG13": {
+      "catalog_subtitle": "For the week ending Aug 8, 2026",
+      "catalog_title": "How many initial jobless claims for the week ending Aug 8, 2026?",
+      "date": "2026-08-13",
+      "decision_utc": "2026-08-12T14:00:00+00:00",
+      "markets": 11,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26AUG20": {
+      "catalog_subtitle": "For the week ending Aug 15, 2026",
+      "catalog_title": "Initial jobless claims for the week ending August 15, 2026",
+      "date": "2026-08-20",
+      "decision_utc": "2026-08-19T14:00:00+00:00",
+      "markets": 11,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26AUG27": {
+      "catalog_subtitle": "For the week ending Aug 22, 2026",
+      "catalog_title": "Initial jobless claims for the week ending August 22, 2026",
+      "date": "2026-08-27",
+      "decision_utc": "2026-08-26T14:00:00+00:00",
+      "markets": 11,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26DEC03": {
+      "catalog_subtitle": "For the week ending Nov 28, 2026",
+      "catalog_title": "Initial jobless claims for the week ending November 28, 2026",
+      "date": "2026-12-03",
+      "decision_utc": "2026-12-02T15:00:00+00:00",
+      "markets": 11,
+      "reason": null,
+      "source_routes": [
+        "/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26FEB05": {
+      "catalog_subtitle": "For the week ending Jan 31, 2026",
+      "catalog_title": "How many initial jobless claims for the week ending Jan 31, 2026?",
+      "date": "2026-02-05",
+      "decision_utc": "2026-02-04T15:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26FEB12": {
+      "catalog_subtitle": "For the week ending Feb 7, 2026",
+      "catalog_title": "How many initial jobless claims for the week ending Feb 7, 2026?",
+      "date": "2026-02-12",
+      "decision_utc": "2026-02-11T15:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26FEB19": {
+      "catalog_subtitle": "For the week ending Feb 14, 2026",
+      "catalog_title": "Initial jobless claims for the week ending Feb 14, 2026",
+      "date": "2026-02-19",
+      "decision_utc": "2026-02-18T15:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26FEB26": {
+      "catalog_subtitle": "For the week ending Feb 21, 2026",
+      "catalog_title": "Initial jobless claims for the week ending Feb 21, 2026",
+      "date": "2026-02-26",
+      "decision_utc": "2026-02-25T15:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26JAN08": {
+      "catalog_subtitle": "For the week ending Jan 3, 2026",
+      "catalog_title": "How many initial jobless claims for the week ending Jan 3, 2026?",
+      "date": "2026-01-08",
+      "decision_utc": "2026-01-07T15:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26JAN15": {
+      "catalog_subtitle": "For the week ending Jan 10, 2026",
+      "catalog_title": "How many initial jobless claims for the week ending Jan 10, 2026?",
+      "date": "2026-01-15",
+      "decision_utc": "2026-01-14T15:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26JAN22": {
+      "catalog_subtitle": "For the week ending Jan 17, 2026",
+      "catalog_title": "How many initial jobless claims for the week ending Jan 17, 2026?",
+      "date": "2026-01-22",
+      "decision_utc": "2026-01-21T15:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26JAN29": {
+      "catalog_subtitle": "For the week ending Jan 24, 2026",
+      "catalog_title": "How many initial jobless claims for the week ending Jan 24, 2026?",
+      "date": "2026-01-29",
+      "decision_utc": "2026-01-28T15:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26JUL02": {
+      "catalog_subtitle": "For the week ending Jun 27, 2026",
+      "catalog_title": "Initial jobless claims for the week ending June 27, 2026",
+      "date": "2026-07-02",
+      "decision_utc": "2026-07-01T14:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26JUL09": {
+      "catalog_subtitle": "For the week ending Jul 4, 2026",
+      "catalog_title": "Initial jobless claims for the week ending July 4, 2026",
+      "date": "2026-07-09",
+      "decision_utc": "2026-07-08T14:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26JUL16": {
+      "catalog_subtitle": "For the week ending Jul 11, 2026",
+      "catalog_title": "Initial jobless claims for the week ending July 11, 2026",
+      "date": "2026-07-16",
+      "decision_utc": "2026-07-15T14:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26JUL23": {
+      "catalog_subtitle": "For the week ending Jul 18, 2026",
+      "catalog_title": "Initial jobless claims for the week ending July 18, 2026",
+      "date": "2026-07-23",
+      "decision_utc": "2026-07-22T14:00:00+00:00",
+      "markets": 9,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26JUL30": {
+      "catalog_subtitle": "For the week ending Jul 25, 2026",
+      "catalog_title": "Initial jobless claims for the week ending July 25, 2026",
+      "date": "2026-07-30",
+      "decision_utc": "2026-07-29T14:00:00+00:00",
+      "markets": 9,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26JUN04": {
+      "catalog_subtitle": "For the week ending May 30, 2026",
+      "catalog_title": "Initial jobless claims for the week ending May 30th",
+      "date": "2026-06-04",
+      "decision_utc": "2026-06-03T14:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26JUN11": {
+      "catalog_subtitle": "For the week ending Jun 6, 2026",
+      "catalog_title": "Initial jobless claims for the week ending June 6, 2026",
+      "date": "2026-06-11",
+      "decision_utc": "2026-06-10T14:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26JUN18": {
+      "catalog_subtitle": "For the week ending Jun 13, 2026",
+      "catalog_title": "Initial jobless claims for the week ending June 13, 2026",
+      "date": "2026-06-18",
+      "decision_utc": "2026-06-17T14:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26JUN25": {
+      "catalog_subtitle": "For the week ending Jun 20, 2026",
+      "catalog_title": "Initial jobless claims for the week ending June 20, 2026",
+      "date": "2026-06-25",
+      "decision_utc": "2026-06-24T14:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26MAR05": {
+      "catalog_subtitle": "For the week ending February 28, 2026",
+      "catalog_title": "Initial jobless claims for the week ending February 28, 2026",
+      "date": "2026-03-05",
+      "decision_utc": "2026-03-04T15:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26MAR12": {
+      "catalog_subtitle": "For the week ending Mar 7, 2026",
+      "catalog_title": "Initial jobless claims for the week ending March 7, 2026",
+      "date": "2026-03-12",
+      "decision_utc": "2026-03-11T14:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26MAR19": {
+      "catalog_subtitle": "For the week ending Mar 14, 2026",
+      "catalog_title": "Initial jobless claims for the week ending March 14, 2026",
+      "date": "2026-03-19",
+      "decision_utc": "2026-03-18T14:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26MAR26": {
+      "catalog_subtitle": "For the week ending Mar 21, 2026",
+      "catalog_title": "Initial jobless claims for the week ending March 21, 2026",
+      "date": "2026-03-26",
+      "decision_utc": "2026-03-25T14:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26MAY07": {
+      "catalog_subtitle": "For the week ending May 2, 2026",
+      "catalog_title": "Initial jobless claims for the week ending May\u3164 2, 2026",
+      "date": "2026-05-07",
+      "decision_utc": "2026-05-06T14:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26MAY14": {
+      "catalog_subtitle": "For the week ending May 9, 2026",
+      "catalog_title": "Initial jobless claims for the week ending May 9, 2026",
+      "date": "2026-05-14",
+      "decision_utc": "2026-05-13T14:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26MAY21": {
+      "catalog_subtitle": "For the week ending May 16, 2026",
+      "catalog_title": "Initial jobless claims for the week ending May 16th",
+      "date": "2026-05-21",
+      "decision_utc": "2026-05-20T14:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26MAY28": {
+      "catalog_subtitle": "For the week ending May 23, 2026",
+      "catalog_title": "Initial jobless claims for the week ending May 23rd",
+      "date": "2026-05-28",
+      "decision_utc": "2026-05-27T14:00:00+00:00",
+      "markets": 10,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26NOV05": {
+      "catalog_subtitle": "For the week ending Oct 31, 2026",
+      "catalog_title": "Initial jobless claims for the week ending October 31, 2026",
+      "date": "2026-11-05",
+      "decision_utc": "2026-11-04T15:00:00+00:00",
+      "markets": 11,
+      "reason": null,
+      "source_routes": [
+        "/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26NOV12": {
+      "catalog_subtitle": "For the week ending Nov 7, 2026",
+      "catalog_title": "Initial jobless claims for the week ending November 7, 2026",
+      "date": "2026-11-12",
+      "decision_utc": "2026-11-11T15:00:00+00:00",
+      "markets": 11,
+      "reason": null,
+      "source_routes": [
+        "/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26NOV19": {
+      "catalog_subtitle": "For the week ending Nov 14, 2026",
+      "catalog_title": "Initial jobless claims for the week ending November 14, 2026",
+      "date": "2026-11-19",
+      "decision_utc": "2026-11-18T15:00:00+00:00",
+      "markets": 11,
+      "reason": null,
+      "source_routes": [
+        "/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26NOV25": {
+      "catalog_subtitle": "For the week ending Nov 21, 2026",
+      "catalog_title": "Initial jobless claims for the week ending November 21, 2026",
+      "date": "2026-11-25",
+      "decision_utc": "2026-11-24T15:00:00+00:00",
+      "markets": 11,
+      "reason": null,
+      "source_routes": [
+        "/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26OCT01": {
+      "catalog_subtitle": "For the week ending Sep 26, 2026",
+      "catalog_title": "Initial jobless claims for the week ending September 26, 2026",
+      "date": "2026-10-01",
+      "decision_utc": "2026-09-30T14:00:00+00:00",
+      "markets": 11,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26OCT08": {
+      "catalog_subtitle": "For the week ending Oct 3, 2026",
+      "catalog_title": "Initial jobless claims for the week ending October 3, 2026",
+      "date": "2026-10-08",
+      "decision_utc": "2026-10-07T14:00:00+00:00",
+      "markets": 11,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26OCT15": {
+      "catalog_subtitle": "For the week ending Oct 10, 2026",
+      "catalog_title": "Initial jobless claims for the week ending October 10, 2026",
+      "date": "2026-10-15",
+      "decision_utc": "2026-10-14T14:00:00+00:00",
+      "markets": 11,
+      "reason": null,
+      "source_routes": [
+        "/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26OCT22": {
+      "catalog_subtitle": "For the week ending Oct 17, 2026",
+      "catalog_title": "Initial jobless claims for the week ending October 17, 2026",
+      "date": "2026-10-22",
+      "decision_utc": "2026-10-21T14:00:00+00:00",
+      "markets": 21,
+      "reason": null,
+      "source_routes": [
+        "/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26OCT29": {
+      "catalog_subtitle": "For the week ending Oct 24, 2026",
+      "catalog_title": "Initial jobless claims for the week ending October 24, 2026",
+      "date": "2026-10-29",
+      "decision_utc": "2026-10-28T14:00:00+00:00",
+      "markets": 11,
+      "reason": null,
+      "source_routes": [
+        "/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26SEP03": {
+      "catalog_subtitle": "For the week ending Aug 29, 2026",
+      "catalog_title": "Initial jobless claims for the week ending August 29, 2026",
+      "date": "2026-09-03",
+      "decision_utc": "2026-09-02T14:00:00+00:00",
+      "markets": 11,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26SEP10": {
+      "catalog_subtitle": "For the week ending Sep 5, 2026",
+      "catalog_title": "Initial jobless claims for the week ending September 5, 2026",
+      "date": "2026-09-10",
+      "decision_utc": "2026-09-09T14:00:00+00:00",
+      "markets": 11,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26SEP17": {
+      "catalog_subtitle": "For the week ending Sep 12, 2026",
+      "catalog_title": "Initial jobless claims for the week ending September 12, 2026",
+      "date": "2026-09-17",
+      "decision_utc": "2026-09-16T14:00:00+00:00",
+      "markets": 11,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    },
+    "KXJOBLESSCLAIMS-26SEP24": {
+      "catalog_subtitle": "For the week ending Sep 19, 2026",
+      "catalog_title": "Initial jobless claims for the week ending September 19, 2026",
+      "date": "2026-09-24",
+      "decision_utc": "2026-09-23T14:00:00+00:00",
+      "markets": 11,
+      "reason": null,
+      "source_routes": [
+        "/historical/markets"
+      ],
+      "status": "complete"
+    }
+  },
+  "first_date": "2025-06-12",
+  "generic_terms": {
+    "compared_to": "individual primary rule text",
+    "document": {
+      "http_date": "Tue, 08 Dec 2026 21:37:44 GMT",
+      "received_utc": "2026-12-08T21:37:44.137027+00:00",
+      "sent_utc": "2026-12-08T21:37:44.034667+00:00",
+      "sha256": "c5c676687cb4fee3985f252753781bd4e8f50b245d8f1e3063785da47e1c2b79",
+      "url": "https://assets.kalshi.com/contract_terms/JOBLESS.pdf"
+    },
+    "interpretation": "Seasonally adjusted initial claims from the first official U.S. Department of Labor release, for a week ending Saturday. At least means >=. If delayed beyond expiration, the last available seasonally adjusted value is used. The series reference is current, not a vintage archive of historical amendments.",
+    "series_ref": "315f34a71c0ca95f72c3600e3a909d9c68761ee81457188a5c1f78f9bfcf69c5",
+    "source": [
+      {
+        "name": "Department of Labor",
+        "url": "https://www.dol.gov/ui/data.pdf"
+      }
+    ]
+  },
+  "independent_event_enumeration": {
+    "boards_checked": 67,
+    "error_by_event": {},
+    "events": {
+      "KXJOBLESSCLAIMS-25AUG07": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "61f0ca26279225c5209621b58712c882090f9b5dcf6899e1a49b852bac4ee237"
+        ]
+      },
+      "KXJOBLESSCLAIMS-25AUG14": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "320ee66fea1a795ca0fac763b238b080cfb5ef84eb43de4f447c4e3a2a63bb45"
+        ]
+      },
+      "KXJOBLESSCLAIMS-25AUG21": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "1cbc0d5f9c14c5684eecb2b6a6abbd2cfc51988a3cc4eb04d3e55e3a36981966"
+        ]
+      },
+      "KXJOBLESSCLAIMS-25AUG28": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "d44bd14afced3b3f91f68cc3bb71f6c3f9d919e1304d711b12f3234cc2232006"
+        ]
+      },
+      "KXJOBLESSCLAIMS-25DEC18": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "b67dcdab3fa51c52ac27b705365f6737df96573e8f9b4e0bbcb72236020e9ded"
+        ]
+      },
+      "KXJOBLESSCLAIMS-25DEC24": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "e80a8b6e82403420678bfa987f9be3fb2846cac69c0fb22f0b25e7bec6ab342d"
+        ]
+      },
+      "KXJOBLESSCLAIMS-25DEC31": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "090fddedfc30bfccc63a4bb4d4efd7e3ccc0e0075af4b330055597ea257fae67"
+        ]
+      },
+      "KXJOBLESSCLAIMS-25JUL03": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 6,
+        "missing_tickers": [],
+        "request_keys": [
+          "2ea462722a4ba3a88fb54f52e685a04b76bf328d5103e14c35903a5dcd865f94"
+        ]
+      },
+      "KXJOBLESSCLAIMS-25JUL10": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 6,
+        "missing_tickers": [],
+        "request_keys": [
+          "9464e33780c3ec82e63caadd3a70e66f753055fecfd7dbfb0564dc807cad0a88"
+        ]
+      },
+      "KXJOBLESSCLAIMS-25JUL17": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 7,
+        "missing_tickers": [],
+        "request_keys": [
+          "a1db00e083af109fcffc1aefff815bdf6a042627f1306ea50ad7797c39571f81"
+        ]
+      },
+      "KXJOBLESSCLAIMS-25JUL24": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 7,
+        "missing_tickers": [],
+        "request_keys": [
+          "8b448111ac07f106df8765cf54d896652b1fc10bbd54f8e68172a0af83ea035f"
+        ]
+      },
+      "KXJOBLESSCLAIMS-25JUL31": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 7,
+        "missing_tickers": [],
+        "request_keys": [
+          "d49dd64015722361c507c6b5b94a437c1eecb6d920d2575bbafcc36be717b780"
+        ]
+      },
+      "KXJOBLESSCLAIMS-25JUN12": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 5,
+        "missing_tickers": [],
+        "request_keys": [
+          "b5bf0a5e390d2c77f95b1d601853d2ba15216caae46675e80a0c35160c07983e"
+        ]
+      },
+      "KXJOBLESSCLAIMS-25JUN26": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 4,
+        "missing_tickers": [],
+        "request_keys": [
+          "75536bc3a8cf82579bc01ad6e1fea74233bf38a8200414323b939937199a668d"
+        ]
+      },
+      "KXJOBLESSCLAIMS-25OCT02": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "17a7d645627bc4593730134213a0158be3dca0a581f4552bb17d62dc19efd1e2"
+        ]
+      },
+      "KXJOBLESSCLAIMS-25SEP04": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "bf2cd322749b79e59c32ce95da300603f7f3192181e8d0218701a20d9168d3cb"
+        ]
+      },
+      "KXJOBLESSCLAIMS-25SEP11": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "37691b616082718de2bc202b35a747ec23b9a296baa87fc1d6a5fb2d089f2ebc"
+        ]
+      },
+      "KXJOBLESSCLAIMS-25SEP18": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "cdcd8db2f06403c77aa9f3c9ff6505c997b8955e61c7084159e8b19a6d05090a"
+        ]
+      },
+      "KXJOBLESSCLAIMS-25SEP25": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "9592a6000c4f0d0558902b5b44a5acfcf7a51b03fa9b99fbdd7be1dc5ec7df37"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26APR02": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "a1dd082abd6af704b897d3cc53cb18df53969d404fdf2e0eea1af4a210294b2f"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26APR09": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "999559cb6e74846f425f11e6fa62df5bf9d59b7933b2b28c0e26286ac06ea2a8"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26APR16": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "620eda8d5af51f484f4fdc8e0dabd3615df68b9fb1a4499728b8ce34c51e22f1"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26APR23": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "7f80beed194bc5c159f4a6d0fa3b909bb35c2520925f90fcc5bf277fd6055449"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26APR30": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "55cd9948e318e6abcf857eb349bf7e2152b33a6439aa9524afea51d8c5618ab6"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26AUG06": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 9,
+        "missing_tickers": [],
+        "request_keys": [
+          "1e1651537299a439ec63b895ed554498c6f29d0ccf4cbabaad771afeaf3bc515"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26AUG13": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 11,
+        "missing_tickers": [],
+        "request_keys": [
+          "c61a3fbd1d993d1f055872c7b740f69ea6511f4140d14af3e40f6a37cdaa3662"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26AUG20": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 11,
+        "missing_tickers": [],
+        "request_keys": [
+          "e28c4fd5ae0fb41d5abd5e7ece5fbf537a58df06ccbd43c8bba42b9a33afcf96"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26AUG27": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 11,
+        "missing_tickers": [],
+        "request_keys": [
+          "f8e8c06c75ee06e59994b679913f55242723087a7c637230f5e4987705150a8b"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26DEC03": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 11,
+        "missing_tickers": [],
+        "request_keys": [
+          "f4a3048123b13900537317a02ae32230b52a65eb32cf296afdbe91640aafb208"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26FEB05": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "32fc254c481baeeadc6e2553276cd5ac6b769b79641b53ac909411ba0b3a020a"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26FEB12": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "c83b7a0b63c7440a8f0740998beb647542c4a8921fd668ec86a2fdf2c6eb9e0e"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26FEB19": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "2b68533247dd7919dcc310ed232e77dc56604b88e2a0041998d212086ccfd5f7"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26FEB26": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "7d1f10374f09edb249a0959189bfbbcd50d061a7da0efd753caa955ff48f1965"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26JAN08": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "bfd165412eca868e4328a435900b227c45fdb6f8c2a0694b5656f3350c068cdc"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26JAN15": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "77600aca19e6d298f46c3d5a0792b1221cc027ab038302a0ffefc2f2212f905d"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26JAN22": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "6c1fa96969f8012761bb86cca2fe82d0a9ccb7b2c9f6cf2233f9e34d5da0a7ba"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26JAN29": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "7d9d9d9d9529fedd1f391bbe6f28b75d3c0a363dd172f74cd661791403384c87"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26JUL02": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "e0f08d74e998d82cbdbc66f088fb2f8ad3c62be3038e80f995aac3e59c48c91a"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26JUL09": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "62a07e15d596808525b33d91cce1c3c49b77b3418680b9dcf959718c2827e305"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26JUL16": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "c05cab0bb4fec248ff2d0b42946b527c7d9104cc24da138fbb83503b8a0d1d66"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26JUL23": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 9,
+        "missing_tickers": [],
+        "request_keys": [
+          "a206cf959c98cf1835263a12959a1bc07a5679e8940783af3f6ec6aeb08127d2"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26JUL30": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 9,
+        "missing_tickers": [],
+        "request_keys": [
+          "f9f7a9b2833f70484a48a26af92f61a2d0beba76936e22cca680761255c01e90"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26JUN04": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "1cdf206f6139c10ceee433768b9220b43d4ba05e09980a7e3794a3e85ceb22d4"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26JUN11": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "1d00f763c27841fecbce75be708a09bb44d46b2a7f8ed5ae6a450ac8b2046309"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26JUN18": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "475c2d199d2a9e30cf25a6cd5b7f1477f2d675b155fdba9bbea608ed34115c6a"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26JUN25": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "0ce5db6c446688c91cbef929fcaa00327dc201340f53e511551a3cb4ca575133"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26MAR05": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "e2704291ea0c16f561d958c850ad3acf37a1435dece8d6d4b3afc184f7216a30"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26MAR12": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "af1e4f2cd346d797d868a24c5c2d589cd40aaea323b53688a1d12bd4bccadad2"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26MAR19": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "791c1b8ba6ec857c2e71ea3e8d3db07a2df383952618258d79cd20671bebf9be"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26MAR26": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "03011c18048152a1ea4327b5c690a684813787c7d99dcd22140686e433a909fe"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26MAY07": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "586e540edaf2314c0c852b17aa85f9337307e0992de369fb1779c3aac465e7ab"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26MAY14": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "e8a9c57ff4fc38e240e79e0f663c68ec8c61654925f14202ba220e52477ffe08"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26MAY21": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "870ad366d9eb1e993e44ebe46a5d107e750c5568df59ca4e7bc6ab2c4bd9fab8"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26MAY28": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 10,
+        "missing_tickers": [],
+        "request_keys": [
+          "10dfdf6aea33194455c25aa15632a524fa99298ecda34461d9da594268805a84"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26NOV05": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 11,
+        "missing_tickers": [],
+        "request_keys": [
+          "ff737be4e72611ac2c22e2644787e049c29a872739b8dff2c8414af43655019f"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26NOV12": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 11,
+        "missing_tickers": [],
+        "request_keys": [
+          "4523c14c368b9b11666893d174272405eccdf9cd355d1487b2eb6fb35101d2cb"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26NOV19": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 11,
+        "missing_tickers": [],
+        "request_keys": [
+          "0b76dc6cb1aba436ba78d07afe5de2447d260de346469a84a75caa065660d4e1"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26NOV25": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 11,
+        "missing_tickers": [],
+        "request_keys": [
+          "3d7f441bf608d210b86928689622a59740fbbab3bf72ca8e9ba7781961bd04a3"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26OCT01": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 11,
+        "missing_tickers": [],
+        "request_keys": [
+          "04c55768b20fda04b0b6d7782144c66c6cbbfa716150fb59f1ba2905abdb7dad"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26OCT08": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 11,
+        "missing_tickers": [],
+        "request_keys": [
+          "ffb7afb9679ff6d7d1080ff127f15268a8d9a9c3e68750a7c914237bbdad67f2"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26OCT15": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 11,
+        "missing_tickers": [],
+        "request_keys": [
+          "d65ae8808c8821f5fb721de2d981e22a7ab92319f179aad548627d89bba7e614"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26OCT22": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 21,
+        "missing_tickers": [],
+        "request_keys": [
+          "5d8636b06d1fd08e9fe5eee3784fb0e96463eb8acea5d13d539a7297ce15b07f"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26OCT29": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 11,
+        "missing_tickers": [],
+        "request_keys": [
+          "808505d70b702a7b3eb56922847bcadf2d5b65eef9284827fdb6bcfdb1fa3a42"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26SEP03": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 11,
+        "missing_tickers": [],
+        "request_keys": [
+          "dfa27889509edba3e6f657c7a44a9859732ab86dde250d1cfa01df6670518b0e"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26SEP10": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 11,
+        "missing_tickers": [],
+        "request_keys": [
+          "5025b406b3aef5279b9d69ec386e405867eb4f523d6971859547d6ce633c660b"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26SEP17": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 11,
+        "missing_tickers": [],
+        "request_keys": [
+          "377c993665b746fe27ca7f2f73d0cc133a10371a554399109f95d5b632a6921d"
+        ]
+      },
+      "KXJOBLESSCLAIMS-26SEP24": {
+        "additional_tickers": [],
+        "changed_descriptor_fields": {},
+        "market_count": 11,
+        "missing_tickers": [],
+        "request_keys": [
+          "1ba5334462c5b4d0b1f5c513638c556878638e62923e5150786271ba7a42754d"
+        ]
+      }
+    },
+    "events_verified": 67
+  },
+  "last_date": "2026-12-03",
+  "markets_sha256": "f549bdeea2e1f8ab21266485015264e43a62cf66fa8e09f9c9535cc5e82509b9",
+  "missing_or_incomplete": {},
+  "rule_audit": {
+    "comparators": {
+      ">=": 666
+    },
+    "compared_strikes": 666,
+    "decision_open_counts": {
+      "True": 666
+    },
+    "missing_comparators": 0,
+    "native_or_subtitle_conflicts": [],
+    "native_strike_types": {
+      "greater_or_equal": 666
+    },
+    "nonempty_custom_strikes": 0,
+    "note": "The generic JOBLESS rulebook specifies a Saturday observation week. A conflicting event header is not evidence that all contracts in that event have the wrong week. A non-Saturday explicit individual rule is left ambiguous. No contract payout or reported claims count enters this audit.",
+    "rule_header_week_disagreements": [
+      {
+        "header_week_ending": "2025-06-12",
+        "rule_week_ending": "2025-06-07",
+        "rules_primary": "If there are at least 150000 initial jobless claims for the week ending Jun 7, 2025, then the market resolves to Yes.",
+        "strike": 150000,
+        "ticker": "KXJOBLESSCLAIMS-25JUN12-150000"
+      },
+      {
+        "header_week_ending": "2025-06-12",
+        "rule_week_ending": "2025-06-07",
+        "rules_primary": "If there are at least 200000 initial jobless claims for the week ending Jun 7, 2025, then the market resolves to Yes.",
+        "strike": 200000,
+        "ticker": "KXJOBLESSCLAIMS-25JUN12-200000"
+      },
+      {
+        "header_week_ending": "2025-06-12",
+        "rule_week_ending": "2025-06-07",
+        "rules_primary": "If there are at least 250000 initial jobless claims for the week ending Jun 7, 2025, then the market resolves to Yes.",
+        "strike": 250000,
+        "ticker": "KXJOBLESSCLAIMS-25JUN12-250000"
+      },
+      {
+        "header_week_ending": "2025-06-12",
+        "rule_week_ending": "2025-06-07",
+        "rules_primary": "If there are at least 300000 initial jobless claims for the week ending Jun 7, 2025, then the market resolves to Yes.",
+        "strike": 300000,
+        "ticker": "KXJOBLESSCLAIMS-25JUN12-300000"
+      }
+    ],
+    "rulebook_week_exceptions": [
+      {
+        "header_week_ending": "2025-06-12",
+        "rule_week_ending": "2025-06-12",
+        "rules_primary": "If there are at least 100000 initial jobless claims for the week ending Jun 12, 2025, then the market resolves to Yes.",
+        "strike": 100000,
+        "ticker": "KXJOBLESSCLAIMS-25JUN12-100000"
+      }
+    ],
+    "subtitle_comparator_unknown": [],
+    "ticker_threshold_mismatches": [],
+    "with_explicit_seasonal_adjustment": 11,
+    "within_event_week_splits": {
+      "KXJOBLESSCLAIMS-25JUN12": {
+        "2025-06-07": [
+          "KXJOBLESSCLAIMS-25JUN12-150000",
+          "KXJOBLESSCLAIMS-25JUN12-200000",
+          "KXJOBLESSCLAIMS-25JUN12-250000",
+          "KXJOBLESSCLAIMS-25JUN12-300000"
+        ],
+        "2025-06-12": [
+          "KXJOBLESSCLAIMS-25JUN12-100000"
+        ]
+      }
+    }
+  },
+  "series_failures": {},
+  "series_pages": {
+    "/historical/markets": [
+      "9291b93e3e2823c5b5a31650ae27cb4c8245f05bc7f786fed9b24430bad9af72"
+    ],
+    "/markets": [
+      "39f29e510e7339f98cab67b833ceab2e6d0ca41838c39fefad8abeab57d5c0eb"
+    ]
+  },
+  "total_markets": 666,
+  "verified_owned_pages": {
+    "KXJOBLESSCLAIMS-26DEC03": {
+      "changed_descriptors": [],
+      "same_tickers": true
+    },
+    "KXJOBLESSCLAIMS-26NOV12": {
+      "changed_descriptors": [],
+      "same_tickers": true
+    },
+    "KXJOBLESSCLAIMS-26NOV19": {
+      "changed_descriptors": [],
+      "same_tickers": true
+    },
+    "KXJOBLESSCLAIMS-26NOV25": {
+      "changed_descriptors": [],
+      "same_tickers": true
+    }
+  }
+}

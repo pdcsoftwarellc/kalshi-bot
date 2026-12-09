@@ -1,0 +1,13 @@
+{
+  "params": {
+    "end_ts": 1796756400,
+    "include_latest_before_start": "false",
+    "period_interval": 1,
+    "start_ts": 1796752740
+  },
+  "received": 1796761341.5966048,
+  "sent": 1796761341.499094,
+  "server_date": "Tue, 08 Dec 2026 20:22:21 GMT",
+  "sha256": "92850413d3d04afaf66580e6c0bc4e73f2886023bddac58d0fbff78964150a52",
+  "url": "https://external-api.kalshi.com/trade-api/v2/series/KXNBAPTS/markets/KXNBAPTS-26DEC08BOSATL-ATLAWIGGINS2-15/candlesticks?period_interval=1&start_ts=1796752740&end_ts=1796756400&include_latest_before_start=false"
+}

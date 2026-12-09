@@ -1,0 +1,50 @@
+{
+  "excluded_public_probe_raw_sha256_verified": "cda3b489acf923275da8bc8327c937dd2a7f6f549290ee1e0188701a6f248ff2",
+  "extra_forward_enrollments_from_probe": 0,
+  "jobs": {
+    "books": {
+      "label": "com.kalshibot.research-mention-depth-books",
+      "pid": 36923,
+      "runs": 1,
+      "state": "running"
+    },
+    "review": {
+      "interval": 900,
+      "label": "com.kalshibot.research-mention-depth-review",
+      "last_exit": 0,
+      "runs": 2,
+      "state": "not running"
+    }
+  },
+  "postable_excluded_public_probe": {
+    "book_gets": 1,
+    "common_postable": true,
+    "depth_filter_pass": true,
+    "eligible_books_found": 21,
+    "forward_events_added": 0,
+    "lag_seconds": 0.03255414962768555,
+    "raw_response_sha256": "66d613d2859f1fe8a72eb8942c1a5da16ff01476c1e7c3966f01f624fb6efe24",
+    "raw_spread_cents": 7.0,
+    "synthetic_recorded_yes_mid_cents": 62.5,
+    "ticker": "KXEARNINGSMENTIONADBE-26DEC09-3D",
+    "tickers_requested": 60
+  },
+  "protocol_sha256": "4154a64e584b7d91c8b7699ef119a0894c76ae716a6c295cea9a624b7370e266",
+  "regression_tests": 5,
+  "status": {
+    "complete_paired_events": 0,
+    "health": "ok",
+    "new_eligible_terms": 0,
+    "observed_at": "2026-12-08T19:42:04.703092+00:00",
+    "registered_events": 0,
+    "remaining_to_30": 30
+  },
+  "tests_include": [
+    "stale/newer-failed/strict-before book and queue checks",
+    "exact fractional book price and size thresholds",
+    "paired control/skip economics, dated event-override fees and fractional payouts",
+    "offline replay",
+    "31 synthetic events: 30 fixed slots, trigger with one missing pre-book, one later eligible event excluded"
+  ],
+  "verified_at": "2026-12-08T19:43:41.625291+00:00"
+}

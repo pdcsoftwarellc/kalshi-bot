@@ -1,0 +1,262 @@
+{
+  "listing_sha256": "991eefdae0b81b31d1bdea11dd14ab7824c39320310e7f1be9640bad718ac0ee",
+  "rows": [
+    {
+      "clock": "2026-11-05T13:20:00-06:00",
+      "close": "2026-11-06T05:55:00Z",
+      "day": "2026-11-05",
+      "market_volume_fp": "1.00",
+      "open": "2026-11-05T05:55:00Z",
+      "ticker": "KXTXERCOTPEAKD-26NOV06-T55000"
+    },
+    {
+      "clock": "2026-11-06T12:20:00-06:00",
+      "close": "2026-11-07T05:55:00Z",
+      "day": "2026-11-06",
+      "market_volume_fp": "1.00",
+      "open": "2026-11-06T05:55:00Z",
+      "ticker": "KXTXERCOTPEAKD-26NOV07-T53000"
+    },
+    {
+      "clock": "2026-11-07T11:20:00-06:00",
+      "close": "2026-11-08T05:55:00Z",
+      "day": "2026-11-07",
+      "market_volume_fp": "0.00",
+      "open": "2026-11-07T05:55:00Z",
+      "ticker": "KXTXERCOTPEAKD-26NOV08-T49000"
+    },
+    {
+      "clock": "2026-11-08T11:20:00-06:00",
+      "close": "2026-11-09T05:55:00Z",
+      "day": "2026-11-08",
+      "market_volume_fp": "0.00",
+      "open": "2026-11-08T05:55:00Z",
+      "ticker": "KXTXERCOTPEAKD-26NOV09-T48000"
+    },
+    {
+      "clock": "2026-11-09T11:20:00-06:00",
+      "close": "2026-11-10T05:55:00Z",
+      "day": "2026-11-09",
+      "market_volume_fp": "0.00",
+      "open": "2026-11-09T05:55:00Z",
+      "ticker": "KXTXERCOTPEAKD-26NOV10-T50000"
+    },
+    {
+      "clock": "2026-11-10T12:20:00-06:00",
+      "close": "2026-11-11T05:55:00Z",
+      "day": "2026-11-10",
+      "market_volume_fp": "1.00",
+      "open": "2026-11-10T05:55:00Z",
+      "ticker": "KXTXERCOTPEAKD-26NOV11-T51000"
+    },
+    {
+      "clock": "2026-11-11T13:20:00-06:00",
+      "close": "2026-11-12T05:55:00Z",
+      "day": "2026-11-11",
+      "market_volume_fp": "1.00",
+      "open": "2026-11-11T05:55:00Z",
+      "ticker": "KXTXERCOTPEAKD-26NOV12-T53000"
+    },
+    {
+      "clock": "2026-11-12T12:20:00-06:00",
+      "close": "2026-11-13T05:55:00Z",
+      "day": "2026-11-12",
+      "market_volume_fp": "1.00",
+      "open": "2026-11-12T05:55:00Z",
+      "ticker": "KXTXERCOTPEAKD-26NOV13-T51000"
+    },
+    {
+      "clock": "2026-11-13T09:20:00-06:00",
+      "close": "2026-11-14T05:55:00Z",
+      "day": "2026-11-13",
+      "market_volume_fp": "1.00",
+      "open": "2026-11-13T05:55:00Z",
+      "ticker": "KXTXERCOTPEAKD-26NOV14-T49000"
+    },
+    {
+      "clock": "2026-11-14T10:20:00-06:00",
+      "close": "2026-11-15T05:55:00Z",
+      "day": "2026-11-14",
+      "market_volume_fp": "1.00",
+      "open": "2026-11-14T05:55:00Z",
+      "ticker": "KXTXERCOTPEAKD-26NOV15-T47500"
+    },
+    {
+      "clock": "2026-11-15T12:20:00-06:00",
+      "close": "2026-11-16T05:55:00Z",
+      "day": "2026-11-15",
+      "market_volume_fp": "1.00",
+      "open": "2026-11-15T05:55:00Z",
+      "ticker": "KXTXERCOTPEAKD-26NOV16-T50000"
+    },
+    {
+      "clock": "2026-11-16T07:20:00-06:00",
+      "close": "2026-11-17T05:55:00Z",
+      "day": "2026-11-16",
+      "market_volume_fp": "1.00",
+      "open": "2026-11-16T05:55:00Z",
+      "ticker": "KXTXERCOTPEAKD-26NOV17-T50000"
+    },
+    {
+      "clock": "2026-11-17T07:20:00-06:00",
+      "close": "2026-11-18T05:55:00Z",
+      "day": "2026-11-17",
+      "market_volume_fp": "1.00",
+      "open": "2026-11-17T05:55:00Z",
+      "ticker": "KXTXERCOTPEAKD-26NOV18-T52000"
+    },
+    {
+      "clock": "2026-11-18T07:20:00-06:00",
+      "close": "2026-11-19T05:55:00Z",
+      "day": "2026-11-18",
+      "market_volume_fp": "1.00",
+      "open": "2026-11-18T05:55:00Z",
+      "ticker": "KXTXERCOTPEAKD-26NOV19-T51500"
+    },
+    {
+      "clock": "2026-11-19T07:20:00-06:00",
+      "close": "2026-11-20T05:55:00Z",
+      "day": "2026-11-19",
+      "market_volume_fp": "1.00",
+      "open": "2026-11-19T05:55:00Z",
+      "ticker": "KXTXERCOTPEAKD-26NOV20-T49500"
+    },
+    {
+      "clock": "2026-11-20T09:20:00-06:00",
+      "close": "2026-11-21T05:55:00Z",
+      "day": "2026-11-20",
+      "market_volume_fp": "1.00",
+      "open": "2026-11-20T05:55:00Z",
+      "ticker": "KXTXERCOTPEAKD-26NOV21-T50000"
+    },
+    {
+      "clock": "2026-11-21T11:20:00-06:00",
+      "close": "2026-11-22T05:55:00Z",
+      "day": "2026-11-21",
+      "market_volume_fp": "1.00",
+      "open": "2026-11-21T05:55:00Z",
+      "ticker": "KXTXERCOTPEAKD-26NOV22-T49500"
+    },
+    {
+      "clock": "2026-11-22T11:20:00-06:00",
+      "close": "2026-11-23T05:55:00Z",
+      "day": "2026-11-22",
+      "market_volume_fp": "1.00",
+      "open": "2026-11-22T05:55:00Z",
+      "ticker": "KXTXERCOTPEAKD-26NOV23-T50000"
+    },
+    {
+      "clock": "2026-11-23T08:20:00-06:00",
+      "close": "2026-11-24T05:55:00Z",
+      "day": "2026-11-23",
+      "market_volume_fp": "1.00",
+      "open": "2026-11-23T05:55:00Z",
+      "ticker": "KXTXERCOTPEAKD-26NOV24-T51500"
+    },
+    {
+      "clock": "2026-11-24T10:20:00-06:00",
+      "close": "2026-11-25T05:55:00Z",
+      "day": "2026-11-24",
+      "market_volume_fp": "1.00",
+      "open": "2026-11-24T05:55:00Z",
+      "ticker": "KXTXERCOTPEAKD-26NOV25-T55000"
+    },
+    {
+      "clock": "2026-11-25T07:20:00-06:00",
+      "close": "2026-11-26T05:55:00Z",
+      "day": "2026-11-25",
+      "market_volume_fp": "1.00",
+      "open": "2026-11-25T05:55:00Z",
+      "ticker": "KXTXERCOTPEAKD-26NOV26-T57500"
+    },
+    {
+      "clock": "2026-11-26T06:20:00-06:00",
+      "close": "2026-11-27T05:55:00Z",
+      "day": "2026-11-26",
+      "market_volume_fp": "1.00",
+      "open": "2026-11-26T05:55:00Z",
+      "ticker": "KXTXERCOTPEAKD-26NOV27-T54500"
+    },
+    {
+      "clock": "2026-11-27T07:20:00-06:00",
+      "close": "2026-11-28T05:55:00Z",
+      "day": "2026-11-27",
+      "market_volume_fp": "1.00",
+      "open": "2026-11-27T05:55:00Z",
+      "ticker": "KXTXERCOTPEAKD-26NOV28-T54500"
+    },
+    {
+      "clock": "2026-11-28T07:20:00-06:00",
+      "close": "2026-11-29T05:55:00Z",
+      "day": "2026-11-28",
+      "market_volume_fp": "701.00",
+      "open": "2026-11-28T05:55:00Z",
+      "ticker": "KXTXERCOTPEAKD-26NOV29-T49000"
+    },
+    {
+      "clock": "2026-11-29T16:20:00-06:00",
+      "close": "2026-11-30T05:55:00Z",
+      "day": "2026-11-29",
+      "market_volume_fp": "1.00",
+      "open": "2026-11-29T05:55:00Z",
+      "ticker": "KXTXERCOTPEAKD-26NOV30-T49000"
+    },
+    {
+      "clock": "2026-11-30T06:20:00-06:00",
+      "close": "2026-12-01T05:55:00Z",
+      "day": "2026-11-30",
+      "market_volume_fp": "0.00",
+      "open": "2026-11-30T05:55:00Z",
+      "ticker": "KXTXERCOTPEAKD-26DEC01-T53500"
+    },
+    {
+      "clock": "2026-12-01T07:20:00-06:00",
+      "close": "2026-12-02T05:55:00Z",
+      "day": "2026-12-01",
+      "market_volume_fp": "1.00",
+      "open": "2026-12-01T05:55:00Z",
+      "ticker": "KXTXERCOTPEAKD-26DEC02-T54500"
+    },
+    {
+      "clock": "2026-12-02T13:20:00-06:00",
+      "close": "2026-12-03T05:55:00Z",
+      "day": "2026-12-02",
+      "market_volume_fp": "605.00",
+      "open": "2026-12-02T05:55:00Z",
+      "ticker": "KXTXERCOTPEAKD-26DEC03-T51000"
+    },
+    {
+      "clock": "2026-12-03T12:20:00-06:00",
+      "close": "2026-12-04T05:55:00Z",
+      "day": "2026-12-03",
+      "market_volume_fp": "1.00",
+      "open": "2026-12-03T05:55:00Z",
+      "ticker": "KXTXERCOTPEAKD-26DEC04-T53000"
+    },
+    {
+      "clock": "2026-12-04T12:20:00-06:00",
+      "close": "2026-12-05T05:55:00Z",
+      "day": "2026-12-04",
+      "market_volume_fp": "151.00",
+      "open": "2026-12-04T05:55:00Z",
+      "ticker": "KXTXERCOTPEAKD-26DEC05-T53000"
+    },
+    {
+      "clock": "2026-12-05T11:20:00-06:00",
+      "close": "2026-12-06T05:55:00Z",
+      "day": "2026-12-05",
+      "market_volume_fp": "1.00",
+      "open": "2026-12-05T05:55:00Z",
+      "ticker": "KXTXERCOTPEAKD-26DEC06-T53000"
+    },
+    {
+      "clock": "2026-12-06T01:20:00-06:00",
+      "close": "2026-12-07T05:55:00Z",
+      "day": "2026-12-06",
+      "market_volume_fp": "1.01",
+      "open": "2026-12-06T05:55:00Z",
+      "ticker": "KXTXERCOTPEAKD-26DEC07-T50500"
+    }
+  ],
+  "timing_sha256": "e453e7fcfe98b823c20135a524036d5c3abae2af4d5852efd54ac50bc5062b97"
+}

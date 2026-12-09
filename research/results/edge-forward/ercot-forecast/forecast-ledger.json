@@ -1,0 +1,1142 @@
+[
+  {
+    "before_market_open": null,
+    "clock": "2026-11-05T13:20:00-06:00",
+    "day": "2026-11-05",
+    "doc": null,
+    "following_published": null,
+    "open": "2026-11-05T05:55:00Z",
+    "publication_lead_minutes": null,
+    "published": null,
+    "strike_mw": "55000",
+    "ticker": "KXTXERCOTPEAKD-26NOV06-T55000",
+    "why": "outside retained primary forecast catalogue"
+  },
+  {
+    "before_market_open": null,
+    "clock": "2026-11-06T12:20:00-06:00",
+    "day": "2026-11-06",
+    "doc": null,
+    "following_published": null,
+    "open": "2026-11-06T05:55:00Z",
+    "publication_lead_minutes": null,
+    "published": null,
+    "strike_mw": "53000",
+    "ticker": "KXTXERCOTPEAKD-26NOV07-T53000",
+    "why": "outside retained primary forecast catalogue"
+  },
+  {
+    "before_market_open": null,
+    "clock": "2026-11-07T11:20:00-06:00",
+    "day": "2026-11-07",
+    "doc": null,
+    "following_published": null,
+    "open": "2026-11-07T05:55:00Z",
+    "publication_lead_minutes": null,
+    "published": null,
+    "strike_mw": "49000",
+    "ticker": "KXTXERCOTPEAKD-26NOV08-T49000",
+    "why": "outside retained primary forecast catalogue"
+  },
+  {
+    "before_market_open": null,
+    "clock": "2026-11-08T11:20:00-06:00",
+    "day": "2026-11-08",
+    "doc": null,
+    "following_published": null,
+    "open": "2026-11-08T05:55:00Z",
+    "publication_lead_minutes": null,
+    "published": null,
+    "strike_mw": "48000",
+    "ticker": "KXTXERCOTPEAKD-26NOV09-T48000",
+    "why": "outside retained primary forecast catalogue"
+  },
+  {
+    "before_market_open": null,
+    "clock": "2026-11-09T11:20:00-06:00",
+    "day": "2026-11-09",
+    "doc": null,
+    "following_published": null,
+    "open": "2026-11-09T05:55:00Z",
+    "publication_lead_minutes": null,
+    "published": null,
+    "strike_mw": "50000",
+    "ticker": "KXTXERCOTPEAKD-26NOV10-T50000",
+    "why": "outside retained primary forecast catalogue"
+  },
+  {
+    "before_market_open": null,
+    "clock": "2026-11-10T12:20:00-06:00",
+    "day": "2026-11-10",
+    "doc": null,
+    "following_published": null,
+    "open": "2026-11-10T05:55:00Z",
+    "publication_lead_minutes": null,
+    "published": null,
+    "strike_mw": "51000",
+    "ticker": "KXTXERCOTPEAKD-26NOV11-T51000",
+    "why": "outside retained primary forecast catalogue"
+  },
+  {
+    "before_market_open": null,
+    "clock": "2026-11-11T13:20:00-06:00",
+    "day": "2026-11-11",
+    "doc": null,
+    "following_published": null,
+    "open": "2026-11-11T05:55:00Z",
+    "publication_lead_minutes": null,
+    "published": null,
+    "strike_mw": "53000",
+    "ticker": "KXTXERCOTPEAKD-26NOV12-T53000",
+    "why": "outside retained primary forecast catalogue"
+  },
+  {
+    "before_market_open": null,
+    "clock": "2026-11-12T12:20:00-06:00",
+    "day": "2026-11-12",
+    "doc": null,
+    "following_published": null,
+    "open": "2026-11-12T05:55:00Z",
+    "publication_lead_minutes": null,
+    "published": null,
+    "strike_mw": "51000",
+    "ticker": "KXTXERCOTPEAKD-26NOV13-T51000",
+    "why": "outside retained primary forecast catalogue"
+  },
+  {
+    "before_market_open": null,
+    "clock": "2026-11-13T09:20:00-06:00",
+    "day": "2026-11-13",
+    "doc": null,
+    "following_published": null,
+    "open": "2026-11-13T05:55:00Z",
+    "publication_lead_minutes": null,
+    "published": null,
+    "strike_mw": "49000",
+    "ticker": "KXTXERCOTPEAKD-26NOV14-T49000",
+    "why": "outside retained primary forecast catalogue"
+  },
+  {
+    "before_market_open": null,
+    "clock": "2026-11-14T10:20:00-06:00",
+    "day": "2026-11-14",
+    "doc": null,
+    "following_published": null,
+    "open": "2026-11-14T05:55:00Z",
+    "publication_lead_minutes": null,
+    "published": null,
+    "strike_mw": "47500",
+    "ticker": "KXTXERCOTPEAKD-26NOV15-T47500",
+    "why": "outside retained primary forecast catalogue"
+  },
+  {
+    "before_market_open": null,
+    "clock": "2026-11-15T12:20:00-06:00",
+    "day": "2026-11-15",
+    "doc": null,
+    "following_published": null,
+    "open": "2026-11-15T05:55:00Z",
+    "publication_lead_minutes": null,
+    "published": null,
+    "strike_mw": "50000",
+    "ticker": "KXTXERCOTPEAKD-26NOV16-T50000",
+    "why": "outside retained primary forecast catalogue"
+  },
+  {
+    "before_market_open": null,
+    "clock": "2026-11-16T07:20:00-06:00",
+    "day": "2026-11-16",
+    "doc": null,
+    "following_published": null,
+    "open": "2026-11-16T05:55:00Z",
+    "publication_lead_minutes": null,
+    "published": null,
+    "strike_mw": "50000",
+    "ticker": "KXTXERCOTPEAKD-26NOV17-T50000",
+    "why": "outside retained primary forecast catalogue"
+  },
+  {
+    "before_market_open": null,
+    "clock": "2026-11-17T07:20:00-06:00",
+    "day": "2026-11-17",
+    "doc": null,
+    "following_published": null,
+    "open": "2026-11-17T05:55:00Z",
+    "publication_lead_minutes": null,
+    "published": null,
+    "strike_mw": "52000",
+    "ticker": "KXTXERCOTPEAKD-26NOV18-T52000",
+    "why": "outside retained primary forecast catalogue"
+  },
+  {
+    "before_market_open": null,
+    "clock": "2026-11-18T07:20:00-06:00",
+    "day": "2026-11-18",
+    "doc": null,
+    "following_published": null,
+    "open": "2026-11-18T05:55:00Z",
+    "publication_lead_minutes": null,
+    "published": null,
+    "strike_mw": "51500",
+    "ticker": "KXTXERCOTPEAKD-26NOV19-T51500",
+    "why": "outside retained primary forecast catalogue"
+  },
+  {
+    "before_market_open": null,
+    "clock": "2026-11-19T07:20:00-06:00",
+    "day": "2026-11-19",
+    "doc": null,
+    "following_published": null,
+    "open": "2026-11-19T05:55:00Z",
+    "publication_lead_minutes": null,
+    "published": null,
+    "strike_mw": "49500",
+    "ticker": "KXTXERCOTPEAKD-26NOV20-T49500",
+    "why": "outside retained primary forecast catalogue"
+  },
+  {
+    "before_market_open": null,
+    "clock": "2026-11-20T09:20:00-06:00",
+    "day": "2026-11-20",
+    "doc": null,
+    "following_published": null,
+    "open": "2026-11-20T05:55:00Z",
+    "publication_lead_minutes": null,
+    "published": null,
+    "strike_mw": "50000",
+    "ticker": "KXTXERCOTPEAKD-26NOV21-T50000",
+    "why": "outside retained primary forecast catalogue"
+  },
+  {
+    "before_market_open": null,
+    "clock": "2026-11-21T11:20:00-06:00",
+    "day": "2026-11-21",
+    "doc": null,
+    "following_published": null,
+    "open": "2026-11-21T05:55:00Z",
+    "publication_lead_minutes": null,
+    "published": null,
+    "strike_mw": "49500",
+    "ticker": "KXTXERCOTPEAKD-26NOV22-T49500",
+    "why": "outside retained primary forecast catalogue"
+  },
+  {
+    "before_market_open": null,
+    "clock": "2026-11-22T11:20:00-06:00",
+    "day": "2026-11-22",
+    "doc": null,
+    "following_published": null,
+    "open": "2026-11-22T05:55:00Z",
+    "publication_lead_minutes": null,
+    "published": null,
+    "strike_mw": "50000",
+    "ticker": "KXTXERCOTPEAKD-26NOV23-T50000",
+    "why": "outside retained primary forecast catalogue"
+  },
+  {
+    "before_market_open": null,
+    "clock": "2026-11-23T08:20:00-06:00",
+    "day": "2026-11-23",
+    "doc": null,
+    "following_published": null,
+    "open": "2026-11-23T05:55:00Z",
+    "publication_lead_minutes": null,
+    "published": null,
+    "strike_mw": "51500",
+    "ticker": "KXTXERCOTPEAKD-26NOV24-T51500",
+    "why": "outside retained primary forecast catalogue"
+  },
+  {
+    "before_market_open": null,
+    "clock": "2026-11-24T10:20:00-06:00",
+    "day": "2026-11-24",
+    "doc": null,
+    "following_published": null,
+    "open": "2026-11-24T05:55:00Z",
+    "publication_lead_minutes": null,
+    "published": null,
+    "strike_mw": "55000",
+    "ticker": "KXTXERCOTPEAKD-26NOV25-T55000",
+    "why": "outside retained primary forecast catalogue"
+  },
+  {
+    "before_market_open": null,
+    "clock": "2026-11-25T07:20:00-06:00",
+    "day": "2026-11-25",
+    "doc": null,
+    "following_published": null,
+    "open": "2026-11-25T05:55:00Z",
+    "publication_lead_minutes": null,
+    "published": null,
+    "strike_mw": "57500",
+    "ticker": "KXTXERCOTPEAKD-26NOV26-T57500",
+    "why": "outside retained primary forecast catalogue"
+  },
+  {
+    "before_market_open": null,
+    "clock": "2026-11-26T06:20:00-06:00",
+    "day": "2026-11-26",
+    "doc": null,
+    "following_published": null,
+    "open": "2026-11-26T05:55:00Z",
+    "publication_lead_minutes": null,
+    "published": null,
+    "strike_mw": "54500",
+    "ticker": "KXTXERCOTPEAKD-26NOV27-T54500",
+    "why": "outside retained primary forecast catalogue"
+  },
+  {
+    "before_market_open": null,
+    "clock": "2026-11-27T07:20:00-06:00",
+    "day": "2026-11-27",
+    "doc": null,
+    "following_published": null,
+    "open": "2026-11-27T05:55:00Z",
+    "publication_lead_minutes": null,
+    "published": null,
+    "strike_mw": "54500",
+    "ticker": "KXTXERCOTPEAKD-26NOV28-T54500",
+    "why": "outside retained primary forecast catalogue"
+  },
+  {
+    "before_market_open": null,
+    "clock": "2026-11-28T07:20:00-06:00",
+    "day": "2026-11-28",
+    "doc": null,
+    "following_published": null,
+    "open": "2026-11-28T05:55:00Z",
+    "publication_lead_minutes": null,
+    "published": null,
+    "strike_mw": "49000",
+    "ticker": "KXTXERCOTPEAKD-26NOV29-T49000",
+    "why": "outside retained primary forecast catalogue"
+  },
+  {
+    "before_market_open": null,
+    "clock": "2026-11-29T16:20:00-06:00",
+    "day": "2026-11-29",
+    "doc": null,
+    "following_published": null,
+    "open": "2026-11-29T05:55:00Z",
+    "publication_lead_minutes": null,
+    "published": null,
+    "strike_mw": "49000",
+    "ticker": "KXTXERCOTPEAKD-26NOV30-T49000",
+    "why": "outside retained primary forecast catalogue"
+  },
+  {
+    "before_market_open": null,
+    "clock": "2026-11-30T06:20:00-06:00",
+    "day": "2026-11-30",
+    "doc": null,
+    "following_published": null,
+    "open": "2026-11-30T05:55:00Z",
+    "publication_lead_minutes": null,
+    "published": null,
+    "strike_mw": "53500",
+    "ticker": "KXTXERCOTPEAKD-26DEC01-T53500",
+    "why": "outside retained primary forecast catalogue"
+  },
+  {
+    "above_strike": true,
+    "above_strike_plus_500": true,
+    "before_market_open": false,
+    "clock": "2026-12-01T07:20:00-06:00",
+    "cushion_margin_mw": "916.76940917968",
+    "day": "2026-12-01",
+    "delivery_intervals": [
+      {
+        "end": "2026-12-01T08:00:00-06:00",
+        "forecast_mw": "55916.76940917968",
+        "hour_ending": 8,
+        "start": "2026-12-01T07:00:00-06:00"
+      },
+      {
+        "end": "2026-12-01T09:00:00-06:00",
+        "forecast_mw": "55394.96130371095",
+        "hour_ending": 9,
+        "start": "2026-12-01T08:00:00-06:00"
+      },
+      {
+        "end": "2026-12-01T10:00:00-06:00",
+        "forecast_mw": "54114.7401123047",
+        "hour_ending": 10,
+        "start": "2026-12-01T09:00:00-06:00"
+      },
+      {
+        "end": "2026-12-01T11:00:00-06:00",
+        "forecast_mw": "52823.7801513672",
+        "hour_ending": 11,
+        "start": "2026-12-01T10:00:00-06:00"
+      },
+      {
+        "end": "2026-12-01T12:00:00-06:00",
+        "forecast_mw": "51917.11999511718",
+        "hour_ending": 12,
+        "start": "2026-12-01T11:00:00-06:00"
+      },
+      {
+        "end": "2026-12-01T13:00:00-06:00",
+        "forecast_mw": "51481.77978515625",
+        "hour_ending": 13,
+        "start": "2026-12-01T12:00:00-06:00"
+      },
+      {
+        "end": "2026-12-01T14:00:00-06:00",
+        "forecast_mw": "51536.9599609375",
+        "hour_ending": 14,
+        "start": "2026-12-01T13:00:00-06:00"
+      },
+      {
+        "end": "2026-12-01T15:00:00-06:00",
+        "forecast_mw": "51654.78955078124",
+        "hour_ending": 15,
+        "start": "2026-12-01T14:00:00-06:00"
+      },
+      {
+        "end": "2026-12-01T16:00:00-06:00",
+        "forecast_mw": "52140.34973144532",
+        "hour_ending": 16,
+        "start": "2026-12-01T15:00:00-06:00"
+      },
+      {
+        "end": "2026-12-01T17:00:00-06:00",
+        "forecast_mw": "52615.36938476563",
+        "hour_ending": 17,
+        "start": "2026-12-01T16:00:00-06:00"
+      },
+      {
+        "end": "2026-12-01T18:00:00-06:00",
+        "forecast_mw": "53613.65051269532",
+        "hour_ending": 18,
+        "start": "2026-12-01T17:00:00-06:00"
+      },
+      {
+        "end": "2026-12-01T19:00:00-06:00",
+        "forecast_mw": "54382.72021484375",
+        "hour_ending": 19,
+        "start": "2026-12-01T18:00:00-06:00"
+      },
+      {
+        "end": "2026-12-01T20:00:00-06:00",
+        "forecast_mw": "53978.97021484376",
+        "hour_ending": 20,
+        "start": "2026-12-01T19:00:00-06:00"
+      },
+      {
+        "end": "2026-12-01T21:00:00-06:00",
+        "forecast_mw": "53363.48950195312",
+        "hour_ending": 21,
+        "start": "2026-12-01T20:00:00-06:00"
+      },
+      {
+        "end": "2026-12-01T22:00:00-06:00",
+        "forecast_mw": "52199.49047851563",
+        "hour_ending": 22,
+        "start": "2026-12-01T21:00:00-06:00"
+      },
+      {
+        "end": "2026-12-01T23:00:00-06:00",
+        "forecast_mw": "50314.78942871095",
+        "hour_ending": 23,
+        "start": "2026-12-01T22:00:00-06:00"
+      },
+      {
+        "end": "2026-12-02T00:00:00-06:00",
+        "forecast_mw": "48270.31005859375",
+        "hour_ending": 24,
+        "start": "2026-12-01T23:00:00-06:00"
+      }
+    ],
+    "doc": "1305229319",
+    "first_included_hour_ending": 8,
+    "following_published": "2026-12-01T07:30:00-06:00",
+    "forecast_peak_mw": "55916.76940917968",
+    "open": "2026-12-01T05:55:00Z",
+    "peak_hour_endings": [
+      8
+    ],
+    "projected_full_hours": 17,
+    "projected_hourly_system_mw": {
+      "10": "54114.7401123047",
+      "11": "52823.7801513672",
+      "12": "51917.11999511718",
+      "13": "51481.77978515625",
+      "14": "51536.9599609375",
+      "15": "51654.78955078124",
+      "16": "52140.34973144532",
+      "17": "52615.36938476563",
+      "18": "53613.65051269532",
+      "19": "54382.72021484375",
+      "20": "53978.97021484376",
+      "21": "53363.48950195312",
+      "22": "52199.49047851563",
+      "23": "50314.78942871095",
+      "24": "48270.31005859375",
+      "8": "55916.76940917968",
+      "9": "55394.96130371095"
+    },
+    "proxy_delivery_not_started_at_issue": false,
+    "proxy_hour_forecast_mw": null,
+    "publication_lead_minutes": 50.0,
+    "published": "2026-12-01T06:30:00-06:00",
+    "source_sha256": "da7f8fad68466c014ab8219429b230306aceec31c840659ef14c9fcd3418e4a5",
+    "strike_margin_mw": "1416.76940917968",
+    "strike_mw": "54500",
+    "ticker": "KXTXERCOTPEAKD-26DEC02-T54500",
+    "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=cdr&doclookupId=1305229319",
+    "why": "observed original publisher vintage"
+  },
+  {
+    "above_strike": true,
+    "above_strike_plus_500": true,
+    "before_market_open": false,
+    "clock": "2026-12-02T13:20:00-06:00",
+    "cushion_margin_mw": "2807.0244140625",
+    "day": "2026-12-02",
+    "delivery_intervals": [
+      {
+        "end": "2026-12-02T14:00:00-06:00",
+        "forecast_mw": "51718.51757812501",
+        "hour_ending": 14,
+        "start": "2026-12-02T13:00:00-06:00"
+      },
+      {
+        "end": "2026-12-02T15:00:00-06:00",
+        "forecast_mw": "51710.06701660156",
+        "hour_ending": 15,
+        "start": "2026-12-02T14:00:00-06:00"
+      },
+      {
+        "end": "2026-12-02T16:00:00-06:00",
+        "forecast_mw": "51823.55651855469",
+        "hour_ending": 16,
+        "start": "2026-12-02T15:00:00-06:00"
+      },
+      {
+        "end": "2026-12-02T17:00:00-06:00",
+        "forecast_mw": "52304.22021484376",
+        "hour_ending": 17,
+        "start": "2026-12-02T16:00:00-06:00"
+      },
+      {
+        "end": "2026-12-02T18:00:00-06:00",
+        "forecast_mw": "53400.90759277343",
+        "hour_ending": 18,
+        "start": "2026-12-02T17:00:00-06:00"
+      },
+      {
+        "end": "2026-12-02T19:00:00-06:00",
+        "forecast_mw": "54307.0244140625",
+        "hour_ending": 19,
+        "start": "2026-12-02T18:00:00-06:00"
+      },
+      {
+        "end": "2026-12-02T20:00:00-06:00",
+        "forecast_mw": "54049.20458984375",
+        "hour_ending": 20,
+        "start": "2026-12-02T19:00:00-06:00"
+      },
+      {
+        "end": "2026-12-02T21:00:00-06:00",
+        "forecast_mw": "53344.173828125",
+        "hour_ending": 21,
+        "start": "2026-12-02T20:00:00-06:00"
+      },
+      {
+        "end": "2026-12-02T22:00:00-06:00",
+        "forecast_mw": "51867.90649414062",
+        "hour_ending": 22,
+        "start": "2026-12-02T21:00:00-06:00"
+      },
+      {
+        "end": "2026-12-02T23:00:00-06:00",
+        "forecast_mw": "49643.40808105469",
+        "hour_ending": 23,
+        "start": "2026-12-02T22:00:00-06:00"
+      },
+      {
+        "end": "2026-12-03T00:00:00-06:00",
+        "forecast_mw": "47234.47497558594",
+        "hour_ending": 24,
+        "start": "2026-12-02T23:00:00-06:00"
+      }
+    ],
+    "doc": "1305741563",
+    "first_included_hour_ending": 14,
+    "following_published": "2026-12-02T13:30:00-06:00",
+    "forecast_peak_mw": "54307.0244140625",
+    "open": "2026-12-02T05:55:00Z",
+    "peak_hour_endings": [
+      19
+    ],
+    "projected_full_hours": 11,
+    "projected_hourly_system_mw": {
+      "14": "51718.51757812501",
+      "15": "51710.06701660156",
+      "16": "51823.55651855469",
+      "17": "52304.22021484376",
+      "18": "53400.90759277343",
+      "19": "54307.0244140625",
+      "20": "54049.20458984375",
+      "21": "53344.173828125",
+      "22": "51867.90649414062",
+      "23": "49643.40808105469",
+      "24": "47234.47497558594"
+    },
+    "proxy_delivery_not_started_at_issue": false,
+    "proxy_hour_forecast_mw": null,
+    "publication_lead_minutes": 50.0,
+    "published": "2026-12-02T12:30:00-06:00",
+    "source_sha256": "d787b5a5bd4c536fdb8a4ac8937a9f60286784340a2c1cce8b61de3d5db04a96",
+    "strike_margin_mw": "3307.0244140625",
+    "strike_mw": "51000",
+    "ticker": "KXTXERCOTPEAKD-26DEC03-T51000",
+    "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=cdr&doclookupId=1305741563",
+    "why": "observed original publisher vintage"
+  },
+  {
+    "above_strike": true,
+    "above_strike_plus_500": true,
+    "before_market_open": false,
+    "clock": "2026-12-03T12:20:00-06:00",
+    "cushion_margin_mw": "2710.50036621094",
+    "day": "2026-12-03",
+    "delivery_intervals": [
+      {
+        "end": "2026-12-03T13:00:00-06:00",
+        "forecast_mw": "54748.61022949219",
+        "hour_ending": 13,
+        "start": "2026-12-03T12:00:00-06:00"
+      },
+      {
+        "end": "2026-12-03T14:00:00-06:00",
+        "forecast_mw": "55169.54113769531",
+        "hour_ending": 14,
+        "start": "2026-12-03T13:00:00-06:00"
+      },
+      {
+        "end": "2026-12-03T15:00:00-06:00",
+        "forecast_mw": "55266.44018554687",
+        "hour_ending": 15,
+        "start": "2026-12-03T14:00:00-06:00"
+      },
+      {
+        "end": "2026-12-03T16:00:00-06:00",
+        "forecast_mw": "55347.92028808594",
+        "hour_ending": 16,
+        "start": "2026-12-03T15:00:00-06:00"
+      },
+      {
+        "end": "2026-12-03T17:00:00-06:00",
+        "forecast_mw": "55320.96936035156",
+        "hour_ending": 17,
+        "start": "2026-12-03T16:00:00-06:00"
+      },
+      {
+        "end": "2026-12-03T18:00:00-06:00",
+        "forecast_mw": "55889.31958007813",
+        "hour_ending": 18,
+        "start": "2026-12-03T17:00:00-06:00"
+      },
+      {
+        "end": "2026-12-03T19:00:00-06:00",
+        "forecast_mw": "56210.50036621094",
+        "hour_ending": 19,
+        "start": "2026-12-03T18:00:00-06:00"
+      },
+      {
+        "end": "2026-12-03T20:00:00-06:00",
+        "forecast_mw": "55496.94018554687",
+        "hour_ending": 20,
+        "start": "2026-12-03T19:00:00-06:00"
+      },
+      {
+        "end": "2026-12-03T21:00:00-06:00",
+        "forecast_mw": "54700.57971191406",
+        "hour_ending": 21,
+        "start": "2026-12-03T20:00:00-06:00"
+      },
+      {
+        "end": "2026-12-03T22:00:00-06:00",
+        "forecast_mw": "53588.32946777344",
+        "hour_ending": 22,
+        "start": "2026-12-03T21:00:00-06:00"
+      },
+      {
+        "end": "2026-12-03T23:00:00-06:00",
+        "forecast_mw": "51522.95043945312",
+        "hour_ending": 23,
+        "start": "2026-12-03T22:00:00-06:00"
+      },
+      {
+        "end": "2026-12-04T00:00:00-06:00",
+        "forecast_mw": "49320.85974121094",
+        "hour_ending": 24,
+        "start": "2026-12-03T23:00:00-06:00"
+      }
+    ],
+    "doc": "1306126586",
+    "first_included_hour_ending": 13,
+    "following_published": "2026-12-03T12:30:00-06:00",
+    "forecast_peak_mw": "56210.50036621094",
+    "open": "2026-12-03T05:55:00Z",
+    "peak_hour_endings": [
+      19
+    ],
+    "projected_full_hours": 12,
+    "projected_hourly_system_mw": {
+      "13": "54748.61022949219",
+      "14": "55169.54113769531",
+      "15": "55266.44018554687",
+      "16": "55347.92028808594",
+      "17": "55320.96936035156",
+      "18": "55889.31958007813",
+      "19": "56210.50036621094",
+      "20": "55496.94018554687",
+      "21": "54700.57971191406",
+      "22": "53588.32946777344",
+      "23": "51522.95043945312",
+      "24": "49320.85974121094"
+    },
+    "proxy_delivery_not_started_at_issue": false,
+    "proxy_hour_forecast_mw": null,
+    "publication_lead_minutes": 50.0,
+    "published": "2026-12-03T11:30:00-06:00",
+    "source_sha256": "53c04f9ccf3c3ebda6aa62d62e07f5b54b8c5fde85500279c5500ca2cd74dacf",
+    "strike_margin_mw": "3210.50036621094",
+    "strike_mw": "53000",
+    "ticker": "KXTXERCOTPEAKD-26DEC04-T53000",
+    "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=cdr&doclookupId=1306126586",
+    "why": "observed original publisher vintage"
+  },
+  {
+    "above_strike": true,
+    "above_strike_plus_500": true,
+    "before_market_open": false,
+    "clock": "2026-12-04T12:20:00-06:00",
+    "cushion_margin_mw": "3930.63977050782",
+    "day": "2026-12-04",
+    "delivery_intervals": [
+      {
+        "end": "2026-12-04T13:00:00-06:00",
+        "forecast_mw": "55090.67004394532",
+        "hour_ending": 13,
+        "start": "2026-12-04T12:00:00-06:00"
+      },
+      {
+        "end": "2026-12-04T14:00:00-06:00",
+        "forecast_mw": "56050.51000976563",
+        "hour_ending": 14,
+        "start": "2026-12-04T13:00:00-06:00"
+      },
+      {
+        "end": "2026-12-04T15:00:00-06:00",
+        "forecast_mw": "56898.53979492188",
+        "hour_ending": 15,
+        "start": "2026-12-04T14:00:00-06:00"
+      },
+      {
+        "end": "2026-12-04T16:00:00-06:00",
+        "forecast_mw": "57430.63977050782",
+        "hour_ending": 16,
+        "start": "2026-12-04T15:00:00-06:00"
+      },
+      {
+        "end": "2026-12-04T17:00:00-06:00",
+        "forecast_mw": "57409.48059082031",
+        "hour_ending": 17,
+        "start": "2026-12-04T16:00:00-06:00"
+      },
+      {
+        "end": "2026-12-04T18:00:00-06:00",
+        "forecast_mw": "57136.72961425781",
+        "hour_ending": 18,
+        "start": "2026-12-04T17:00:00-06:00"
+      },
+      {
+        "end": "2026-12-04T19:00:00-06:00",
+        "forecast_mw": "56511.16040039063",
+        "hour_ending": 19,
+        "start": "2026-12-04T18:00:00-06:00"
+      },
+      {
+        "end": "2026-12-04T20:00:00-06:00",
+        "forecast_mw": "55616.19909667969",
+        "hour_ending": 20,
+        "start": "2026-12-04T19:00:00-06:00"
+      },
+      {
+        "end": "2026-12-04T21:00:00-06:00",
+        "forecast_mw": "54785.18005371094",
+        "hour_ending": 21,
+        "start": "2026-12-04T20:00:00-06:00"
+      },
+      {
+        "end": "2026-12-04T22:00:00-06:00",
+        "forecast_mw": "53755.47924804688",
+        "hour_ending": 22,
+        "start": "2026-12-04T21:00:00-06:00"
+      },
+      {
+        "end": "2026-12-04T23:00:00-06:00",
+        "forecast_mw": "52233.28955078125",
+        "hour_ending": 23,
+        "start": "2026-12-04T22:00:00-06:00"
+      },
+      {
+        "end": "2026-12-05T00:00:00-06:00",
+        "forecast_mw": "50237.41955566406",
+        "hour_ending": 24,
+        "start": "2026-12-04T23:00:00-06:00"
+      }
+    ],
+    "doc": "1306527689",
+    "first_included_hour_ending": 13,
+    "following_published": "2026-12-04T12:30:00-06:00",
+    "forecast_peak_mw": "57430.63977050782",
+    "open": "2026-12-04T05:55:00Z",
+    "peak_hour_endings": [
+      16
+    ],
+    "projected_full_hours": 12,
+    "projected_hourly_system_mw": {
+      "13": "55090.67004394532",
+      "14": "56050.51000976563",
+      "15": "56898.53979492188",
+      "16": "57430.63977050782",
+      "17": "57409.48059082031",
+      "18": "57136.72961425781",
+      "19": "56511.16040039063",
+      "20": "55616.19909667969",
+      "21": "54785.18005371094",
+      "22": "53755.47924804688",
+      "23": "52233.28955078125",
+      "24": "50237.41955566406"
+    },
+    "proxy_delivery_not_started_at_issue": false,
+    "proxy_hour_forecast_mw": null,
+    "publication_lead_minutes": 50.0,
+    "published": "2026-12-04T11:30:00-06:00",
+    "source_sha256": "94611a497ab784c10b05b83b2d289d30d796e2159914824720eac7a75f15e1db",
+    "strike_margin_mw": "4430.63977050782",
+    "strike_mw": "53000",
+    "ticker": "KXTXERCOTPEAKD-26DEC05-T53000",
+    "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=cdr&doclookupId=1306527689",
+    "why": "observed original publisher vintage"
+  },
+  {
+    "above_strike": true,
+    "above_strike_plus_500": true,
+    "before_market_open": false,
+    "clock": "2026-12-05T11:20:00-06:00",
+    "cushion_margin_mw": "4293.990234375",
+    "day": "2026-12-05",
+    "delivery_intervals": [
+      {
+        "end": "2026-12-05T12:00:00-06:00",
+        "forecast_mw": "55267.15026855469",
+        "hour_ending": 12,
+        "start": "2026-12-05T11:00:00-06:00"
+      },
+      {
+        "end": "2026-12-05T13:00:00-06:00",
+        "forecast_mw": "56270.29028320312",
+        "hour_ending": 13,
+        "start": "2026-12-05T12:00:00-06:00"
+      },
+      {
+        "end": "2026-12-05T14:00:00-06:00",
+        "forecast_mw": "56924.04931640625",
+        "hour_ending": 14,
+        "start": "2026-12-05T13:00:00-06:00"
+      },
+      {
+        "end": "2026-12-05T15:00:00-06:00",
+        "forecast_mw": "57217.06958007812",
+        "hour_ending": 15,
+        "start": "2026-12-05T14:00:00-06:00"
+      },
+      {
+        "end": "2026-12-05T16:00:00-06:00",
+        "forecast_mw": "57127.01892089843",
+        "hour_ending": 16,
+        "start": "2026-12-05T15:00:00-06:00"
+      },
+      {
+        "end": "2026-12-05T17:00:00-06:00",
+        "forecast_mw": "56944.0009765625",
+        "hour_ending": 17,
+        "start": "2026-12-05T16:00:00-06:00"
+      },
+      {
+        "end": "2026-12-05T18:00:00-06:00",
+        "forecast_mw": "57541.81921386719",
+        "hour_ending": 18,
+        "start": "2026-12-05T17:00:00-06:00"
+      },
+      {
+        "end": "2026-12-05T19:00:00-06:00",
+        "forecast_mw": "57793.990234375",
+        "hour_ending": 19,
+        "start": "2026-12-05T18:00:00-06:00"
+      },
+      {
+        "end": "2026-12-05T20:00:00-06:00",
+        "forecast_mw": "57073.83984375",
+        "hour_ending": 20,
+        "start": "2026-12-05T19:00:00-06:00"
+      },
+      {
+        "end": "2026-12-05T21:00:00-06:00",
+        "forecast_mw": "56388.67065429688",
+        "hour_ending": 21,
+        "start": "2026-12-05T20:00:00-06:00"
+      },
+      {
+        "end": "2026-12-05T22:00:00-06:00",
+        "forecast_mw": "55435.17968750001",
+        "hour_ending": 22,
+        "start": "2026-12-05T21:00:00-06:00"
+      },
+      {
+        "end": "2026-12-05T23:00:00-06:00",
+        "forecast_mw": "54089.67956542968",
+        "hour_ending": 23,
+        "start": "2026-12-05T22:00:00-06:00"
+      },
+      {
+        "end": "2026-12-06T00:00:00-06:00",
+        "forecast_mw": "52249.58996582032",
+        "hour_ending": 24,
+        "start": "2026-12-05T23:00:00-06:00"
+      }
+    ],
+    "doc": "1306908279",
+    "first_included_hour_ending": 12,
+    "following_published": "2026-12-05T11:30:00-06:00",
+    "forecast_peak_mw": "57793.990234375",
+    "open": "2026-12-05T05:55:00Z",
+    "peak_hour_endings": [
+      19
+    ],
+    "projected_full_hours": 13,
+    "projected_hourly_system_mw": {
+      "12": "55267.15026855469",
+      "13": "56270.29028320312",
+      "14": "56924.04931640625",
+      "15": "57217.06958007812",
+      "16": "57127.01892089843",
+      "17": "56944.0009765625",
+      "18": "57541.81921386719",
+      "19": "57793.990234375",
+      "20": "57073.83984375",
+      "21": "56388.67065429688",
+      "22": "55435.17968750001",
+      "23": "54089.67956542968",
+      "24": "52249.58996582032"
+    },
+    "proxy_delivery_not_started_at_issue": false,
+    "proxy_hour_forecast_mw": null,
+    "publication_lead_minutes": 50.0,
+    "published": "2026-12-05T10:30:00-06:00",
+    "source_sha256": "f2c909743be85c9ff4f994ea7d77b21f07630de1aa19aa35dc2734f01e89d934",
+    "strike_margin_mw": "4793.990234375",
+    "strike_mw": "53000",
+    "ticker": "KXTXERCOTPEAKD-26DEC06-T53000",
+    "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=cdr&doclookupId=1306908279",
+    "why": "observed original publisher vintage"
+  },
+  {
+    "above_strike": true,
+    "above_strike_plus_500": true,
+    "before_market_open": false,
+    "clock": "2026-12-06T01:20:00-06:00",
+    "cushion_margin_mw": "2751.78967285157",
+    "day": "2026-12-06",
+    "delivery_intervals": [
+      {
+        "end": "2026-12-06T02:00:00-06:00",
+        "forecast_mw": "49421.25988769531",
+        "hour_ending": 2,
+        "start": "2026-12-06T01:00:00-06:00"
+      },
+      {
+        "end": "2026-12-06T03:00:00-06:00",
+        "forecast_mw": "48169.24975585938",
+        "hour_ending": 3,
+        "start": "2026-12-06T02:00:00-06:00"
+      },
+      {
+        "end": "2026-12-06T04:00:00-06:00",
+        "forecast_mw": "47403.00939941405",
+        "hour_ending": 4,
+        "start": "2026-12-06T03:00:00-06:00"
+      },
+      {
+        "end": "2026-12-06T05:00:00-06:00",
+        "forecast_mw": "46850.8701171875",
+        "hour_ending": 5,
+        "start": "2026-12-06T04:00:00-06:00"
+      },
+      {
+        "end": "2026-12-06T06:00:00-06:00",
+        "forecast_mw": "46451.07006835938",
+        "hour_ending": 6,
+        "start": "2026-12-06T05:00:00-06:00"
+      },
+      {
+        "end": "2026-12-06T07:00:00-06:00",
+        "forecast_mw": "46815.51000976563",
+        "hour_ending": 7,
+        "start": "2026-12-06T06:00:00-06:00"
+      },
+      {
+        "end": "2026-12-06T08:00:00-06:00",
+        "forecast_mw": "47295.94079589845",
+        "hour_ending": 8,
+        "start": "2026-12-06T07:00:00-06:00"
+      },
+      {
+        "end": "2026-12-06T09:00:00-06:00",
+        "forecast_mw": "48446.16931152344",
+        "hour_ending": 9,
+        "start": "2026-12-06T08:00:00-06:00"
+      },
+      {
+        "end": "2026-12-06T10:00:00-06:00",
+        "forecast_mw": "49787.04028320313",
+        "hour_ending": 10,
+        "start": "2026-12-06T09:00:00-06:00"
+      },
+      {
+        "end": "2026-12-06T11:00:00-06:00",
+        "forecast_mw": "50549.33044433594",
+        "hour_ending": 11,
+        "start": "2026-12-06T10:00:00-06:00"
+      },
+      {
+        "end": "2026-12-06T12:00:00-06:00",
+        "forecast_mw": "51169.74963378907",
+        "hour_ending": 12,
+        "start": "2026-12-06T11:00:00-06:00"
+      },
+      {
+        "end": "2026-12-06T13:00:00-06:00",
+        "forecast_mw": "51442.64013671875",
+        "hour_ending": 13,
+        "start": "2026-12-06T12:00:00-06:00"
+      },
+      {
+        "end": "2026-12-06T14:00:00-06:00",
+        "forecast_mw": "51854.25073242187",
+        "hour_ending": 14,
+        "start": "2026-12-06T13:00:00-06:00"
+      },
+      {
+        "end": "2026-12-06T15:00:00-06:00",
+        "forecast_mw": "52227.78881835937",
+        "hour_ending": 15,
+        "start": "2026-12-06T14:00:00-06:00"
+      },
+      {
+        "end": "2026-12-06T16:00:00-06:00",
+        "forecast_mw": "52137.400390625",
+        "hour_ending": 16,
+        "start": "2026-12-06T15:00:00-06:00"
+      },
+      {
+        "end": "2026-12-06T17:00:00-06:00",
+        "forecast_mw": "51997.18994140625",
+        "hour_ending": 17,
+        "start": "2026-12-06T16:00:00-06:00"
+      },
+      {
+        "end": "2026-12-06T18:00:00-06:00",
+        "forecast_mw": "52998.92004394532",
+        "hour_ending": 18,
+        "start": "2026-12-06T17:00:00-06:00"
+      },
+      {
+        "end": "2026-12-06T19:00:00-06:00",
+        "forecast_mw": "53751.78967285157",
+        "hour_ending": 19,
+        "start": "2026-12-06T18:00:00-06:00"
+      },
+      {
+        "end": "2026-12-06T20:00:00-06:00",
+        "forecast_mw": "53203.25",
+        "hour_ending": 20,
+        "start": "2026-12-06T19:00:00-06:00"
+      },
+      {
+        "end": "2026-12-06T21:00:00-06:00",
+        "forecast_mw": "52467.58886718751",
+        "hour_ending": 21,
+        "start": "2026-12-06T20:00:00-06:00"
+      },
+      {
+        "end": "2026-12-06T22:00:00-06:00",
+        "forecast_mw": "51380.26989746094",
+        "hour_ending": 22,
+        "start": "2026-12-06T21:00:00-06:00"
+      },
+      {
+        "end": "2026-12-06T23:00:00-06:00",
+        "forecast_mw": "49876.86889648438",
+        "hour_ending": 23,
+        "start": "2026-12-06T22:00:00-06:00"
+      },
+      {
+        "end": "2026-12-07T00:00:00-06:00",
+        "forecast_mw": "48056.70007324219",
+        "hour_ending": 24,
+        "start": "2026-12-06T23:00:00-06:00"
+      }
+    ],
+    "doc": "1307125824",
+    "first_included_hour_ending": 2,
+    "following_published": "2026-12-06T01:30:00-06:00",
+    "forecast_peak_mw": "53751.78967285157",
+    "open": "2026-12-06T05:55:00Z",
+    "peak_hour_endings": [
+      19
+    ],
+    "projected_full_hours": 23,
+    "projected_hourly_system_mw": {
+      "10": "49787.04028320313",
+      "11": "50549.33044433594",
+      "12": "51169.74963378907",
+      "13": "51442.64013671875",
+      "14": "51854.25073242187",
+      "15": "52227.78881835937",
+      "16": "52137.400390625",
+      "17": "51997.18994140625",
+      "18": "52998.92004394532",
+      "19": "53751.78967285157",
+      "2": "49421.25988769531",
+      "20": "53203.25",
+      "21": "52467.58886718751",
+      "22": "51380.26989746094",
+      "23": "49876.86889648438",
+      "24": "48056.70007324219",
+      "3": "48169.24975585938",
+      "4": "47403.00939941405",
+      "5": "46850.8701171875",
+      "6": "46451.07006835938",
+      "7": "46815.51000976563",
+      "8": "47295.94079589845",
+      "9": "48446.16931152344"
+    },
+    "proxy_delivery_not_started_at_issue": false,
+    "proxy_hour_forecast_mw": null,
+    "publication_lead_minutes": 50.0,
+    "published": "2026-12-06T00:30:00-06:00",
+    "source_sha256": "98930637bcd6d57eacebd1711f0f168f6364babb78108c50fba4977accef4ec2",
+    "strike_margin_mw": "3251.78967285157",
+    "strike_mw": "50500",
+    "ticker": "KXTXERCOTPEAKD-26DEC07-T50500",
+    "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=cdr&doclookupId=1307125824",
+    "why": "observed original publisher vintage"
+  }
+]

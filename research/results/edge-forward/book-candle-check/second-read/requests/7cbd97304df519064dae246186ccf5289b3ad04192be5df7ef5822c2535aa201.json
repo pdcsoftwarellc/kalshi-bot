@@ -1,0 +1,13 @@
+{
+  "params": {
+    "end_ts": 1796759100,
+    "include_latest_before_start": "false",
+    "period_interval": 1,
+    "start_ts": 1796755440
+  },
+  "received": 1796761340.692204,
+  "sent": 1796761340.6165981,
+  "server_date": "Tue, 08 Dec 2026 20:22:20 GMT",
+  "sha256": "a4f921c95448b439f2907f0f1b84133e5908521cc2e35c347cf116a5357c556d",
+  "url": "https://external-api.kalshi.com/trade-api/v2/series/KXEARNINGSMENTIONADBE/markets/KXEARNINGSMENTIONADBE-26DEC09-3D/candlesticks?period_interval=1&start_ts=1796755440&end_ts=1796759100&include_latest_before_start=false"
+}

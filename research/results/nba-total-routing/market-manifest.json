@@ -1,0 +1,969 @@
+{
+  "board_counts": {
+    "KXNBATOTAL": 5234,
+    "KXNBATOTALPRECISE": 44540
+  },
+  "cutoff": {
+    "market_positions_last_updated_ts": "2026-10-09T00:00:00Z",
+    "market_settled_ts": "2026-10-09T00:00:00Z",
+    "orders_updated_ts": "2026-11-24T00:00:00Z",
+    "trades_created_ts": "2026-10-09T00:00:00Z"
+  },
+  "cutoff_key": "e41422ae310e2b78043fa88c229872ad20fa2ceae2f0adb68f04681539d92152",
+  "direct_refs": {},
+  "finished": "2026-12-08T21:45:40.804308+00:00",
+  "markets_sha256": "d7615411b6cf9b4a4af7857c567ad2b55a9acc074f7d5d23b21a22c755d251e8",
+  "request_receipts": {
+    "00831a1f3a7679e456ec2b35be508430f8b5a11e0251b37d3a08e517c1a4c20f": {
+      "body_file": "afcdb683686e2571510bd6ec2080d0db9bb880ebf7ffbf30ee837e3bd3509ce6.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:15 GMT",
+      "params": {
+        "cursor": "CgYIkv-42AYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMzBTQVNNSUwtMTA0",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:15.929129+00:00",
+      "sent_utc": "2026-12-08T21:45:15.753674+00:00",
+      "sha256": "afcdb683686e2571510bd6ec2080d0db9bb880ebf7ffbf30ee837e3bd3509ce6",
+      "source": "public",
+      "source_file": null
+    },
+    "140bdbac0deafe549aae7f8aa9b03f04b0b6d9bb25dd4a8358f92dc3a6f0416b": {
+      "body_file": "4cb92930b95e48fe61f54a15e014326ff678271f218e7c1bfa1bbfaa51de51e7.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:21 GMT",
+      "params": {
+        "cursor": "CgYIz5Of2AYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMjVTQVNQT1ItMjI2",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:21.510034+00:00",
+      "sent_utc": "2026-12-08T21:45:21.404674+00:00",
+      "sha256": "4cb92930b95e48fe61f54a15e014326ff678271f218e7c1bfa1bbfaa51de51e7",
+      "source": "public",
+      "source_file": null
+    },
+    "237acc4359c116abb4dafebeeb940f8f4737b75281b79e736f7dfebf25a4aaed": {
+      "body_file": "044a04f8baac1077e7d405b2aa4167a484457e3eafe7a89000af8142ee2e85f0.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:09 GMT",
+      "params": {
+        "cursor": "CgYIxrvY2AYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2REVDMDZMQUNNSU4tMTk2",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:09.468317+00:00",
+      "sent_utc": "2026-12-08T21:45:09.372023+00:00",
+      "sha256": "044a04f8baac1077e7d405b2aa4167a484457e3eafe7a89000af8142ee2e85f0",
+      "source": "public",
+      "source_file": null
+    },
+    "25430dfd1628721614f55fcd7d929d2c66d8e8497c9856d8b5070013135ec301": {
+      "body_file": "696b8238e78ec8f2afdf99a61938576302cedd93eadd7b621d20ef8dbf1d10d2.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:14 GMT",
+      "params": {
+        "cursor": "CgYI5bW-2AYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2REVDMDFUT1JIT1UtMjcw",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:14.432579+00:00",
+      "sent_utc": "2026-12-08T21:45:14.333418+00:00",
+      "sha256": "696b8238e78ec8f2afdf99a61938576302cedd93eadd7b621d20ef8dbf1d10d2",
+      "source": "public",
+      "source_file": null
+    },
+    "2f2fbc296f84d6dffd8bb00e9d93c34615c89a47a5ee0be3f37642b637baf006": {
+      "body_file": "e406936cdb1749eaed43f2f2021d2a759e26e89965f48bf0994ccac32c5697a1.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:12 GMT",
+      "params": {
+        "cursor": "CgYI08vD2AYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2REVDMDJCS05PS0MtMTI2",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:12.329921+00:00",
+      "sent_utc": "2026-12-08T21:45:12.205471+00:00",
+      "sha256": "e406936cdb1749eaed43f2f2021d2a759e26e89965f48bf0994ccac32c5697a1",
+      "source": "public",
+      "source_file": null
+    },
+    "3bb32695cec6109a585bcfaed52c9d9e9f558b3a126ef447b1bb5dfda4de6f66": {
+      "body_file": "0f602e586e87099bdc6c42d19ba6a6dc5734a66ba14342dc4389ae5ecb174bbb.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:22 GMT",
+      "params": {
+        "cursor": "CgYIws-e2AYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMjVMQUNNRU0tMjc0",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:22.289701+00:00",
+      "sent_utc": "2026-12-08T21:45:22.114731+00:00",
+      "sha256": "0f602e586e87099bdc6c42d19ba6a6dc5734a66ba14342dc4389ae5ecb174bbb",
+      "source": "public",
+      "source_file": null
+    },
+    "415e37c3f635854862839fbfa41ffc74a50f296b634c8e51411e67fc60337c9d": {
+      "body_file": "d34238568a7f8459201c424f68ea8da1bd74ccc650e74a2b8eceeaa0c54bdb0e.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:16 GMT",
+      "params": {
+        "cursor": "CgYI9-S42AYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMzBXQVNDSEEtMTUy",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:16.569514+00:00",
+      "sent_utc": "2026-12-08T21:45:16.463863+00:00",
+      "sha256": "d34238568a7f8459201c424f68ea8da1bd74ccc650e74a2b8eceeaa0c54bdb0e",
+      "source": "public",
+      "source_file": null
+    },
+    "41bcd376dc2d0217edabe1235a5ca413c8b45bfe63ab65e50c6958eaeef1ff72": {
+      "body_file": "b003b8f1d8320253f86d658d02590aceab1f84292a04ae62ba14ae9c0d5b5662.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:13 GMT",
+      "params": {
+        "cursor": "CgYIxcfD2AYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2REVDMDJJTkRBVEwtMTc0",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:13.020780+00:00",
+      "sent_utc": "2026-12-08T21:45:12.915615+00:00",
+      "sha256": "b003b8f1d8320253f86d658d02590aceab1f84292a04ae62ba14ae9c0d5b5662",
+      "source": "public",
+      "source_file": null
+    },
+    "468257c8424d453c12a8e6982af7aa3b802e2db9b751460e211d0b069b454af5": {
+      "body_file": "95c061153f3f239717b8467d2a059e6998aee741354d9532b913b4cb935e3c8f.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:32 GMT",
+      "params": {
+        "cursor": "CgYI18X51wYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMThNRU1DTEUtMTYw",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:32.198652+00:00",
+      "sent_utc": "2026-12-08T21:45:32.047284+00:00",
+      "sha256": "95c061153f3f239717b8467d2a059e6998aee741354d9532b913b4cb935e3c8f",
+      "source": "public",
+      "source_file": null
+    },
+    "46e8814d77f0689dd562c2ddabdd8f081b5af353943edc86845f8790b7c406f9": {
+      "body_file": "3415288c90027b737e6e940dfbd8d28581949a65253bd1cee0844167f3b873c9.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:05 GMT",
+      "params": {
+        "cursor": "CgYIjcqO2AYSHEtYTkJBVE9UQUwtMjZOT1YyMkRBTFVUQS0yNDE",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTAL"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:05.216418+00:00",
+      "sent_utc": "2026-12-08T21:45:05.120906+00:00",
+      "sha256": "3415288c90027b737e6e940dfbd8d28581949a65253bd1cee0844167f3b873c9",
+      "source": "public",
+      "source_file": null
+    },
+    "4cf4364bc4f52c2020313322e46b90db8273d7119f3d80529b494d2344804108": {
+      "body_file": "2681e76c61a121987ad7512a78e56237877b23bfc5e59b97554a9e726074b986.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:25 GMT",
+      "params": {
+        "cursor": "CgYIgP2T2AYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMjNPS0NJTkQtMjA0",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:25.050497+00:00",
+      "sent_utc": "2026-12-08T21:45:24.950046+00:00",
+      "sha256": "2681e76c61a121987ad7512a78e56237877b23bfc5e59b97554a9e726074b986",
+      "source": "public",
+      "source_file": null
+    },
+    "5b2651bfcfd3fbc23770a56fe31706b6540ad397e946ea0c7f7ed422d2368ed5": {
+      "body_file": "cb746cb37ab52f0102a1337d8d010d3d8b4d34255d5fcf4fc2c7ecc5b3a2f4e1.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:19 GMT",
+      "params": {
+        "cursor": "CgYI2Nmp2AYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMjdHU1dQT1ItMzQ0",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:19.375586+00:00",
+      "sent_utc": "2026-12-08T21:45:19.281719+00:00",
+      "sha256": "cb746cb37ab52f0102a1337d8d010d3d8b4d34255d5fcf4fc2c7ecc5b3a2f4e1",
+      "source": "public",
+      "source_file": null
+    },
+    "5b6203397ee3ea1e05e99a99033121d42a9cb6ba1b50fadb6f9cee925b00b9a8": {
+      "body_file": "d099ac5ac8a3c08e452a7910d1bebf7d30a77df9f9ca8b1d4f09ee854bf2653c.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:10 GMT",
+      "params": {
+        "cursor": "CgYI5czO2AYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2REVDMDRTQVNEQUwtMjky",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:10.893275+00:00",
+      "sent_utc": "2026-12-08T21:45:10.792555+00:00",
+      "sha256": "d099ac5ac8a3c08e452a7910d1bebf7d30a77df9f9ca8b1d4f09ee854bf2653c",
+      "source": "public",
+      "source_file": null
+    },
+    "6482df8827b0bb1631a4da08003dd480f04d6036c20d5b8e99376d2240ed94ad": {
+      "body_file": "bb845e465df060d4aafd8cf1e806113320299cc6dce6f50e7b732269290fbe3b.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:35 GMT",
+      "params": {
+        "cursor": "CgYIrY3q1wYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMTVPS0NTQUMtMzUy",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:34.993048+00:00",
+      "sent_utc": "2026-12-08T21:45:34.888219+00:00",
+      "sha256": "bb845e465df060d4aafd8cf1e806113320299cc6dce6f50e7b732269290fbe3b",
+      "source": "public",
+      "source_file": null
+    },
+    "6560c3abafca4df79d21769ade16d458ab6c48ebed6a3b8595ec14d3e04ed7ea": {
+      "body_file": "470642e15a97286b560c4c7fedd6481636bd2f534eaddf919a47b1f17d31a219.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:25 GMT",
+      "params": {
+        "cursor": "CgYIqPOO2AYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMjJJTkROWUstMjUy",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:25.763740+00:00",
+      "sent_utc": "2026-12-08T21:45:25.660340+00:00",
+      "sha256": "470642e15a97286b560c4c7fedd6481636bd2f534eaddf919a47b1f17d31a219",
+      "source": "public",
+      "source_file": null
+    },
+    "6c10e3173de0746164db5ea3ef224af155e15bb7ad5e1042270c247330c04169": {
+      "body_file": "8467226c9d7057db4d277036c639ea0949ebd5ae57e48ae2cec9369bbd3be189.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:17 GMT",
+      "params": {
+        "cursor": "CgYItaqz2AYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMjlPUkxERVQtMjAw",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:17.276963+00:00",
+      "sent_utc": "2026-12-08T21:45:17.165246+00:00",
+      "sha256": "8467226c9d7057db4d277036c639ea0949ebd5ae57e48ae2cec9369bbd3be189",
+      "source": "public",
+      "source_file": null
+    },
+    "6e03c912add82a250a12e7b18b05ef2e18aa7bb28d7e317a81069fe0d9ef7e61": {
+      "body_file": "3a30bf5f0e37398b8cc1318e1db67906d8c2078bbb9e32a51e7e05d3ce5053d4.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:32 GMT",
+      "params": {
+        "cursor": "CgYIxvz01wYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMTdVVEFMQUMtMjA4",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:32.854283+00:00",
+      "sent_utc": "2026-12-08T21:45:32.757570+00:00",
+      "sha256": "3a30bf5f0e37398b8cc1318e1db67906d8c2078bbb9e32a51e7e05d3ce5053d4",
+      "source": "public",
+      "source_file": null
+    },
+    "70d858fc2c93b6a96d84bf67ef9cfaae6181519f570b85479dad7cf2e7af0539": {
+      "body_file": "f2094b2be4b39dcfe19742ac742a192a289164497c97ce05003382f4891570ba.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:27 GMT",
+      "params": {
+        "cursor": "CgYI7ISI2AYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMjFNSUxQSEktMTM0",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:27.966162+00:00",
+      "sent_utc": "2026-12-08T21:45:27.785846+00:00",
+      "sha256": "f2094b2be4b39dcfe19742ac742a192a289164497c97ce05003382f4891570ba",
+      "source": "public",
+      "source_file": null
+    },
+    "7295047e8daae0a4bdd84e91e275d9210e165a75567ae566e6a5c0fbf167f630": {
+      "body_file": "1e09741ab1239049f6521597b9175a2588aa296e88c8be195de3e5094f0ff819.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:04 GMT",
+      "params": {
+        "cursor": "CgYIjbSp2AYSHEtYTkJBVE9UQUwtMjZOT1YyN0RBTFBIWC0yMDk",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTAL"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:04.524039+00:00",
+      "sent_utc": "2026-12-08T21:45:04.410812+00:00",
+      "sha256": "1e09741ab1239049f6521597b9175a2588aa296e88c8be195de3e5094f0ff819",
+      "source": "public",
+      "source_file": null
+    },
+    "748736e79e2984c3ae88e2d7708fd8219cfc23161ee55a2580a86e058d4ab882": {
+      "body_file": "cfdfc8d657fe586b15661541d23228d0eb4af57edaca319f5bf728fa629b88fd.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:20 GMT",
+      "params": {
+        "cursor": "CgYIspOp2AYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMjdQSElJTkQtMTc4",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:20.809330+00:00",
+      "sent_utc": "2026-12-08T21:45:20.694408+00:00",
+      "sha256": "cfdfc8d657fe586b15661541d23228d0eb4af57edaca319f5bf728fa629b88fd",
+      "source": "public",
+      "source_file": null
+    },
+    "77dd942a41e2ef0125460129e5982b5a2391bcf3cd0895a8f418433d0cbed53d": {
+      "body_file": "b321cd8e71bdd2c9110d44ddcafce4b1affa9a69309ddf4de534ff3c057ab9b1.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:27 GMT",
+      "params": {
+        "cursor": "CgYI_saJ2AYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMjFOT1BTQVMtMzQ4",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:27.173723+00:00",
+      "sent_utc": "2026-12-08T21:45:27.076178+00:00",
+      "sha256": "b321cd8e71bdd2c9110d44ddcafce4b1affa9a69309ddf4de534ff3c057ab9b1",
+      "source": "public",
+      "source_file": null
+    },
+    "7ee376c8b7f60a4991a0c44ed610decd44272edb1c058e2c3880384c06aa788a": {
+      "body_file": "2235bd9dbb946b8135291626ecf1d438d3410d3a0889b37aee38200d0ae714ad.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:36 GMT",
+      "params": {
+        "cursor": "CgYI8ozp1wYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMTVMQUxQSFgtMTg2",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:36.453918+00:00",
+      "sent_utc": "2026-12-08T21:45:36.301272+00:00",
+      "sha256": "2235bd9dbb946b8135291626ecf1d438d3410d3a0889b37aee38200d0ae714ad",
+      "source": "public",
+      "source_file": null
+    },
+    "7f2117c6bd30f863322759c74d8e18a7fa5b0f1fd99ce55ad01493bcb9f04772": {
+      "body_file": "1822607bda3f5a009868078c2f6fc183f8a5f04b6fc4f52edbbc2103976ce09b.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:30 GMT",
+      "params": {
+        "cursor": "CgYI0Y_61wYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMThQSFhTQUMtMzI2",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:30.743046+00:00",
+      "sent_utc": "2026-12-08T21:45:30.626750+00:00",
+      "sha256": "1822607bda3f5a009868078c2f6fc183f8a5f04b6fc4f52edbbc2103976ce09b",
+      "source": "public",
+      "source_file": null
+    },
+    "8654b17936ec1e60b043c0353f8a5d1b5e000f560d03979708a0c39928d5c83a": {
+      "body_file": "6293016416fb019164c1ef9276a7ffe5838a4cf9f6f80440f10d92e6035f1c61.json.gz",
+      "http_date": null,
+      "params": {
+        "event_ticker": "KXNBATOTAL-26DEC07MIAIND",
+        "limit": 1000
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:23:52.604383+00:00",
+      "sent_utc": null,
+      "sha256": "6293016416fb019164c1ef9276a7ffe5838a4cf9f6f80440f10d92e6035f1c61",
+      "source": "owned",
+      "source_file": "/Users/hyperionpett/code/kalshi-bot/data/raw/research-idea-inventory-20261208/127cb42626313c0c8c7d2fc00ba6fe2b93b2381ea432a81f923cfcd1c24b4a39.json.gz"
+    },
+    "8c2ff8946b0bd7eedd397537a49cfdb1029b9c292d9cb2b2b7a08d2b5a56c8be": {
+      "body_file": "ed5bf873711fdfd40e0041a4c312ca8ad291b581e089034bcf1b5da380b2eb57.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:33 GMT",
+      "params": {
+        "cursor": "CgYI6Lfv1wYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMTZQSFhERU4tMjU2",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:33.562608+00:00",
+      "sent_utc": "2026-12-08T21:45:33.467687+00:00",
+      "sha256": "ed5bf873711fdfd40e0041a4c312ca8ad291b581e089034bcf1b5da380b2eb57",
+      "source": "public",
+      "source_file": null
+    },
+    "8c57bd7231000bc26d4f4d23569b9ccc4c7434904665ce6232e3d49d3f6b48be": {
+      "body_file": "7d230879ed72ad3112088b490fabac15e4cd7d5da8fa87f8ac26e1c055222383.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:08 GMT",
+      "params": {
+        "cursor": "CgYInPLd2AYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2REVDMDdCS05DSEktMTQ4",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:08.758537+00:00",
+      "sent_utc": "2026-12-08T21:45:08.661721+00:00",
+      "sha256": "7d230879ed72ad3112088b490fabac15e4cd7d5da8fa87f8ac26e1c055222383",
+      "source": "public",
+      "source_file": null
+    },
+    "8f4e6ef2eb793a257e6cf6e2107cbbadb304a27f73561004606f802c3de4e6a7": {
+      "body_file": "8e8bfd94d425e961b1e66e17270b3bff2df7fe3b7998ec4b51a2317cdf6698a2.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:30 GMT",
+      "params": {
+        "cursor": "CgYImoL_1wYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMTlMQUNTQVMtMjc4",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:30.104178+00:00",
+      "sent_utc": "2026-12-08T21:45:29.916240+00:00",
+      "sha256": "8e8bfd94d425e961b1e66e17270b3bff2df7fe3b7998ec4b51a2317cdf6698a2",
+      "source": "public",
+      "source_file": null
+    },
+    "914ea11a775e36cee3231a269abce22a2c7c5132dfd2c7dec81dbc55c3437db0": {
+      "body_file": "daf64b07fe82c11719a182346f7e85f7b3e90b82de97b0394dbfe3e00fd3a3c7.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:31 GMT",
+      "params": {
+        "cursor": "CgYIh9351wYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMThBVExPS0MtMTEy",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:31.441221+00:00",
+      "sent_utc": "2026-12-08T21:45:31.337054+00:00",
+      "sha256": "daf64b07fe82c11719a182346f7e85f7b3e90b82de97b0394dbfe3e00fd3a3c7",
+      "source": "public",
+      "source_file": null
+    },
+    "958f4c4d23712ff90c71c1dd4ebce93b35c84cdf25d73000267c9217c73c2adb": {
+      "body_file": "7547ec4581ff6b544a2ce5e830f10e9aaf2a85b8afa07672bdc9c01e51bf61a4.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:38 GMT",
+      "params": {
+        "cursor": "CgYIorrf1wYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMTNDTEVNSUEtMzMw",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:38.541311+00:00",
+      "sent_utc": "2026-12-08T21:45:38.431981+00:00",
+      "sha256": "7547ec4581ff6b544a2ce5e830f10e9aaf2a85b8afa07672bdc9c01e51bf61a4",
+      "source": "public",
+      "source_file": null
+    },
+    "989ad8fee2e5010dd422c870b5d35a3c07c7c0027f61dc30d2fc8a4407f6c6b8": {
+      "body_file": "ba4e57e64afd40ff28226e83bd166aabbdcbd9d4b80f8377012f0aabc80b099e.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:35 GMT",
+      "params": {
+        "cursor": "CgYI3Mrp1wYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMTVOWUtUT1ItMTM4",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:35.691056+00:00",
+      "sent_utc": "2026-12-08T21:45:35.591207+00:00",
+      "sha256": "ba4e57e64afd40ff28226e83bd166aabbdcbd9d4b80f8377012f0aabc80b099e",
+      "source": "public",
+      "source_file": null
+    },
+    "9d321cd01c19f66e59bf425845ec46ce25a8c5806b6f4213f32c0ef8d8a0d902": {
+      "body_file": "6bb6ad983ae7b5d592cca9b996a06c4ad2dfd9b2bd6a9b18c418dc6af386f84c.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:08 GMT",
+      "params": {
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:08.129280+00:00",
+      "sent_utc": "2026-12-08T21:45:07.953711+00:00",
+      "sha256": "6bb6ad983ae7b5d592cca9b996a06c4ad2dfd9b2bd6a9b18c418dc6af386f84c",
+      "source": "public",
+      "source_file": null
+    },
+    "9f77b2196bea289ee8ea196178bdd554da728adba8c9ffc4823f3772040be6f2": {
+      "body_file": "e950c9c5bd750e7059e5a2a488c6e0a82767c1cea11dcd89480622ce626f8bab.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:11 GMT",
+      "params": {
+        "cursor": "CgYI0OHI2AYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2REVDMDNXQVNNSUEtMzQw",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:11.589143+00:00",
+      "sent_utc": "2026-12-08T21:45:11.495292+00:00",
+      "sha256": "e950c9c5bd750e7059e5a2a488c6e0a82767c1cea11dcd89480622ce626f8bab",
+      "source": "public",
+      "source_file": null
+    },
+    "a1a0089575cb47438aab31073f6bd17302c6ca0c32421d8d24c1c163ce6fe4e0": {
+      "body_file": "f18cc40ab2dc10c106a63c085e9e70c0d150bd5e74dc27d1b7aa26ba4367291d.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:18 GMT",
+      "params": {
+        "cursor": "CgYIjLqu2AYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMjhJTkRDSEktMjk2",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:18.673960+00:00",
+      "sent_utc": "2026-12-08T21:45:18.579237+00:00",
+      "sha256": "f18cc40ab2dc10c106a63c085e9e70c0d150bd5e74dc27d1b7aa26ba4367291d",
+      "source": "public",
+      "source_file": null
+    },
+    "a6c1691bdeaa6683c9ea03236e5e3840d7da8b8ac52678e74ef09cc529c2856f": {
+      "body_file": "4229f9f3402655e3acbcb391647d0aec1a34ce3761b7e82d53fed4e26085298e.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:22 GMT",
+      "params": {
+        "cursor": "CgYI3_-d2AYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMjVNSUFQSEktMzIy",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:22.921942+00:00",
+      "sent_utc": "2026-12-08T21:45:22.824806+00:00",
+      "sha256": "4229f9f3402655e3acbcb391647d0aec1a34ce3761b7e82d53fed4e26085298e",
+      "source": "public",
+      "source_file": null
+    },
+    "a913ff58f62a0f8f26aed4b0bc3916fbc0719fcf781abca5416f25ca863ab0d1": {
+      "body_file": "26cc75beff01cca4714de7901bdcd570400696a27d16730f8f638c42927eb01c.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:29 GMT",
+      "params": {
+        "cursor": "CgYIgpSE2AYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMjBJTkRDTEUtMjMw",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:29.303886+00:00",
+      "sent_utc": "2026-12-08T21:45:29.206121+00:00",
+      "sha256": "26cc75beff01cca4714de7901bdcd570400696a27d16730f8f638c42927eb01c",
+      "source": "public",
+      "source_file": null
+    },
+    "acf0b272562aa8d25cbf288d7040eb3fadca525224983a49db937a64a17ea025": {
+      "body_file": "d0f3f81e778cff71c62822d14ff27cdd6d37f981646589ba5b850331f2a75d5c.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:37 GMT",
+      "params": {
+        "cursor": "CgYIiunf1wYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMTNQT1JTQUMtMjgy",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:37.821644+00:00",
+      "sent_utc": "2026-12-08T21:45:37.721868+00:00",
+      "sha256": "d0f3f81e778cff71c62822d14ff27cdd6d37f981646589ba5b850331f2a75d5c",
+      "source": "public",
+      "source_file": null
+    },
+    "b4219629c73db39edc0f3dac85947f6db9897bac6264639e9e47538facfc6a3e": {
+      "body_file": "a02c2a1b63202d54de9b0e3f25aee8b5677fdffdfad3118c0454bf323786278b.json.gz",
+      "http_date": null,
+      "params": {
+        "event_ticker": "KXNBATOTALPRECISE-26DEC07MIAIND",
+        "limit": 1000
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:23:51.996828+00:00",
+      "sent_utc": null,
+      "sha256": "a02c2a1b63202d54de9b0e3f25aee8b5677fdffdfad3118c0454bf323786278b",
+      "source": "owned",
+      "source_file": "/Users/hyperionpett/code/kalshi-bot/data/raw/research-idea-inventory-20261208/f21a5d2be661f5cd6adbceba7dcc34ea1541286c23d2f6baca769415d6dc7f76.json.gz"
+    },
+    "c135370eab633439a8c1e75a2bec9e7422786e1f7440a879e57e019ac268276c": {
+      "body_file": "cf3bc59066f1383967e37f312df52175a7cb7084d816fe3ece7712442b41f013.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:39 GMT",
+      "params": {
+        "cursor": "CgYI14Da1wYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMTJUT1JQSEktMTY0",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:39.873722+00:00",
+      "sent_utc": "2026-12-08T21:45:39.849527+00:00",
+      "sha256": "cf3bc59066f1383967e37f312df52175a7cb7084d816fe3ece7712442b41f013",
+      "source": "public",
+      "source_file": null
+    },
+    "c16882eb650c9316edaab0457a7788b9277ba31483145db06805aeaf067f76e0": {
+      "body_file": "0e95edba685eb03493c0b0c513db69c4cc12dd2e83689ef529eb1e16a2d65009.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:05 GMT",
+      "params": {
+        "cursor": "CgYI9sH51wYSHEtYTkJBVE9UQUwtMjZOT1YxOFBISU9STC0yMDI",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTAL"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:05.983300+00:00",
+      "sent_utc": "2026-12-08T21:45:05.829247+00:00",
+      "sha256": "0e95edba685eb03493c0b0c513db69c4cc12dd2e83689ef529eb1e16a2d65009",
+      "source": "public",
+      "source_file": null
+    },
+    "d3e64fa949f1d1f335888dc7d822b89479c1a03402ebbb6822ecdeea4871b5e2": {
+      "body_file": "471e558381366de69ab04b0ccdedb1bf4d1a1bb59d031c6f9ce0df5ac4fc25d8.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:13 GMT",
+      "params": {
+        "cursor": "CgYIpqXD2AYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2REVDMDJERU5QSEktMjIy",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:13.816342+00:00",
+      "sent_utc": "2026-12-08T21:45:13.623425+00:00",
+      "sha256": "471e558381366de69ab04b0ccdedb1bf4d1a1bb59d031c6f9ce0df5ac4fc25d8",
+      "source": "public",
+      "source_file": null
+    },
+    "d40a425daf2e6c8bf3e51e26e35aa5b0def140afacb0d5cbf4664d45939e290c": {
+      "body_file": "a8da43e7ba0207844fa8d6371267ca5d54edf90c6eeb36792f6a9d33d5e9366c.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:34 GMT",
+      "params": {
+        "cursor": "CgYI9Inv1wYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMTZIT1VNSUEtMzA0",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:34.347461+00:00",
+      "sent_utc": "2026-12-08T21:45:34.177952+00:00",
+      "sha256": "a8da43e7ba0207844fa8d6371267ca5d54edf90c6eeb36792f6a9d33d5e9366c",
+      "source": "public",
+      "source_file": null
+    },
+    "dc8c8d8afb94630a4ea99b5ce10a58a004923085f16920b065c053bcf73f0ad4": {
+      "body_file": "2efd0ddbebe30e5d3dbcb0b258b0479fee0e06f9ef4ab5e85c0ef360acd7c332.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:03 GMT",
+      "params": {
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTAL"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:03.108072+00:00",
+      "sent_utc": "2026-12-08T21:45:02.990731+00:00",
+      "sha256": "2efd0ddbebe30e5d3dbcb0b258b0479fee0e06f9ef4ab5e85c0ef360acd7c332",
+      "source": "public",
+      "source_file": null
+    },
+    "de1f8ca91de98fc1feafd1b0c7be3d7a04897165f2290da8cd4114fbabb3f6a0": {
+      "body_file": "eb903362321ed5c4591b1ab2b7cc1d383eccd5adc4f7d949663c9edc13989d0c.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:15 GMT",
+      "params": {
+        "cursor": "CgYI-Ym-2AYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2REVDMDFNRU1QSEktMzE4",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:15.141119+00:00",
+      "sent_utc": "2026-12-08T21:45:15.043627+00:00",
+      "sha256": "eb903362321ed5c4591b1ab2b7cc1d383eccd5adc4f7d949663c9edc13989d0c",
+      "source": "public",
+      "source_file": null
+    },
+    "ded7f2ef7b0280035eecbdaa55cfbfb468d7c7171ed2504f8bace566e89ef682": {
+      "body_file": "910751623413bc56953b6ca51efce1bf8f9812f5fee8d1037e18022bc10bae2f.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:03 GMT",
+      "params": {
+        "cursor": "CgYIoN6-2AYSHEtYTkJBVE9UQUwtMjZERUMwMVVUQUdTVy0yMDE",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTAL"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:03.887692+00:00",
+      "sent_utc": "2026-12-08T21:45:03.700856+00:00",
+      "sha256": "910751623413bc56953b6ca51efce1bf8f9812f5fee8d1037e18022bc10bae2f",
+      "source": "public",
+      "source_file": null
+    },
+    "e0f77a141a24b2dc942f5138859cc96b0d52954d618521613493464b0553790f": {
+      "body_file": "e2e0c85e1d736dbe575ceb0aaa0043bc48ffd492d38047e4f70dfbd3e03b17d2.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:23 GMT",
+      "params": {
+        "cursor": "CgYIj46Z2AYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMjRERVRPUkwtMTA4",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:23.633661+00:00",
+      "sent_utc": "2026-12-08T21:45:23.535086+00:00",
+      "sha256": "e2e0c85e1d736dbe575ceb0aaa0043bc48ffd492d38047e4f70dfbd3e03b17d2",
+      "source": "public",
+      "source_file": null
+    },
+    "e1a9a9657dec69073de93db384d9d6cd6fe9069c6e59916605bdc01ca08111bb": {
+      "body_file": "bdb021f0c8b9c992c0c0eee33daeacc73be16a5d88f2cc5eddedc5d6a61d6587.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:06 GMT",
+      "params": {
+        "cursor": "CgYI3sDf1wYSHEtYTkJBVE9UQUwtMjZOT1YxM1VUQUhPVS0yMjM",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTAL"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:06.639142+00:00",
+      "sent_utc": "2026-12-08T21:45:06.539536+00:00",
+      "sha256": "bdb021f0c8b9c992c0c0eee33daeacc73be16a5d88f2cc5eddedc5d6a61d6587",
+      "source": "public",
+      "source_file": null
+    },
+    "e41422ae310e2b78043fa88c229872ad20fa2ceae2f0adb68f04681539d92152": {
+      "body_file": "029c6f7efb23251c54dcd09000f6ec6f17a85beeef05081490126946ac4c2248.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:02 GMT",
+      "params": {},
+      "path": "/historical/cutoff",
+      "received_utc": "2026-12-08T21:45:02.353097+00:00",
+      "sent_utc": "2026-12-08T21:45:02.283333+00:00",
+      "sha256": "029c6f7efb23251c54dcd09000f6ec6f17a85beeef05081490126946ac4c2248",
+      "source": "public",
+      "source_file": null
+    },
+    "e53610e3870cf04530fc3b7af66821a428b859414135500efbdb9f21e1195943": {
+      "body_file": "dc30a00618e06beac71edc8cfd77c92d74d66a368d540dc9381f2da454dddbe7.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:28 GMT",
+      "params": {
+        "cursor": "CgYI06iE2AYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMjBXQVNDSEktMTgy",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:28.598565+00:00",
+      "sent_utc": "2026-12-08T21:45:28.496097+00:00",
+      "sha256": "dc30a00618e06beac71edc8cfd77c92d74d66a368d540dc9381f2da454dddbe7",
+      "source": "public",
+      "source_file": null
+    },
+    "e57208ad5600d0570acb4be49afcaf08e08359fbc38eb2118807bcb55eb9d93d": {
+      "body_file": "74eaff186690b7a51d1bd87ec72abacff4914a400e38b161c94e2e3d1fde02e6.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:17 GMT",
+      "params": {
+        "cursor": "CgYIvO6y2AYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMjlCT1NTQVMtMjQ4",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:18.046670+00:00",
+      "sent_utc": "2026-12-08T21:45:17.868888+00:00",
+      "sha256": "74eaff186690b7a51d1bd87ec72abacff4914a400e38b161c94e2e3d1fde02e6",
+      "source": "public",
+      "source_file": null
+    },
+    "ee751b85d4294ebe106a80c74da4ac818bc1eaa865050d14cdb16addf8a4e197": {
+      "body_file": "4b978355d448ba4c3b911ce84a5af9f780595765302c2a8340898f8a22be04b1.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:07 GMT",
+      "params": {
+        "cursor": "CgYIif_J1wYSHEtYTkJBVE9UQUwtMjZOT1YwOUNMRUNIQS0yMDQ",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTAL"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:07.324042+00:00",
+      "sent_utc": "2026-12-08T21:45:07.249870+00:00",
+      "sha256": "4b978355d448ba4c3b911ce84a5af9f780595765302c2a8340898f8a22be04b1",
+      "source": "public",
+      "source_file": null
+    },
+    "f01d7b493a01f3e9699327fda23828acd814da6d2e5c39505f736b6941837c46": {
+      "body_file": "d66d842beeca68450e888ced2626aa4cc7b30f8aaf9cb3a0e80349707cb401f2.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:26 GMT",
+      "params": {
+        "cursor": "CgYIqriO2AYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMjJPS0NNSUEtMzAw",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:26.484912+00:00",
+      "sent_utc": "2026-12-08T21:45:26.365862+00:00",
+      "sha256": "d66d842beeca68450e888ced2626aa4cc7b30f8aaf9cb3a0e80349707cb401f2",
+      "source": "public",
+      "source_file": null
+    },
+    "f7832544aae8f7e22d4847d5c6130bc14012256b301bd14b817cd1c13b76cae5": {
+      "body_file": "8e3f7ec77258b99b3ef805cf80e571de5a2c49af1a11ac256c385887dd55da88.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:20 GMT",
+      "params": {
+        "cursor": "CgYIgcCp2AYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMjdERU5VVEEtMTMw",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:20.168806+00:00",
+      "sent_utc": "2026-12-08T21:45:19.991936+00:00",
+      "sha256": "8e3f7ec77258b99b3ef805cf80e571de5a2c49af1a11ac256c385887dd55da88",
+      "source": "public",
+      "source_file": null
+    },
+    "f8b080c6dd22c527ea4178242549d00ea905cb435cfa09e51b0e5fb403763265": {
+      "body_file": "2efed5fbad43bde5fa14715e1afc7683484f30920e5eed06d4a98bd9a8d67688.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:37 GMT",
+      "params": {
+        "cursor": "CgYI99Xk1wYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMTRCS05NRU0tMjM0",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:37.103428+00:00",
+      "sent_utc": "2026-12-08T21:45:37.011509+00:00",
+      "sha256": "2efed5fbad43bde5fa14715e1afc7683484f30920e5eed06d4a98bd9a8d67688",
+      "source": "public",
+      "source_file": null
+    },
+    "f947549ea9bb688aa0d7bfa3847db3e370dd14a1d9db18a3f328095d976897b2": {
+      "body_file": "97b4ea80b782488f39144aa06aa401c90d081ccfa1ae18af9db33ef782ef635e.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:39 GMT",
+      "params": {
+        "cursor": "CgYI65Pf1wYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMTNNSUxPUkwtMTE2",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:39.247580+00:00",
+      "sent_utc": "2026-12-08T21:45:39.139281+00:00",
+      "sha256": "97b4ea80b782488f39144aa06aa401c90d081ccfa1ae18af9db33ef782ef635e",
+      "source": "public",
+      "source_file": null
+    },
+    "fb5a192e13c080fd15f94df4a72702ba03695ec04e08b67387af6509f661c3f1": {
+      "body_file": "e763859274a37b757f535be6b17d910ffd8f8015ef116806abd189e8ede68b5f.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:10 GMT",
+      "params": {
+        "cursor": "CgYI-f7X2AYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2REVDMDZNSUxVVEEtMjQ0",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:10.245853+00:00",
+      "sent_utc": "2026-12-08T21:45:10.082192+00:00",
+      "sha256": "e763859274a37b757f535be6b17d910ffd8f8015ef116806abd189e8ede68b5f",
+      "source": "public",
+      "source_file": null
+    },
+    "fb8895ca9e7d03de760a0768e540b50cec73ef5ebc186e440bd2b02d8120cdc8": {
+      "body_file": "2d4c13b92330536dddb43ad5884c6915e3e0c4ce4fa94e870f40dba32864d7ce.json.gz",
+      "http_date": "Tue, 08 Dec 2026 21:45:24 GMT",
+      "params": {
+        "cursor": "CgYIsJWU2AYSI0tYTkJBVE9UQUxQUkVDSVNFLTI2Tk9WMjNQSFhOT1AtMTU2",
+        "limit": 1000,
+        "min_close_ts": 1794070800,
+        "series_ticker": "KXNBATOTALPRECISE"
+      },
+      "path": "/markets",
+      "received_utc": "2026-12-08T21:45:24.396918+00:00",
+      "sent_utc": "2026-12-08T21:45:24.239788+00:00",
+      "sha256": "2d4c13b92330536dddb43ad5884c6915e3e0c4ce4fa94e870f40dba32864d7ce",
+      "source": "public",
+      "source_file": null
+    }
+  },
+  "selection_sha256": "2b363f24f3aaa5d8b2a8cd9a1e3f1cba0aa72360fb0513c25e6d9f06a2da118d",
+  "selection_status": {
+    "matched": 158,
+    "no_identical_open_precise_strike": 4,
+    "no_open_standard_strike": 1,
+    "precise_terms_differ": 7
+  },
+  "series_refs": {
+    "KXNBATOTAL /markets": [
+      "dc8c8d8afb94630a4ea99b5ce10a58a004923085f16920b065c053bcf73f0ad4",
+      "ded7f2ef7b0280035eecbdaa55cfbfb468d7c7171ed2504f8bace566e89ef682",
+      "7295047e8daae0a4bdd84e91e275d9210e165a75567ae566e6a5c0fbf167f630",
+      "46e8814d77f0689dd562c2ddabdd8f081b5af353943edc86845f8790b7c406f9",
+      "c16882eb650c9316edaab0457a7788b9277ba31483145db06805aeaf067f76e0",
+      "e1a9a9657dec69073de93db384d9d6cd6fe9069c6e59916605bdc01ca08111bb",
+      "ee751b85d4294ebe106a80c74da4ac818bc1eaa865050d14cdb16addf8a4e197"
+    ],
+    "KXNBATOTALPRECISE /markets": [
+      "9d321cd01c19f66e59bf425845ec46ce25a8c5806b6f4213f32c0ef8d8a0d902",
+      "8c57bd7231000bc26d4f4d23569b9ccc4c7434904665ce6232e3d49d3f6b48be",
+      "237acc4359c116abb4dafebeeb940f8f4737b75281b79e736f7dfebf25a4aaed",
+      "fb5a192e13c080fd15f94df4a72702ba03695ec04e08b67387af6509f661c3f1",
+      "5b6203397ee3ea1e05e99a99033121d42a9cb6ba1b50fadb6f9cee925b00b9a8",
+      "9f77b2196bea289ee8ea196178bdd554da728adba8c9ffc4823f3772040be6f2",
+      "2f2fbc296f84d6dffd8bb00e9d93c34615c89a47a5ee0be3f37642b637baf006",
+      "41bcd376dc2d0217edabe1235a5ca413c8b45bfe63ab65e50c6958eaeef1ff72",
+      "d3e64fa949f1d1f335888dc7d822b89479c1a03402ebbb6822ecdeea4871b5e2",
+      "25430dfd1628721614f55fcd7d929d2c66d8e8497c9856d8b5070013135ec301",
+      "de1f8ca91de98fc1feafd1b0c7be3d7a04897165f2290da8cd4114fbabb3f6a0",
+      "00831a1f3a7679e456ec2b35be508430f8b5a11e0251b37d3a08e517c1a4c20f",
+      "415e37c3f635854862839fbfa41ffc74a50f296b634c8e51411e67fc60337c9d",
+      "6c10e3173de0746164db5ea3ef224af155e15bb7ad5e1042270c247330c04169",
+      "e57208ad5600d0570acb4be49afcaf08e08359fbc38eb2118807bcb55eb9d93d",
+      "a1a0089575cb47438aab31073f6bd17302c6ca0c32421d8d24c1c163ce6fe4e0",
+      "5b2651bfcfd3fbc23770a56fe31706b6540ad397e946ea0c7f7ed422d2368ed5",
+      "f7832544aae8f7e22d4847d5c6130bc14012256b301bd14b817cd1c13b76cae5",
+      "748736e79e2984c3ae88e2d7708fd8219cfc23161ee55a2580a86e058d4ab882",
+      "140bdbac0deafe549aae7f8aa9b03f04b0b6d9bb25dd4a8358f92dc3a6f0416b",
+      "3bb32695cec6109a585bcfaed52c9d9e9f558b3a126ef447b1bb5dfda4de6f66",
+      "a6c1691bdeaa6683c9ea03236e5e3840d7da8b8ac52678e74ef09cc529c2856f",
+      "e0f77a141a24b2dc942f5138859cc96b0d52954d618521613493464b0553790f",
+      "fb8895ca9e7d03de760a0768e540b50cec73ef5ebc186e440bd2b02d8120cdc8",
+      "4cf4364bc4f52c2020313322e46b90db8273d7119f3d80529b494d2344804108",
+      "6560c3abafca4df79d21769ade16d458ab6c48ebed6a3b8595ec14d3e04ed7ea",
+      "f01d7b493a01f3e9699327fda23828acd814da6d2e5c39505f736b6941837c46",
+      "77dd942a41e2ef0125460129e5982b5a2391bcf3cd0895a8f418433d0cbed53d",
+      "70d858fc2c93b6a96d84bf67ef9cfaae6181519f570b85479dad7cf2e7af0539",
+      "e53610e3870cf04530fc3b7af66821a428b859414135500efbdb9f21e1195943",
+      "a913ff58f62a0f8f26aed4b0bc3916fbc0719fcf781abca5416f25ca863ab0d1",
+      "8f4e6ef2eb793a257e6cf6e2107cbbadb304a27f73561004606f802c3de4e6a7",
+      "7f2117c6bd30f863322759c74d8e18a7fa5b0f1fd99ce55ad01493bcb9f04772",
+      "914ea11a775e36cee3231a269abce22a2c7c5132dfd2c7dec81dbc55c3437db0",
+      "468257c8424d453c12a8e6982af7aa3b802e2db9b751460e211d0b069b454af5",
+      "6e03c912add82a250a12e7b18b05ef2e18aa7bb28d7e317a81069fe0d9ef7e61",
+      "8c2ff8946b0bd7eedd397537a49cfdb1029b9c292d9cb2b2b7a08d2b5a56c8be",
+      "d40a425daf2e6c8bf3e51e26e35aa5b0def140afacb0d5cbf4664d45939e290c",
+      "6482df8827b0bb1631a4da08003dd480f04d6036c20d5b8e99376d2240ed94ad",
+      "989ad8fee2e5010dd422c870b5d35a3c07c7c0027f61dc30d2fc8a4407f6c6b8",
+      "7ee376c8b7f60a4991a0c44ed610decd44272edb1c058e2c3880384c06aa788a",
+      "f8b080c6dd22c527ea4178242549d00ea905cb435cfa09e51b0e5fb403763265",
+      "acf0b272562aa8d25cbf288d7040eb3fadca525224983a49db937a64a17ea025",
+      "958f4c4d23712ff90c71c1dd4ebce93b35c84cdf25d73000267c9217c73c2adb",
+      "f947549ea9bb688aa0d7bfa3847db3e370dd14a1d9db18a3f328095d976897b2",
+      "c135370eab633439a8c1e75a2bec9e7422786e1f7440a879e57e019ac268276c"
+    ]
+  }
+}

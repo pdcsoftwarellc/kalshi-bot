@@ -1,0 +1,7 @@
+{
+  "event_ledger_sha256": "63f2d218da9a65ec81b7283603073e30f247e0e64c75e0ec60fc46296be4bd2f",
+  "forecasts_sha256": "cc66cc80fcdfdd8e39b2d18c0df90b0fceb23b0aa1d3f8e7e3fbf8efef7c6aea",
+  "protocol_sha256": "f351115195a61787684e54e323ba4425bd648609c301f9aeb92a955fddbe50c9",
+  "quotes_archive_sha256": "45f15e7af3379bb6482c006495ce195bd81c087000b0c50976d03f76327f56c5",
+  "registered_utc": "2026-12-08T21:37:22.062231+00:00"
+}

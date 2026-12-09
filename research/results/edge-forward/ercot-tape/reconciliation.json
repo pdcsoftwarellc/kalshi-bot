@@ -1,0 +1,514 @@
+[
+  {
+    "clock": "2026-11-05T13:20:00-06:00",
+    "close": "2026-11-06T05:55:00Z",
+    "day": "2026-11-05",
+    "deduplicated": 0,
+    "market_volume_fp": "1.00",
+    "open": "2026-11-05T05:55:00Z",
+    "pages": 1,
+    "receipt_keys": [
+      "b6cdde2137cbb49268f59f7b245511b231918810405a0f269efae53da6a046b1"
+    ],
+    "retrieved_prints": 1,
+    "tape_minus_market_contracts": "0.00",
+    "tape_total_contracts": "1.00",
+    "ticker": "KXTXERCOTPEAKD-26NOV06-T55000"
+  },
+  {
+    "clock": "2026-11-06T12:20:00-06:00",
+    "close": "2026-11-07T05:55:00Z",
+    "day": "2026-11-06",
+    "deduplicated": 0,
+    "market_volume_fp": "1.00",
+    "open": "2026-11-06T05:55:00Z",
+    "pages": 1,
+    "receipt_keys": [
+      "42cc2fc993bc7344e7626bdc66462529885b3adcf6f12a07e84db1e6ffd8f8dd"
+    ],
+    "retrieved_prints": 1,
+    "tape_minus_market_contracts": "0.00",
+    "tape_total_contracts": "1.00",
+    "ticker": "KXTXERCOTPEAKD-26NOV07-T53000"
+  },
+  {
+    "clock": "2026-11-07T11:20:00-06:00",
+    "close": "2026-11-08T05:55:00Z",
+    "day": "2026-11-07",
+    "deduplicated": 0,
+    "market_volume_fp": "0.00",
+    "open": "2026-11-07T05:55:00Z",
+    "pages": 1,
+    "receipt_keys": [
+      "ff690e1efb7e626ff5e35241c2cffe06b6bf73bc1307ef5d18dd1c2fbe5ff874"
+    ],
+    "retrieved_prints": 0,
+    "tape_minus_market_contracts": "0.00",
+    "tape_total_contracts": "0",
+    "ticker": "KXTXERCOTPEAKD-26NOV08-T49000"
+  },
+  {
+    "clock": "2026-11-08T11:20:00-06:00",
+    "close": "2026-11-09T05:55:00Z",
+    "day": "2026-11-08",
+    "deduplicated": 0,
+    "market_volume_fp": "0.00",
+    "open": "2026-11-08T05:55:00Z",
+    "pages": 1,
+    "receipt_keys": [
+      "78b2e7dc7293b02a4885c9f84d86d66040182d4a3b4a0ebdaab8a397e56cf38d"
+    ],
+    "retrieved_prints": 0,
+    "tape_minus_market_contracts": "0.00",
+    "tape_total_contracts": "0",
+    "ticker": "KXTXERCOTPEAKD-26NOV09-T48000"
+  },
+  {
+    "clock": "2026-11-09T11:20:00-06:00",
+    "close": "2026-11-10T05:55:00Z",
+    "day": "2026-11-09",
+    "deduplicated": 0,
+    "market_volume_fp": "0.00",
+    "open": "2026-11-09T05:55:00Z",
+    "pages": 1,
+    "receipt_keys": [
+      "28d32976f1df46fc720bc98d1ef6eb20526ff852d46e3a64f7c815f264f2aabb"
+    ],
+    "retrieved_prints": 0,
+    "tape_minus_market_contracts": "0.00",
+    "tape_total_contracts": "0",
+    "ticker": "KXTXERCOTPEAKD-26NOV10-T50000"
+  },
+  {
+    "clock": "2026-11-10T12:20:00-06:00",
+    "close": "2026-11-11T05:55:00Z",
+    "day": "2026-11-10",
+    "deduplicated": 0,
+    "market_volume_fp": "1.00",
+    "open": "2026-11-10T05:55:00Z",
+    "pages": 1,
+    "receipt_keys": [
+      "56a9a84c0659721e69eda6fa272cfd3454e606bec53d7be862a1f819ffdf42ee"
+    ],
+    "retrieved_prints": 1,
+    "tape_minus_market_contracts": "0.00",
+    "tape_total_contracts": "1.00",
+    "ticker": "KXTXERCOTPEAKD-26NOV11-T51000"
+  },
+  {
+    "clock": "2026-11-11T13:20:00-06:00",
+    "close": "2026-11-12T05:55:00Z",
+    "day": "2026-11-11",
+    "deduplicated": 0,
+    "market_volume_fp": "1.00",
+    "open": "2026-11-11T05:55:00Z",
+    "pages": 1,
+    "receipt_keys": [
+      "dfbe1980bfe9629589027a90c872cd105714621de041d5a080f83eec0bbf8f6c"
+    ],
+    "retrieved_prints": 1,
+    "tape_minus_market_contracts": "0.00",
+    "tape_total_contracts": "1.00",
+    "ticker": "KXTXERCOTPEAKD-26NOV12-T53000"
+  },
+  {
+    "clock": "2026-11-12T12:20:00-06:00",
+    "close": "2026-11-13T05:55:00Z",
+    "day": "2026-11-12",
+    "deduplicated": 0,
+    "market_volume_fp": "1.00",
+    "open": "2026-11-12T05:55:00Z",
+    "pages": 1,
+    "receipt_keys": [
+      "eee90d1f51d65e2dfdcfa20fd7403436dc6f5510255b86431a2c5f04cc0fa32e"
+    ],
+    "retrieved_prints": 1,
+    "tape_minus_market_contracts": "0.00",
+    "tape_total_contracts": "1.00",
+    "ticker": "KXTXERCOTPEAKD-26NOV13-T51000"
+  },
+  {
+    "clock": "2026-11-13T09:20:00-06:00",
+    "close": "2026-11-14T05:55:00Z",
+    "day": "2026-11-13",
+    "deduplicated": 0,
+    "market_volume_fp": "1.00",
+    "open": "2026-11-13T05:55:00Z",
+    "pages": 1,
+    "receipt_keys": [
+      "45ba00cd4c362cc322a81da4c2b3509d0a26290da17ca811e4de7d68fa1cc3e4"
+    ],
+    "retrieved_prints": 1,
+    "tape_minus_market_contracts": "0.00",
+    "tape_total_contracts": "1.00",
+    "ticker": "KXTXERCOTPEAKD-26NOV14-T49000"
+  },
+  {
+    "clock": "2026-11-14T10:20:00-06:00",
+    "close": "2026-11-15T05:55:00Z",
+    "day": "2026-11-14",
+    "deduplicated": 0,
+    "market_volume_fp": "1.00",
+    "open": "2026-11-14T05:55:00Z",
+    "pages": 1,
+    "receipt_keys": [
+      "4945bfdcaac22f7d2a7c3c7aa1c86cf6ceb307d2c19bfee8b920f916a9afce88"
+    ],
+    "retrieved_prints": 1,
+    "tape_minus_market_contracts": "0.00",
+    "tape_total_contracts": "1.00",
+    "ticker": "KXTXERCOTPEAKD-26NOV15-T47500"
+  },
+  {
+    "clock": "2026-11-15T12:20:00-06:00",
+    "close": "2026-11-16T05:55:00Z",
+    "day": "2026-11-15",
+    "deduplicated": 0,
+    "market_volume_fp": "1.00",
+    "open": "2026-11-15T05:55:00Z",
+    "pages": 1,
+    "receipt_keys": [
+      "32f095053601830cb5bdc0e91390f22978b286ae3e376cced41f65a96c69375e"
+    ],
+    "retrieved_prints": 1,
+    "tape_minus_market_contracts": "0.00",
+    "tape_total_contracts": "1.00",
+    "ticker": "KXTXERCOTPEAKD-26NOV16-T50000"
+  },
+  {
+    "clock": "2026-11-16T07:20:00-06:00",
+    "close": "2026-11-17T05:55:00Z",
+    "day": "2026-11-16",
+    "deduplicated": 0,
+    "market_volume_fp": "1.00",
+    "open": "2026-11-16T05:55:00Z",
+    "pages": 1,
+    "receipt_keys": [
+      "77955739087a1c98ce470dcdafd81a434bf8e8d07256ce3106c909b9fd6e98f7"
+    ],
+    "retrieved_prints": 1,
+    "tape_minus_market_contracts": "0.00",
+    "tape_total_contracts": "1.00",
+    "ticker": "KXTXERCOTPEAKD-26NOV17-T50000"
+  },
+  {
+    "clock": "2026-11-17T07:20:00-06:00",
+    "close": "2026-11-18T05:55:00Z",
+    "day": "2026-11-17",
+    "deduplicated": 0,
+    "market_volume_fp": "1.00",
+    "open": "2026-11-17T05:55:00Z",
+    "pages": 1,
+    "receipt_keys": [
+      "79fb7b90cf16a30a7a4e647e21b1de27e1a0f87766d9f9e0b32884ab72bfabbb"
+    ],
+    "retrieved_prints": 1,
+    "tape_minus_market_contracts": "0.00",
+    "tape_total_contracts": "1.00",
+    "ticker": "KXTXERCOTPEAKD-26NOV18-T52000"
+  },
+  {
+    "clock": "2026-11-18T07:20:00-06:00",
+    "close": "2026-11-19T05:55:00Z",
+    "day": "2026-11-18",
+    "deduplicated": 0,
+    "market_volume_fp": "1.00",
+    "open": "2026-11-18T05:55:00Z",
+    "pages": 1,
+    "receipt_keys": [
+      "77035067bd8fed4a750531bfd820f619a3898846a2cf3a293073d5ea38be2005"
+    ],
+    "retrieved_prints": 1,
+    "tape_minus_market_contracts": "0.00",
+    "tape_total_contracts": "1.00",
+    "ticker": "KXTXERCOTPEAKD-26NOV19-T51500"
+  },
+  {
+    "clock": "2026-11-19T07:20:00-06:00",
+    "close": "2026-11-20T05:55:00Z",
+    "day": "2026-11-19",
+    "deduplicated": 0,
+    "market_volume_fp": "1.00",
+    "open": "2026-11-19T05:55:00Z",
+    "pages": 1,
+    "receipt_keys": [
+      "0efa5f9cfcbb6ea499790a4b50d9b9078fafe7ef4970558dd3217134d7b07413"
+    ],
+    "retrieved_prints": 1,
+    "tape_minus_market_contracts": "0.00",
+    "tape_total_contracts": "1.00",
+    "ticker": "KXTXERCOTPEAKD-26NOV20-T49500"
+  },
+  {
+    "clock": "2026-11-20T09:20:00-06:00",
+    "close": "2026-11-21T05:55:00Z",
+    "day": "2026-11-20",
+    "deduplicated": 0,
+    "market_volume_fp": "1.00",
+    "open": "2026-11-20T05:55:00Z",
+    "pages": 1,
+    "receipt_keys": [
+      "c5253293d83f109346d2e4d9f63f5bf261f67ad29316de05e4cfe816ca7bf730"
+    ],
+    "retrieved_prints": 1,
+    "tape_minus_market_contracts": "0.00",
+    "tape_total_contracts": "1.00",
+    "ticker": "KXTXERCOTPEAKD-26NOV21-T50000"
+  },
+  {
+    "clock": "2026-11-21T11:20:00-06:00",
+    "close": "2026-11-22T05:55:00Z",
+    "day": "2026-11-21",
+    "deduplicated": 0,
+    "market_volume_fp": "1.00",
+    "open": "2026-11-21T05:55:00Z",
+    "pages": 1,
+    "receipt_keys": [
+      "10c3d3482806d29b2dc56f00dede974596dfd4e34b8b471044955859bd171e06"
+    ],
+    "retrieved_prints": 1,
+    "tape_minus_market_contracts": "0.00",
+    "tape_total_contracts": "1.00",
+    "ticker": "KXTXERCOTPEAKD-26NOV22-T49500"
+  },
+  {
+    "clock": "2026-11-22T11:20:00-06:00",
+    "close": "2026-11-23T05:55:00Z",
+    "day": "2026-11-22",
+    "deduplicated": 0,
+    "market_volume_fp": "1.00",
+    "open": "2026-11-22T05:55:00Z",
+    "pages": 1,
+    "receipt_keys": [
+      "5681ba6cd91e14a1882f866b49a58b8dd1add5bf580e7b63b533e1b0ad296889"
+    ],
+    "retrieved_prints": 1,
+    "tape_minus_market_contracts": "0.00",
+    "tape_total_contracts": "1.00",
+    "ticker": "KXTXERCOTPEAKD-26NOV23-T50000"
+  },
+  {
+    "clock": "2026-11-23T08:20:00-06:00",
+    "close": "2026-11-24T05:55:00Z",
+    "day": "2026-11-23",
+    "deduplicated": 0,
+    "market_volume_fp": "1.00",
+    "open": "2026-11-23T05:55:00Z",
+    "pages": 1,
+    "receipt_keys": [
+      "8d7c3fb0ded045fc5f574c4c5674e0888b05e64852f34d092449896f30e6aa42"
+    ],
+    "retrieved_prints": 1,
+    "tape_minus_market_contracts": "0.00",
+    "tape_total_contracts": "1.00",
+    "ticker": "KXTXERCOTPEAKD-26NOV24-T51500"
+  },
+  {
+    "clock": "2026-11-24T10:20:00-06:00",
+    "close": "2026-11-25T05:55:00Z",
+    "day": "2026-11-24",
+    "deduplicated": 0,
+    "market_volume_fp": "1.00",
+    "open": "2026-11-24T05:55:00Z",
+    "pages": 1,
+    "receipt_keys": [
+      "9fc932b6cbfaabb4530de63152561c4b0cd7f8b1bb91ca1b1a403336fca24734"
+    ],
+    "retrieved_prints": 1,
+    "tape_minus_market_contracts": "0.00",
+    "tape_total_contracts": "1.00",
+    "ticker": "KXTXERCOTPEAKD-26NOV25-T55000"
+  },
+  {
+    "clock": "2026-11-25T07:20:00-06:00",
+    "close": "2026-11-26T05:55:00Z",
+    "day": "2026-11-25",
+    "deduplicated": 0,
+    "market_volume_fp": "1.00",
+    "open": "2026-11-25T05:55:00Z",
+    "pages": 1,
+    "receipt_keys": [
+      "af00e2e69ccad855743b78bd6ce65625b3be46afd7d92145b9697e462522d99a"
+    ],
+    "retrieved_prints": 1,
+    "tape_minus_market_contracts": "0.00",
+    "tape_total_contracts": "1.00",
+    "ticker": "KXTXERCOTPEAKD-26NOV26-T57500"
+  },
+  {
+    "clock": "2026-11-26T06:20:00-06:00",
+    "close": "2026-11-27T05:55:00Z",
+    "day": "2026-11-26",
+    "deduplicated": 0,
+    "market_volume_fp": "1.00",
+    "open": "2026-11-26T05:55:00Z",
+    "pages": 1,
+    "receipt_keys": [
+      "ca4493975a69a158c99b8355cf283e9f4f65c63a03ca844e84cf3771ebd13dab"
+    ],
+    "retrieved_prints": 1,
+    "tape_minus_market_contracts": "0.00",
+    "tape_total_contracts": "1.00",
+    "ticker": "KXTXERCOTPEAKD-26NOV27-T54500"
+  },
+  {
+    "clock": "2026-11-27T07:20:00-06:00",
+    "close": "2026-11-28T05:55:00Z",
+    "day": "2026-11-27",
+    "deduplicated": 0,
+    "market_volume_fp": "1.00",
+    "open": "2026-11-27T05:55:00Z",
+    "pages": 1,
+    "receipt_keys": [
+      "407dff073f70728bdc34584dabccda0d78667e33cd93e1ba1ff4d20183a68737"
+    ],
+    "retrieved_prints": 1,
+    "tape_minus_market_contracts": "0.00",
+    "tape_total_contracts": "1.00",
+    "ticker": "KXTXERCOTPEAKD-26NOV28-T54500"
+  },
+  {
+    "clock": "2026-11-28T07:20:00-06:00",
+    "close": "2026-11-29T05:55:00Z",
+    "day": "2026-11-28",
+    "deduplicated": 0,
+    "market_volume_fp": "701.00",
+    "open": "2026-11-28T05:55:00Z",
+    "pages": 1,
+    "receipt_keys": [
+      "f3d6077a41bc960d6ae89c66be539957804c7572cd69c3117775f035054b98c8"
+    ],
+    "retrieved_prints": 8,
+    "tape_minus_market_contracts": "0.00",
+    "tape_total_contracts": "701.00",
+    "ticker": "KXTXERCOTPEAKD-26NOV29-T49000"
+  },
+  {
+    "clock": "2026-11-29T16:20:00-06:00",
+    "close": "2026-11-30T05:55:00Z",
+    "day": "2026-11-29",
+    "deduplicated": 0,
+    "market_volume_fp": "1.00",
+    "open": "2026-11-29T05:55:00Z",
+    "pages": 1,
+    "receipt_keys": [
+      "cfe6bcc0ba0af9c8df9d4e3e606ed35be4ca24725c7b9382850e651a32fffce6"
+    ],
+    "retrieved_prints": 1,
+    "tape_minus_market_contracts": "0.00",
+    "tape_total_contracts": "1.00",
+    "ticker": "KXTXERCOTPEAKD-26NOV30-T49000"
+  },
+  {
+    "clock": "2026-11-30T06:20:00-06:00",
+    "close": "2026-12-01T05:55:00Z",
+    "day": "2026-11-30",
+    "deduplicated": 0,
+    "market_volume_fp": "0.00",
+    "open": "2026-11-30T05:55:00Z",
+    "pages": 1,
+    "receipt_keys": [
+      "16043e109281820252e4333c0a7d6955d918b17d62d67c9be38627a35d86231e"
+    ],
+    "retrieved_prints": 0,
+    "tape_minus_market_contracts": "0.00",
+    "tape_total_contracts": "0",
+    "ticker": "KXTXERCOTPEAKD-26DEC01-T53500"
+  },
+  {
+    "clock": "2026-12-01T07:20:00-06:00",
+    "close": "2026-12-02T05:55:00Z",
+    "day": "2026-12-01",
+    "deduplicated": 0,
+    "market_volume_fp": "1.00",
+    "open": "2026-12-01T05:55:00Z",
+    "pages": 1,
+    "receipt_keys": [
+      "c6c158855488d2009a3b4b0c775bbfee59914c6759b68f146f05573066f430ae"
+    ],
+    "retrieved_prints": 1,
+    "tape_minus_market_contracts": "0.00",
+    "tape_total_contracts": "1.00",
+    "ticker": "KXTXERCOTPEAKD-26DEC02-T54500"
+  },
+  {
+    "clock": "2026-12-02T13:20:00-06:00",
+    "close": "2026-12-03T05:55:00Z",
+    "day": "2026-12-02",
+    "deduplicated": 0,
+    "market_volume_fp": "605.00",
+    "open": "2026-12-02T05:55:00Z",
+    "pages": 1,
+    "receipt_keys": [
+      "d80b5d7044f91352f3394fa70840bf0c345561443ab319480706c188dae635af"
+    ],
+    "retrieved_prints": 9,
+    "tape_minus_market_contracts": "0.00",
+    "tape_total_contracts": "605.00",
+    "ticker": "KXTXERCOTPEAKD-26DEC03-T51000"
+  },
+  {
+    "clock": "2026-12-03T12:20:00-06:00",
+    "close": "2026-12-04T05:55:00Z",
+    "day": "2026-12-03",
+    "deduplicated": 0,
+    "market_volume_fp": "1.00",
+    "open": "2026-12-03T05:55:00Z",
+    "pages": 1,
+    "receipt_keys": [
+      "c95a13a40a21cec8636bcbcd1bfb7bc590cfe31d202c5d7a0815ccf4e016f6e9"
+    ],
+    "retrieved_prints": 1,
+    "tape_minus_market_contracts": "0.00",
+    "tape_total_contracts": "1.00",
+    "ticker": "KXTXERCOTPEAKD-26DEC04-T53000"
+  },
+  {
+    "clock": "2026-12-04T12:20:00-06:00",
+    "close": "2026-12-05T05:55:00Z",
+    "day": "2026-12-04",
+    "deduplicated": 0,
+    "market_volume_fp": "151.00",
+    "open": "2026-12-04T05:55:00Z",
+    "pages": 1,
+    "receipt_keys": [
+      "0c3c93b38631baff633ce108f9778803e8c49f03fbb0f5775a2d0e9cb02d9903"
+    ],
+    "retrieved_prints": 4,
+    "tape_minus_market_contracts": "0.00",
+    "tape_total_contracts": "151.00",
+    "ticker": "KXTXERCOTPEAKD-26DEC05-T53000"
+  },
+  {
+    "clock": "2026-12-05T11:20:00-06:00",
+    "close": "2026-12-06T05:55:00Z",
+    "day": "2026-12-05",
+    "deduplicated": 0,
+    "market_volume_fp": "1.00",
+    "open": "2026-12-05T05:55:00Z",
+    "pages": 1,
+    "receipt_keys": [
+      "0592877fd1a1255d319d95933eadfe04524ff708d64ac21168e6e9925d0e38a8"
+    ],
+    "retrieved_prints": 1,
+    "tape_minus_market_contracts": "0.00",
+    "tape_total_contracts": "1.00",
+    "ticker": "KXTXERCOTPEAKD-26DEC06-T53000"
+  },
+  {
+    "clock": "2026-12-06T01:20:00-06:00",
+    "close": "2026-12-07T05:55:00Z",
+    "day": "2026-12-06",
+    "deduplicated": 0,
+    "market_volume_fp": "1.01",
+    "open": "2026-12-06T05:55:00Z",
+    "pages": 1,
+    "receipt_keys": [
+      "ce038d2256237a2171b8985cd580726cfbc73c1e40c3ba1caf53e04646cc5d3b"
+    ],
+    "retrieved_prints": 2,
+    "tape_minus_market_contracts": "0.00",
+    "tape_total_contracts": "1.01",
+    "ticker": "KXTXERCOTPEAKD-26DEC07-T50500"
+  }
+]

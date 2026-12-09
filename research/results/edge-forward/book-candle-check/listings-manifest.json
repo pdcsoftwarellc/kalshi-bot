@@ -1,0 +1,27 @@
+{
+  "listings": [
+    {
+      "age": null,
+      "direct_receipt": "NBA startup 6",
+      "folder": "edge-forward-nba-v1",
+      "path": "/markets",
+      "received": 1796756385.603359,
+      "request": 5,
+      "sent": 1796756385.4722838,
+      "server_date": "Tue, 08 Dec 2026 18:59:45 GMT",
+      "sha256": "9b5ad223a2071ca948c9995bdd501e3681f4e35063090cbb9be37be767de0a9a"
+    },
+    {
+      "age": null,
+      "direct_receipt": "Dec 8 ERCOT startup 10",
+      "folder": "edge-forward-ercot-v1",
+      "path": "https://external-api.kalshi.com/trade-api/v2/markets",
+      "received": 1796758819.8346062,
+      "request": 8,
+      "sent": 1796758819.745698,
+      "server_date": "Tue, 08 Dec 2026 19:40:19 GMT",
+      "sha256": "216b605166f31255fa02c93251dda1ba70ec75feb8473db19562332a7a26c194"
+    }
+  ],
+  "protocol_sha256": "e5377645849af4acfb6d81877058aff84c59c4d4148e432de1bc6bafaf940f40"
+}

@@ -1,0 +1,124 @@
+{
+  "A": {
+    "all_zero_actual_yes": true,
+    "closed_events": 0,
+    "closed_terms": 0,
+    "complete_term_flow_pass": 0,
+    "crossed": [
+      "KXEARNINGSMENTIONAVAV-26DEC08-ROBO"
+    ],
+    "events": 3,
+    "gradable_strict_yes": 0,
+    "graded": {
+      "B_actual_minus_strict_no_net_on_C_grade": null,
+      "B_actual_no_net_on_C_grade": null,
+      "B_strict_no_net_on_C_grade": null,
+      "actual_no_net": null,
+      "actual_no_payout": null,
+      "all_true_yes_hi": null,
+      "all_true_yes_lo": null,
+      "fee": null,
+      "known_yes_plus_actual_no": null,
+      "paid": null,
+      "proxy_pair_hi": null,
+      "proxy_pair_lo": null
+    },
+    "original_flow_pass": 0,
+    "rollup": {
+      "actual_minus_no_proxy_cost": "87.00",
+      "fee": "0.0",
+      "full": "9",
+      "paid": "438.00",
+      "partial": "0",
+      "q": "9.0",
+      "strict_no": "7",
+      "strict_no_by_logged_full": "5",
+      "strict_no_cost": "351",
+      "strict_yes": "6",
+      "strict_yes_cost": "320"
+    },
+    "terms": 15
+  },
+  "B": {
+    "all_zero_actual_yes": true,
+    "closed_events": 0,
+    "closed_terms": 0,
+    "complete_term_flow_pass": 0,
+    "crossed": [
+      "KXEARNINGSMENTIONADBE-26DEC09-TAIL",
+      "KXEARNINGSMENTIONAVAV-26DEC08-ROBO"
+    ],
+    "events": 7,
+    "gradable_strict_yes": 0,
+    "graded": {
+      "B_actual_minus_strict_no_net_on_C_grade": null,
+      "B_actual_no_net_on_C_grade": null,
+      "B_strict_no_net_on_C_grade": null,
+      "actual_no_net": null,
+      "actual_no_payout": null,
+      "all_true_yes_hi": null,
+      "all_true_yes_lo": null,
+      "fee": null,
+      "known_yes_plus_actual_no": null,
+      "paid": null,
+      "proxy_pair_hi": null,
+      "proxy_pair_lo": null
+    },
+    "original_flow_pass": 0,
+    "rollup": {
+      "actual_minus_no_proxy_cost": "239.5500",
+      "fee": "0.0",
+      "full": "14",
+      "paid": "759.5500",
+      "partial": "1",
+      "q": "14.35",
+      "strict_no": "10",
+      "strict_no_by_logged_full": "8",
+      "strict_no_cost": "520",
+      "strict_yes": "6",
+      "strict_yes_cost": "320"
+    },
+    "terms": 32
+  },
+  "C": {
+    "all_zero_actual_yes": true,
+    "closed_events": 2,
+    "closed_terms": 10,
+    "complete_term_flow_pass": 0,
+    "crossed": [
+      "KXEARNINGSMENTIONADBE-26DEC09-TAIL",
+      "KXEARNINGSMENTIONAVAV-26DEC08-ROBO"
+    ],
+    "events": 7,
+    "gradable_strict_yes": 4,
+    "graded": {
+      "B_actual_minus_strict_no_net_on_C_grade": "22.4500",
+      "B_actual_no_net_on_C_grade": "3.4500",
+      "B_strict_no_net_on_C_grade": "-19.0",
+      "actual_no_net": "165.00",
+      "actual_no_payout": "600.00",
+      "all_true_yes_hi": "317.00",
+      "all_true_yes_lo": "-112.00",
+      "fee": "0.0",
+      "known_yes_plus_actual_no": "164.00",
+      "paid": "435.00",
+      "proxy_pair_hi": "230.00",
+      "proxy_pair_lo": "-26.00"
+    },
+    "original_flow_pass": 0,
+    "rollup": {
+      "actual_minus_no_proxy_cost": null,
+      "fee": "0.0",
+      "full": "21",
+      "paid": "1002.00",
+      "partial": "0",
+      "q": "21.0",
+      "strict_no": "10",
+      "strict_no_by_logged_full": "8",
+      "strict_no_cost": "520",
+      "strict_yes": "6",
+      "strict_yes_cost": "320"
+    },
+    "terms": 32
+  }
+}

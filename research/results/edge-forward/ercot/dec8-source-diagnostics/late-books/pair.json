@@ -1,0 +1,22 @@
+{
+  "first": {
+    "ask_cents": null,
+    "bid_cents": "99.0000",
+    "bid_size": "5000.00",
+    "received": 1796761586.932579,
+    "request": 6,
+    "sent": 1796761586.835518,
+    "size": "0",
+    "state": "no YES offer"
+  },
+  "second": {
+    "ask_cents": null,
+    "bid_cents": "99.0000",
+    "bid_size": "5000.00",
+    "received": 1796761647.005753,
+    "request": 7,
+    "sent": 1796761646.9332778,
+    "size": "0",
+    "state": "no YES offer"
+  }
+}

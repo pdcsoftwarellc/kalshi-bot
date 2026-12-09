@@ -1,0 +1,9 @@
+sunday,weekly_ticker,weekly_strike,implied_sunday_min,weekly_side,daily_ticker,daily_min,daily_side,weekly_fresh,daily_fresh,both_asks_plus_fees,basis_assumption
+2026-11-29,KXTSAW-26NOV29-A2.35,2350000,1835431,yes,KXTSAD-26NOV29-T1900000,1900000,no,False,False,,all seven published; no revisions
+2026-11-29,KXTSAW-26NOV29-A2.35,2350000,1835431,no,KXTSAD-26NOV29-T1800000,1800000,yes,False,False,,all seven published; no revisions
+2026-11-29,KXTSAW-26NOV29-A2.40,2400000,2185431,yes,KXTSAD-26NOV29-T2200000,2200000,no,False,False,,all seven published; no revisions
+2026-11-29,KXTSAW-26NOV29-A2.40,2400000,2185431,no,KXTSAD-26NOV29-T2100000,2100000,yes,False,False,,all seven published; no revisions
+2026-11-29,KXTSAW-26NOV29-A2.45,2450000,2535431,yes,KXTSAD-26NOV29-T2600000,2600000,no,False,False,,all seven published; no revisions
+2026-11-29,KXTSAW-26NOV29-A2.45,2450000,2535431,no,KXTSAD-26NOV29-T2500000,2500000,yes,False,False,,all seven published; no revisions
+2026-11-29,KXTSAW-26NOV29-A2.50,2500000,2885431,yes,KXTSAD-26NOV29-T2900000,2900000,no,True,False,,all seven published; no revisions
+2026-11-29,KXTSAW-26NOV29-A2.50,2500000,2885431,no,KXTSAD-26NOV29-T2800000,2800000,yes,True,False,,all seven published; no revisions

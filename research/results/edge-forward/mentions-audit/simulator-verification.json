@@ -1,0 +1,18 @@
+{
+  "compared": [
+    "paper status",
+    "strict volume",
+    "full-lot trade ID",
+    "full-lot time",
+    "one-contract net cents"
+  ],
+  "known_net_cents": -90.0,
+  "orders": 810,
+  "status": {
+    "expired": 39,
+    "filled": 53,
+    "open": 45,
+    "settled": 673
+  },
+  "tickers": 405
+}

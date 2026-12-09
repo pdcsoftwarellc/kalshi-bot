@@ -1,0 +1,1538 @@
+{
+  "development": {
+    "rows": [
+      {
+        "game": "26AUG15ALAGET",
+        "day": "2026-08-15",
+        "decision_utc": "2026-08-15T11:15:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26AUG15SEVRVC",
+        "day": "2026-08-15",
+        "decision_utc": "2026-08-15T13:08:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 17
+      },
+      {
+        "game": "26AUG16ESPLEV",
+        "day": "2026-08-16",
+        "decision_utc": "2026-08-16T14:06:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 54
+      },
+      {
+        "game": "26AUG16SANVIL",
+        "day": "2026-08-16",
+        "decision_utc": "2026-08-16T14:24:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "unchanged_two_sided_no_volume",
+        "prior_active_minutes_ago": 7,
+        "next_active_minutes_later": 10
+      },
+      {
+        "game": "26AUG17DEPELC",
+        "day": "2026-08-17",
+        "decision_utc": "2026-08-17T10:10:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26AUG19ATMMCF",
+        "day": "2026-08-19",
+        "decision_utc": "2026-08-19T10:02:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26AUG20RVCALA",
+        "day": "2026-08-20",
+        "decision_utc": "2026-08-20T10:38:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "active_two_sided_in_minute",
+        "prior_active_minutes_ago": 24,
+        "next_active_minutes_later": 6
+      },
+      {
+        "game": "26AUG21RBBRSO",
+        "day": "2026-08-21",
+        "decision_utc": "2026-08-21T11:00:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "active_two_sided_in_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 52
+      },
+      {
+        "game": "26AUG22ATHSEV",
+        "day": "2026-08-22",
+        "decision_utc": "2026-08-22T14:53:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 2,
+        "next_active_minutes_later": 3
+      },
+      {
+        "game": "26AUG22ESPRMA",
+        "day": "2026-08-22",
+        "decision_utc": "2026-08-22T15:55:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "active_two_sided_in_minute",
+        "prior_active_minutes_ago": 1,
+        "next_active_minutes_later": 1
+      },
+      {
+        "game": "26AUG22VCFRCC",
+        "day": "2026-08-22",
+        "decision_utc": "2026-08-22T11:53:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 3
+      },
+      {
+        "game": "26AUG23ATMVIL",
+        "day": "2026-08-23",
+        "decision_utc": "2026-08-23T14:06:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 53
+      },
+      {
+        "game": "26AUG23ELCBAR",
+        "day": "2026-08-23",
+        "decision_utc": "2026-08-23T16:15:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 13
+      },
+      {
+        "game": "26AUG23GETSAN",
+        "day": "2026-08-23",
+        "decision_utc": "2026-08-23T12:27:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 9,
+        "next_active_minutes_later": 13
+      },
+      {
+        "game": "26AUG24MCFDEP",
+        "day": "2026-08-24",
+        "decision_utc": "2026-08-24T13:30:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 4
+      },
+      {
+        "game": "26AUG24OSALEV",
+        "day": "2026-08-24",
+        "decision_utc": "2026-08-24T12:30:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 25,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26AUG25VCFRBB",
+        "day": "2026-08-25",
+        "decision_utc": "2026-08-25T10:31:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26AUG26RMARSO",
+        "day": "2026-08-26",
+        "decision_utc": "2026-08-26T10:06:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26AUG27BARATH",
+        "day": "2026-08-27",
+        "decision_utc": "2026-08-27T10:46:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 6,
+        "next_active_minutes_later": 1
+      },
+      {
+        "game": "26AUG27RCCOSA",
+        "day": "2026-08-27",
+        "decision_utc": "2026-08-27T10:58:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 26,
+        "next_active_minutes_later": 23
+      },
+      {
+        "game": "26AUG28ALAVIL",
+        "day": "2026-08-28",
+        "decision_utc": "2026-08-28T10:52:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26AUG28SANELC",
+        "day": "2026-08-28",
+        "decision_utc": "2026-08-28T12:59:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 8,
+        "next_active_minutes_later": 57
+      },
+      {
+        "game": "26AUG29LEVRBB",
+        "day": "2026-08-29",
+        "decision_utc": "2026-08-29T11:01:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 26,
+        "next_active_minutes_later": 26
+      },
+      {
+        "game": "26AUG29RSOESP",
+        "day": "2026-08-29",
+        "decision_utc": "2026-08-29T11:29:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 13
+      },
+      {
+        "game": "26AUG29SEVATM",
+        "day": "2026-08-29",
+        "decision_utc": "2026-08-29T11:04:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 28,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26AUG30DEPVCF",
+        "day": "2026-08-30",
+        "decision_utc": "2026-08-30T16:35:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 30,
+        "next_active_minutes_later": 3
+      },
+      {
+        "game": "26AUG30RCCATH",
+        "day": "2026-08-30",
+        "decision_utc": "2026-08-30T12:37:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26AUG30RMAMCF",
+        "day": "2026-08-30",
+        "decision_utc": "2026-08-30T10:22:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 26
+      },
+      {
+        "game": "26AUG31BARRVC",
+        "day": "2026-08-31",
+        "decision_utc": "2026-08-31T10:20:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 57
+      },
+      {
+        "game": "26AUG31OSAGET",
+        "day": "2026-08-31",
+        "decision_utc": "2026-08-31T10:56:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 43
+      },
+      {
+        "game": "26SEP03RSORCC",
+        "day": "2026-09-03",
+        "decision_utc": "2026-09-03T12:10:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26SEP04RBBRMA",
+        "day": "2026-09-04",
+        "decision_utc": "2026-09-04T10:20:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 21
+      },
+      {
+        "game": "26SEP05ATHATM",
+        "day": "2026-09-05",
+        "decision_utc": "2026-09-05T13:49:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 9,
+        "next_active_minutes_later": 21
+      },
+      {
+        "game": "26SEP05RVCSAN",
+        "day": "2026-09-05",
+        "decision_utc": "2026-09-05T15:43:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "unchanged_two_sided_no_volume",
+        "prior_active_minutes_ago": 5,
+        "next_active_minutes_later": 10
+      },
+      {
+        "game": "26SEP05VILDEP",
+        "day": "2026-09-05",
+        "decision_utc": "2026-09-05T10:34:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 39
+      },
+      {
+        "game": "26SEP06ALAOSA",
+        "day": "2026-09-06",
+        "decision_utc": "2026-09-06T16:17:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "active_two_sided_in_minute",
+        "prior_active_minutes_ago": 1,
+        "next_active_minutes_later": 4
+      },
+      {
+        "game": "26SEP06ESPSEV",
+        "day": "2026-09-06",
+        "decision_utc": "2026-09-06T16:26:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 7,
+        "next_active_minutes_later": 16
+      },
+      {
+        "game": "26SEP06MCFLEV",
+        "day": "2026-09-06",
+        "decision_utc": "2026-09-06T11:40:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 11,
+        "next_active_minutes_later": 3
+      },
+      {
+        "game": "26SEP06VCFBAR",
+        "day": "2026-09-06",
+        "decision_utc": "2026-09-06T11:02:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 13,
+        "next_active_minutes_later": 25
+      },
+      {
+        "game": "26SEP07ELCRSO",
+        "day": "2026-09-07",
+        "decision_utc": "2026-09-07T17:51:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 59,
+        "next_active_minutes_later": 27
+      },
+      {
+        "game": "26SEP07GETRCC",
+        "day": "2026-09-07",
+        "decision_utc": "2026-09-07T11:29:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "unchanged_two_sided_no_volume",
+        "prior_active_minutes_ago": 2,
+        "next_active_minutes_later": 20
+      },
+      {
+        "game": "26SEP11SEVVCF",
+        "day": "2026-09-11",
+        "decision_utc": "2026-09-11T12:24:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 44
+      },
+      {
+        "game": "26SEP12ATHELC",
+        "day": "2026-09-12",
+        "decision_utc": "2026-09-12T16:01:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "active_two_sided_in_minute",
+        "prior_active_minutes_ago": 1,
+        "next_active_minutes_later": 3
+      },
+      {
+        "game": "26SEP12OSAESP",
+        "day": "2026-09-12",
+        "decision_utc": "2026-09-12T13:26:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "active_two_sided_in_minute",
+        "prior_active_minutes_ago": 1,
+        "next_active_minutes_later": 10
+      },
+      {
+        "game": "26SEP12RMARVC",
+        "day": "2026-09-12",
+        "decision_utc": "2026-09-12T10:18:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "active_two_sided_in_minute",
+        "prior_active_minutes_ago": 1,
+        "next_active_minutes_later": 1
+      },
+      {
+        "game": "26SEP12SANALA",
+        "day": "2026-09-12",
+        "decision_utc": "2026-09-12T11:00:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 1,
+        "next_active_minutes_later": 31
+      },
+      {
+        "game": "26SEP13GETDEP",
+        "day": "2026-09-13",
+        "decision_utc": "2026-09-13T15:34:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "unchanged_two_sided_no_volume",
+        "prior_active_minutes_ago": 1,
+        "next_active_minutes_later": 3
+      },
+      {
+        "game": "26SEP13LEVBAR",
+        "day": "2026-09-13",
+        "decision_utc": "2026-09-13T11:21:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 15,
+        "next_active_minutes_later": 31
+      },
+      {
+        "game": "26SEP13RCCMCF",
+        "day": "2026-09-13",
+        "decision_utc": "2026-09-13T11:18:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 46,
+        "next_active_minutes_later": 7
+      },
+      {
+        "game": "26SEP13RSOATM",
+        "day": "2026-09-13",
+        "decision_utc": "2026-09-13T15:01:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 46
+      },
+      {
+        "game": "26SEP14VILRBB",
+        "day": "2026-09-14",
+        "decision_utc": "2026-09-14T11:03:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 11,
+        "next_active_minutes_later": 1
+      },
+      {
+        "game": "26SEP15ALAVCF",
+        "day": "2026-09-15",
+        "decision_utc": "2026-09-15T11:03:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 38,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26SEP15ELCRMA",
+        "day": "2026-09-15",
+        "decision_utc": "2026-09-15T13:05:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 19,
+        "next_active_minutes_later": 4
+      },
+      {
+        "game": "26SEP15RVCESP",
+        "day": "2026-09-15",
+        "decision_utc": "2026-09-15T11:04:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 2,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26SEP16ATMOSA",
+        "day": "2026-09-16",
+        "decision_utc": "2026-09-16T11:12:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "active_two_sided_in_minute",
+        "prior_active_minutes_ago": 11,
+        "next_active_minutes_later": 10
+      },
+      {
+        "game": "26SEP16BARSAN",
+        "day": "2026-09-16",
+        "decision_utc": "2026-09-16T13:00:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 7
+      },
+      {
+        "game": "26SEP16DEPSEV",
+        "day": "2026-09-16",
+        "decision_utc": "2026-09-16T11:28:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 7,
+        "next_active_minutes_later": 13
+      },
+      {
+        "game": "26SEP16LEVATH",
+        "day": "2026-09-16",
+        "decision_utc": "2026-09-16T11:33:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "active_two_sided_in_minute",
+        "prior_active_minutes_ago": 1,
+        "next_active_minutes_later": 1
+      },
+      {
+        "game": "26SEP17MCFVIL",
+        "day": "2026-09-17",
+        "decision_utc": "2026-09-17T10:51:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 14,
+        "next_active_minutes_later": 6
+      },
+      {
+        "game": "26SEP17RBBGET",
+        "day": "2026-09-17",
+        "decision_utc": "2026-09-17T11:38:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "active_two_sided_in_minute",
+        "prior_active_minutes_ago": 1,
+        "next_active_minutes_later": 1
+      },
+      {
+        "game": "26SEP18ESPELC",
+        "day": "2026-09-18",
+        "decision_utc": "2026-09-18T10:40:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 17,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26SEP19ATHALA",
+        "day": "2026-09-19",
+        "decision_utc": "2026-09-19T10:30:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 4,
+        "next_active_minutes_later": 1
+      },
+      {
+        "game": "26SEP19OSARVC",
+        "day": "2026-09-19",
+        "decision_utc": "2026-09-19T10:10:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 6,
+        "next_active_minutes_later": 23
+      },
+      {
+        "game": "26SEP19RCCSAN",
+        "day": "2026-09-19",
+        "decision_utc": "2026-09-19T10:15:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 16
+      },
+      {
+        "game": "26SEP19SEVBAR",
+        "day": "2026-09-19",
+        "decision_utc": "2026-09-19T12:50:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "active_two_sided_in_minute",
+        "prior_active_minutes_ago": 1,
+        "next_active_minutes_later": 1
+      },
+      {
+        "game": "26SEP20ATMRMA",
+        "day": "2026-09-20",
+        "decision_utc": "2026-09-20T10:48:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 14
+      },
+      {
+        "game": "26SEP20DEPRBB",
+        "day": "2026-09-20",
+        "decision_utc": "2026-09-20T10:10:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "active_two_sided_in_minute",
+        "prior_active_minutes_ago": 1,
+        "next_active_minutes_later": 1
+      },
+      {
+        "game": "26SEP20GETMCF",
+        "day": "2026-09-20",
+        "decision_utc": "2026-09-20T10:57:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "active_two_sided_in_minute",
+        "prior_active_minutes_ago": 1,
+        "next_active_minutes_later": 1
+      },
+      {
+        "game": "26SEP20VCFRSO",
+        "day": "2026-09-20",
+        "decision_utc": "2026-09-20T17:18:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "unchanged_two_sided_no_volume",
+        "prior_active_minutes_ago": 3,
+        "next_active_minutes_later": 31
+      },
+      {
+        "game": "26SEP20VILLEV",
+        "day": "2026-09-20",
+        "decision_utc": "2026-09-20T10:58:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 25,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26OCT09MCFESP",
+        "day": "2026-10-09",
+        "decision_utc": "2026-10-09T11:56:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 16
+      },
+      {
+        "game": "26OCT10ALAATM",
+        "day": "2026-10-10",
+        "decision_utc": "2026-10-10T11:08:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 21,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26OCT10BARGET",
+        "day": "2026-10-10",
+        "decision_utc": "2026-10-10T10:55:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 4,
+        "next_active_minutes_later": 26
+      },
+      {
+        "game": "26OCT10RMAVIL",
+        "day": "2026-10-10",
+        "decision_utc": "2026-10-10T10:57:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 46
+      },
+      {
+        "game": "26OCT10RVCATH",
+        "day": "2026-10-10",
+        "decision_utc": "2026-10-10T10:47:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 27
+      },
+      {
+        "game": "26OCT11ELCRCC",
+        "day": "2026-10-11",
+        "decision_utc": "2026-10-11T11:28:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 23,
+        "next_active_minutes_later": 21
+      },
+      {
+        "game": "26OCT11RBBOSA",
+        "day": "2026-10-11",
+        "decision_utc": "2026-10-11T15:10:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 31
+      },
+      {
+        "game": "26OCT11RSODEP",
+        "day": "2026-10-11",
+        "decision_utc": "2026-10-11T11:46:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 33,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26OCT11SANVCF",
+        "day": "2026-10-11",
+        "decision_utc": "2026-10-11T14:08:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "active_two_sided_in_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 41
+      },
+      {
+        "game": "26OCT12LEVSEV",
+        "day": "2026-10-12",
+        "decision_utc": "2026-10-12T11:57:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 32
+      },
+      {
+        "game": "26OCT16DEPLEV",
+        "day": "2026-10-16",
+        "decision_utc": "2026-10-16T10:50:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 30
+      },
+      {
+        "game": "26OCT17ESPATM",
+        "day": "2026-10-17",
+        "decision_utc": "2026-10-17T10:50:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 18,
+        "next_active_minutes_later": 51
+      },
+      {
+        "game": "26OCT17RBBBAR",
+        "day": "2026-10-17",
+        "decision_utc": "2026-10-17T10:17:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26OCT17VCFATH",
+        "day": "2026-10-17",
+        "decision_utc": "2026-10-17T11:01:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 40,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26OCT17VILELC",
+        "day": "2026-10-17",
+        "decision_utc": "2026-10-17T10:58:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 42
+      },
+      {
+        "game": "26OCT18MCFRSO",
+        "day": "2026-10-18",
+        "decision_utc": "2026-10-18T14:16:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 37,
+        "next_active_minutes_later": 33
+      },
+      {
+        "game": "26OCT18OSASAN",
+        "day": "2026-10-18",
+        "decision_utc": "2026-10-18T10:28:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 27
+      },
+      {
+        "game": "26OCT18RCCALA",
+        "day": "2026-10-18",
+        "decision_utc": "2026-10-18T13:47:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "active_two_sided_in_minute",
+        "prior_active_minutes_ago": 24,
+        "next_active_minutes_later": 26
+      },
+      {
+        "game": "26OCT18RMASEV",
+        "day": "2026-10-18",
+        "decision_utc": "2026-10-18T10:35:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 18
+      },
+      {
+        "game": "26OCT19GETRVC",
+        "day": "2026-10-19",
+        "decision_utc": "2026-10-19T13:34:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 22,
+        "next_active_minutes_later": 42
+      },
+      {
+        "game": "26OCT23ALAMCF",
+        "day": "2026-10-23",
+        "decision_utc": "2026-10-23T10:04:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 38
+      },
+      {
+        "game": "26OCT24ATMDEP",
+        "day": "2026-10-24",
+        "decision_utc": "2026-10-24T13:49:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 24
+      },
+      {
+        "game": "26OCT24RVCELC",
+        "day": "2026-10-24",
+        "decision_utc": "2026-10-24T10:32:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 12
+      },
+      {
+        "game": "26OCT24SANESP",
+        "day": "2026-10-24",
+        "decision_utc": "2026-10-24T13:27:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 1
+      },
+      {
+        "game": "26OCT24VCFVIL",
+        "day": "2026-10-24",
+        "decision_utc": "2026-10-24T13:33:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 4,
+        "next_active_minutes_later": 3
+      },
+      {
+        "game": "26OCT25ATHGET",
+        "day": "2026-10-25",
+        "decision_utc": "2026-10-25T11:19:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 10
+      },
+      {
+        "game": "26OCT25BARRMA",
+        "day": "2026-10-25",
+        "decision_utc": "2026-10-25T10:19:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "active_two_sided_in_minute",
+        "prior_active_minutes_ago": 9,
+        "next_active_minutes_later": 3
+      },
+      {
+        "game": "26OCT25RCCRBB",
+        "day": "2026-10-25",
+        "decision_utc": "2026-10-25T13:25:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "active_two_sided_in_minute",
+        "prior_active_minutes_ago": 1,
+        "next_active_minutes_later": 1
+      },
+      {
+        "game": "26OCT25RSOLEV",
+        "day": "2026-10-25",
+        "decision_utc": "2026-10-25T17:30:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 3,
+        "next_active_minutes_later": 1
+      },
+      {
+        "game": "26OCT26SEVOSA",
+        "day": "2026-10-26",
+        "decision_utc": "2026-10-26T10:22:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 22
+      },
+      {
+        "game": "26OCT30VILESP",
+        "day": "2026-10-30",
+        "decision_utc": "2026-10-30T10:18:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "active_two_sided_in_minute",
+        "prior_active_minutes_ago": 14,
+        "next_active_minutes_later": 4
+      },
+      {
+        "game": "26OCT31BARALA",
+        "day": "2026-10-31",
+        "decision_utc": "2026-10-31T10:58:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 49,
+        "next_active_minutes_later": 60
+      },
+      {
+        "game": "26OCT31LEVATM",
+        "day": "2026-10-31",
+        "decision_utc": "2026-10-31T10:30:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "unchanged_two_sided_no_volume",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26OCT31RBBMCF",
+        "day": "2026-10-31",
+        "decision_utc": "2026-10-31T12:56:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26OCT31RVCRCC",
+        "day": "2026-10-31",
+        "decision_utc": "2026-10-31T14:15:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 1
+      },
+      {
+        "game": "26NOV01ATHRSO",
+        "day": "2026-11-01",
+        "decision_utc": "2026-11-01T13:08:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26NOV01ELCVCF",
+        "day": "2026-11-01",
+        "decision_utc": "2026-11-01T15:26:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 8,
+        "next_active_minutes_later": 6
+      },
+      {
+        "game": "26NOV01GETSEV",
+        "day": "2026-11-01",
+        "decision_utc": "2026-11-01T10:11:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 4
+      },
+      {
+        "game": "26NOV01SANRMA",
+        "day": "2026-11-01",
+        "decision_utc": "2026-11-01T10:36:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 19
+      },
+      {
+        "game": "26NOV02DEPOSA",
+        "day": "2026-11-02",
+        "decision_utc": "2026-11-02T11:08:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26NOV06SEVALA",
+        "day": "2026-11-06",
+        "decision_utc": "2026-11-06T12:50:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 30,
+        "next_active_minutes_later": 6
+      },
+      {
+        "game": "26NOV07ESPDEP",
+        "day": "2026-11-07",
+        "decision_utc": "2026-11-07T14:14:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "unchanged_two_sided_no_volume",
+        "prior_active_minutes_ago": 43,
+        "next_active_minutes_later": 2
+      },
+      {
+        "game": "26NOV07MCFSAN",
+        "day": "2026-11-07",
+        "decision_utc": "2026-11-07T12:01:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "unchanged_two_sided_no_volume",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 4
+      },
+      {
+        "game": "26NOV07OSAATH",
+        "day": "2026-11-07",
+        "decision_utc": "2026-11-07T11:32:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "active_two_sided_in_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26NOV07VCFRMA",
+        "day": "2026-11-07",
+        "decision_utc": "2026-11-07T10:00:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26NOV08ATMBAR",
+        "day": "2026-11-08",
+        "decision_utc": "2026-11-08T10:45:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 1,
+        "next_active_minutes_later": 6
+      },
+      {
+        "game": "26NOV08ELCRBB",
+        "day": "2026-11-08",
+        "decision_utc": "2026-11-08T10:23:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 4,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26NOV08RCCLEV",
+        "day": "2026-11-08",
+        "decision_utc": "2026-11-08T15:30:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 13
+      },
+      {
+        "game": "26NOV08RSORVC",
+        "day": "2026-11-08",
+        "decision_utc": "2026-11-08T10:58:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26NOV08VILGET",
+        "day": "2026-11-08",
+        "decision_utc": "2026-11-08T13:00:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 3
+      }
+    ],
+    "states": {
+      "no_candle_in_decision_minute": 93,
+      "unchanged_two_sided_no_volume": 8,
+      "active_two_sided_in_minute": 19
+    },
+    "seen_within_preceding_hour": 64,
+    "seen_within_following_hour": 94,
+    "median_prior_lag_min_conditional": 9.0,
+    "median_later_wait_min_conditional": 13.0
+  },
+  "holdout": {
+    "rows": [
+      {
+        "game": "26NOV20ATHESP",
+        "day": "2026-11-20",
+        "decision_utc": "2026-11-20T10:09:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 60
+      },
+      {
+        "game": "26NOV21ALADEP",
+        "day": "2026-11-21",
+        "decision_utc": "2026-11-21T10:21:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 40
+      },
+      {
+        "game": "26NOV21RMARCC",
+        "day": "2026-11-21",
+        "decision_utc": "2026-11-21T14:43:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 15
+      },
+      {
+        "game": "26NOV21RVCVCF",
+        "day": "2026-11-21",
+        "decision_utc": "2026-11-21T10:25:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26NOV21SEVRBB",
+        "day": "2026-11-21",
+        "decision_utc": "2026-11-21T11:58:00+00:00",
+        "rule_terms": false,
+        "selection_reason": "different_listing_terms",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 20,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26NOV22BARVIL",
+        "day": "2026-11-22",
+        "decision_utc": "2026-11-22T11:06:00+00:00",
+        "rule_terms": true,
+        "selection_reason": "no_active_matched_minute",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 5
+      },
+      {
+        "game": "26NOV22GETATM",
+        "day": "2026-11-22",
+        "decision_utc": "2026-11-22T15:29:00+00:00",
+        "rule_terms": true,
+        "selection_reason": "no_active_matched_minute",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 52,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26NOV22OSAMCF",
+        "day": "2026-11-22",
+        "decision_utc": "2026-11-22T16:11:00+00:00",
+        "rule_terms": true,
+        "selection_reason": "no_active_matched_minute",
+        "quote_status": "unchanged_two_sided_no_volume",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 15
+      },
+      {
+        "game": "26NOV22SANRSO",
+        "day": "2026-11-22",
+        "decision_utc": "2026-11-22T13:37:00+00:00",
+        "rule_terms": true,
+        "selection_reason": "no_active_matched_minute",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 52
+      },
+      {
+        "game": "26NOV23LEVELC",
+        "day": "2026-11-23",
+        "decision_utc": "2026-11-23T14:59:00+00:00",
+        "rule_terms": true,
+        "selection_reason": "no_active_matched_minute",
+        "quote_status": "unchanged_two_sided_no_volume",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26NOV27LEVSAN",
+        "day": "2026-11-27",
+        "decision_utc": "2026-11-27T10:10:00+00:00",
+        "rule_terms": true,
+        "selection_reason": "no_active_matched_minute",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26NOV28ELCATM",
+        "day": "2026-11-28",
+        "decision_utc": "2026-11-28T11:02:00+00:00",
+        "rule_terms": true,
+        "selection_reason": "below_one_cent",
+        "quote_status": "active_two_sided_in_minute",
+        "prior_active_minutes_ago": 47,
+        "next_active_minutes_later": 3
+      },
+      {
+        "game": "26NOV28MCFATH",
+        "day": "2026-11-28",
+        "decision_utc": "2026-11-28T10:09:00+00:00",
+        "rule_terms": true,
+        "selection_reason": "no_active_matched_minute",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26NOV28RBBRVC",
+        "day": "2026-11-28",
+        "decision_utc": "2026-11-28T10:26:00+00:00",
+        "rule_terms": true,
+        "selection_reason": "no_active_matched_minute",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 2,
+        "next_active_minutes_later": 27
+      },
+      {
+        "game": "26NOV28RMAALA",
+        "day": "2026-11-28",
+        "decision_utc": "2026-11-28T10:00:00+00:00",
+        "rule_terms": true,
+        "selection_reason": "no_active_matched_minute",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 14
+      },
+      {
+        "game": "26NOV29DEPBAR",
+        "day": "2026-11-29",
+        "decision_utc": "2026-11-29T10:39:00+00:00",
+        "rule_terms": true,
+        "selection_reason": "no_active_matched_minute",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26NOV29RCCVIL",
+        "day": "2026-11-29",
+        "decision_utc": "2026-11-29T10:00:00+00:00",
+        "rule_terms": true,
+        "selection_reason": "no_active_matched_minute",
+        "quote_status": "unchanged_two_sided_no_volume",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26NOV29RSOSEV",
+        "day": "2026-11-29",
+        "decision_utc": "2026-11-29T12:21:00+00:00",
+        "rule_terms": true,
+        "selection_reason": "no_active_matched_minute",
+        "quote_status": "unchanged_two_sided_no_volume",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26NOV29VCFOSA",
+        "day": "2026-11-29",
+        "decision_utc": "2026-11-29T10:30:00+00:00",
+        "rule_terms": true,
+        "selection_reason": "no_active_matched_minute",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 11,
+        "next_active_minutes_later": 23
+      },
+      {
+        "game": "26NOV30ESPGET",
+        "day": "2026-11-30",
+        "decision_utc": "2026-11-30T10:10:00+00:00",
+        "rule_terms": true,
+        "selection_reason": "no_active_matched_minute",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 45
+      },
+      {
+        "game": "26DEC02BARATM",
+        "day": "2026-12-02",
+        "decision_utc": "2026-12-02T11:16:00+00:00",
+        "rule_terms": true,
+        "selection_reason": "no_active_matched_minute",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 31
+      },
+      {
+        "game": "26DEC02RSORMA",
+        "day": "2026-12-02",
+        "decision_utc": "2026-12-02T11:33:00+00:00",
+        "rule_terms": true,
+        "selection_reason": "no_active_matched_minute",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 42,
+        "next_active_minutes_later": 15
+      },
+      {
+        "game": "26DEC04ALAESP",
+        "day": "2026-12-04",
+        "decision_utc": "2026-12-04T10:58:00+00:00",
+        "rule_terms": true,
+        "selection_reason": "no_active_matched_minute",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 8,
+        "next_active_minutes_later": 2
+      },
+      {
+        "game": "26DEC05BARRCC",
+        "day": "2026-12-05",
+        "decision_utc": "2026-12-05T10:14:00+00:00",
+        "rule_terms": true,
+        "selection_reason": "no_active_matched_minute",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 40
+      },
+      {
+        "game": "26DEC05RVCLEV",
+        "day": "2026-12-05",
+        "decision_utc": "2026-12-05T10:16:00+00:00",
+        "rule_terms": true,
+        "selection_reason": "no_active_matched_minute",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 1
+      },
+      {
+        "game": "26DEC05SANDEP",
+        "day": "2026-12-05",
+        "decision_utc": "2026-12-05T12:56:00+00:00",
+        "rule_terms": true,
+        "selection_reason": "no_active_matched_minute",
+        "quote_status": "unchanged_two_sided_no_volume",
+        "prior_active_minutes_ago": 35,
+        "next_active_minutes_later": 5
+      },
+      {
+        "game": "26DEC05VILRSO",
+        "day": "2026-12-05",
+        "decision_utc": "2026-12-05T15:14:00+00:00",
+        "rule_terms": true,
+        "selection_reason": "below_one_cent",
+        "quote_status": "active_two_sided_in_minute",
+        "prior_active_minutes_ago": 43,
+        "next_active_minutes_later": 19
+      },
+      {
+        "game": "26DEC06ATHRMA",
+        "day": "2026-12-06",
+        "decision_utc": "2026-12-06T10:25:00+00:00",
+        "rule_terms": true,
+        "selection_reason": "no_active_matched_minute",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 29
+      },
+      {
+        "game": "26DEC06ATMRBB",
+        "day": "2026-12-06",
+        "decision_utc": "2026-12-06T10:54:00+00:00",
+        "rule_terms": true,
+        "selection_reason": "below_one_cent",
+        "quote_status": "active_two_sided_in_minute",
+        "prior_active_minutes_ago": null,
+        "next_active_minutes_later": 4
+      },
+      {
+        "game": "26DEC06GETVCF",
+        "day": "2026-12-06",
+        "decision_utc": "2026-12-06T11:58:00+00:00",
+        "rule_terms": true,
+        "selection_reason": "no_active_matched_minute",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 60,
+        "next_active_minutes_later": null
+      },
+      {
+        "game": "26DEC06OSAELC",
+        "day": "2026-12-06",
+        "decision_utc": "2026-12-06T10:16:00+00:00",
+        "rule_terms": true,
+        "selection_reason": "no_active_matched_minute",
+        "quote_status": "no_candle_in_decision_minute",
+        "prior_active_minutes_ago": 15,
+        "next_active_minutes_later": 28
+      }
+    ],
+    "states": {
+      "no_candle_in_decision_minute": 23,
+      "unchanged_two_sided_no_volume": 5,
+      "active_two_sided_in_minute": 3
+    },
+    "seen_within_preceding_hour": 11,
+    "seen_within_following_hour": 21,
+    "median_prior_lag_min_conditional": 35,
+    "median_later_wait_min_conditional": 19
+  }
+}

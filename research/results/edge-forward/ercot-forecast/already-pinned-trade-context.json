@@ -1,0 +1,47 @@
+{
+  "rows": [
+    {
+      "day": "2026-12-01",
+      "prior_to_forecast_contracts": "0",
+      "prior_to_selected_forecast_prints": 0,
+      "selected_forecast_to_proxy_contracts": "1.00",
+      "selected_forecast_to_proxy_prints": 1
+    },
+    {
+      "day": "2026-12-02",
+      "prior_to_forecast_contracts": "605.00",
+      "prior_to_selected_forecast_prints": 9,
+      "selected_forecast_to_proxy_contracts": "0",
+      "selected_forecast_to_proxy_prints": 0
+    },
+    {
+      "day": "2026-12-03",
+      "prior_to_forecast_contracts": "1.00",
+      "prior_to_selected_forecast_prints": 1,
+      "selected_forecast_to_proxy_contracts": "0",
+      "selected_forecast_to_proxy_prints": 0
+    },
+    {
+      "day": "2026-12-04",
+      "prior_to_forecast_contracts": "0",
+      "prior_to_selected_forecast_prints": 0,
+      "selected_forecast_to_proxy_contracts": "151.00",
+      "selected_forecast_to_proxy_prints": 4
+    },
+    {
+      "day": "2026-12-05",
+      "prior_to_forecast_contracts": "0",
+      "prior_to_selected_forecast_prints": 0,
+      "selected_forecast_to_proxy_contracts": "0",
+      "selected_forecast_to_proxy_prints": 0
+    },
+    {
+      "day": "2026-12-06",
+      "prior_to_forecast_contracts": "0",
+      "prior_to_selected_forecast_prints": 0,
+      "selected_forecast_to_proxy_contracts": "0",
+      "selected_forecast_to_proxy_prints": 0
+    }
+  ],
+  "trade_ledger_sha256": "d849b571b9366f0b8e7bd80aa1469a86df12e9315905a0ca7c7e73ffad21b323"
+}

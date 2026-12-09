@@ -1,0 +1,172 @@
+{
+  "all": {
+    "best_quote_week": "2026-12-03",
+    "candidate_bias_bp": -1.0714285714285714,
+    "candidate_control_disagree": 9,
+    "candidate_correct_side": 13,
+    "candidate_mae_bp": 3.9285714285714284,
+    "candidate_only_1c_vs_base_control": -13.823333333333332,
+    "candidate_quote_cents_1c_worse": -4.176666666666666,
+    "candidate_quote_ci97_5": [
+      -29.42,
+      18.88
+    ],
+    "candidate_quote_no_best": -14.245000000000001,
+    "clock_supported_weeks": 14,
+    "control_bias_bp": -4.5,
+    "control_correct_side": 6,
+    "control_mae_bp": 8.642857142857142,
+    "directly_sized_paired_executions": 0,
+    "eligible_weeks": 14,
+    "equal_absolute_error": 0,
+    "estimated_candidate_cents_per_priced_week": -3.2033333333333345,
+    "estimated_control_cents_per_priced_week": 9.646666666666667,
+    "estimated_fee_inclusive_return_pct": -4.584704928199992,
+    "estimated_paired_improvement_cents": -12.850000000000001,
+    "higher_absolute_error": 2,
+    "improvement_ci97_5_bp": [
+      0.7142857142857143,
+      8.714285714285714
+    ],
+    "lower_absolute_error": 12,
+    "mean_absolute_error_improvement_bp": 4.714285714285714,
+    "missing_quote_weeks": 11,
+    "near_arrival_prints": 0,
+    "paired_quote_cents_1c_worse": -12.833333333333334,
+    "paired_quote_ci97_5": [
+      -41.620000000000005,
+      3.0700000000000003
+    ],
+    "paired_quote_no_best": -19.275000000000002,
+    "paired_quote_weeks": 3,
+    "quoted_dates": [
+      "2026-10-15",
+      "2026-11-19",
+      "2026-12-03"
+    ],
+    "quoted_month_counts": {
+      "2026-08": 0,
+      "2026-09": 0,
+      "2026-10": 1,
+      "2026-11": 1,
+      "2026-12": 1
+    },
+    "source_clock_missing_weeks": 0,
+    "supported_month_counts": {
+      "2026-08": 0,
+      "2026-09": 0,
+      "2026-10": 0,
+      "2026-11": 0,
+      "2026-12": 0
+    },
+    "total_estimated_spend_cents": 209.61,
+    "total_estimated_taker_fees_cents": 2.61
+  },
+  "historical extension": {
+    "best_quote_week": "2026-10-15",
+    "candidate_bias_bp": 0.1,
+    "candidate_control_disagree": 8,
+    "candidate_correct_side": 9,
+    "candidate_mae_bp": 3.9,
+    "candidate_only_1c_vs_base_control": -42.65,
+    "candidate_quote_cents_1c_worse": -30.45,
+    "candidate_quote_ci97_5": null,
+    "candidate_quote_no_best": null,
+    "clock_supported_weeks": 10,
+    "control_bias_bp": -5.9,
+    "control_correct_side": 3,
+    "control_mae_bp": 9.1,
+    "directly_sized_paired_executions": 0,
+    "eligible_weeks": 10,
+    "equal_absolute_error": 0,
+    "estimated_candidate_cents_per_priced_week": -29.42,
+    "estimated_control_cents_per_priced_week": 12.2,
+    "estimated_fee_inclusive_return_pct": -100.0,
+    "estimated_paired_improvement_cents": -41.620000000000005,
+    "higher_absolute_error": 1,
+    "improvement_ci97_5_bp": [
+      1.7,
+      9.5
+    ],
+    "lower_absolute_error": 9,
+    "mean_absolute_error_improvement_bp": 5.2,
+    "missing_quote_weeks": 9,
+    "near_arrival_prints": 0,
+    "paired_quote_cents_1c_worse": -41.71,
+    "paired_quote_ci97_5": null,
+    "paired_quote_no_best": null,
+    "paired_quote_weeks": 1,
+    "quoted_dates": [
+      "2026-10-15"
+    ],
+    "quoted_month_counts": {
+      "2026-08": 0,
+      "2026-09": 0,
+      "2026-10": 1
+    },
+    "source_clock_missing_weeks": 0,
+    "supported_month_counts": {
+      "2026-08": 0,
+      "2026-09": 0,
+      "2026-10": 0
+    },
+    "total_estimated_spend_cents": 29.42,
+    "total_estimated_taker_fees_cents": 1.42
+  },
+  "previously inspected": {
+    "best_quote_week": "2026-12-03",
+    "candidate_bias_bp": -4.0,
+    "candidate_control_disagree": 1,
+    "candidate_correct_side": 4,
+    "candidate_mae_bp": 4.0,
+    "candidate_only_1c_vs_base_control": 0.5900000000000014,
+    "candidate_quote_cents_1c_worse": 8.96,
+    "candidate_quote_ci97_5": [
+      0.93,
+      18.88
+    ],
+    "candidate_quote_no_best": 0.93,
+    "clock_supported_weeks": 4,
+    "control_bias_bp": -1.0,
+    "control_correct_side": 3,
+    "control_mae_bp": 7.5,
+    "directly_sized_paired_executions": 0,
+    "eligible_weeks": 4,
+    "equal_absolute_error": 0,
+    "estimated_candidate_cents_per_priced_week": 9.905,
+    "estimated_control_cents_per_priced_week": 8.37,
+    "estimated_fee_inclusive_return_pct": 10.99395082967978,
+    "estimated_paired_improvement_cents": 1.5350000000000001,
+    "higher_absolute_error": 1,
+    "improvement_ci97_5_bp": [
+      -6.25,
+      11.75
+    ],
+    "lower_absolute_error": 3,
+    "mean_absolute_error_improvement_bp": 3.5,
+    "missing_quote_weeks": 2,
+    "near_arrival_prints": 0,
+    "paired_quote_cents_1c_worse": 1.605,
+    "paired_quote_ci97_5": [
+      0.0,
+      3.0700000000000003
+    ],
+    "paired_quote_no_best": 3.0700000000000003,
+    "paired_quote_weeks": 2,
+    "quoted_dates": [
+      "2026-11-19",
+      "2026-12-03"
+    ],
+    "quoted_month_counts": {
+      "2026-11": 1,
+      "2026-12": 1
+    },
+    "source_clock_missing_weeks": 0,
+    "supported_month_counts": {
+      "2026-11": 0,
+      "2026-12": 0
+    },
+    "total_estimated_spend_cents": 180.19,
+    "total_estimated_taker_fees_cents": 1.1900000000000002
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "active_pair_at_both_times": 2257,
+  "active_pairs": 3290,
+  "distinct_winning_threes_contracts": 287,
+  "economics": {
+    "best_observed_active_saving": 81.17,
+    "best_saving_stationary_allowed": 81.17,
+    "both_tape_supported": {
+      "n": 0,
+      "points_cost": 0,
+      "points_minus_threes": 0,
+      "points_net": 0,
+      "points_net_drop_best": null,
+      "points_net_one_cent_worse": 0,
+      "points_return_fraction": null,
+      "threes_net": 0
+    },
+    "candidate_print_supported": 4,
+    "control_print_supported": 0,
+    "median_game_best_active_saving": 26.07,
+    "quote_only": {
+      "n": 46,
+      "points_cost": 1196.91,
+      "points_minus_threes": 2153.73,
+      "points_net": -396.91,
+      "points_net_drop_best": -489.45,
+      "points_net_one_cent_worse": -442.91,
+      "points_return_fraction": -0.33161223483804125,
+      "threes_net": -2550.64
+    },
+    "states": {
+      "lost 3c": 17,
+      "missing or inactive quote": 27,
+      "no selection": 11,
+      "retained 3c": 46
+    }
+  },
+  "fixture_dates": 15,
+  "fractional_pairs": 0,
+  "games": 101,
+  "games_all_structural_pairs_priceable": 0,
+  "games_any_active_pair": 101,
+  "games_any_two_sided_pair": 101,
+  "games_selected": 90,
+  "games_with_pairs": 101,
+  "games_with_positive_threes_payout": 92,
+  "known_settlement_pairs": 6063,
+  "per_date": {
+    "2026-11-21": {
+      "active_decision": 243,
+      "games": 6,
+      "selections": 6,
+      "structural": 388
+    },
+    "2026-11-22": {
+      "active_decision": 195,
+      "games": 7,
+      "selections": 7,
+      "structural": 367
+    },
+    "2026-11-23": {
+      "active_decision": 370,
+      "games": 10,
+      "selections": 10,
+      "structural": 582
+    },
+    "2026-11-24": {
+      "active_decision": 93,
+      "games": 3,
+      "selections": 2,
+      "structural": 155
+    },
+    "2026-11-25": {
+      "active_decision": 278,
+      "games": 9,
+      "selections": 8,
+      "structural": 496
+    },
+    "2026-11-27": {
+      "active_decision": 323,
+      "games": 11,
+      "selections": 11,
+      "structural": 722
+    },
+    "2026-11-28": {
+      "active_decision": 135,
+      "games": 5,
+      "selections": 2,
+      "structural": 288
+    },
+    "2026-11-29": {
+      "active_decision": 332,
+      "games": 10,
+      "selections": 8,
+      "structural": 622
+    },
+    "2026-11-30": {
+      "active_decision": 169,
+      "games": 7,
+      "selections": 7,
+      "structural": 372
+    },
+    "2026-12-01": {
+      "active_decision": 272,
+      "games": 8,
+      "selections": 8,
+      "structural": 507
+    },
+    "2026-12-02": {
+      "active_decision": 330,
+      "games": 11,
+      "selections": 9,
+      "structural": 645
+    },
+    "2026-12-03": {
+      "active_decision": 131,
+      "games": 3,
+      "selections": 3,
+      "structural": 222
+    },
+    "2026-12-04": {
+      "active_decision": 71,
+      "games": 2,
+      "selections": 0,
+      "structural": 150
+    },
+    "2026-12-05": {
+      "active_decision": 71,
+      "games": 2,
+      "selections": 2,
+      "structural": 130
+    },
+    "2026-12-06": {
+      "active_decision": 277,
+      "games": 7,
+      "selections": 7,
+      "structural": 417
+    }
+  },
+  "points_yes_threes_no": 1775,
+  "reverse_settlements": [],
+  "stationary_inclusive_games_meeting_threshold": 92,
+  "structural_pairs": 6063,
+  "threes_yes_pairs": 313,
+  "ticker_windows_requested": 6292,
+  "timed_bars_recovered": 11714,
+  "two_sided_pairs": 3439
+}

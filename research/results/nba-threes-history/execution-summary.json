@@ -1,0 +1,49 @@
+{
+  "as_priceable_games_with_known_arrival_or_observed_skip": 74,
+  "change_97_5_date_interval_conditional": [
+    -1.3289589827935224,
+    2.746605552134644
+  ],
+  "fill_pattern_on_retained": {
+    "pts_0_3s_0": 42,
+    "pts_1_3s_0": 4
+  },
+  "missing_arrival": 27,
+  "net_97_5_date_interval_conditional": [
+    -1.3289589827935224,
+    2.746605552134644
+  ],
+  "paired_change": 51.62,
+  "paired_change_per_known_game": 0.6975675675675675,
+  "points_cost": 148.38,
+  "points_fills_by_month": {
+    "2026-11": 4
+  },
+  "points_net": 51.62,
+  "points_net_per_known_game": 0.6975675675675675,
+  "points_print_fills": 4,
+  "points_return_fraction": 0.34789055128723545,
+  "positive_complementary_cost_both_clocks_and_both_prints": 0,
+  "positive_complementary_margin_both_clocks": 0,
+  "positive_complementary_selected_games": [],
+  "remove_best_change_per_known_game": -0.06397260273972605,
+  "remove_best_net_per_known_game": -0.06397260273972605,
+  "removed_best": "26NOV23BKNMIN",
+  "retained": 46,
+  "retained_median_ask_saving": 35.4,
+  "retained_median_complementary_margin": -15.655000000000001,
+  "retained_median_points_spread": 4.0,
+  "retained_median_threes_spread": 55.5,
+  "statuses": {
+    "arrival unknown": 27,
+    "lost advantage": 17,
+    "no 3c signal in observed pairs": 11,
+    "retained": 46
+  },
+  "threes_cost": 0,
+  "threes_fills_by_month": {},
+  "threes_net": 0,
+  "threes_print_fills": 0,
+  "worse_one_cent_change_per_known_game": 0.6435135135135135,
+  "worse_one_cent_per_known_game": 0.6435135135135135
+}

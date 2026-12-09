@@ -1,0 +1,143 @@
+{
+  "activity_subset": {
+    "candidate_mean_net": -3.2157142857142866,
+    "candidate_mean_net_ci97p5": [
+      -44.159660714285714,
+      39.737142857142864
+    ],
+    "candidate_net_at_one_cent_worse": -4.221428571428572,
+    "candidate_return_pct": -6.979628538649966,
+    "control_mean_net": -3.4385714285714286,
+    "control_mean_net_ci97p5": [
+      -40.02594642857143,
+      32.47571428571428
+    ],
+    "control_net_at_one_cent_worse": -4.421428571428572,
+    "control_return_pct": -5.675949725281203,
+    "mean_paired_net": 0.22285714285714317,
+    "n": 7,
+    "paired_both_one_cent_worse": 0.1999999999999993,
+    "paired_ci97p5": [
+      -66.68857142857142,
+      71.55857142857143
+    ],
+    "worse_candidate_minus_unstressed_control": -0.7828571428571438
+  },
+  "ambiguous_prints": 0,
+  "binary_events": 67,
+  "candidate_exchange_correct": 26,
+  "candidate_mean_abs_error": 9325.757575757576,
+  "candidate_tape_supported": 0,
+  "control_exchange_correct": 38,
+  "control_mean_abs_error": 7803.030303030303,
+  "control_tape_supported": 0,
+  "disagreement_subset": {
+    "candidate_mean_net": -15.11625,
+    "candidate_mean_net_ci97p5": [
+      -51.995843750000006,
+      25.794843750000137
+    ],
+    "candidate_net_at_one_cent_worse": -16.12625,
+    "candidate_return_pct": -28.729242391846626,
+    "control_mean_net": 0.5862500000000015,
+    "control_mean_net_ci97p5": [
+      -34.967968750000004,
+      33.74520312500001
+    ],
+    "control_net_at_one_cent_worse": -0.39375000000000027,
+    "control_return_pct": 0.9468817508227195,
+    "mean_paired_net": -15.7025,
+    "n": 8,
+    "paired_both_one_cent_worse": -15.732499999999998,
+    "paired_ci97p5": [
+      -85.26451562499999,
+      60.80271875000015
+    ],
+    "worse_candidate_minus_unstressed_control": -16.7125
+  },
+  "dropped_best_event": "KXJOBLESSCLAIMS-26NOV12",
+  "exchange_grade_events": 67,
+  "excluding_best": {
+    "candidate_mean_net": -18.677777777777777,
+    "candidate_mean_net_ci97p5": [
+      -49.06681944444445,
+      14.287000000000019
+    ],
+    "candidate_net_at_one_cent_worse": -19.684444444444445,
+    "candidate_return_pct": -35.91113010040589,
+    "control_mean_net": 10.054444444444444,
+    "control_mean_net_ci97p5": [
+      -18.511888888888887,
+      36.372152777777835
+    ],
+    "control_net_at_one_cent_worse": 9.07,
+    "control_return_pct": 17.760200977409667,
+    "mean_paired_net": -28.732222222222227,
+    "n": 9,
+    "paired_both_one_cent_worse": -28.754444444444445,
+    "paired_ci97p5": [
+      -78.98811111111111,
+      26.225944444444533
+    ],
+    "worse_candidate_minus_unstressed_control": -29.738888888888887
+  },
+  "fractional_grades": [],
+  "n_events": 67,
+  "official_exchange_expiration_differences": [],
+  "official_exchange_grade_differences": [],
+  "official_first_print_events": 66,
+  "quoted": {
+    "candidate_mean_net": -10.367999999999999,
+    "candidate_mean_net_ci97p5": [
+      -43.559112500000005,
+      23.84111250000001
+    ],
+    "candidate_net_at_one_cent_worse": -11.376000000000001,
+    "candidate_return_pct": -20.584498094027953,
+    "control_mean_net": 2.194,
+    "control_mean_net_ci97p5": [
+      -28.462162500000005,
+      31.200762500000103
+    ],
+    "control_net_at_one_cent_worse": 1.2099999999999997,
+    "control_return_pct": 3.7954537591253508,
+    "mean_paired_net": -12.562000000000003,
+    "n": 10,
+    "paired_both_one_cent_worse": -12.586,
+    "paired_ci97p5": [
+      -69.151,
+      47.25116250000007
+    ],
+    "worse_candidate_minus_unstressed_control": -13.57
+  },
+  "source_labels": {
+    "dated DOL advance print and same-day ALFRED agree": 66,
+    "no target-date publication during funding lapse": 1
+  },
+  "tape_complete": 10,
+  "tape_prints": 0,
+  "verified_fee_subset": {
+    "candidate_mean_net": 22.99666666666667,
+    "candidate_mean_net_ci97p5": [
+      -41.68,
+      64.42
+    ],
+    "candidate_net_at_one_cent_worse": 21.98333333333333,
+    "candidate_return_pct": 52.66010228226854,
+    "control_mean_net": -0.8233333333333329,
+    "control_mean_net_ci97p5": [
+      -68.55,
+      46.25
+    ],
+    "control_net_at_one_cent_worse": -1.8000000000000007,
+    "control_return_pct": -1.219933817355657,
+    "mean_paired_net": 23.820000000000004,
+    "n": 3,
+    "paired_both_one_cent_worse": 23.78333333333333,
+    "paired_ci97p5": [
+      -61.51,
+      132.97
+    ],
+    "worse_candidate_minus_unstressed_control": 22.806666666666665
+  }
+}

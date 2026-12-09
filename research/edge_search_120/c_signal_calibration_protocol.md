@@ -1,0 +1,5 @@
+# Recorded decision quotes for the October ETH calibration
+
+Frozen December 8 at 01:43 UTC before opening the BTC book sample. This extends the October 25 no-outcome execution calibration to both assets at C2 decision time. The earlier comparison had already inspected ETH arrival quotes and identified six archive control decisions and zero archive signals that day.
+
+For each of the 24 specified HH:30 UTC quarter-hour arrivals, compare each asset's exact-minute official bid/ask with the last book received at or before the instants seven and six minutes before expiry. Require a receipt age within two seconds, interior uncrossed prices, and at least one displayed contract on each relevant inside quote. Compute the published C2 control side and threshold using the recorded books without tuning. Report matched quote counts, median/max absolute midpoint error in cents, and agreement of the control and candidate flags. Supply the event and quote ledger, including missing observation reasons. Do not inspect returns. Use the same Kalshi Eye revision as the previous calibration.

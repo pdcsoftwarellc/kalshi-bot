@@ -1,0 +1,24 @@
+{
+  "closed_fixture_terms": 10,
+  "collector_sha256": "3bc7dfbd1f19ee3e4de665c66bae10c34a49a1fe2b5af82148f527833410a418",
+  "fixture_sha256": "fce35c8beafec58f9f756d80db3c94bec8eb6ffa77be2ed815f786e05633b77e",
+  "hourly_job": "com.kalshibot.research-edge-checkpoints",
+  "initial_scope": {
+    "account_states": {
+      "executed": 11,
+      "resting": 11
+    },
+    "completed_terms": 0,
+    "public_gets": 0,
+    "registered_terms": 22
+  },
+  "launchctl_loaded": true,
+  "observed_utc": "2026-12-08T20:18:37.024128+00:00",
+  "offline_acquisition_test": "Archived cutoff, ticker, bounded tape, series and fee requests independently replayed for Toll Brothers CUST; deleting an earlier trade ID fails the validation.",
+  "plist": "/Users/hyperionpett/Library/LaunchAgents/com.kalshibot.research-edge-checkpoints.plist",
+  "production_output": "/Users/hyperionpett/code/kalshi-bot/research/results/edge-forward/mention-accepted-followthrough",
+  "registration_sha256": "8892cc15a658de4a7ef04b4917588e998a5330e7485e98bdf517c88edc219288",
+  "report_runtime": "/Users/hyperionpett/code/kalshi-bot/data/raw/edge-forward-report/report_checkpoints.py",
+  "run_interval_seconds": 3600,
+  "status_replay_agrees": true
+}

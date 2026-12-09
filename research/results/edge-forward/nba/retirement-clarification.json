@@ -1,0 +1,104 @@
+{
+  "captured_utc": "2026-12-08T19:08:45.307889+00:00",
+  "initial_receipts_retained": [
+    {
+      "id": 1,
+      "sha256": "f97098ec15aa2981bf87126400cf508e620f83d555ccf7b7a0873bdfbdc8ffc0"
+    },
+    {
+      "id": 2,
+      "sha256": "bfdf63fcd8c71ae7308daddc2065c25b006ddf6d5cbcf7bde0af032df0dbd7bc"
+    },
+    {
+      "id": 3,
+      "sha256": "6780c8eb7edbb5e1ca3b15166f17cef054befacb2cc8f4bc479c54074a9a2c18"
+    },
+    {
+      "id": 4,
+      "sha256": "4d755a11d76cd85bec7a4758a2d226815fd2a935a5563dbafae35ee9d373da45"
+    },
+    {
+      "id": 5,
+      "sha256": "9b5ad223a2071ca948c9995bdd501e3681f4e35063090cbb9be37be767de0a9a"
+    },
+    {
+      "id": 6,
+      "sha256": "2f26e808c3a7a037a1944731f0a14b8438a4ff7b9d9a0b10570ae17ffda395d3"
+    },
+    {
+      "id": 7,
+      "sha256": "8cc0180c01d146973f473696197379e68ecbf081f0b48eb17a3f579645a646e6"
+    }
+  ],
+  "raw_replay": {
+    "arrival_books_rebuilt_from_raw": 0,
+    "boards_rebuilt_from_raw": 1,
+    "decision_fee_versions_checked": 0,
+    "decisions_reproduced": 0,
+    "event_rows": 20,
+    "payouts_checked_against_raw": 0,
+    "raw_hashes_verified": 7,
+    "sqlite_integrity": "ok"
+  },
+  "registration_amendment": {
+    "cohort_start": 1796756383.528844,
+    "current": "c88f6c492b7a9ea018415cecd372c2b6af5541758393d5eb27cfa16ed83efc49",
+    "previous": "7f1c2838b070774b2e76b1c3b2d34de8241334eafab792bc872f6a94b3f762eb",
+    "reason": "Clarified retirement at zero executable candidate asks, preserving unobserved arrivals.",
+    "recorded_utc": "2026-12-08T19:08:28.816Z",
+    "scheduled_games": 20
+  },
+  "runtime": "/Users/hyperionpett/Library/Application Support/kalshi-bot/edge-forward-nba/runtime/c125fc09930e3b077212",
+  "service_state": [
+    "state = running",
+    "pid = 35889"
+  ],
+  "startup_probe_sha256": "e7cc976105edb704acc10ab9fc8bcdbef3fada3003b3b569f4c8368064a2f76e",
+  "status": {
+    "candidate_direct_ask_observations": 0,
+    "checkpoint_reached": false,
+    "checkpoint_utc": null,
+    "collection_complete": false,
+    "decisions_observed": 0,
+    "direct_book_priceable_games": 0,
+    "fixture_dates": 0,
+    "last_heartbeat_utc": "2026-12-08T19:08:43.922Z",
+    "last_schedule_utc": "2026-12-08T19:04:45.062Z",
+    "matched_control_games": 0,
+    "next_decision_events": [
+      "KXNBAPTS-26DEC08BOSATL"
+    ],
+    "next_decision_utc": "2026-12-08T23:30:00.000Z",
+    "pending_arrivals": 0,
+    "pending_settlements": 0,
+    "priceable_fixture_dates": [],
+    "priceable_games": 0,
+    "public_requests": 7,
+    "read_only": true,
+    "reasons": {},
+    "recent_incidents": [],
+    "scheduled_games": 20,
+    "selected_games": 0,
+    "started_utc": "2026-12-08T18:59:43.528Z",
+    "study": "NBA points ladder forward v1",
+    "target_dates": 10,
+    "target_games": 30,
+    "unscored_startup_probe": {
+      "complete": true,
+      "counted": false,
+      "event": "KXNBAPTS-26DEC08BOSATL",
+      "listed": 59,
+      "one_lot_at_best": 59,
+      "received_books": 59,
+      "requests": [
+        5,
+        6
+      ],
+      "sample_utc": "2026-12-08T18:59:46.082Z",
+      "scheduled_decision_utc": "2026-12-08T23:30:00.000Z",
+      "two_sided": 59
+    },
+    "updated_utc": "2026-12-08T19:08:43.924Z"
+  },
+  "targeted_tests_passed": 12
+}

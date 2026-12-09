@@ -1,0 +1,11 @@
+# Initial jobless claims market inventory
+
+The 67 eligible event dates run from June 12, 2025 through December 3, 2026. All 666 listed markets had opened before the decision at 10 a.m. Eastern on the calendar day preceding the event ticker date. The catalog’s next event was December 10, beyond the December 7 cutoff. [Market descriptors](markets.json) · [Coverage by event and written rule](markets-coverage.json)
+
+Kalshi reported an October 9, 2026 00:00 UTC market-settlement cutoff. The historical tier supplied 59 event boards and the current tier supplied eight. Each series-wide route returned one complete page. A separate enumeration by event ticker reproduced all 67 boards and all 666 contract descriptors, including four owned event responses. There were zero missing or extra contracts, changed descriptors, or unresolved boards. [Cutoff receipt](markets-cutoff.json) · [Request manifest](markets-requests.json) · [Inventory before backfill](markets-initial-inventory.json)
+
+All 666 individual rules use an inclusive lower threshold, with values from 100,000 to 300,000 claims. All native strikes, ticker suffixes, and YES subtitles agree with the parsed rules. The eleven December 3, 2026 rules explicitly say “seasonally adjusted.” The current official series document specifies the first seasonally adjusted Department of Labor release for a reporting week ending Saturday. The document was retrieved December 8, 2026. Earlier versions of the series document are unverified. [Official JOBLESS terms](https://assets.kalshi.com/contract_terms/JOBLESS.pdf)
+
+June 12, 2025 was the sole event with mixed written target dates. The 100,000 contract and event header both say Thursday, June 12, which conflicts with the series document. The 150,000, 200,000, 250,000 and 300,000 contracts each explicitly say Saturday, June 7. Discarding them solely because of the header would flag four otherwise consistent terms. The other 66 events showed no target-date discrepancy. [Independent audit and individual exceptions](markets-coverage.json)
+
+From the canonical checkout, verify the saved boards offline with `.venv/bin/python -m research.next_edges.claims_markets verify`. The SHA-256 of `markets.json` is `f549bdeea2e1f8ab21266485015264e43a62cf66fa8e09f9c9535cc5e82509b9`. Content-addressed raw receipts live under `data/raw/claims-coverage-v1/markets/`.

@@ -1,0 +1,36 @@
+{
+  "beyond_own_prior_window": [],
+  "note": "Masks only 32 original tickers; query families from prior, non-prospective mention and original-closeout studies. Duplicate raw responses may overlap.",
+  "source_families": {
+    "edge-forward-mentions-audit": {
+      "files": 267
+    },
+    "edge-public-2026-12-07": {
+      "files": 442,
+      "last_matching_utc": "2026-12-07T23:43:34.088755+00:00",
+      "matching_print_rows": 262
+    },
+    "edge-search-120-mention-accepted": {
+      "files": 34,
+      "last_matching_utc": "2026-12-08T01:37:50.484375+00:00",
+      "matching_print_rows": 322
+    },
+    "edge-search-120-mention-extension": {
+      "files": 23,
+      "last_matching_utc": "2026-12-08T00:45:27.749859+00:00",
+      "matching_print_rows": 8
+    },
+    "edge-search-120-original-closeout": {
+      "files": 10
+    },
+    "edge-search-120-original-closeout-final": {
+      "files": 10
+    },
+    "edge-search-mention-exit": {
+      "files": 231
+    },
+    "edge-search-mention-quantity": {
+      "files": 5
+    }
+  }
+}

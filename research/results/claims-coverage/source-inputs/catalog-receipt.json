@@ -1,0 +1,7 @@
+{
+  "http_date": "Tue, 08 Dec 2026 21:31:51 GMT",
+  "received": 1796765511.2132218,
+  "sent": 1796765511.081274,
+  "sha256": "f58bb2def3a5488194a25db31392b0ef9ef2c07eb5ce55027cb7d96a638a2efe",
+  "url": "https://external-api.kalshi.com/trade-api/v2/events?series_ticker=KXJOBLESSCLAIMS&limit=200&with_nested_markets=false"
+}

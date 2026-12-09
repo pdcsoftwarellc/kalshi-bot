@@ -1,0 +1,17 @@
+{
+  "arrival": {},
+  "arrival_after_decision_seconds": null,
+  "decision": {},
+  "edition": {
+    "clock": "2026-12-08T20:20:00.000Z",
+    "state": "missing edition"
+  },
+  "eligible_for_pilot": false,
+  "identifiable_first_crossing": null,
+  "market": null,
+  "operating_day": "2026-12-08",
+  "prior_missing_editions": 13,
+  "receipts": [],
+  "scheduled_utc": "2026-12-08T20:20:00+00:00",
+  "source_delay_seconds": null
+}

@@ -1,0 +1,4 @@
+advantage,archive_decision_status,archive_trigger,arrival_ask,arrival_lag,candidate_display_net,cap,close,control_direct_cost,control_display_net,corroborated,direct_decision_status,direct_trigger,displayed,max_lag_seconds,observation,side,size,ticker
+-12.06,selected,False,76.0,0.11873102188110352,0.0,72.0,1796695200,0.0,0.0,False,selected,False,False,0.10224413871765137,C1-0200,no,1.0,KXBTCD-26DEC0721-T46899.99
+,initial_price_outside,,,,,,1796693400,,,,initial_price_outside,,,0.10495400428771973,C2-0130,,,
+,initial_price_outside,,,,,,1796697000,,,,initial_price_outside,,,0.11959099769592285,C2-0230,,,

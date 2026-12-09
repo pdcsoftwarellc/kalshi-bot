@@ -1,0 +1,22 @@
+{
+  "canonical_results": "/Users/hyperionpett/code/kalshi-bot/research/results/edge-forward/mentions-forward",
+  "interval_seconds": 900,
+  "label": "com.kalshibot.research-mentions-forward",
+  "launchd_target": "gui/501/com.kalshibot.research-mentions-forward",
+  "plist": "/Users/hyperionpett/Library/LaunchAgents/com.kalshibot.research-mentions-forward.plist",
+  "plist_sha256": "754f4b2ccca76a8109d2c8ea5ecba235731eeca3b4605adfd95c0b4085a6f600",
+  "runtime": "/Users/hyperionpett/code/kalshi-bot/data/raw/edge-forward-mentions-runtime",
+  "runtime_hashes": {
+    "research/edge_discovery/replay.py": "c7cf4652280b8ef8bb1416745eb89c6c768d0cb67067ffae418006fa287f0309",
+    "research/edge_discovery/rules.py": "55b0164505f50ff44e42f3c586eb4ac67ef97593871651402ef45c2febc7ad90",
+    "research/edge_forward/mentions_forward.py": "447a9d67cb2b832e5768f398cbecbe56d4902dc40c879ec347c21cb68806f2cf",
+    "research/edge_forward/mentions_forward_public.py": "7ed368d409e80694469683dcebd22ea32226cbbb2c598cfa20cc2e10ba64a385"
+  },
+  "source_hashes": {
+    "research/edge_discovery/inventory.py": "56aa83b1e2252310f135199e158d6220b0c135869ab44129c38139b2735d8a7a",
+    "research/edge_discovery/replay.py": "54f03a8e9b4dc9925439d8b7d267de423b1fc3fc60bcfd234e42cbc533cd59e4",
+    "research/edge_discovery/rules.py": "ca6875cc2d4f5bc16193ebb2ce1860f8fabf4145ee53574fe7709f3c99f52555",
+    "research/edge_forward/mentions_forward.py": "447a9d67cb2b832e5768f398cbecbe56d4902dc40c879ec347c21cb68806f2cf",
+    "research/edge_forward/mentions_forward_public.py": "7ed368d409e80694469683dcebd22ea32226cbbb2c598cfa20cc2e10ba64a385"
+  }
+}

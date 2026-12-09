@@ -1,0 +1,1369 @@
+{
+  "all_collected": {
+    "active_two_sided": {
+      "arrival": {
+        "best_examples": [
+          {
+            "game": "26NOV27MEMMIN",
+            "player": "Trey Lyles",
+            "points": "KXNBAPTS-26NOV27MEMMIN-MINTLYLES41-10",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "12.0",
+              "points_bid": "11.0",
+              "points_fee": "0.74",
+              "saving": "82.60",
+              "three_ask": "95.0",
+              "three_bid": "5.0",
+              "three_fee": "0.34",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV27MEMMIN-MINTLYLES41-3"
+          },
+          {
+            "game": "26NOV27MEMMIN",
+            "player": "Kris Murray",
+            "points": "KXNBAPTS-26NOV27MEMMIN-MEMKMURRAY24-10",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "6.0",
+              "points_bid": "3.0",
+              "points_fee": "0.40",
+              "saving": "81.40",
+              "three_ask": "87.0",
+              "three_bid": "2.0",
+              "three_fee": "0.80",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV27MEMMIN-MEMKMURRAY24-2"
+          },
+          {
+            "game": "26NOV29LALMEM",
+            "player": "Kris Murray",
+            "points": "KXNBAPTS-26NOV29LALMEM-MEMKMURRAY24-15",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "7.0",
+              "points_bid": "5.0",
+              "points_fee": "0.46",
+              "saving": "81.28",
+              "three_ask": "88.0",
+              "three_bid": "2.0",
+              "three_fee": "0.74",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV29LALMEM-MEMKMURRAY24-3"
+          }
+        ],
+        "quoted_games": 101,
+        "quoted_pairs": 2423,
+        "signal_games": 79,
+        "signals": 330
+      },
+      "decision": {
+        "best_examples": [
+          {
+            "game": "26NOV29LALMEM",
+            "player": "Kris Murray",
+            "points": "KXNBAPTS-26NOV29LALMEM-MEMKMURRAY24-15",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "8.0",
+              "points_bid": "2.0",
+              "points_fee": "0.52",
+              "saving": "81.17",
+              "three_ask": "89.0",
+              "three_bid": "2.0",
+              "three_fee": "0.69",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV29LALMEM-MEMKMURRAY24-3"
+          },
+          {
+            "game": "26NOV28PHIHOU",
+            "player": "Jabari Walker",
+            "points": "KXNBAPTS-26NOV28PHIHOU-PHIJWALKER33-15",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "9.0",
+              "points_bid": "1.0",
+              "points_fee": "0.58",
+              "saving": "81.05",
+              "three_ask": "90.0",
+              "three_bid": "1.0",
+              "three_fee": "0.63",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV28PHIHOU-PHIJWALKER33-3"
+          },
+          {
+            "game": "26DEC02BKNOKC",
+            "player": "Bennett Stirtz",
+            "points": "KXNBAPTS-26DEC02BKNOKC-OKCBSTIRTZ14-10",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "7.0",
+              "points_bid": "6.0",
+              "points_fee": "0.46",
+              "saving": "77.49",
+              "three_ask": "84.0",
+              "three_bid": "1.0",
+              "three_fee": "0.95",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26DEC02BKNOKC-OKCBSTIRTZ14-3"
+          }
+        ],
+        "quoted_games": 101,
+        "quoted_pairs": 3296,
+        "signal_games": 90,
+        "signals": 457
+      },
+      "picks_at_decision": 90,
+      "same_pair_repeat_any": 229,
+      "same_selected_repeat": 46
+    },
+    "both_candles_by_time": {
+      "arrival": 4863,
+      "decision": 5681
+    },
+    "game_denominator": 101,
+    "rows": 6075,
+    "settlements": {
+      "any_fractional": 0,
+      "both_0": 3983,
+      "both_100": 314,
+      "equal": 4297,
+      "graded": 6075,
+      "points_greater": 1778
+    },
+    "two_sided_including_stationary": {
+      "arrival": {
+        "best_examples": [
+          {
+            "game": "26NOV27MEMMIN",
+            "player": "Trey Lyles",
+            "points": "KXNBAPTS-26NOV27MEMMIN-MINTLYLES41-10",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "12.0",
+              "points_bid": "11.0",
+              "points_fee": "0.74",
+              "saving": "82.60",
+              "three_ask": "95.0",
+              "three_bid": "5.0",
+              "three_fee": "0.34",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV27MEMMIN-MINTLYLES41-3"
+          },
+          {
+            "game": "26NOV27MEMMIN",
+            "player": "Kris Murray",
+            "points": "KXNBAPTS-26NOV27MEMMIN-MEMKMURRAY24-10",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "6.0",
+              "points_bid": "3.0",
+              "points_fee": "0.40",
+              "saving": "81.40",
+              "three_ask": "87.0",
+              "three_bid": "2.0",
+              "three_fee": "0.80",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV27MEMMIN-MEMKMURRAY24-2"
+          },
+          {
+            "game": "26NOV29LALMEM",
+            "player": "Kris Murray",
+            "points": "KXNBAPTS-26NOV29LALMEM-MEMKMURRAY24-15",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "7.0",
+              "points_bid": "5.0",
+              "points_fee": "0.46",
+              "saving": "81.28",
+              "three_ask": "88.0",
+              "three_bid": "2.0",
+              "three_fee": "0.74",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV29LALMEM-MEMKMURRAY24-3"
+          }
+        ],
+        "quoted_games": 101,
+        "quoted_pairs": 3121,
+        "signal_games": 84,
+        "signals": 371
+      },
+      "decision": {
+        "best_examples": [
+          {
+            "game": "26NOV29LALMEM",
+            "player": "Kris Murray",
+            "points": "KXNBAPTS-26NOV29LALMEM-MEMKMURRAY24-15",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "8.0",
+              "points_bid": "2.0",
+              "points_fee": "0.52",
+              "saving": "81.17",
+              "three_ask": "89.0",
+              "three_bid": "2.0",
+              "three_fee": "0.69",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV29LALMEM-MEMKMURRAY24-3"
+          },
+          {
+            "game": "26NOV28PHIHOU",
+            "player": "Jabari Walker",
+            "points": "KXNBAPTS-26NOV28PHIHOU-PHIJWALKER33-15",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "9.0",
+              "points_bid": "1.0",
+              "points_fee": "0.58",
+              "saving": "81.05",
+              "three_ask": "90.0",
+              "three_bid": "1.0",
+              "three_fee": "0.63",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV28PHIHOU-PHIJWALKER33-3"
+          },
+          {
+            "game": "26DEC02BKNOKC",
+            "player": "Bennett Stirtz",
+            "points": "KXNBAPTS-26DEC02BKNOKC-OKCBSTIRTZ14-10",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "7.0",
+              "points_bid": "6.0",
+              "points_fee": "0.46",
+              "saving": "77.49",
+              "three_ask": "84.0",
+              "three_bid": "1.0",
+              "three_fee": "0.95",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26DEC02BKNOKC-OKCBSTIRTZ14-3"
+          }
+        ],
+        "quoted_games": 101,
+        "quoted_pairs": 3445,
+        "signal_games": 92,
+        "signals": 471
+      },
+      "picks_at_decision": 92,
+      "same_pair_repeat_any": 275,
+      "same_selected_repeat": 58
+    },
+    "unquoted_bid_diagnostic": {
+      "arrival": {
+        "extra_signals_relative_to_all_two_sided": 541,
+        "signals_missing_bid_only_with_both_arms_moving": 470,
+        "signals_missing_or_zero_bid": 541,
+        "valid_asks_without_valid_bids": 1735
+      },
+      "decision": {
+        "extra_signals_relative_to_all_two_sided": 765,
+        "signals_missing_bid_only_with_both_arms_moving": 748,
+        "signals_missing_or_zero_bid": 765,
+        "valid_asks_without_valid_bids": 2232
+      }
+    },
+    "valid_asks_only": {
+      "arrival": {
+        "best_examples": [
+          {
+            "game": "26NOV29MIACLE",
+            "player": "Jarrett Allen",
+            "points": "KXNBAPTS-26NOV29MIACLE-CLEJALLEN31-25",
+            "quote": {
+              "active_two_sided": false,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "3.0",
+              "points_bid": "2.0",
+              "points_fee": "0.21",
+              "saving": "94.93",
+              "three_ask": "98.0",
+              "three_bid": "0.0",
+              "three_fee": "0.14",
+              "two_sided_including_stationary": false,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV29MIACLE-CLEJALLEN31-4"
+          },
+          {
+            "game": "26DEC02ORLDAL",
+            "player": "Daniel Gafford",
+            "points": "KXNBAPTS-26DEC02ORLDAL-DALDGAFFORD21-10",
+            "quote": {
+              "active_two_sided": false,
+              "both_candles": true,
+              "both_motion": false,
+              "points_ask": "4.0",
+              "points_bid": "2.0",
+              "points_fee": "0.27",
+              "saving": "94.80",
+              "three_ask": "99.0",
+              "three_bid": "0.0",
+              "three_fee": "0.07",
+              "two_sided_including_stationary": false,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26DEC02ORLDAL-DALDGAFFORD21-3"
+          },
+          {
+            "game": "26DEC02ORLDAL",
+            "player": "Daniel Gafford",
+            "points": "KXNBAPTS-26DEC02ORLDAL-DALDGAFFORD21-10",
+            "quote": {
+              "active_two_sided": false,
+              "both_candles": true,
+              "both_motion": false,
+              "points_ask": "4.0",
+              "points_bid": "2.0",
+              "points_fee": "0.27",
+              "saving": "94.80",
+              "three_ask": "99.0",
+              "three_bid": "0.0",
+              "three_fee": "0.07",
+              "two_sided_including_stationary": false,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26DEC02ORLDAL-DALDGAFFORD21-5"
+          }
+        ],
+        "quoted_games": 101,
+        "quoted_pairs": 4856,
+        "signal_games": 93,
+        "signals": 912
+      },
+      "decision": {
+        "best_examples": [
+          {
+            "game": "26NOV29MIACLE",
+            "player": "Jarrett Allen",
+            "points": "KXNBAPTS-26NOV29MIACLE-CLEJALLEN31-25",
+            "quote": {
+              "active_two_sided": false,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "3.0",
+              "points_bid": "2.0",
+              "points_fee": "0.21",
+              "saving": "94.00",
+              "three_ask": "97.0",
+              "three_bid": "0.0",
+              "three_fee": "0.21",
+              "two_sided_including_stationary": false,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV29MIACLE-CLEJALLEN31-4"
+          },
+          {
+            "game": "26NOV28INDCHI",
+            "player": "T.J. McConnell",
+            "points": "KXNBAPTS-26NOV28INDCHI-INDTMCCONNELL9-15",
+            "quote": {
+              "active_two_sided": false,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "9.0",
+              "points_bid": "3.0",
+              "points_fee": "0.58",
+              "saving": "89.49",
+              "three_ask": "99.0",
+              "three_bid": "0.0",
+              "three_fee": "0.07",
+              "two_sided_including_stationary": false,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV28INDCHI-INDTMCCONNELL9-3"
+          },
+          {
+            "game": "26DEC02DENPHI",
+            "player": "Jabari Walker",
+            "points": "KXNBAPTS-26DEC02DENPHI-PHIJWALKER33-20",
+            "quote": {
+              "active_two_sided": false,
+              "both_candles": true,
+              "both_motion": false,
+              "points_ask": "1.0",
+              "points_bid": "0.0",
+              "points_fee": "0.07",
+              "saving": "88.62",
+              "three_ask": "89.0",
+              "three_bid": "0.0",
+              "three_fee": "0.69",
+              "two_sided_including_stationary": false,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26DEC02DENPHI-PHIJWALKER33-5"
+          }
+        ],
+        "quoted_games": 101,
+        "quoted_pairs": 5677,
+        "signal_games": 99,
+        "signals": 1236
+      },
+      "picks_at_decision": 99,
+      "same_pair_repeat_any": 748,
+      "same_selected_repeat": 58
+    }
+  },
+  "excluded_pairs": 12,
+  "non_strict_open_sensitivity": {
+    "active_two_sided": {
+      "arrival": {
+        "best_examples": [
+          {
+            "game": "26NOV27MEMMIN",
+            "player": "Trey Lyles",
+            "points": "KXNBAPTS-26NOV27MEMMIN-MINTLYLES41-10",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "12.0",
+              "points_bid": "11.0",
+              "points_fee": "0.74",
+              "saving": "82.60",
+              "three_ask": "95.0",
+              "three_bid": "5.0",
+              "three_fee": "0.34",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV27MEMMIN-MINTLYLES41-3"
+          },
+          {
+            "game": "26NOV27MEMMIN",
+            "player": "Kris Murray",
+            "points": "KXNBAPTS-26NOV27MEMMIN-MEMKMURRAY24-10",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "6.0",
+              "points_bid": "3.0",
+              "points_fee": "0.40",
+              "saving": "81.40",
+              "three_ask": "87.0",
+              "three_bid": "2.0",
+              "three_fee": "0.80",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV27MEMMIN-MEMKMURRAY24-2"
+          },
+          {
+            "game": "26NOV29LALMEM",
+            "player": "Kris Murray",
+            "points": "KXNBAPTS-26NOV29LALMEM-MEMKMURRAY24-15",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "7.0",
+              "points_bid": "5.0",
+              "points_fee": "0.46",
+              "saving": "81.28",
+              "three_ask": "88.0",
+              "three_bid": "2.0",
+              "three_fee": "0.74",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV29LALMEM-MEMKMURRAY24-3"
+          }
+        ],
+        "quoted_games": 101,
+        "quoted_pairs": 2420,
+        "signal_games": 79,
+        "signals": 328
+      },
+      "decision": {
+        "best_examples": [
+          {
+            "game": "26NOV29LALMEM",
+            "player": "Kris Murray",
+            "points": "KXNBAPTS-26NOV29LALMEM-MEMKMURRAY24-15",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "8.0",
+              "points_bid": "2.0",
+              "points_fee": "0.52",
+              "saving": "81.17",
+              "three_ask": "89.0",
+              "three_bid": "2.0",
+              "three_fee": "0.69",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV29LALMEM-MEMKMURRAY24-3"
+          },
+          {
+            "game": "26NOV28PHIHOU",
+            "player": "Jabari Walker",
+            "points": "KXNBAPTS-26NOV28PHIHOU-PHIJWALKER33-15",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "9.0",
+              "points_bid": "1.0",
+              "points_fee": "0.58",
+              "saving": "81.05",
+              "three_ask": "90.0",
+              "three_bid": "1.0",
+              "three_fee": "0.63",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV28PHIHOU-PHIJWALKER33-3"
+          },
+          {
+            "game": "26DEC02BKNOKC",
+            "player": "Bennett Stirtz",
+            "points": "KXNBAPTS-26DEC02BKNOKC-OKCBSTIRTZ14-10",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "7.0",
+              "points_bid": "6.0",
+              "points_fee": "0.46",
+              "saving": "77.49",
+              "three_ask": "84.0",
+              "three_bid": "1.0",
+              "three_fee": "0.95",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26DEC02BKNOKC-OKCBSTIRTZ14-3"
+          }
+        ],
+        "quoted_games": 101,
+        "quoted_pairs": 3290,
+        "signal_games": 90,
+        "signals": 455
+      },
+      "picks_at_decision": 90,
+      "same_pair_repeat_any": 227,
+      "same_selected_repeat": 46
+    },
+    "both_candles_by_time": {
+      "arrival": 4854,
+      "decision": 5672
+    },
+    "game_denominator": 101,
+    "rows": 6066,
+    "settlements": {
+      "any_fractional": 0,
+      "both_0": 3978,
+      "both_100": 313,
+      "equal": 4291,
+      "graded": 6066,
+      "points_greater": 1775
+    },
+    "two_sided_including_stationary": {
+      "arrival": {
+        "best_examples": [
+          {
+            "game": "26NOV27MEMMIN",
+            "player": "Trey Lyles",
+            "points": "KXNBAPTS-26NOV27MEMMIN-MINTLYLES41-10",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "12.0",
+              "points_bid": "11.0",
+              "points_fee": "0.74",
+              "saving": "82.60",
+              "three_ask": "95.0",
+              "three_bid": "5.0",
+              "three_fee": "0.34",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV27MEMMIN-MINTLYLES41-3"
+          },
+          {
+            "game": "26NOV27MEMMIN",
+            "player": "Kris Murray",
+            "points": "KXNBAPTS-26NOV27MEMMIN-MEMKMURRAY24-10",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "6.0",
+              "points_bid": "3.0",
+              "points_fee": "0.40",
+              "saving": "81.40",
+              "three_ask": "87.0",
+              "three_bid": "2.0",
+              "three_fee": "0.80",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV27MEMMIN-MEMKMURRAY24-2"
+          },
+          {
+            "game": "26NOV29LALMEM",
+            "player": "Kris Murray",
+            "points": "KXNBAPTS-26NOV29LALMEM-MEMKMURRAY24-15",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "7.0",
+              "points_bid": "5.0",
+              "points_fee": "0.46",
+              "saving": "81.28",
+              "three_ask": "88.0",
+              "three_bid": "2.0",
+              "three_fee": "0.74",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV29LALMEM-MEMKMURRAY24-3"
+          }
+        ],
+        "quoted_games": 101,
+        "quoted_pairs": 3115,
+        "signal_games": 84,
+        "signals": 369
+      },
+      "decision": {
+        "best_examples": [
+          {
+            "game": "26NOV29LALMEM",
+            "player": "Kris Murray",
+            "points": "KXNBAPTS-26NOV29LALMEM-MEMKMURRAY24-15",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "8.0",
+              "points_bid": "2.0",
+              "points_fee": "0.52",
+              "saving": "81.17",
+              "three_ask": "89.0",
+              "three_bid": "2.0",
+              "three_fee": "0.69",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV29LALMEM-MEMKMURRAY24-3"
+          },
+          {
+            "game": "26NOV28PHIHOU",
+            "player": "Jabari Walker",
+            "points": "KXNBAPTS-26NOV28PHIHOU-PHIJWALKER33-15",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "9.0",
+              "points_bid": "1.0",
+              "points_fee": "0.58",
+              "saving": "81.05",
+              "three_ask": "90.0",
+              "three_bid": "1.0",
+              "three_fee": "0.63",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV28PHIHOU-PHIJWALKER33-3"
+          },
+          {
+            "game": "26DEC02BKNOKC",
+            "player": "Bennett Stirtz",
+            "points": "KXNBAPTS-26DEC02BKNOKC-OKCBSTIRTZ14-10",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "7.0",
+              "points_bid": "6.0",
+              "points_fee": "0.46",
+              "saving": "77.49",
+              "three_ask": "84.0",
+              "three_bid": "1.0",
+              "three_fee": "0.95",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26DEC02BKNOKC-OKCBSTIRTZ14-3"
+          }
+        ],
+        "quoted_games": 101,
+        "quoted_pairs": 3439,
+        "signal_games": 92,
+        "signals": 469
+      },
+      "picks_at_decision": 92,
+      "same_pair_repeat_any": 273,
+      "same_selected_repeat": 58
+    },
+    "unquoted_bid_diagnostic": {
+      "arrival": {
+        "extra_signals_relative_to_all_two_sided": 539,
+        "signals_missing_bid_only_with_both_arms_moving": 468,
+        "signals_missing_or_zero_bid": 539,
+        "valid_asks_without_valid_bids": 1732
+      },
+      "decision": {
+        "extra_signals_relative_to_all_two_sided": 763,
+        "signals_missing_bid_only_with_both_arms_moving": 746,
+        "signals_missing_or_zero_bid": 763,
+        "valid_asks_without_valid_bids": 2229
+      }
+    },
+    "valid_asks_only": {
+      "arrival": {
+        "best_examples": [
+          {
+            "game": "26NOV29MIACLE",
+            "player": "Jarrett Allen",
+            "points": "KXNBAPTS-26NOV29MIACLE-CLEJALLEN31-25",
+            "quote": {
+              "active_two_sided": false,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "3.0",
+              "points_bid": "2.0",
+              "points_fee": "0.21",
+              "saving": "94.93",
+              "three_ask": "98.0",
+              "three_bid": "0.0",
+              "three_fee": "0.14",
+              "two_sided_including_stationary": false,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV29MIACLE-CLEJALLEN31-4"
+          },
+          {
+            "game": "26DEC02ORLDAL",
+            "player": "Daniel Gafford",
+            "points": "KXNBAPTS-26DEC02ORLDAL-DALDGAFFORD21-10",
+            "quote": {
+              "active_two_sided": false,
+              "both_candles": true,
+              "both_motion": false,
+              "points_ask": "4.0",
+              "points_bid": "2.0",
+              "points_fee": "0.27",
+              "saving": "94.80",
+              "three_ask": "99.0",
+              "three_bid": "0.0",
+              "three_fee": "0.07",
+              "two_sided_including_stationary": false,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26DEC02ORLDAL-DALDGAFFORD21-3"
+          },
+          {
+            "game": "26DEC02ORLDAL",
+            "player": "Daniel Gafford",
+            "points": "KXNBAPTS-26DEC02ORLDAL-DALDGAFFORD21-10",
+            "quote": {
+              "active_two_sided": false,
+              "both_candles": true,
+              "both_motion": false,
+              "points_ask": "4.0",
+              "points_bid": "2.0",
+              "points_fee": "0.27",
+              "saving": "94.80",
+              "three_ask": "99.0",
+              "three_bid": "0.0",
+              "three_fee": "0.07",
+              "two_sided_including_stationary": false,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26DEC02ORLDAL-DALDGAFFORD21-5"
+          }
+        ],
+        "quoted_games": 101,
+        "quoted_pairs": 4847,
+        "signal_games": 93,
+        "signals": 908
+      },
+      "decision": {
+        "best_examples": [
+          {
+            "game": "26NOV29MIACLE",
+            "player": "Jarrett Allen",
+            "points": "KXNBAPTS-26NOV29MIACLE-CLEJALLEN31-25",
+            "quote": {
+              "active_two_sided": false,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "3.0",
+              "points_bid": "2.0",
+              "points_fee": "0.21",
+              "saving": "94.00",
+              "three_ask": "97.0",
+              "three_bid": "0.0",
+              "three_fee": "0.21",
+              "two_sided_including_stationary": false,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV29MIACLE-CLEJALLEN31-4"
+          },
+          {
+            "game": "26NOV28INDCHI",
+            "player": "T.J. McConnell",
+            "points": "KXNBAPTS-26NOV28INDCHI-INDTMCCONNELL9-15",
+            "quote": {
+              "active_two_sided": false,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "9.0",
+              "points_bid": "3.0",
+              "points_fee": "0.58",
+              "saving": "89.49",
+              "three_ask": "99.0",
+              "three_bid": "0.0",
+              "three_fee": "0.07",
+              "two_sided_including_stationary": false,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV28INDCHI-INDTMCCONNELL9-3"
+          },
+          {
+            "game": "26DEC02DENPHI",
+            "player": "Jabari Walker",
+            "points": "KXNBAPTS-26DEC02DENPHI-PHIJWALKER33-20",
+            "quote": {
+              "active_two_sided": false,
+              "both_candles": true,
+              "both_motion": false,
+              "points_ask": "1.0",
+              "points_bid": "0.0",
+              "points_fee": "0.07",
+              "saving": "88.62",
+              "three_ask": "89.0",
+              "three_bid": "0.0",
+              "three_fee": "0.69",
+              "two_sided_including_stationary": false,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26DEC02DENPHI-PHIJWALKER33-5"
+          }
+        ],
+        "quoted_games": 101,
+        "quoted_pairs": 5668,
+        "signal_games": 99,
+        "signals": 1232
+      },
+      "picks_at_decision": 99,
+      "same_pair_repeat_any": 744,
+      "same_selected_repeat": 58
+    }
+  },
+  "primary": {
+    "active_two_sided": {
+      "arrival": {
+        "best_examples": [
+          {
+            "game": "26NOV27MEMMIN",
+            "player": "Trey Lyles",
+            "points": "KXNBAPTS-26NOV27MEMMIN-MINTLYLES41-10",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "12.0",
+              "points_bid": "11.0",
+              "points_fee": "0.74",
+              "saving": "82.60",
+              "three_ask": "95.0",
+              "three_bid": "5.0",
+              "three_fee": "0.34",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV27MEMMIN-MINTLYLES41-3"
+          },
+          {
+            "game": "26NOV27MEMMIN",
+            "player": "Kris Murray",
+            "points": "KXNBAPTS-26NOV27MEMMIN-MEMKMURRAY24-10",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "6.0",
+              "points_bid": "3.0",
+              "points_fee": "0.40",
+              "saving": "81.40",
+              "three_ask": "87.0",
+              "three_bid": "2.0",
+              "three_fee": "0.80",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV27MEMMIN-MEMKMURRAY24-2"
+          },
+          {
+            "game": "26NOV29LALMEM",
+            "player": "Kris Murray",
+            "points": "KXNBAPTS-26NOV29LALMEM-MEMKMURRAY24-15",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "7.0",
+              "points_bid": "5.0",
+              "points_fee": "0.46",
+              "saving": "81.28",
+              "three_ask": "88.0",
+              "three_bid": "2.0",
+              "three_fee": "0.74",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV29LALMEM-MEMKMURRAY24-3"
+          }
+        ],
+        "quoted_games": 101,
+        "quoted_pairs": 2419,
+        "signal_games": 79,
+        "signals": 328
+      },
+      "decision": {
+        "best_examples": [
+          {
+            "game": "26NOV29LALMEM",
+            "player": "Kris Murray",
+            "points": "KXNBAPTS-26NOV29LALMEM-MEMKMURRAY24-15",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "8.0",
+              "points_bid": "2.0",
+              "points_fee": "0.52",
+              "saving": "81.17",
+              "three_ask": "89.0",
+              "three_bid": "2.0",
+              "three_fee": "0.69",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV29LALMEM-MEMKMURRAY24-3"
+          },
+          {
+            "game": "26NOV28PHIHOU",
+            "player": "Jabari Walker",
+            "points": "KXNBAPTS-26NOV28PHIHOU-PHIJWALKER33-15",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "9.0",
+              "points_bid": "1.0",
+              "points_fee": "0.58",
+              "saving": "81.05",
+              "three_ask": "90.0",
+              "three_bid": "1.0",
+              "three_fee": "0.63",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV28PHIHOU-PHIJWALKER33-3"
+          },
+          {
+            "game": "26DEC02BKNOKC",
+            "player": "Bennett Stirtz",
+            "points": "KXNBAPTS-26DEC02BKNOKC-OKCBSTIRTZ14-10",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "7.0",
+              "points_bid": "6.0",
+              "points_fee": "0.46",
+              "saving": "77.49",
+              "three_ask": "84.0",
+              "three_bid": "1.0",
+              "three_fee": "0.95",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26DEC02BKNOKC-OKCBSTIRTZ14-3"
+          }
+        ],
+        "quoted_games": 101,
+        "quoted_pairs": 3290,
+        "signal_games": 90,
+        "signals": 455
+      },
+      "picks_at_decision": 90,
+      "same_pair_repeat_any": 227,
+      "same_selected_repeat": 46
+    },
+    "both_candles_by_time": {
+      "arrival": 4851,
+      "decision": 5672
+    },
+    "game_denominator": 101,
+    "rows": 6063,
+    "settlements": {
+      "any_fractional": 0,
+      "both_0": 3975,
+      "both_100": 313,
+      "equal": 4288,
+      "graded": 6063,
+      "points_greater": 1775
+    },
+    "two_sided_including_stationary": {
+      "arrival": {
+        "best_examples": [
+          {
+            "game": "26NOV27MEMMIN",
+            "player": "Trey Lyles",
+            "points": "KXNBAPTS-26NOV27MEMMIN-MINTLYLES41-10",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "12.0",
+              "points_bid": "11.0",
+              "points_fee": "0.74",
+              "saving": "82.60",
+              "three_ask": "95.0",
+              "three_bid": "5.0",
+              "three_fee": "0.34",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV27MEMMIN-MINTLYLES41-3"
+          },
+          {
+            "game": "26NOV27MEMMIN",
+            "player": "Kris Murray",
+            "points": "KXNBAPTS-26NOV27MEMMIN-MEMKMURRAY24-10",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "6.0",
+              "points_bid": "3.0",
+              "points_fee": "0.40",
+              "saving": "81.40",
+              "three_ask": "87.0",
+              "three_bid": "2.0",
+              "three_fee": "0.80",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV27MEMMIN-MEMKMURRAY24-2"
+          },
+          {
+            "game": "26NOV29LALMEM",
+            "player": "Kris Murray",
+            "points": "KXNBAPTS-26NOV29LALMEM-MEMKMURRAY24-15",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "7.0",
+              "points_bid": "5.0",
+              "points_fee": "0.46",
+              "saving": "81.28",
+              "three_ask": "88.0",
+              "three_bid": "2.0",
+              "three_fee": "0.74",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV29LALMEM-MEMKMURRAY24-3"
+          }
+        ],
+        "quoted_games": 101,
+        "quoted_pairs": 3114,
+        "signal_games": 84,
+        "signals": 369
+      },
+      "decision": {
+        "best_examples": [
+          {
+            "game": "26NOV29LALMEM",
+            "player": "Kris Murray",
+            "points": "KXNBAPTS-26NOV29LALMEM-MEMKMURRAY24-15",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "8.0",
+              "points_bid": "2.0",
+              "points_fee": "0.52",
+              "saving": "81.17",
+              "three_ask": "89.0",
+              "three_bid": "2.0",
+              "three_fee": "0.69",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV29LALMEM-MEMKMURRAY24-3"
+          },
+          {
+            "game": "26NOV28PHIHOU",
+            "player": "Jabari Walker",
+            "points": "KXNBAPTS-26NOV28PHIHOU-PHIJWALKER33-15",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "9.0",
+              "points_bid": "1.0",
+              "points_fee": "0.58",
+              "saving": "81.05",
+              "three_ask": "90.0",
+              "three_bid": "1.0",
+              "three_fee": "0.63",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV28PHIHOU-PHIJWALKER33-3"
+          },
+          {
+            "game": "26DEC02BKNOKC",
+            "player": "Bennett Stirtz",
+            "points": "KXNBAPTS-26DEC02BKNOKC-OKCBSTIRTZ14-10",
+            "quote": {
+              "active_two_sided": true,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "7.0",
+              "points_bid": "6.0",
+              "points_fee": "0.46",
+              "saving": "77.49",
+              "three_ask": "84.0",
+              "three_bid": "1.0",
+              "three_fee": "0.95",
+              "two_sided_including_stationary": true,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26DEC02BKNOKC-OKCBSTIRTZ14-3"
+          }
+        ],
+        "quoted_games": 101,
+        "quoted_pairs": 3439,
+        "signal_games": 92,
+        "signals": 469
+      },
+      "picks_at_decision": 92,
+      "same_pair_repeat_any": 273,
+      "same_selected_repeat": 58
+    },
+    "unquoted_bid_diagnostic": {
+      "arrival": {
+        "extra_signals_relative_to_all_two_sided": 539,
+        "signals_missing_bid_only_with_both_arms_moving": 468,
+        "signals_missing_or_zero_bid": 539,
+        "valid_asks_without_valid_bids": 1730
+      },
+      "decision": {
+        "extra_signals_relative_to_all_two_sided": 763,
+        "signals_missing_bid_only_with_both_arms_moving": 746,
+        "signals_missing_or_zero_bid": 763,
+        "valid_asks_without_valid_bids": 2229
+      }
+    },
+    "valid_asks_only": {
+      "arrival": {
+        "best_examples": [
+          {
+            "game": "26NOV29MIACLE",
+            "player": "Jarrett Allen",
+            "points": "KXNBAPTS-26NOV29MIACLE-CLEJALLEN31-25",
+            "quote": {
+              "active_two_sided": false,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "3.0",
+              "points_bid": "2.0",
+              "points_fee": "0.21",
+              "saving": "94.93",
+              "three_ask": "98.0",
+              "three_bid": "0.0",
+              "three_fee": "0.14",
+              "two_sided_including_stationary": false,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV29MIACLE-CLEJALLEN31-4"
+          },
+          {
+            "game": "26DEC02ORLDAL",
+            "player": "Daniel Gafford",
+            "points": "KXNBAPTS-26DEC02ORLDAL-DALDGAFFORD21-10",
+            "quote": {
+              "active_two_sided": false,
+              "both_candles": true,
+              "both_motion": false,
+              "points_ask": "4.0",
+              "points_bid": "2.0",
+              "points_fee": "0.27",
+              "saving": "94.80",
+              "three_ask": "99.0",
+              "three_bid": "0.0",
+              "three_fee": "0.07",
+              "two_sided_including_stationary": false,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26DEC02ORLDAL-DALDGAFFORD21-3"
+          },
+          {
+            "game": "26DEC02ORLDAL",
+            "player": "Daniel Gafford",
+            "points": "KXNBAPTS-26DEC02ORLDAL-DALDGAFFORD21-10",
+            "quote": {
+              "active_two_sided": false,
+              "both_candles": true,
+              "both_motion": false,
+              "points_ask": "4.0",
+              "points_bid": "2.0",
+              "points_fee": "0.27",
+              "saving": "94.80",
+              "three_ask": "99.0",
+              "three_bid": "0.0",
+              "three_fee": "0.07",
+              "two_sided_including_stationary": false,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26DEC02ORLDAL-DALDGAFFORD21-5"
+          }
+        ],
+        "quoted_games": 101,
+        "quoted_pairs": 4844,
+        "signal_games": 93,
+        "signals": 908
+      },
+      "decision": {
+        "best_examples": [
+          {
+            "game": "26NOV29MIACLE",
+            "player": "Jarrett Allen",
+            "points": "KXNBAPTS-26NOV29MIACLE-CLEJALLEN31-25",
+            "quote": {
+              "active_two_sided": false,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "3.0",
+              "points_bid": "2.0",
+              "points_fee": "0.21",
+              "saving": "94.00",
+              "three_ask": "97.0",
+              "three_bid": "0.0",
+              "three_fee": "0.21",
+              "two_sided_including_stationary": false,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV29MIACLE-CLEJALLEN31-4"
+          },
+          {
+            "game": "26NOV28INDCHI",
+            "player": "T.J. McConnell",
+            "points": "KXNBAPTS-26NOV28INDCHI-INDTMCCONNELL9-15",
+            "quote": {
+              "active_two_sided": false,
+              "both_candles": true,
+              "both_motion": true,
+              "points_ask": "9.0",
+              "points_bid": "3.0",
+              "points_fee": "0.58",
+              "saving": "89.49",
+              "three_ask": "99.0",
+              "three_bid": "0.0",
+              "three_fee": "0.07",
+              "two_sided_including_stationary": false,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26NOV28INDCHI-INDTMCCONNELL9-3"
+          },
+          {
+            "game": "26DEC02DENPHI",
+            "player": "Jabari Walker",
+            "points": "KXNBAPTS-26DEC02DENPHI-PHIJWALKER33-20",
+            "quote": {
+              "active_two_sided": false,
+              "both_candles": true,
+              "both_motion": false,
+              "points_ask": "1.0",
+              "points_bid": "0.0",
+              "points_fee": "0.07",
+              "saving": "88.62",
+              "three_ask": "89.0",
+              "three_bid": "0.0",
+              "three_fee": "0.69",
+              "two_sided_including_stationary": false,
+              "valid_asks_only": true
+            },
+            "threes": "KXNBA3PT-26DEC02DENPHI-PHIJWALKER33-5"
+          }
+        ],
+        "quoted_games": 101,
+        "quoted_pairs": 5668,
+        "signal_games": 99,
+        "signals": 1232
+      },
+      "picks_at_decision": 99,
+      "same_pair_repeat_any": 744,
+      "same_selected_repeat": 58
+    }
+  },
+  "source_hashes": {
+    "bars.json.gz": "ef3514d7292e8ca891e9bc56644427e61792facdbb8e370715b6d9deedc450d2",
+    "candles-requests.json.gz": "a8dd6dda2bb634c10da9e1d4cc8188057b30fcadde4271e47de818c755d7d86a",
+    "fees.json": "2e01f65ebc6e8ece8514f4bea544b73814c50b63509f217dd28c94f38457eb04",
+    "markets/boards.json.gz": "167bfbaa9bd59542534cc0a5543d9334c21bd8c30cba2ea4eebd83c4224be5ad",
+    "plan.json.gz": "3d7a55f9531b30c99baf529e0caf37f10480e795b241f8abc0f421730984d4dd"
+  }
+}

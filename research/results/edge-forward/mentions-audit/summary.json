@@ -1,0 +1,137 @@
+{
+  "actual_accepted": 15,
+  "actual_cost_cents": "438",
+  "actual_cross_tab": {
+    "accepted 0.0 lots; supported False": 6,
+    "accepted 1.0 lots; supported False": 2,
+    "accepted 1.0 lots; supported True": 7
+  },
+  "actual_fee_cents": "0",
+  "all_complete_events": 28,
+  "all_completed_pair_attribution": {
+    "no": {
+      "entry_cents": "767",
+      "net_cents": "-667",
+      "settlement_cents": "100",
+      "terms": 27
+    },
+    "no and yes": {
+      "entry_cents": "30705",
+      "net_cents": "995",
+      "settlement_cents": "31700",
+      "terms": 317
+    },
+    "yes": {
+      "entry_cents": "418",
+      "net_cents": "-418",
+      "settlement_cents": "0",
+      "terms": 12
+    }
+  },
+  "asof": "2026-12-07T23:46:17+00:00",
+  "by_side": {
+    "no": {
+      "changed_cash_orders": 1,
+      "comparable": 356,
+      "comparable_change_cents": "-77",
+      "orders": 405,
+      "original_expirations_supported": 0,
+      "originally_credited_settled_removed": 1,
+      "saved_all_known_sum_cents": "-74",
+      "saved_known": 356,
+      "status": {
+        "expired unfilled": 12,
+        "supported and settled": 344,
+        "supported awaiting settlement": 24,
+        "working at cutoff": 25
+      },
+      "timing": {
+        "neither by cutoff": 34,
+        "same microsecond": 348,
+        "saved earlier": 20,
+        "saved fill, no whole support": 3
+      },
+      "whole_all_known_sum_cents": "-151",
+      "whole_known": 356
+    },
+    "yes": {
+      "changed_cash_orders": 3,
+      "comparable": 356,
+      "comparable_change_cents": "-61",
+      "orders": 405,
+      "original_expirations_supported": 0,
+      "originally_credited_settled_removed": 3,
+      "saved_all_known_sum_cents": "122",
+      "saved_known": 356,
+      "status": {
+        "expired unfilled": 27,
+        "supported and settled": 329,
+        "supported awaiting settlement": 29,
+        "working at cutoff": 20
+      },
+      "timing": {
+        "neither by cutoff": 42,
+        "same microsecond": 312,
+        "saved earlier": 46,
+        "saved fill, no whole support": 5
+      },
+      "whole_all_known_sum_cents": "61",
+      "whole_known": 356
+    }
+  },
+  "cap_complete_events": 27,
+  "cap_complete_events_control_by_event_verified": 27,
+  "cap_complete_totals": {
+    "cap_candidate_net": "198",
+    "cap_no_saved_net": "411",
+    "cap_no_supported": 115,
+    "cap_no_whole_net": "334",
+    "cap_paired_improvement": "-136",
+    "cap_terms": 122,
+    "cap_whole_combined": "-137",
+    "cap_yes_saved_net": "-471",
+    "cap_yes_supported": 115,
+    "cap_yes_whole_net": "-471"
+  },
+  "known_supported_fee_values_cents": [
+    "0"
+  ],
+  "legacy_first_timestamp_matches": 810,
+  "legacy_post_close_increment_lots": "442.23",
+  "legacy_post_close_increment_orders": 3,
+  "legacy_size_matches_within_1e-7_at_saved_cursor": 810,
+  "legacy_size_mismatches_over_1e-7": 0,
+  "nonzero_unknown_provenance_orders": 0,
+  "original_flow_term_checks": 142,
+  "portfolio": {
+    "changed_cash_orders": 4,
+    "comparable": 712,
+    "comparable_change_cents": "-138",
+    "orders": 810,
+    "original_expirations_supported": 0,
+    "originally_credited_settled_removed": 4,
+    "saved_all_known_sum_cents": "48",
+    "saved_known": 712,
+    "status": {
+      "expired unfilled": 39,
+      "supported and settled": 673,
+      "supported awaiting settlement": 53,
+      "working at cutoff": 45
+    },
+    "timing": {
+      "neither by cutoff": 76,
+      "same microsecond": 660,
+      "saved earlier": 66,
+      "saved fill, no whole support": 8
+    },
+    "whole_all_known_sum_cents": "-90",
+    "whole_known": 712
+  },
+  "prior_quantity_flags_verified": 4,
+  "retimed_saved_earlier_median_seconds": "5670.952016",
+  "source_verification": {
+    "distinct_allocated_prints": 811,
+    "independent_cash_and_completion_checks": 810
+  },
+  "supported_missing_dated_fee": 0
+}

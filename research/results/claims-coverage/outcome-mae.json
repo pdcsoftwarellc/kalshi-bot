@@ -1,0 +1,41 @@
+{
+  "all": {
+    "candidate_lower_error": 22,
+    "control_lower_error": 43,
+    "equal_error": 1,
+    "four_week_mae": 9325.757575757576,
+    "improvement_ci97_5": [
+      -3030.350378787879,
+      140.15151515151516
+    ],
+    "improvement_in_claimants": -1522.7272727272727,
+    "last_claims_mae": 7803.030303030303,
+    "n": 66
+  },
+  "other historical": {
+    "candidate_lower_error": 20,
+    "control_lower_error": 41,
+    "equal_error": 1,
+    "four_week_mae": 9334.677419354839,
+    "improvement_ci97_5": [
+      -3145.2620967741937,
+      80.64516129032258
+    ],
+    "improvement_in_claimants": -1608.8709677419354,
+    "last_claims_mae": 7725.806451612903,
+    "n": 62
+  },
+  "previously inspected": {
+    "candidate_lower_error": 2,
+    "control_lower_error": 2,
+    "equal_error": 0,
+    "four_week_mae": 9187.5,
+    "improvement_ci97_5": [
+      -6437.5,
+      5625.0
+    ],
+    "improvement_in_claimants": -187.5,
+    "last_claims_mae": 9000,
+    "n": 4
+  }
+}

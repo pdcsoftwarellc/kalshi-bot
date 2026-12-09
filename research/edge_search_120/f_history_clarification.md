@@ -1,0 +1,3 @@
+# Preserve the first pregame-listed threshold crossing
+
+Pinned 2026-12-08 01:41 UTC before inspecting any joined price, tape or payout. The original card's "open, listed" criterion could substitute a later cross for a pregame-listed threshold that Kalshi had already closed. For the requested primary intent, use the first crossing of any pregame-listed threshold, independently of eventual close_time. Keep the primary intent even if the market had already closed before the play. Retain the original open-at-play variant separately. Apart from this clarification use the original card. No inference, promotion or new study slot.

@@ -1,0 +1,1483 @@
+game,team,kalshi_name,kalshi_player_uuid,how,nba_person_id,nba_name,entered_at_q3,espn_did_not_play
+26DEC01ATLMIA,MIA,Davion Mitchell,1973aa06-c381-4a82-9bfd-7dd65f09a2fa,same_team_normalized,1630558,Davion Mitchell,True,False
+26DEC01ATLMIA,MIA,Klay Thompson,2f07473d-3b17-445c-811a-571e2e77025c,same_team_normalized,202691,Klay Thompson,True,False
+26DEC01ATLMIA,MIA,Giannis Antetokounmpo,6c376ad3-bb8c-499d-9745-f87b60e40d66,same_team_normalized,203507,Giannis Antetokounmpo,True,False
+26DEC01ATLMIA,MIA,Pelle Larsson,78e6400c-eb93-4089-922a-24d221108ee5,same_team_normalized,1641796,Pelle Larsson,True,False
+26DEC01ATLMIA,MIA,Bobby Portis,a91b092f-2de1-43af-ab71-fa41cf000e32,same_team_verified_alias,1626171,Bobby Portis Jr.,True,False
+26DEC01ATLMIA,MIA,Andrew Wiggins,aa9a6beb-2da4-4425-a295-07c6bb2940b7,same_team_normalized,203952,Andrew Wiggins,True,False
+26DEC01ATLMIA,MIA,Bam Adebayo,c8ecebb6-6e63-4564-9c1f-4ef048d1bf7e,same_team_normalized,1628389,Bam Adebayo,True,False
+26DEC01ATLMIA,ATL,Onyeka Okongwu,18c71a75-fa9c-458b-99a4-38de2b350233,same_team_normalized,1630168,Onyeka Okongwu,True,False
+26DEC01ATLMIA,ATL,Kingston Flemings,59e46a3f-1b09-482c-ba88-2f7cec43af1c,same_team_normalized,1643412,Kingston Flemings,True,False
+26DEC01ATLMIA,ATL,Aaron Wiggins,7576d7ff-b42d-446f-bce0-71d63e8cd098,same_team_normalized,1630598,Aaron Wiggins,True,False
+26DEC01ATLMIA,ATL,Jalen Johnson,aad8a908-c093-4a62-bf38-d6c5bc8a40f5,same_team_normalized,1630552,Jalen Johnson,True,False
+26DEC01ATLMIA,ATL,Luguentz Dort,c5345be3-57de-4b6e-9089-5b7cbbf7f74c,same_team_normalized,1629652,Luguentz Dort,True,False
+26DEC01ATLMIA,ATL,Nickeil Alexander-Walker,f46826e2-8666-4ffa-a319-627149adc113,same_team_normalized,1629638,Nickeil Alexander-Walker,True,False
+26DEC01ATLMIA,ATL,Dyson Daniels,f61bdc80-8315-4d93-a488-71dc37ee3e8f,same_team_normalized,1630700,Dyson Daniels,True,False
+26DEC01INDCLE,CLE,Meleek Thomas,0aabbad2-cbaa-4f1e-9e16-03d4711b8394,same_team_normalized,1643509,Meleek Thomas,True,False
+26DEC01INDCLE,CLE,Sam Merrill,5e64b57d-17f7-46e7-af61-b749c276591f,same_team_normalized,1630241,Sam Merrill,True,False
+26DEC01INDCLE,CLE,Jarrett Allen,67a44479-d07a-4782-b8a8-c997f71f1327,same_team_normalized,1628386,Jarrett Allen,True,False
+26DEC01INDCLE,CLE,Donovan Mitchell,6daf79e8-b1ff-4208-83b1-ef4334d6f2c6,same_team_normalized,1628378,Donovan Mitchell,True,False
+26DEC01INDCLE,CLE,Jaylon Tyson,7709e8e3-d714-4bf9-8655-793857fe3e50,same_team_normalized,1642281,Jaylon Tyson,True,False
+26DEC01INDCLE,CLE,Peyton Watson,8e984869-9ba4-4b5c-98b6-f815ed76f9c8,same_team_normalized,1631212,Peyton Watson,True,False
+26DEC01INDCLE,CLE,James Harden,d5324b8e-901b-404d-bfef-a5f5d62bed85,not_in_same_team_nba_or_espn_box,,,,
+26DEC01INDCLE,CLE,Tyrese Proctor,dfbabd3c-b574-4d27-81a8-36653c7d06e9,same_team_normalized,1642878,Tyrese Proctor,True,False
+26DEC01INDCLE,IND,Tyrese Haliburton,02222ad8-8166-414f-842b-ce83ecca6700,same_team_normalized,1630169,Tyrese Haliburton,True,False
+26DEC01INDCLE,IND,Obi Toppin,03aba7fc-858c-4586-a231-3c1376afaee7,same_team_normalized,1630167,Obi Toppin,True,False
+26DEC01INDCLE,IND,Pascal Siakam,1c8ae3bd-88ae-4511-8622-9f9ac7d73de0,same_team_normalized,1627783,Pascal Siakam,True,False
+26DEC01INDCLE,IND,Aaron Nesmith,26987e0a-e5aa-4dd5-ae7a-569d92fd0de5,same_team_normalized,1630174,Aaron Nesmith,True,False
+26DEC01INDCLE,IND,Kelly Oubre Jr.,605cfa20-dc8e-4c44-90bd-1ee476ec4138,same_team_normalized,1626162,Kelly Oubre Jr.,True,False
+26DEC01INDCLE,IND,Ivica Zubac,6682cc79-5f4e-47a3-a4a9-f7235b68712c,same_team_normalized,1627826,Ivica Zubac,True,False
+26DEC01INDCLE,IND,Andrew Nembhard,ebe58f63-e571-4632-b569-ac0c69dd6218,same_team_normalized,1629614,Andrew Nembhard,True,False
+26DEC01LACPHX,PHX,Oso Ighodaro,094d4fcb-01e2-405e-a7ee-1f0ec4c6840f,same_team_normalized,1642345,Oso Ighodaro,True,False
+26DEC01LACPHX,PHX,Jordan Goodwin,31f47c5d-9201-4953-a3b9-c474734051bb,same_team_normalized,1630692,Jordan Goodwin,True,False
+26DEC01LACPHX,PHX,Devin Booker,3f978bca-a08f-4bf0-af43-279bfb8384d9,same_team_normalized,1626164,Devin Booker,True,False
+26DEC01LACPHX,PHX,Collin Gillespie,43913e84-c766-46d4-922d-76c07d62beff,same_team_normalized,1631221,Collin Gillespie,True,False
+26DEC01LACPHX,PHX,Dillon Brooks,4f37758f-6499-4692-b0d6-7c0aafc58cef,same_team_normalized,1628415,Dillon Brooks,True,False
+26DEC01LACPHX,PHX,Jalen Green,5bd1435d-e77a-4202-bff3-6977979e10c1,same_team_normalized,1630224,Jalen Green,True,False
+26DEC01LACPHX,PHX,Miles Bridges,6dc593c0-4411-4471-8d19-da2eb414e6fb,same_team_normalized,1628970,Miles Bridges,True,False
+26DEC01LACPHX,PHX,Khaman Maluach,8c677e1a-09f0-4dab-9c20-161558ae282c,same_team_normalized,1642863,Khaman Maluach,True,False
+26DEC01LACPHX,LAC,Brook Lopez,0be3d8cd-ec75-442f-9b05-b6acaac19315,same_team_normalized,201572,Brook Lopez,True,False
+26DEC01LACPHX,LAC,Rui Hachimura,42215952-20e6-4c4f-9f07-9f6ed2f0fa18,same_team_normalized,1629060,Rui Hachimura,True,False
+26DEC01LACPHX,LAC,Kris Dunn,614ded35-dec0-4703-aaad-1abb645ad47b,same_team_normalized,1627739,Kris Dunn,True,False
+26DEC01LACPHX,LAC,Darius Garland,94cad9c3-833e-410a-a028-6cd25fdb20d9,same_team_normalized,1629636,Darius Garland,True,False
+26DEC01LACPHX,LAC,Brandon Ingram,95551002-8e7e-4af7-b21e-71c4efe0573e,same_team_normalized,1627742,Brandon Ingram,True,False
+26DEC01LACPHX,LAC,Derrick Jones Jr.,a0efcc22-65e6-45a1-a474-6df949cd1613,same_team_normalized,1627884,Derrick Jones Jr.,True,False
+26DEC01LACPHX,LAC,Max Strus,e59d506e-4dfc-496b-87e1-f74fda25816d,same_team_normalized,1629622,Max Strus,True,False
+26DEC01LACPHX,LAC,Keaton Wagler,ee13277f-496f-4e6e-9324-b7d3db52673e,same_team_normalized,1643413,Keaton Wagler,True,False
+26DEC01MEMPHI,PHI,VJ Edgecombe,21e37a74-41d2-4c09-9f05-9b20a14ba88b,same_team_normalized,1642845,VJ Edgecombe,True,False
+26DEC01MEMPHI,PHI,Dominick Barlow,3a43b825-6a96-4713-bebe-cb83d6583d39,same_team_normalized,1631230,Dominick Barlow,True,False
+26DEC01MEMPHI,PHI,LeBron James,5631e46b-716c-4842-8607-a6ebf12fe029,same_team_normalized,2544,LeBron James,True,False
+26DEC01MEMPHI,PHI,Joel Embiid,8aa20fec-25b0-47c8-bd26-efd64ee0826c,same_team_normalized,203954,Joel Embiid,True,False
+26DEC01MEMPHI,PHI,Kentavious Caldwell-Pope,8bcb0399-a016-42af-bbc8-b701f99abb96,same_team_normalized,203484,Kentavious Caldwell-Pope,True,False
+26DEC01MEMPHI,PHI,Tyrese Maxey,90456e7e-47d2-483c-afe5-b6bacec17b2f,same_team_normalized,1630178,Tyrese Maxey,True,False
+26DEC01MEMPHI,PHI,Anfernee Simons,94894b15-fc9f-42e5-854c-4d2a6006c09b,same_team_normalized,1629014,Anfernee Simons,True,False
+26DEC01MEMPHI,MEM,Taylor Hendricks,3783ab8b-6b24-48d3-835e-3d18b2ebd848,same_team_normalized,1641707,Taylor Hendricks,True,False
+26DEC01MEMPHI,MEM,Ty Jerome,49771603-2a9e-4029-b716-a0f32150dc14,same_team_normalized,1629660,Ty Jerome,True,False
+26DEC01MEMPHI,MEM,Cam Spencer,5b48c281-6f74-4ed0-9252-17fcd483d5c9,same_team_normalized,1642285,Cam Spencer,True,False
+26DEC01MEMPHI,MEM,Isaiah Stewart,60e91db8-8128-4e53-9b13-eabdf6913ab5,same_team_normalized,1630191,Isaiah Stewart,True,False
+26DEC01MEMPHI,MEM,Jaylen Wells,7ae937e9-691a-4645-9e65-29e0f5713858,same_team_normalized,1642377,Jaylen Wells,True,False
+26DEC01MEMPHI,MEM,Kris Murray,a867c548-86ed-4810-a289-a25576489f7f,same_team_normalized,1631200,Kris Murray,True,False
+26DEC01MEMPHI,MEM,Cedric Coward,fc56c21a-a5a1-4ac3-aa90-1eb74d41da9f,same_team_normalized,1642907,Cedric Coward,True,False
+26DEC01MINPOR,POR,Deni Avdija,0a9e0587-c565-41cc-93bd-74e1d1b1d375,same_team_normalized,1630166,Deni Avdija,True,False
+26DEC01MINPOR,POR,Toumani Camara,0ff276a5-115b-4407-94b7-37e21c11454a,same_team_normalized,1641739,Toumani Camara,True,False
+26DEC01MINPOR,POR,Ja Morant,3956631b-53dc-4cd9-8521-c8a113c806fa,same_team_normalized,1629630,Ja Morant,True,False
+26DEC01MINPOR,POR,Donovan Clingan,80b360ed-9ea4-4cca-8ced-abba5c6a8471,same_team_normalized,1642270,Donovan Clingan,True,False
+26DEC01MINPOR,POR,Jrue Holiday,b75478af-67c3-4a19-9cee-b2930a77d78d,same_team_normalized,201950,Jrue Holiday,True,False
+26DEC01MINPOR,POR,Sidy Cissoko,f1bdc817-0c46-4f47-8007-e5701780c18f,same_team_normalized,1631321,Sidy Cissoko,True,False
+26DEC01MINPOR,POR,Scoot Henderson,f7a10ceb-9ddc-4afc-aea0-8c67b8b1dc6d,same_team_normalized,1630703,Scoot Henderson,True,False
+26DEC01MINPOR,MIN,Jaden McDaniels,4432f713-dfc6-47db-881d-bace88c4d9c1,same_team_normalized,1630183,Jaden McDaniels,True,False
+26DEC01MINPOR,MIN,Joan Beringer,7b22d659-5c24-411c-937b-23352fdefff6,same_team_normalized,1642866,Joan Beringer,True,False
+26DEC01MINPOR,MIN,Ayo Dosunmu,930f19e3-6885-4738-9dae-484cb321f64f,same_team_normalized,1630245,Ayo Dosunmu,True,False
+26DEC01MINPOR,MIN,Trey Lyles,a8342900-d70e-4d8f-aa2c-5ae661a4771e,same_team_normalized,1626168,Trey Lyles,True,False
+26DEC01MINPOR,MIN,Jonathan Kuminga,ad81c551-8dcc-4678-a547-523db6eac9e6,same_team_normalized,1630228,Jonathan Kuminga,True,False
+26DEC01MINPOR,MIN,Bones Hyland,b7022c10-2203-4b3e-877d-f539c32e0532,same_team_normalized,1630538,Bones Hyland,True,False
+26DEC01MINPOR,MIN,Terrence Shannon Jr.,ddef089e-567a-4057-a913-5c93bbd0ec91,same_team_normalized,1630545,Terrence Shannon Jr,True,False
+26DEC01MINPOR,MIN,Rudy Gobert,e9c185a4-48f9-497a-9da5-03d763ab11a3,same_team_normalized,203497,Rudy Gobert,True,False
+26DEC01NYKCHI,CHI,Tre Jones,0faf4911-89b0-49ae-a920-0912c6e6a92e,same_team_normalized,1630200,Tre Jones,True,False
+26DEC01NYKCHI,CHI,Jalen Smith,37104adf-2343-40fe-8d8a-a11f89d037e8,same_team_normalized,1630188,Jalen Smith,True,False
+26DEC01NYKCHI,CHI,Buddy Hield,383eab80-5509-470a-976d-3b960b1780fa,same_team_normalized,1627741,Buddy Hield,True,False
+26DEC01NYKCHI,CHI,Nic Claxton,594d190f-a7a4-4b7c-9116-e2af0cbc99bd,same_team_normalized,1629651,Nic Claxton,True,False
+26DEC01NYKCHI,CHI,Josh Giddey,a4baed3c-0021-407e-8448-a298594c2a83,same_team_normalized,1630581,Josh Giddey,True,False
+26DEC01NYKCHI,CHI,Patrick Williams,a92fc5be-ca62-4f8c-b4dc-bd7b15cf755b,same_team_normalized,1630172,Patrick Williams,True,False
+26DEC01NYKCHI,CHI,Matas Buzelis,abceeb28-05cc-48d9-bb9a-bd421c30dfe8,same_team_normalized,1641824,Matas Buzelis,True,False
+26DEC01NYKCHI,CHI,Isaac Okoro,f8f0ddf3-54aa-4c03-97c8-233022cc5d3a,same_team_normalized,1630171,Isaac Okoro,True,False
+26DEC01NYKCHI,NYK,Karl-Anthony Towns,2410a7e1-07fb-494e-81b8-37e151d1ae00,same_team_normalized,1626157,Karl-Anthony Towns,True,False
+26DEC01NYKCHI,NYK,Mikal Bridges,39374db0-6937-4ad5-bf39-7603700c9896,same_team_normalized,1628969,Mikal Bridges,True,False
+26DEC01NYKCHI,NYK,Jalen Brunson,67413379-4f2e-4419-9a34-5518e4dfc22c,same_team_normalized,1628973,Jalen Brunson,True,False
+26DEC01NYKCHI,NYK,Jose Alvarado,68b815b1-9fe7-4d69-b044-9b2bc40adc47,same_team_normalized,1630631,Jose Alvarado,True,False
+26DEC01NYKCHI,NYK,Miles McBride,a5b8f7e8-2d48-42da-8ebb-8200ac9b0a07,same_team_normalized,1630540,Miles McBride,True,False
+26DEC01NYKCHI,NYK,Landry Shamet,af13c6ca-a86b-4642-900e-3dfc90a2d607,same_team_normalized,1629013,Landry Shamet,True,False
+26DEC01NYKCHI,NYK,OG Anunoby,db091682-1cde-47be-afa9-4669075bb504,same_team_normalized,1628384,OG Anunoby,True,False
+26DEC01NYKCHI,NYK,Josh Hart,ee7a2d49-1c75-458b-992c-a5a2a60d5d12,not_in_same_team_nba_or_espn_box,,,,
+26DEC01TORHOU,TOR,Allen Graves,4b224b47-fe0d-44e6-9dbd-fde66acd950e,same_team_normalized,1643512,Allen Graves,True,False
+26DEC01TORHOU,TOR,Immanuel Quickley,81b37b7d-b0ec-4d2f-a97b-505763a51fd0,same_team_normalized,1630193,Immanuel Quickley,True,False
+26DEC01TORHOU,TOR,Jamison Battle,9d88c781-8100-4e55-be27-a39b97105be4,same_team_normalized,1642419,Jamison Battle,True,False
+26DEC01TORHOU,TOR,Ja'Kobe Walter,d06c2a48-5fdc-40f8-9e7c-5b98d534aa4f,same_team_normalized,1642266,Ja'Kobe Walter,True,False
+26DEC01TORHOU,TOR,Jakob Poeltl,d25e2502-71da-4cf4-9068-63c09a55777b,same_team_normalized,1627751,Jakob Poeltl,True,False
+26DEC01TORHOU,TOR,Collin Murray-Boyles,d9935a9e-93fb-438e-956b-3600b9b87170,same_team_normalized,1642867,Collin Murray-Boyles,True,False
+26DEC01TORHOU,TOR,Jamal Shead,f83d6641-0625-400e-a269-cd3e02d45813,same_team_normalized,1642347,Jamal Shead,True,False
+26DEC01TORHOU,TOR,Scottie Barnes,fb9a7f9e-8a0c-4e90-94e8-051dea709bef,same_team_normalized,1630567,Scottie Barnes,True,False
+26DEC01TORHOU,HOU,Reed Sheppard,0399d93d-2926-4c73-b773-be04e4527221,same_team_normalized,1642263,Reed Sheppard,True,False
+26DEC01TORHOU,HOU,Tari Eason,5fd6ece6-062c-465b-9a45-da012e1ba84a,same_team_normalized,1631106,Tari Eason,True,False
+26DEC01TORHOU,HOU,Kevin Durant,8e0accf8-4bfd-4f77-b11f-066cb119acdc,same_team_normalized,201142,Kevin Durant,True,False
+26DEC01TORHOU,HOU,Alperen Sengun,91e0c839-f764-41cc-b787-01591de2775f,same_team_normalized,1630578,Alperen Sengun,True,False
+26DEC01TORHOU,HOU,Jabari Smith Jr.,9dec6528-0fb1-4529-9a55-82650e04121b,same_team_normalized,1631095,Jabari Smith Jr.,True,False
+26DEC01TORHOU,HOU,Marcus Smart,a2901ab3-44f7-44b4-b9ee-1b7f88dcd3aa,same_team_normalized,203935,Marcus Smart,True,False
+26DEC01TORHOU,HOU,Amen Thompson,a7a8f83d-04d7-4b6f-aa3d-f50e09d9226b,same_team_normalized,1641708,Amen Thompson,True,False
+26DEC01UTAGSW,GSW,Brandin Podziemski,18664b17-45cf-442b-858e-877eee059745,same_team_normalized,1641764,Brandin Podziemski,True,False
+26DEC01UTAGSW,GSW,Draymond Green,2c42ea40-5090-4cf2-bc6c-f66f5b61ba14,same_team_normalized,203110,Draymond Green,True,False
+26DEC01UTAGSW,GSW,Charles Bassey,4d12a90a-dfe6-42f9-a1df-178d1d8b7d04,same_team_normalized,1629646,Charles Bassey,True,False
+26DEC01UTAGSW,GSW,Yaxel Lendeborg,5471cc95-f2b0-41d8-8ec9-0424375746ea,same_team_normalized,1642865,Yaxel Lendeborg,True,False
+26DEC01UTAGSW,GSW,De'Anthony Melton,6f08251f-1597-4eb0-bfe1-1fb3bf038b22,same_team_normalized,1629001,De'Anthony Melton,True,False
+26DEC01UTAGSW,GSW,Gui Santos,de746546-c159-4ec4-aaa0-ae789e4565eb,same_team_normalized,1630611,Gui Santos,True,False
+26DEC01UTAGSW,UTA,Josh Green,69db2a9d-b98d-47aa-accf-d082d6daa2b6,same_team_normalized,1630182,Josh Green,True,False
+26DEC01UTAGSW,UTA,Brice Sensabaugh,7619f24f-d512-47c2-9fb5-a5f1b30b7ef4,same_team_normalized,1641729,Brice Sensabaugh,True,False
+26DEC01UTAGSW,UTA,Jaxson Hayes,7dd0d3fe-90a2-4bd7-aec4-197def28882a,same_team_normalized,1629637,Jaxson Hayes,True,False
+26DEC01UTAGSW,UTA,Ace Bailey,8a27cdd3-a42b-498a-b453-c31c26a77068,same_team_normalized,1642846,Ace Bailey,True,False
+26DEC01UTAGSW,UTA,Darryn Peterson,a3b4e61d-102b-460e-820a-63fcc9458650,same_team_normalized,1643408,Darryn Peterson,True,False
+26DEC01UTAGSW,UTA,Keyonte George,bc6e3271-7095-427a-862f-24c9746e7cf7,same_team_normalized,1641718,Keyonte George,True,False
+26DEC01UTAGSW,UTA,Jusuf Nurkić,cbc365fe-ea91-4ddb-b25b-57806890404e,same_team_normalized,203994,Jusuf Nurkić,True,False
+26DEC02BKNOKC,BKN,Danny Wolf,09308e8f-d4d1-4f7b-aff1-eccb42552be3,same_team_normalized,1642874,Danny Wolf,True,False
+26DEC02BKNOKC,BKN,Keon Ellis,24c7e18f-1086-4b18-b37c-631d2c39e0e9,same_team_normalized,1631165,Keon Ellis,True,False
+26DEC02BKNOKC,BKN,Mikel Brown Jr.,28f323ae-aed8-4347-865d-ae50dbd23774,same_team_normalized,1643414,Mikel Brown Jr.,True,False
+26DEC02BKNOKC,BKN,Julius Randle,2bf5e35d-4c07-42ff-bcc0-e2e7b05eab71,same_team_normalized,203944,Julius Randle,True,False
+26DEC02BKNOKC,BKN,Noah Clowney,4fd1dde0-5e9d-4a62-b083-9cefea82b869,same_team_normalized,1641730,Noah Clowney,True,False
+26DEC02BKNOKC,BKN,Egor Dëmin,7a110972-5181-4479-ad48-c96ead96cce7,same_team_normalized,1642856,Egor Dëmin,True,False
+26DEC02BKNOKC,BKN,Day'Ron Sharpe,bdc30a2b-ccdb-4476-a901-be2a0b9d08f0,same_team_normalized,1630549,Day'Ron Sharpe,True,False
+26DEC02BKNOKC,BKN,Michael Porter Jr.,e0945bc8-fa32-41e5-b85b-9155011bdd3b,same_team_normalized,1629008,Michael Porter Jr.,True,False
+26DEC02BKNOKC,OKC,Kenrich Williams,144c5239-29b4-4656-8862-088803bb760e,same_team_normalized,1629026,Kenrich Williams,True,False
+26DEC02BKNOKC,OKC,Ajay Mitchell,33b2a10d-1060-427a-98fe-ce1daf133441,same_team_normalized,1642349,Ajay Mitchell,True,False
+26DEC02BKNOKC,OKC,Isaiah Hartenstein,650a49ba-e80a-483c-a3c4-b5fe3f797d6b,same_team_normalized,1628392,Isaiah Hartenstein,True,False
+26DEC02BKNOKC,OKC,Bennett Stirtz,7358487b-7faa-4d6d-b002-06bf36f44f8a,same_team_normalized,1642892,Bennett Stirtz,True,False
+26DEC02BKNOKC,OKC,Shai Gilgeous-Alexander,b40547da-b4d9-4d33-b795-32595ef9c473,same_team_normalized,1628983,Shai Gilgeous-Alexander,True,False
+26DEC02BKNOKC,OKC,Jared McCain,b7d23c14-2760-4926-9400-a64144a6dbae,same_team_normalized,1642272,Jared McCain,True,False
+26DEC02BKNOKC,OKC,Alex Caruso,eb73feeb-c24e-47a4-9e93-a4dd6278ee04,same_team_normalized,1627936,Alex Caruso,True,False
+26DEC02CHABOS,BOS,Neemias Queta,16deb828-cf61-4d83-838e-8658730a0ffe,same_team_normalized,1629674,Neemias Queta,True,False
+26DEC02CHABOS,BOS,Jayson Tatum,5f251b4a-e9aa-4e22-b5df-157d80e606e6,same_team_normalized,1628369,Jayson Tatum,True,False
+26DEC02CHABOS,BOS,Baylor Scheierman,5f51a9d7-093c-48f8-80c8-1fa29a7f39f1,same_team_normalized,1631248,Baylor Scheierman,True,False
+26DEC02CHABOS,BOS,Hugo González,ad7c156e-90b4-4656-bf01-893bbd63b3d3,same_team_normalized,1642864,Hugo González,True,False
+26DEC02CHABOS,BOS,Paul George,bcd4c0ae-6e30-47ea-a549-eb7f70b8147a,same_team_normalized,202331,Paul George,True,False
+26DEC02CHABOS,BOS,Payton Pritchard,c4f4898b-4a7a-4849-8546-5bdc0af22927,same_team_normalized,1630202,Payton Pritchard,True,False
+26DEC02CHABOS,BOS,Sam Hauser,ef5bd790-45f1-4c0f-b977-58009cf35208,same_team_normalized,1630573,Sam Hauser,True,False
+26DEC02CHABOS,BOS,Derrick White,fc551031-35e4-47a5-b9a3-052c0c56109f,same_team_normalized,1628401,Derrick White,True,False
+26DEC02CHABOS,CHA,Grayson Allen,07a246cd-1c40-42f1-849e-58fbd7696c30,same_team_normalized,1628960,Grayson Allen,True,False
+26DEC02CHABOS,CHA,Coby White,0bcb0358-92a6-405a-8ba0-b41d69bd4da7,same_team_normalized,1629632,Coby White,True,False
+26DEC02CHABOS,CHA,Naz Reid,15a36614-d0eb-4be8-af9f-4e79a32d4231,same_team_normalized,1629675,Naz Reid,True,False
+26DEC02CHABOS,CHA,Brandon Miller,2a87f5ef-36b3-4f5e-8565-ea9f6c6820a2,same_team_normalized,1641706,Brandon Miller,True,False
+26DEC02CHABOS,CHA,Christian Anderson Jr.,2e980648-44fc-4ccb-896c-6888935fc5a7,same_team_verified_alias,1643515,Christian Anderson,True,
+26DEC02CHABOS,CHA,Moussa Diabaté,59801ae6-95af-47a0-b074-2ac1bce80c48,same_team_normalized,1631217,Moussa Diabaté,True,False
+26DEC02CHABOS,CHA,Grant Williams,840aa2b8-dc28-4a71-a899-76844bc24ebd,same_team_normalized,1629684,Grant Williams,True,False
+26DEC02DENPHI,PHI,VJ Edgecombe,21e37a74-41d2-4c09-9f05-9b20a14ba88b,same_team_normalized,1642845,VJ Edgecombe,True,False
+26DEC02DENPHI,PHI,Dominick Barlow,3a43b825-6a96-4713-bebe-cb83d6583d39,espn_did_not_play,,,,True
+26DEC02DENPHI,PHI,Jabari Walker,43edc187-1d56-40bc-ba15-a7b200a08e8f,same_team_normalized,1631133,Jabari Walker,True,False
+26DEC02DENPHI,PHI,Kentavious Caldwell-Pope,8bcb0399-a016-42af-bbc8-b701f99abb96,same_team_normalized,203484,Kentavious Caldwell-Pope,True,False
+26DEC02DENPHI,PHI,Tyrese Maxey,90456e7e-47d2-483c-afe5-b6bacec17b2f,same_team_normalized,1630178,Tyrese Maxey,True,False
+26DEC02DENPHI,PHI,Anfernee Simons,94894b15-fc9f-42e5-854c-4d2a6006c09b,same_team_normalized,1629014,Anfernee Simons,True,False
+26DEC02DENPHI,PHI,Adem Bona,f51d60f4-2633-4be8-b49c-d09a42c6051c,same_team_normalized,1641737,Adem Bona,True,False
+26DEC02DENPHI,DEN,DeMar DeRozan,11460f89-46da-4ee8-b5fe-8ca87ddb96e6,same_team_normalized,201942,DeMar DeRozan,True,False
+26DEC02DENPHI,DEN,Cameron Johnson,2540898e-4ca4-4b5a-a13e-7d075580c497,same_team_normalized,1629661,Cameron Johnson,True,False
+26DEC02DENPHI,DEN,Nikola Jokić,7471d123-d5ac-4ab7-a1ed-01d3a0d00ee6,same_team_normalized,203999,Nikola Jokić,True,False
+26DEC02DENPHI,DEN,Christian Braun,a8c36a08-649c-47b7-83bd-cb0e8ba6e47c,same_team_normalized,1631128,Christian Braun,True,False
+26DEC02DENPHI,DEN,Jamal Murray,b68274ee-eaff-4793-a9fb-75f6db5561da,same_team_normalized,1627750,Jamal Murray,True,False
+26DEC02DENPHI,DEN,Aaron Gordon,b8dc25d7-9f85-44dd-9200-bea74ed23889,same_team_normalized,203932,Aaron Gordon,True,False
+26DEC02INDATL,IND,Obi Toppin,03aba7fc-858c-4586-a231-3c1376afaee7,same_team_normalized,1630167,Obi Toppin,True,False
+26DEC02INDATL,IND,Pascal Siakam,1c8ae3bd-88ae-4511-8622-9f9ac7d73de0,same_team_normalized,1627783,Pascal Siakam,True,False
+26DEC02INDATL,IND,Aaron Nesmith,26987e0a-e5aa-4dd5-ae7a-569d92fd0de5,same_team_normalized,1630174,Aaron Nesmith,True,False
+26DEC02INDATL,IND,Quenton Jackson,5403dd0a-1369-40c9-8608-56edc6013196,same_team_normalized,1631245,Quenton Jackson,True,False
+26DEC02INDATL,IND,Kelly Oubre Jr.,605cfa20-dc8e-4c44-90bd-1ee476ec4138,same_team_normalized,1626162,Kelly Oubre Jr.,True,False
+26DEC02INDATL,IND,Ivica Zubac,6682cc79-5f4e-47a3-a4a9-f7235b68712c,same_team_normalized,1627826,Ivica Zubac,True,False
+26DEC02INDATL,IND,Andrew Nembhard,ebe58f63-e571-4632-b569-ac0c69dd6218,same_team_normalized,1629614,Andrew Nembhard,True,False
+26DEC02INDATL,ATL,Onyeka Okongwu,18c71a75-fa9c-458b-99a4-38de2b350233,same_team_normalized,1630168,Onyeka Okongwu,True,False
+26DEC02INDATL,ATL,Kingston Flemings,59e46a3f-1b09-482c-ba88-2f7cec43af1c,same_team_normalized,1643412,Kingston Flemings,True,False
+26DEC02INDATL,ATL,Aaron Wiggins,7576d7ff-b42d-446f-bce0-71d63e8cd098,same_team_normalized,1630598,Aaron Wiggins,True,False
+26DEC02INDATL,ATL,Jalen Johnson,aad8a908-c093-4a62-bf38-d6c5bc8a40f5,same_team_normalized,1630552,Jalen Johnson,True,False
+26DEC02INDATL,ATL,Luguentz Dort,c5345be3-57de-4b6e-9089-5b7cbbf7f74c,same_team_normalized,1629652,Luguentz Dort,True,False
+26DEC02INDATL,ATL,Nickeil Alexander-Walker,f46826e2-8666-4ffa-a319-627149adc113,same_team_normalized,1629638,Nickeil Alexander-Walker,True,False
+26DEC02INDATL,ATL,Dyson Daniels,f61bdc80-8315-4d93-a488-71dc37ee3e8f,same_team_normalized,1630700,Dyson Daniels,True,False
+26DEC02LALNOP,LAL,Luka Dončić,008856e0-b1ab-47f1-8df7-06e243f5f000,same_team_normalized,1629029,Luka Dončić,True,False
+26DEC02LALNOP,LAL,Austin Reaves,0a8e255c-0588-49fd-9cfe-a4bd26dcf171,same_team_normalized,1630559,Austin Reaves,True,False
+26DEC02LALNOP,LAL,Sandro Mamukelashvili,14713689-92a3-4b09-b657-e49d2cbc31f0,same_team_normalized,1630572,Sandro Mamukelashvili,True,False
+26DEC02LALNOP,LAL,Quentin Grimes,1774828d-9afb-4643-81a8-af05aafa6866,same_team_normalized,1629656,Quentin Grimes,True,False
+26DEC02LALNOP,LAL,Ziaire Williams,465706f0-e83a-42ad-bddd-a4c2cd5fae91,same_team_normalized,1630533,Ziaire Williams,True,False
+26DEC02LALNOP,LAL,Jake LaRavia,75c2bd2a-ee4a-412c-9ba4-df98ca75805b,same_team_normalized,1631222,Jake LaRavia,True,False
+26DEC02LALNOP,LAL,Matisse Thybulle,c90b91a6-f684-4305-bf03-697ea7daf402,same_team_normalized,1629680,Matisse Thybulle,True,False
+26DEC02LALNOP,LAL,Walker Kessler,fa781441-5e6a-4a3d-9a3f-0af9ee263945,same_team_normalized,1631117,Walker Kessler,True,False
+26DEC02LALNOP,NOP,Derik Queen,1397dd83-6f8b-4ca4-85d8-4ddee4d50e42,same_team_normalized,1642852,Derik Queen,True,False
+26DEC02LALNOP,NOP,Yves Missi,1400f958-a65e-4dac-8ce0-6cf6e6edafd7,same_team_normalized,1642274,Yves Missi,True,False
+26DEC02LALNOP,NOP,Zion Williamson,220527f6-f6e9-46b3-92b4-ccd8e37ad577,same_team_normalized,1629627,Zion Williamson,True,False
+26DEC02LALNOP,NOP,Trey Murphy III,49ac8ed6-aad0-4703-aedb-b65dc8fcb086,same_team_normalized,1630530,Trey Murphy III,True,False
+26DEC02LALNOP,NOP,Saddiq Bey,a63c5df9-d7d6-4a12-93f2-10c7b4911c23,same_team_normalized,1630180,Saddiq Bey,True,False
+26DEC02LALNOP,NOP,Jordan Poole,c2bd69e5-271d-47a0-829b-e63d6e655ed8,same_team_normalized,1629673,Jordan Poole,True,False
+26DEC02LALNOP,NOP,Bryce McGowens,f296c65c-1854-4ce3-814f-4380939626cb,same_team_normalized,1631121,Bryce McGowens,True,False
+26DEC02LALNOP,NOP,Jeremiah Fears,fbb39d19-504e-42c6-af35-1f45ae8328c0,same_team_normalized,1642847,Jeremiah Fears,True,False
+26DEC02MEMDET,MEM,Taylor Hendricks,3783ab8b-6b24-48d3-835e-3d18b2ebd848,same_team_normalized,1641707,Taylor Hendricks,True,False
+26DEC02MEMDET,MEM,Ty Jerome,49771603-2a9e-4029-b716-a0f32150dc14,same_team_normalized,1629660,Ty Jerome,True,False
+26DEC02MEMDET,MEM,Cam Spencer,5b48c281-6f74-4ed0-9252-17fcd483d5c9,same_team_normalized,1642285,Cam Spencer,True,False
+26DEC02MEMDET,MEM,Isaiah Stewart,60e91db8-8128-4e53-9b13-eabdf6913ab5,same_team_normalized,1630191,Isaiah Stewart,True,False
+26DEC02MEMDET,MEM,Jaylen Wells,7ae937e9-691a-4645-9e65-29e0f5713858,same_team_normalized,1642377,Jaylen Wells,True,False
+26DEC02MEMDET,MEM,Kris Murray,a867c548-86ed-4810-a289-a25576489f7f,same_team_normalized,1631200,Kris Murray,True,False
+26DEC02MEMDET,MEM,Cedric Coward,fc56c21a-a5a1-4ac3-aa90-1eb74d41da9f,same_team_normalized,1642907,Cedric Coward,True,False
+26DEC02MEMDET,MEM,Zach Edey,fe5a04a5-0dc7-4373-baf9-36c4bced83a5,same_team_normalized,1641744,Zach Edey,True,False
+26DEC02MEMDET,DET,Cade Cunningham,0a8c3059-aa64-4871-8291-fff857a201af,not_in_same_team_nba_or_espn_box,,,,
+26DEC02MEMDET,DET,Kevin Huerter,33c2e858-9265-47f1-b048-fbab4a62f9c8,same_team_normalized,1628989,Kevin Huerter,True,False
+26DEC02MEMDET,DET,John Collins,4bf6560d-e40d-4412-b8c4-de4de06b42ac,same_team_normalized,1628381,John Collins,True,False
+26DEC02MEMDET,DET,Ausar Thompson,54277f13-99a5-4ee0-934a-2051f41ef6bc,same_team_normalized,1641709,Ausar Thompson,True,False
+26DEC02MEMDET,DET,Daniss Jenkins,5ac2f6ed-c991-40a4-afa0-aff7c779b0d7,same_team_normalized,1642450,Daniss Jenkins,True,False
+26DEC02MEMDET,DET,Duncan Robinson,74de2700-bb3b-4770-98b7-4c20677814cf,same_team_normalized,1629130,Duncan Robinson,True,False
+26DEC02MEMDET,DET,Paul Reed,968216f4-82ae-4763-9a71-6875cf126a23,same_team_normalized,1630194,Paul Reed,True,False
+26DEC02MEMDET,DET,Isaiah Joe,c4cc3a86-4003-4ea8-941f-cc878aaad51f,same_team_normalized,1630198,Isaiah Joe,True,False
+26DEC02MINLAC,MIN,Jaden McDaniels,4432f713-dfc6-47db-881d-bace88c4d9c1,same_team_normalized,1630183,Jaden McDaniels,True,False
+26DEC02MINLAC,MIN,Joan Beringer,7b22d659-5c24-411c-937b-23352fdefff6,same_team_normalized,1642866,Joan Beringer,True,False
+26DEC02MINLAC,MIN,Ayo Dosunmu,930f19e3-6885-4738-9dae-484cb321f64f,same_team_normalized,1630245,Ayo Dosunmu,True,False
+26DEC02MINLAC,MIN,Trey Lyles,a8342900-d70e-4d8f-aa2c-5ae661a4771e,same_team_normalized,1626168,Trey Lyles,True,False
+26DEC02MINLAC,MIN,Jonathan Kuminga,ad81c551-8dcc-4678-a547-523db6eac9e6,same_team_normalized,1630228,Jonathan Kuminga,True,False
+26DEC02MINLAC,MIN,Bones Hyland,b7022c10-2203-4b3e-877d-f539c32e0532,same_team_normalized,1630538,Bones Hyland,True,False
+26DEC02MINLAC,MIN,Terrence Shannon Jr.,ddef089e-567a-4057-a913-5c93bbd0ec91,same_team_normalized,1630545,Terrence Shannon Jr,True,False
+26DEC02MINLAC,MIN,Rudy Gobert,e9c185a4-48f9-497a-9da5-03d763ab11a3,espn_did_not_play,,,,True
+26DEC02MINLAC,LAC,Brook Lopez,0be3d8cd-ec75-442f-9b05-b6acaac19315,same_team_normalized,201572,Brook Lopez,True,False
+26DEC02MINLAC,LAC,Rui Hachimura,42215952-20e6-4c4f-9f07-9f6ed2f0fa18,not_in_same_team_nba_or_espn_box,,,,
+26DEC02MINLAC,LAC,Kris Dunn,614ded35-dec0-4703-aaad-1abb645ad47b,same_team_normalized,1627739,Kris Dunn,True,False
+26DEC02MINLAC,LAC,Darius Garland,94cad9c3-833e-410a-a028-6cd25fdb20d9,same_team_normalized,1629636,Darius Garland,True,False
+26DEC02MINLAC,LAC,Brandon Ingram,95551002-8e7e-4af7-b21e-71c4efe0573e,not_in_same_team_nba_or_espn_box,,,,
+26DEC02MINLAC,LAC,Derrick Jones Jr.,a0efcc22-65e6-45a1-a474-6df949cd1613,same_team_normalized,1627884,Derrick Jones Jr.,True,False
+26DEC02MINLAC,LAC,Max Strus,e59d506e-4dfc-496b-87e1-f74fda25816d,same_team_normalized,1629622,Max Strus,True,False
+26DEC02MINLAC,LAC,Keaton Wagler,ee13277f-496f-4e6e-9324-b7d3db52673e,same_team_normalized,1643413,Keaton Wagler,True,False
+26DEC02NYKMIL,MIL,Kyle Kuzma,29359ac2-6049-4cf0-a4da-d8b5cc354ad5,same_team_normalized,1628398,Kyle Kuzma,True,False
+26DEC02NYKMIL,MIL,Tyler Herro,3e3ceeda-5f54-4aa0-9ced-e8ff6cbcadf2,same_team_normalized,1629639,Tyler Herro,True,False
+26DEC02NYKMIL,MIL,Brayden Burries,6452082a-873a-4dbd-bcc7-a70fa7dbcd3a,same_team_normalized,1643415,Brayden Burries,True,False
+26DEC02NYKMIL,MIL,Kel'el Ware,944fef39-3b80-4410-9771-525da20141a5,same_team_normalized,1642276,Kel'el Ware,True,False
+26DEC02NYKMIL,MIL,Jaime Jaquez Jr.,c122b588-a524-4086-a34a-d74de87ff68e,same_team_normalized,1631170,Jaime Jaquez Jr.,True,False
+26DEC02NYKMIL,MIL,Ryan Rollins,dab8637b-70f4-496d-9757-53ec9fe22533,same_team_normalized,1631157,Ryan Rollins,True,False
+26DEC02NYKMIL,NYK,Karl-Anthony Towns,2410a7e1-07fb-494e-81b8-37e151d1ae00,not_in_same_team_nba_or_espn_box,,,,
+26DEC02NYKMIL,NYK,Mikal Bridges,39374db0-6937-4ad5-bf39-7603700c9896,same_team_normalized,1628969,Mikal Bridges,True,False
+26DEC02NYKMIL,NYK,Jalen Brunson,67413379-4f2e-4419-9a34-5518e4dfc22c,same_team_normalized,1628973,Jalen Brunson,True,False
+26DEC02NYKMIL,NYK,Miles McBride,a5b8f7e8-2d48-42da-8ebb-8200ac9b0a07,same_team_normalized,1630540,Miles McBride,True,False
+26DEC02NYKMIL,NYK,Landry Shamet,af13c6ca-a86b-4642-900e-3dfc90a2d607,same_team_normalized,1629013,Landry Shamet,True,False
+26DEC02NYKMIL,NYK,OG Anunoby,db091682-1cde-47be-afa9-4669075bb504,same_team_normalized,1628384,OG Anunoby,True,False
+26DEC02NYKMIL,NYK,Josh Hart,ee7a2d49-1c75-458b-992c-a5a2a60d5d12,same_team_normalized,1628404,Josh Hart,True,False
+26DEC02ORLDAL,ORL,Franz Wagner,0432f2e8-9b8e-4324-a15d-c40aa0c79842,same_team_normalized,1630532,Franz Wagner,True,False
+26DEC02ORLDAL,ORL,Anthony Black,60bb439a-df6a-4fea-8312-4caa6a2c0fbe,same_team_normalized,1641710,Anthony Black,True,False
+26DEC02ORLDAL,ORL,Wendell Carter Jr.,708d8ae3-92df-416c-9629-917d1d20edd6,same_team_normalized,1628976,Wendell Carter Jr.,True,False
+26DEC02ORLDAL,ORL,Jalen Suggs,c382fa1a-0107-40fb-b0b7-03f1386f8797,same_team_normalized,1630591,Jalen Suggs,True,False
+26DEC02ORLDAL,ORL,Tristan da Silva,c692e967-4748-4212-9d05-f7f86b8dc5ea,same_team_normalized,1641783,Tristan da Silva,True,False
+26DEC02ORLDAL,ORL,Desmond Bane,ccb79bb0-64c9-46fe-9442-81a77ede2c47,same_team_normalized,1630217,Desmond Bane,True,False
+26DEC02ORLDAL,ORL,Goga Bitadze,d5a4e355-31c8-4420-b094-e276ca1a1866,same_team_normalized,1629048,Goga Bitadze,True,False
+26DEC02ORLDAL,DAL,Cooper Flagg,3b4ac2be-e186-4c72-a906-b7276d76422d,same_team_normalized,1642843,Cooper Flagg,True,False
+26DEC02ORLDAL,DAL,Max Christie,4f13353c-1bad-49b6-8fe6-3530ad2d887a,same_team_normalized,1631108,Max Christie,True,False
+26DEC02ORLDAL,DAL,Morez Johnson Jr.,53327486-393a-4488-bba4-2671fe6c9244,same_team_normalized,1643516,Morez Johnson Jr.,True,False
+26DEC02ORLDAL,DAL,Zaccharie Risacher,a4244555-a33c-46da-8c9f-de4e6b660bad,same_team_normalized,1642258,Zaccharie Risacher,True,False
+26DEC02ORLDAL,DAL,P.J. Washington,b382638b-047d-4e8b-84ec-31c3c0fa87db,same_team_normalized,1629023,P.J. Washington,True,False
+26DEC02ORLDAL,DAL,Santi Aldama,bea22e75-78de-4403-98b8-953d4a69aed4,same_team_normalized,1630583,Santi Aldama,True,False
+26DEC02ORLDAL,DAL,Kyrie Irving,c397aaf3-768c-48f2-9a6a-83d15e153123,same_team_normalized,202681,Kyrie Irving,True,False
+26DEC02ORLDAL,DAL,Naji Marshall,f614a5c0-42ba-4187-b40a-e0c298d65091,same_team_normalized,1630230,Naji Marshall,True,False
+26DEC02ORLDAL,DAL,Daniel Gafford,f7809899-1a37-42df-8c56-5029ca536e5b,same_team_normalized,1629655,Daniel Gafford,True,False
+26DEC02SACPHX,SAC,Precious Achiuwa,06dc3030-152c-4e06-b359-9f64855a39dc,same_team_normalized,1630173,Precious Achiuwa,True,False
+26DEC02SACPHX,SAC,Domantas Sabonis,144e1e61-d50e-4325-8ff6-7a695f03446a,same_team_normalized,1627734,Domantas Sabonis,True,False
+26DEC02SACPHX,SAC,Maxime Raynaud,32f6a0a3-ca43-478d-9d41-1b890a2d82da,same_team_normalized,1642875,Maxime Raynaud,True,False
+26DEC02SACPHX,SAC,Darius Acuff Jr.,92c2c342-3862-425d-a670-7b6e5bb3a6a4,same_team_normalized,1643411,Darius Acuff Jr.,True,False
+26DEC02SACPHX,SAC,Keegan Murray,ab771c9f-a307-419b-a3d5-217074ab292c,same_team_normalized,1631099,Keegan Murray,True,False
+26DEC02SACPHX,SAC,De'Andre Hunter,c9d2b49b-d13f-4f5e-b22c-9465a398b8c7,same_team_normalized,1629631,De'Andre Hunter,True,False
+26DEC02SACPHX,PHX,Oso Ighodaro,094d4fcb-01e2-405e-a7ee-1f0ec4c6840f,same_team_normalized,1642345,Oso Ighodaro,True,False
+26DEC02SACPHX,PHX,Jordan Goodwin,31f47c5d-9201-4953-a3b9-c474734051bb,same_team_normalized,1630692,Jordan Goodwin,True,False
+26DEC02SACPHX,PHX,Devin Booker,3f978bca-a08f-4bf0-af43-279bfb8384d9,same_team_normalized,1626164,Devin Booker,True,False
+26DEC02SACPHX,PHX,Collin Gillespie,43913e84-c766-46d4-922d-76c07d62beff,same_team_normalized,1631221,Collin Gillespie,True,False
+26DEC02SACPHX,PHX,Dillon Brooks,4f37758f-6499-4692-b0d6-7c0aafc58cef,same_team_normalized,1628415,Dillon Brooks,True,False
+26DEC02SACPHX,PHX,Jalen Green,5bd1435d-e77a-4202-bff3-6977979e10c1,not_in_same_team_nba_or_espn_box,,,,
+26DEC02SACPHX,PHX,Miles Bridges,6dc593c0-4411-4471-8d19-da2eb414e6fb,same_team_normalized,1628970,Miles Bridges,True,False
+26DEC02SACPHX,PHX,Khaman Maluach,8c677e1a-09f0-4dab-9c20-161558ae282c,same_team_normalized,1642863,Khaman Maluach,True,False
+26DEC02TORSAS,TOR,Allen Graves,4b224b47-fe0d-44e6-9dbd-fde66acd950e,same_team_normalized,1643512,Allen Graves,True,False
+26DEC02TORSAS,TOR,Immanuel Quickley,81b37b7d-b0ec-4d2f-a97b-505763a51fd0,not_in_same_team_nba_or_espn_box,,,,
+26DEC02TORSAS,TOR,Jamison Battle,9d88c781-8100-4e55-be27-a39b97105be4,same_team_normalized,1642419,Jamison Battle,True,False
+26DEC02TORSAS,TOR,Ja'Kobe Walter,d06c2a48-5fdc-40f8-9e7c-5b98d534aa4f,same_team_normalized,1642266,Ja'Kobe Walter,True,False
+26DEC02TORSAS,TOR,Jakob Poeltl,d25e2502-71da-4cf4-9068-63c09a55777b,same_team_normalized,1627751,Jakob Poeltl,True,False
+26DEC02TORSAS,TOR,Collin Murray-Boyles,d9935a9e-93fb-438e-956b-3600b9b87170,not_in_same_team_nba_or_espn_box,,,,
+26DEC02TORSAS,TOR,Jamal Shead,f83d6641-0625-400e-a269-cd3e02d45813,same_team_normalized,1642347,Jamal Shead,True,False
+26DEC02TORSAS,TOR,Scottie Barnes,fb9a7f9e-8a0c-4e90-94e8-051dea709bef,espn_did_not_play,,,,True
+26DEC02TORSAS,SAS,Julian Champagnie,5310feca-3879-45e1-987b-ff68729c3a6d,same_team_normalized,1630577,Julian Champagnie,True,False
+26DEC02TORSAS,SAS,Keldon Johnson,8193b1fe-f78e-4709-9845-3e1b53dc66b7,same_team_normalized,1629640,Keldon Johnson,True,False
+26DEC02TORSAS,SAS,Devin Vassell,98cb9106-25d8-4846-be07-d6f5e2403ad3,same_team_normalized,1630170,Devin Vassell,True,False
+26DEC02TORSAS,SAS,Victor Wembanyama,b269496a-6cdf-466d-aa1a-c648b20591ae,same_team_normalized,1641705,Victor Wembanyama,True,False
+26DEC02TORSAS,SAS,De'Aaron Fox,c995b1bb-82ab-4be9-aad1-6351b75e108a,same_team_normalized,1628368,De'Aaron Fox,True,False
+26DEC02TORSAS,SAS,Dylan Harper,fbbc0dd3-d175-4281-b220-f2e4a08be13e,same_team_normalized,1642844,Dylan Harper,True,False
+26DEC03CLECHI,CHI,Tre Jones,0faf4911-89b0-49ae-a920-0912c6e6a92e,same_team_normalized,1630200,Tre Jones,True,False
+26DEC03CLECHI,CHI,Jalen Smith,37104adf-2343-40fe-8d8a-a11f89d037e8,same_team_normalized,1630188,Jalen Smith,True,False
+26DEC03CLECHI,CHI,Buddy Hield,383eab80-5509-470a-976d-3b960b1780fa,same_team_normalized,1627741,Buddy Hield,True,False
+26DEC03CLECHI,CHI,Nic Claxton,594d190f-a7a4-4b7c-9116-e2af0cbc99bd,same_team_normalized,1629651,Nic Claxton,True,False
+26DEC03CLECHI,CHI,Josh Giddey,a4baed3c-0021-407e-8448-a298594c2a83,same_team_normalized,1630581,Josh Giddey,True,False
+26DEC03CLECHI,CHI,Patrick Williams,a92fc5be-ca62-4f8c-b4dc-bd7b15cf755b,same_team_normalized,1630172,Patrick Williams,True,False
+26DEC03CLECHI,CHI,Matas Buzelis,abceeb28-05cc-48d9-bb9a-bd421c30dfe8,same_team_normalized,1641824,Matas Buzelis,True,False
+26DEC03CLECHI,CHI,Isaac Okoro,f8f0ddf3-54aa-4c03-97c8-233022cc5d3a,same_team_normalized,1630171,Isaac Okoro,True,False
+26DEC03CLECHI,CLE,Sam Merrill,5e64b57d-17f7-46e7-af61-b749c276591f,same_team_normalized,1630241,Sam Merrill,True,False
+26DEC03CLECHI,CLE,Jarrett Allen,67a44479-d07a-4782-b8a8-c997f71f1327,same_team_normalized,1628386,Jarrett Allen,True,False
+26DEC03CLECHI,CLE,Donovan Mitchell,6daf79e8-b1ff-4208-83b1-ef4334d6f2c6,same_team_normalized,1628378,Donovan Mitchell,True,False
+26DEC03CLECHI,CLE,Jaylon Tyson,7709e8e3-d714-4bf9-8655-793857fe3e50,same_team_normalized,1642281,Jaylon Tyson,True,False
+26DEC03CLECHI,CLE,Peyton Watson,8e984869-9ba4-4b5c-98b6-f815ed76f9c8,same_team_normalized,1631212,Peyton Watson,True,False
+26DEC03CLECHI,CLE,James Harden,d5324b8e-901b-404d-bfef-a5f5d62bed85,same_team_normalized,201935,James Harden,True,False
+26DEC03CLECHI,CLE,Tyrese Proctor,dfbabd3c-b574-4d27-81a8-36653c7d06e9,same_team_normalized,1642878,Tyrese Proctor,True,False
+26DEC03UTAPOR,POR,Deni Avdija,0a9e0587-c565-41cc-93bd-74e1d1b1d375,same_team_normalized,1630166,Deni Avdija,True,False
+26DEC03UTAPOR,POR,Toumani Camara,0ff276a5-115b-4407-94b7-37e21c11454a,same_team_normalized,1641739,Toumani Camara,True,False
+26DEC03UTAPOR,POR,Ja Morant,3956631b-53dc-4cd9-8521-c8a113c806fa,same_team_normalized,1629630,Ja Morant,True,False
+26DEC03UTAPOR,POR,Donovan Clingan,80b360ed-9ea4-4cca-8ced-abba5c6a8471,same_team_normalized,1642270,Donovan Clingan,True,False
+26DEC03UTAPOR,POR,Jrue Holiday,b75478af-67c3-4a19-9cee-b2930a77d78d,same_team_normalized,201950,Jrue Holiday,True,False
+26DEC03UTAPOR,POR,Sidy Cissoko,f1bdc817-0c46-4f47-8007-e5701780c18f,same_team_normalized,1631321,Sidy Cissoko,True,False
+26DEC03UTAPOR,POR,Scoot Henderson,f7a10ceb-9ddc-4afc-aea0-8c67b8b1dc6d,same_team_normalized,1630703,Scoot Henderson,True,False
+26DEC03UTAPOR,UTA,Josh Okogie,23ef2bb4-e11a-46ed-bc4f-5314321de04d,same_team_normalized,1629006,Josh Okogie,True,False
+26DEC03UTAPOR,UTA,Brice Sensabaugh,7619f24f-d512-47c2-9fb5-a5f1b30b7ef4,same_team_normalized,1641729,Brice Sensabaugh,True,False
+26DEC03UTAPOR,UTA,Jaxson Hayes,7dd0d3fe-90a2-4bd7-aec4-197def28882a,same_team_normalized,1629637,Jaxson Hayes,True,False
+26DEC03UTAPOR,UTA,Ace Bailey,8a27cdd3-a42b-498a-b453-c31c26a77068,same_team_normalized,1642846,Ace Bailey,True,False
+26DEC03UTAPOR,UTA,Darryn Peterson,a3b4e61d-102b-460e-820a-63fcc9458650,same_team_normalized,1643408,Darryn Peterson,True,False
+26DEC03UTAPOR,UTA,Keyonte George,bc6e3271-7095-427a-862f-24c9746e7cf7,same_team_normalized,1641718,Keyonte George,True,False
+26DEC03UTAPOR,UTA,Jusuf Nurkić,cbc365fe-ea91-4ddb-b25b-57806890404e,same_team_normalized,203994,Jusuf Nurkić,True,False
+26DEC03WASMIA,WAS,Kyshawn George,10928e3f-1742-43ea-aed9-42715199b0c4,same_team_normalized,1642273,Kyshawn George,True,False
+26DEC03WASMIA,WAS,Bilal Coulibaly,2b9b4c52-7963-4bbc-820a-787f29642aa0,same_team_normalized,1641731,Bilal Coulibaly,True,False
+26DEC03WASMIA,WAS,Trae Young,4aad249c-e551-45af-b759-d012f1daf436,same_team_normalized,1629027,Trae Young,True,False
+26DEC03WASMIA,WAS,Anthony Davis,50cd523e-b363-4145-b038-10c3e7f5fc68,same_team_normalized,203076,Anthony Davis,True,False
+26DEC03WASMIA,WAS,Tre Johnson,8c834598-267f-4866-8e81-6e6912b912a2,same_team_normalized,1642848,Tre Johnson,True,False
+26DEC03WASMIA,WAS,Alex Sarr,95ce1408-68a5-4025-975c-ac02d98e6830,same_team_normalized,1642259,Alex Sarr,True,False
+26DEC03WASMIA,WAS,AJ Dybantsa,b04ee84c-7e5f-4f43-883b-3c7a6e11820d,same_team_normalized,1643407,AJ Dybantsa,True,False
+26DEC03WASMIA,MIA,Davion Mitchell,1973aa06-c381-4a82-9bfd-7dd65f09a2fa,same_team_normalized,1630558,Davion Mitchell,True,False
+26DEC03WASMIA,MIA,Klay Thompson,2f07473d-3b17-445c-811a-571e2e77025c,same_team_normalized,202691,Klay Thompson,True,False
+26DEC03WASMIA,MIA,Giannis Antetokounmpo,6c376ad3-bb8c-499d-9745-f87b60e40d66,same_team_normalized,203507,Giannis Antetokounmpo,True,False
+26DEC03WASMIA,MIA,Pelle Larsson,78e6400c-eb93-4089-922a-24d221108ee5,same_team_normalized,1641796,Pelle Larsson,True,False
+26DEC03WASMIA,MIA,Ryan Conwell,8bb5c4c3-444d-4718-80da-6350905f6c5b,same_team_normalized,1643553,Ryan Conwell,True,False
+26DEC03WASMIA,MIA,Bobby Portis,a91b092f-2de1-43af-ab71-fa41cf000e32,same_team_verified_alias,1626171,Bobby Portis Jr.,True,False
+26DEC03WASMIA,MIA,Andrew Wiggins,aa9a6beb-2da4-4425-a295-07c6bb2940b7,same_team_normalized,203952,Andrew Wiggins,True,False
+26DEC03WASMIA,MIA,Bam Adebayo,c8ecebb6-6e63-4564-9c1f-4ef048d1bf7e,same_team_normalized,1628389,Bam Adebayo,True,False
+26DEC04PHIATL,PHI,VJ Edgecombe,21e37a74-41d2-4c09-9f05-9b20a14ba88b,same_team_normalized,1642845,VJ Edgecombe,True,False
+26DEC04PHIATL,PHI,Dominick Barlow,3a43b825-6a96-4713-bebe-cb83d6583d39,same_team_normalized,1631230,Dominick Barlow,True,False
+26DEC04PHIATL,PHI,LeBron James,5631e46b-716c-4842-8607-a6ebf12fe029,same_team_normalized,2544,LeBron James,True,False
+26DEC04PHIATL,PHI,Joel Embiid,8aa20fec-25b0-47c8-bd26-efd64ee0826c,same_team_normalized,203954,Joel Embiid,True,False
+26DEC04PHIATL,PHI,Kentavious Caldwell-Pope,8bcb0399-a016-42af-bbc8-b701f99abb96,same_team_normalized,203484,Kentavious Caldwell-Pope,True,False
+26DEC04PHIATL,PHI,Tyrese Maxey,90456e7e-47d2-483c-afe5-b6bacec17b2f,same_team_normalized,1630178,Tyrese Maxey,True,False
+26DEC04PHIATL,PHI,Anfernee Simons,94894b15-fc9f-42e5-854c-4d2a6006c09b,same_team_normalized,1629014,Anfernee Simons,True,False
+26DEC04PHIATL,ATL,Onyeka Okongwu,18c71a75-fa9c-458b-99a4-38de2b350233,same_team_normalized,1630168,Onyeka Okongwu,True,False
+26DEC04PHIATL,ATL,Kingston Flemings,59e46a3f-1b09-482c-ba88-2f7cec43af1c,same_team_normalized,1643412,Kingston Flemings,True,False
+26DEC04PHIATL,ATL,Aaron Wiggins,7576d7ff-b42d-446f-bce0-71d63e8cd098,same_team_normalized,1630598,Aaron Wiggins,True,False
+26DEC04PHIATL,ATL,Jalen Johnson,aad8a908-c093-4a62-bf38-d6c5bc8a40f5,same_team_normalized,1630552,Jalen Johnson,True,False
+26DEC04PHIATL,ATL,Luguentz Dort,c5345be3-57de-4b6e-9089-5b7cbbf7f74c,same_team_normalized,1629652,Luguentz Dort,True,False
+26DEC04PHIATL,ATL,Nickeil Alexander-Walker,f46826e2-8666-4ffa-a319-627149adc113,same_team_normalized,1629638,Nickeil Alexander-Walker,True,False
+26DEC04PHIATL,ATL,Dyson Daniels,f61bdc80-8315-4d93-a488-71dc37ee3e8f,same_team_normalized,1630700,Dyson Daniels,True,False
+26DEC04SASDAL,DAL,Cooper Flagg,3b4ac2be-e186-4c72-a906-b7276d76422d,same_team_normalized,1642843,Cooper Flagg,True,False
+26DEC04SASDAL,DAL,Max Christie,4f13353c-1bad-49b6-8fe6-3530ad2d887a,same_team_normalized,1631108,Max Christie,True,False
+26DEC04SASDAL,DAL,Morez Johnson Jr.,53327486-393a-4488-bba4-2671fe6c9244,same_team_normalized,1643516,Morez Johnson Jr.,True,False
+26DEC04SASDAL,DAL,Zaccharie Risacher,a4244555-a33c-46da-8c9f-de4e6b660bad,same_team_normalized,1642258,Zaccharie Risacher,True,False
+26DEC04SASDAL,DAL,P.J. Washington,b382638b-047d-4e8b-84ec-31c3c0fa87db,same_team_normalized,1629023,P.J. Washington,True,False
+26DEC04SASDAL,DAL,Kyrie Irving,c397aaf3-768c-48f2-9a6a-83d15e153123,same_team_normalized,202681,Kyrie Irving,True,False
+26DEC04SASDAL,DAL,Naji Marshall,f614a5c0-42ba-4187-b40a-e0c298d65091,same_team_normalized,1630230,Naji Marshall,True,False
+26DEC04SASDAL,DAL,Daniel Gafford,f7809899-1a37-42df-8c56-5029ca536e5b,same_team_normalized,1629655,Daniel Gafford,True,False
+26DEC04SASDAL,SAS,Stephon Castle,3737a938-d72f-41bc-8098-e50c9334a4b5,same_team_normalized,1642264,Stephon Castle,True,False
+26DEC04SASDAL,SAS,Julian Champagnie,5310feca-3879-45e1-987b-ff68729c3a6d,same_team_normalized,1630577,Julian Champagnie,True,False
+26DEC04SASDAL,SAS,Keldon Johnson,8193b1fe-f78e-4709-9845-3e1b53dc66b7,same_team_normalized,1629640,Keldon Johnson,True,False
+26DEC04SASDAL,SAS,Devin Vassell,98cb9106-25d8-4846-be07-d6f5e2403ad3,same_team_normalized,1630170,Devin Vassell,True,False
+26DEC04SASDAL,SAS,Victor Wembanyama,b269496a-6cdf-466d-aa1a-c648b20591ae,same_team_normalized,1641705,Victor Wembanyama,True,False
+26DEC04SASDAL,SAS,De'Aaron Fox,c995b1bb-82ab-4be9-aad1-6351b75e108a,same_team_normalized,1628368,De'Aaron Fox,True,False
+26DEC04SASDAL,SAS,Dylan Harper,fbbc0dd3-d175-4281-b220-f2e4a08be13e,same_team_normalized,1642844,Dylan Harper,True,False
+26DEC05BOSDET,DET,Kevin Huerter,33c2e858-9265-47f1-b048-fbab4a62f9c8,same_team_normalized,1628989,Kevin Huerter,True,False
+26DEC05BOSDET,DET,John Collins,4bf6560d-e40d-4412-b8c4-de4de06b42ac,same_team_normalized,1628381,John Collins,True,False
+26DEC05BOSDET,DET,Ausar Thompson,54277f13-99a5-4ee0-934a-2051f41ef6bc,same_team_normalized,1641709,Ausar Thompson,True,False
+26DEC05BOSDET,DET,Daniss Jenkins,5ac2f6ed-c991-40a4-afa0-aff7c779b0d7,same_team_normalized,1642450,Daniss Jenkins,True,False
+26DEC05BOSDET,DET,Duncan Robinson,74de2700-bb3b-4770-98b7-4c20677814cf,same_team_normalized,1629130,Duncan Robinson,True,False
+26DEC05BOSDET,DET,Ronald Holland II,7864645c-a818-47f6-8e3a-2f74c8e083e4,same_team_normalized,1641842,Ronald Holland II,True,False
+26DEC05BOSDET,DET,Paul Reed,968216f4-82ae-4763-9a71-6875cf126a23,same_team_normalized,1630194,Paul Reed,True,False
+26DEC05BOSDET,DET,Isaiah Joe,c4cc3a86-4003-4ea8-941f-cc878aaad51f,same_team_normalized,1630198,Isaiah Joe,True,False
+26DEC05BOSDET,BOS,Neemias Queta,16deb828-cf61-4d83-838e-8658730a0ffe,same_team_normalized,1629674,Neemias Queta,True,False
+26DEC05BOSDET,BOS,Jayson Tatum,5f251b4a-e9aa-4e22-b5df-157d80e606e6,same_team_normalized,1628369,Jayson Tatum,True,False
+26DEC05BOSDET,BOS,Baylor Scheierman,5f51a9d7-093c-48f8-80c8-1fa29a7f39f1,same_team_normalized,1631248,Baylor Scheierman,True,False
+26DEC05BOSDET,BOS,Paul George,bcd4c0ae-6e30-47ea-a549-eb7f70b8147a,same_team_normalized,202331,Paul George,True,False
+26DEC05BOSDET,BOS,Payton Pritchard,c4f4898b-4a7a-4849-8546-5bdc0af22927,same_team_normalized,1630202,Payton Pritchard,True,False
+26DEC05BOSDET,BOS,Mitchell Robinson,d4788df0-3807-47ca-bb94-24a02428371d,same_team_normalized,1629011,Mitchell Robinson,True,False
+26DEC05BOSDET,BOS,Sam Hauser,ef5bd790-45f1-4c0f-b977-58009cf35208,same_team_normalized,1630573,Sam Hauser,True,False
+26DEC05BOSDET,BOS,Derrick White,fc551031-35e4-47a5-b9a3-052c0c56109f,same_team_normalized,1628401,Derrick White,True,False
+26DEC05MEMPOR,MEM,Taylor Hendricks,3783ab8b-6b24-48d3-835e-3d18b2ebd848,same_team_normalized,1641707,Taylor Hendricks,True,False
+26DEC05MEMPOR,MEM,Ty Jerome,49771603-2a9e-4029-b716-a0f32150dc14,same_team_normalized,1629660,Ty Jerome,True,False
+26DEC05MEMPOR,MEM,Cam Spencer,5b48c281-6f74-4ed0-9252-17fcd483d5c9,same_team_normalized,1642285,Cam Spencer,True,False
+26DEC05MEMPOR,MEM,Isaiah Stewart,60e91db8-8128-4e53-9b13-eabdf6913ab5,same_team_normalized,1630191,Isaiah Stewart,True,False
+26DEC05MEMPOR,MEM,Jaylen Wells,7ae937e9-691a-4645-9e65-29e0f5713858,same_team_normalized,1642377,Jaylen Wells,True,False
+26DEC05MEMPOR,MEM,Kris Murray,a867c548-86ed-4810-a289-a25576489f7f,same_team_normalized,1631200,Kris Murray,True,False
+26DEC05MEMPOR,MEM,Cedric Coward,fc56c21a-a5a1-4ac3-aa90-1eb74d41da9f,same_team_normalized,1642907,Cedric Coward,True,False
+26DEC05MEMPOR,MEM,Zach Edey,fe5a04a5-0dc7-4373-baf9-36c4bced83a5,same_team_normalized,1641744,Zach Edey,True,False
+26DEC05MEMPOR,POR,Deni Avdija,0a9e0587-c565-41cc-93bd-74e1d1b1d375,same_team_normalized,1630166,Deni Avdija,True,False
+26DEC05MEMPOR,POR,Toumani Camara,0ff276a5-115b-4407-94b7-37e21c11454a,same_team_normalized,1641739,Toumani Camara,True,False
+26DEC05MEMPOR,POR,Ja Morant,3956631b-53dc-4cd9-8521-c8a113c806fa,same_team_normalized,1629630,Ja Morant,True,False
+26DEC05MEMPOR,POR,Donovan Clingan,80b360ed-9ea4-4cca-8ced-abba5c6a8471,same_team_normalized,1642270,Donovan Clingan,True,False
+26DEC05MEMPOR,POR,Robert Williams III,aba92929-6fc0-476c-8462-35c5cf7a2cec,same_team_normalized,1629057,Robert Williams III,True,False
+26DEC05MEMPOR,POR,Jrue Holiday,b75478af-67c3-4a19-9cee-b2930a77d78d,not_in_same_team_nba_or_espn_box,,,,
+26DEC05MEMPOR,POR,Sidy Cissoko,f1bdc817-0c46-4f47-8007-e5701780c18f,same_team_normalized,1631321,Sidy Cissoko,True,False
+26DEC05MEMPOR,POR,Scoot Henderson,f7a10ceb-9ddc-4afc-aea0-8c67b8b1dc6d,same_team_normalized,1630703,Scoot Henderson,True,False
+26DEC06LACMIN,MIN,Jaden McDaniels,4432f713-dfc6-47db-881d-bace88c4d9c1,espn_did_not_play,,,,True
+26DEC06LACMIN,MIN,Joan Beringer,7b22d659-5c24-411c-937b-23352fdefff6,same_team_normalized,1642866,Joan Beringer,True,False
+26DEC06LACMIN,MIN,Ayo Dosunmu,930f19e3-6885-4738-9dae-484cb321f64f,same_team_normalized,1630245,Ayo Dosunmu,True,False
+26DEC06LACMIN,MIN,Trey Lyles,a8342900-d70e-4d8f-aa2c-5ae661a4771e,same_team_normalized,1626168,Trey Lyles,True,False
+26DEC06LACMIN,MIN,Jonathan Kuminga,ad81c551-8dcc-4678-a547-523db6eac9e6,same_team_normalized,1630228,Jonathan Kuminga,True,False
+26DEC06LACMIN,MIN,Bones Hyland,b7022c10-2203-4b3e-877d-f539c32e0532,same_team_normalized,1630538,Bones Hyland,True,False
+26DEC06LACMIN,MIN,Terrence Shannon Jr.,ddef089e-567a-4057-a913-5c93bbd0ec91,same_team_normalized,1630545,Terrence Shannon Jr,True,False
+26DEC06LACMIN,MIN,Rudy Gobert,e9c185a4-48f9-497a-9da5-03d763ab11a3,same_team_normalized,203497,Rudy Gobert,True,False
+26DEC06LACMIN,LAC,Brook Lopez,0be3d8cd-ec75-442f-9b05-b6acaac19315,same_team_normalized,201572,Brook Lopez,True,False
+26DEC06LACMIN,LAC,Rui Hachimura,42215952-20e6-4c4f-9f07-9f6ed2f0fa18,same_team_normalized,1629060,Rui Hachimura,True,False
+26DEC06LACMIN,LAC,Kris Dunn,614ded35-dec0-4703-aaad-1abb645ad47b,same_team_normalized,1627739,Kris Dunn,True,False
+26DEC06LACMIN,LAC,Darius Garland,94cad9c3-833e-410a-a028-6cd25fdb20d9,same_team_normalized,1629636,Darius Garland,True,False
+26DEC06LACMIN,LAC,Brandon Ingram,95551002-8e7e-4af7-b21e-71c4efe0573e,same_team_normalized,1627742,Brandon Ingram,True,False
+26DEC06LACMIN,LAC,Derrick Jones Jr.,a0efcc22-65e6-45a1-a474-6df949cd1613,same_team_normalized,1627884,Derrick Jones Jr.,True,False
+26DEC06LACMIN,LAC,Max Strus,e59d506e-4dfc-496b-87e1-f74fda25816d,same_team_normalized,1629622,Max Strus,True,False
+26DEC06LACMIN,LAC,Keaton Wagler,ee13277f-496f-4e6e-9324-b7d3db52673e,same_team_normalized,1643413,Keaton Wagler,True,False
+26DEC06LALOKC,LAL,Luka Dončić,008856e0-b1ab-47f1-8df7-06e243f5f000,same_team_normalized,1629029,Luka Dončić,True,False
+26DEC06LALOKC,LAL,Austin Reaves,0a8e255c-0588-49fd-9cfe-a4bd26dcf171,same_team_normalized,1630559,Austin Reaves,True,False
+26DEC06LALOKC,LAL,Sandro Mamukelashvili,14713689-92a3-4b09-b657-e49d2cbc31f0,same_team_normalized,1630572,Sandro Mamukelashvili,True,False
+26DEC06LALOKC,LAL,Quentin Grimes,1774828d-9afb-4643-81a8-af05aafa6866,same_team_normalized,1629656,Quentin Grimes,True,False
+26DEC06LALOKC,LAL,Jake LaRavia,75c2bd2a-ee4a-412c-9ba4-df98ca75805b,same_team_normalized,1631222,Jake LaRavia,True,False
+26DEC06LALOKC,LAL,Matisse Thybulle,c90b91a6-f684-4305-bf03-697ea7daf402,same_team_normalized,1629680,Matisse Thybulle,True,False
+26DEC06LALOKC,LAL,Walker Kessler,fa781441-5e6a-4a3d-9a3f-0af9ee263945,same_team_normalized,1631117,Walker Kessler,True,False
+26DEC06LALOKC,OKC,Kenrich Williams,144c5239-29b4-4656-8862-088803bb760e,same_team_normalized,1629026,Kenrich Williams,True,False
+26DEC06LALOKC,OKC,Ajay Mitchell,33b2a10d-1060-427a-98fe-ce1daf133441,same_team_normalized,1642349,Ajay Mitchell,True,False
+26DEC06LALOKC,OKC,Isaiah Hartenstein,650a49ba-e80a-483c-a3c4-b5fe3f797d6b,same_team_normalized,1628392,Isaiah Hartenstein,True,False
+26DEC06LALOKC,OKC,Bennett Stirtz,7358487b-7faa-4d6d-b002-06bf36f44f8a,same_team_normalized,1642892,Bennett Stirtz,True,False
+26DEC06LALOKC,OKC,Shai Gilgeous-Alexander,b40547da-b4d9-4d33-b795-32595ef9c473,same_team_normalized,1628983,Shai Gilgeous-Alexander,True,False
+26DEC06LALOKC,OKC,Jared McCain,b7d23c14-2760-4926-9400-a64144a6dbae,same_team_normalized,1642272,Jared McCain,True,False
+26DEC06LALOKC,OKC,Alex Caruso,eb73feeb-c24e-47a4-9e93-a4dd6278ee04,same_team_normalized,1627936,Alex Caruso,True,False
+26DEC06MILUTA,MIL,Kyle Kuzma,29359ac2-6049-4cf0-a4da-d8b5cc354ad5,same_team_normalized,1628398,Kyle Kuzma,True,False
+26DEC06MILUTA,MIL,Tyler Herro,3e3ceeda-5f54-4aa0-9ced-e8ff6cbcadf2,same_team_normalized,1629639,Tyler Herro,True,False
+26DEC06MILUTA,MIL,Brayden Burries,6452082a-873a-4dbd-bcc7-a70fa7dbcd3a,same_team_normalized,1643415,Brayden Burries,True,False
+26DEC06MILUTA,MIL,Kel'el Ware,944fef39-3b80-4410-9771-525da20141a5,same_team_normalized,1642276,Kel'el Ware,True,False
+26DEC06MILUTA,MIL,Jaime Jaquez Jr.,c122b588-a524-4086-a34a-d74de87ff68e,same_team_normalized,1631170,Jaime Jaquez Jr.,True,False
+26DEC06MILUTA,MIL,Ousmane Dieng,d1bdb658-7142-472b-b51d-d74cb4d90d9b,same_team_normalized,1631172,Ousmane Dieng,True,False
+26DEC06MILUTA,MIL,Ryan Rollins,dab8637b-70f4-496d-9757-53ec9fe22533,same_team_normalized,1631157,Ryan Rollins,True,False
+26DEC06MILUTA,UTA,Josh Okogie,23ef2bb4-e11a-46ed-bc4f-5314321de04d,same_team_normalized,1629006,Josh Okogie,True,False
+26DEC06MILUTA,UTA,Cam Thomas,6fcc7797-6201-40ad-bff2-abff2250bc2d,same_team_normalized,1630560,Cam Thomas,True,False
+26DEC06MILUTA,UTA,Brice Sensabaugh,7619f24f-d512-47c2-9fb5-a5f1b30b7ef4,same_team_normalized,1641729,Brice Sensabaugh,True,False
+26DEC06MILUTA,UTA,Jaxson Hayes,7dd0d3fe-90a2-4bd7-aec4-197def28882a,same_team_normalized,1629637,Jaxson Hayes,True,False
+26DEC06MILUTA,UTA,Ace Bailey,8a27cdd3-a42b-498a-b453-c31c26a77068,same_team_normalized,1642846,Ace Bailey,True,False
+26DEC06MILUTA,UTA,Darryn Peterson,a3b4e61d-102b-460e-820a-63fcc9458650,same_team_normalized,1643408,Darryn Peterson,True,False
+26DEC06MILUTA,UTA,Keyonte George,bc6e3271-7095-427a-862f-24c9746e7cf7,same_team_normalized,1641718,Keyonte George,True,False
+26DEC06MILUTA,UTA,Jusuf Nurkić,cbc365fe-ea91-4ddb-b25b-57806890404e,same_team_normalized,203994,Jusuf Nurkić,True,False
+26DEC06ORLCLE,ORL,Franz Wagner,0432f2e8-9b8e-4324-a15d-c40aa0c79842,same_team_normalized,1630532,Franz Wagner,True,False
+26DEC06ORLCLE,ORL,Anthony Black,60bb439a-df6a-4fea-8312-4caa6a2c0fbe,same_team_normalized,1641710,Anthony Black,True,False
+26DEC06ORLCLE,ORL,Wendell Carter Jr.,708d8ae3-92df-416c-9629-917d1d20edd6,same_team_normalized,1628976,Wendell Carter Jr.,True,False
+26DEC06ORLCLE,ORL,Jalen Suggs,c382fa1a-0107-40fb-b0b7-03f1386f8797,same_team_normalized,1630591,Jalen Suggs,True,False
+26DEC06ORLCLE,ORL,Tristan da Silva,c692e967-4748-4212-9d05-f7f86b8dc5ea,same_team_normalized,1641783,Tristan da Silva,True,False
+26DEC06ORLCLE,ORL,Desmond Bane,ccb79bb0-64c9-46fe-9442-81a77ede2c47,same_team_normalized,1630217,Desmond Bane,True,False
+26DEC06ORLCLE,ORL,Goga Bitadze,d5a4e355-31c8-4420-b094-e276ca1a1866,same_team_normalized,1629048,Goga Bitadze,True,False
+26DEC06ORLCLE,CLE,Sam Merrill,5e64b57d-17f7-46e7-af61-b749c276591f,same_team_normalized,1630241,Sam Merrill,True,False
+26DEC06ORLCLE,CLE,Jarrett Allen,67a44479-d07a-4782-b8a8-c997f71f1327,same_team_normalized,1628386,Jarrett Allen,True,False
+26DEC06ORLCLE,CLE,Donovan Mitchell,6daf79e8-b1ff-4208-83b1-ef4334d6f2c6,same_team_normalized,1628378,Donovan Mitchell,True,False
+26DEC06ORLCLE,CLE,Jaylon Tyson,7709e8e3-d714-4bf9-8655-793857fe3e50,same_team_normalized,1642281,Jaylon Tyson,True,False
+26DEC06ORLCLE,CLE,Peyton Watson,8e984869-9ba4-4b5c-98b6-f815ed76f9c8,same_team_normalized,1631212,Peyton Watson,True,False
+26DEC06ORLCLE,CLE,James Harden,d5324b8e-901b-404d-bfef-a5f5d62bed85,same_team_normalized,201935,James Harden,True,False
+26DEC06ORLCLE,CLE,Tyrese Proctor,dfbabd3c-b574-4d27-81a8-36653c7d06e9,same_team_normalized,1642878,Tyrese Proctor,True,False
+26DEC06PHXHOU,HOU,Fred VanVleet,3902d32a-809a-4cf1-9f85-7b9152c25209,same_team_normalized,1627832,Fred VanVleet,True,False
+26DEC06PHXHOU,HOU,Tari Eason,5fd6ece6-062c-465b-9a45-da012e1ba84a,same_team_normalized,1631106,Tari Eason,True,False
+26DEC06PHXHOU,HOU,Kevin Durant,8e0accf8-4bfd-4f77-b11f-066cb119acdc,same_team_normalized,201142,Kevin Durant,True,False
+26DEC06PHXHOU,HOU,Alperen Sengun,91e0c839-f764-41cc-b787-01591de2775f,same_team_normalized,1630578,Alperen Sengun,True,False
+26DEC06PHXHOU,HOU,Jabari Smith Jr.,9dec6528-0fb1-4529-9a55-82650e04121b,same_team_normalized,1631095,Jabari Smith Jr.,True,False
+26DEC06PHXHOU,HOU,Marcus Smart,a2901ab3-44f7-44b4-b9ee-1b7f88dcd3aa,same_team_normalized,203935,Marcus Smart,True,False
+26DEC06PHXHOU,HOU,Amen Thompson,a7a8f83d-04d7-4b6f-aa3d-f50e09d9226b,same_team_normalized,1641708,Amen Thompson,True,False
+26DEC06PHXHOU,PHX,Oso Ighodaro,094d4fcb-01e2-405e-a7ee-1f0ec4c6840f,same_team_normalized,1642345,Oso Ighodaro,True,False
+26DEC06PHXHOU,PHX,Devin Booker,3f978bca-a08f-4bf0-af43-279bfb8384d9,same_team_normalized,1626164,Devin Booker,True,False
+26DEC06PHXHOU,PHX,Collin Gillespie,43913e84-c766-46d4-922d-76c07d62beff,same_team_normalized,1631221,Collin Gillespie,True,False
+26DEC06PHXHOU,PHX,Dillon Brooks,4f37758f-6499-4692-b0d6-7c0aafc58cef,same_team_normalized,1628415,Dillon Brooks,True,False
+26DEC06PHXHOU,PHX,Miles Bridges,6dc593c0-4411-4471-8d19-da2eb414e6fb,same_team_normalized,1628970,Miles Bridges,True,False
+26DEC06PHXHOU,PHX,Khaman Maluach,8c677e1a-09f0-4dab-9c20-161558ae282c,same_team_normalized,1642863,Khaman Maluach,True,False
+26DEC06SACDEN,SAC,Domantas Sabonis,144e1e61-d50e-4325-8ff6-7a695f03446a,same_team_normalized,1627734,Domantas Sabonis,True,False
+26DEC06SACDEN,SAC,Maxime Raynaud,32f6a0a3-ca43-478d-9d41-1b890a2d82da,same_team_normalized,1642875,Maxime Raynaud,True,False
+26DEC06SACDEN,SAC,Darius Acuff Jr.,92c2c342-3862-425d-a670-7b6e5bb3a6a4,same_team_normalized,1643411,Darius Acuff Jr.,True,False
+26DEC06SACDEN,SAC,Emanuel Sharp,9edb974f-7f7b-42ab-88ec-5966bb1186df,same_team_normalized,1643567,Emanuel Sharp,True,False
+26DEC06SACDEN,SAC,Keegan Murray,ab771c9f-a307-419b-a3d5-217074ab292c,same_team_normalized,1631099,Keegan Murray,True,False
+26DEC06SACDEN,SAC,De'Andre Hunter,c9d2b49b-d13f-4f5e-b22c-9465a398b8c7,same_team_normalized,1629631,De'Andre Hunter,True,False
+26DEC06SACDEN,DEN,DeMar DeRozan,11460f89-46da-4ee8-b5fe-8ca87ddb96e6,same_team_normalized,201942,DeMar DeRozan,True,False
+26DEC06SACDEN,DEN,Cameron Johnson,2540898e-4ca4-4b5a-a13e-7d075580c497,same_team_normalized,1629661,Cameron Johnson,True,False
+26DEC06SACDEN,DEN,Julian Strawther,56f17244-0da2-4884-a74a-d47744c3259d,same_team_normalized,1631124,Julian Strawther,True,False
+26DEC06SACDEN,DEN,Nikola Jokić,7471d123-d5ac-4ab7-a1ed-01d3a0d00ee6,same_team_normalized,203999,Nikola Jokić,True,False
+26DEC06SACDEN,DEN,Christian Braun,a8c36a08-649c-47b7-83bd-cb0e8ba6e47c,same_team_normalized,1631128,Christian Braun,True,False
+26DEC06SACDEN,DEN,Jamal Murray,b68274ee-eaff-4793-a9fb-75f6db5561da,same_team_normalized,1627750,Jamal Murray,True,False
+26DEC06SACDEN,DEN,Aaron Gordon,b8dc25d7-9f85-44dd-9200-bea74ed23889,same_team_normalized,203932,Aaron Gordon,True,False
+26DEC06WASNYK,WAS,Kyshawn George,10928e3f-1742-43ea-aed9-42715199b0c4,same_team_normalized,1642273,Kyshawn George,True,False
+26DEC06WASNYK,WAS,Bilal Coulibaly,2b9b4c52-7963-4bbc-820a-787f29642aa0,same_team_normalized,1641731,Bilal Coulibaly,True,False
+26DEC06WASNYK,WAS,Trae Young,4aad249c-e551-45af-b759-d012f1daf436,same_team_normalized,1629027,Trae Young,True,False
+26DEC06WASNYK,WAS,Anthony Davis,50cd523e-b363-4145-b038-10c3e7f5fc68,same_team_normalized,203076,Anthony Davis,True,False
+26DEC06WASNYK,WAS,Tre Johnson,8c834598-267f-4866-8e81-6e6912b912a2,same_team_normalized,1642848,Tre Johnson,True,False
+26DEC06WASNYK,WAS,Alex Sarr,95ce1408-68a5-4025-975c-ac02d98e6830,same_team_normalized,1642259,Alex Sarr,True,False
+26DEC06WASNYK,WAS,AJ Dybantsa,b04ee84c-7e5f-4f43-883b-3c7a6e11820d,same_team_normalized,1643407,AJ Dybantsa,True,False
+26DEC06WASNYK,NYK,Karl-Anthony Towns,2410a7e1-07fb-494e-81b8-37e151d1ae00,same_team_normalized,1626157,Karl-Anthony Towns,True,False
+26DEC06WASNYK,NYK,Mikal Bridges,39374db0-6937-4ad5-bf39-7603700c9896,same_team_normalized,1628969,Mikal Bridges,True,False
+26DEC06WASNYK,NYK,Jalen Brunson,67413379-4f2e-4419-9a34-5518e4dfc22c,same_team_normalized,1628973,Jalen Brunson,True,False
+26DEC06WASNYK,NYK,Miles McBride,a5b8f7e8-2d48-42da-8ebb-8200ac9b0a07,same_team_normalized,1630540,Miles McBride,True,False
+26DEC06WASNYK,NYK,Landry Shamet,af13c6ca-a86b-4642-900e-3dfc90a2d607,same_team_normalized,1629013,Landry Shamet,True,False
+26DEC06WASNYK,NYK,OG Anunoby,db091682-1cde-47be-afa9-4669075bb504,not_in_same_team_nba_or_espn_box,,,,
+26DEC06WASNYK,NYK,Josh Hart,ee7a2d49-1c75-458b-992c-a5a2a60d5d12,same_team_normalized,1628404,Josh Hart,True,False
+26NOV21BOSSAC,BOS,Neemias Queta,16deb828-cf61-4d83-838e-8658730a0ffe,same_team_normalized,1629674,Neemias Queta,True,False
+26NOV21BOSSAC,BOS,Jordan Walsh,197dcf24-c55c-421c-b8b1-b744b7f09616,same_team_normalized,1641775,Jordan Walsh,True,False
+26NOV21BOSSAC,BOS,Jayson Tatum,5f251b4a-e9aa-4e22-b5df-157d80e606e6,not_in_same_team_nba_or_espn_box,,,,
+26NOV21BOSSAC,BOS,Baylor Scheierman,5f51a9d7-093c-48f8-80c8-1fa29a7f39f1,same_team_normalized,1631248,Baylor Scheierman,True,False
+26NOV21BOSSAC,BOS,Paul George,bcd4c0ae-6e30-47ea-a549-eb7f70b8147a,same_team_normalized,202331,Paul George,True,False
+26NOV21BOSSAC,BOS,Payton Pritchard,c4f4898b-4a7a-4849-8546-5bdc0af22927,same_team_normalized,1630202,Payton Pritchard,True,False
+26NOV21BOSSAC,BOS,Sam Hauser,ef5bd790-45f1-4c0f-b977-58009cf35208,same_team_normalized,1630573,Sam Hauser,True,False
+26NOV21BOSSAC,BOS,Derrick White,fc551031-35e4-47a5-b9a3-052c0c56109f,espn_did_not_play,,,,True
+26NOV21BOSSAC,SAC,Precious Achiuwa,06dc3030-152c-4e06-b359-9f64855a39dc,same_team_normalized,1630173,Precious Achiuwa,True,False
+26NOV21BOSSAC,SAC,Domantas Sabonis,144e1e61-d50e-4325-8ff6-7a695f03446a,same_team_normalized,1627734,Domantas Sabonis,True,False
+26NOV21BOSSAC,SAC,Darius Acuff Jr.,92c2c342-3862-425d-a670-7b6e5bb3a6a4,same_team_normalized,1643411,Darius Acuff Jr.,True,False
+26NOV21BOSSAC,SAC,Keegan Murray,ab771c9f-a307-419b-a3d5-217074ab292c,same_team_normalized,1631099,Keegan Murray,True,False
+26NOV21BOSSAC,SAC,Zach LaVine,b02cbe96-1ddf-40bc-9dec-7146c3350d61,same_team_normalized,203897,Zach LaVine,True,False
+26NOV21BOSSAC,SAC,De'Andre Hunter,c9d2b49b-d13f-4f5e-b22c-9465a398b8c7,same_team_normalized,1629631,De'Andre Hunter,True,False
+26NOV21LACDAL,DAL,Cooper Flagg,3b4ac2be-e186-4c72-a906-b7276d76422d,same_team_normalized,1642843,Cooper Flagg,True,False
+26NOV21LACDAL,DAL,Morez Johnson Jr.,53327486-393a-4488-bba4-2671fe6c9244,same_team_normalized,1643516,Morez Johnson Jr.,True,False
+26NOV21LACDAL,DAL,Caleb Martin,9e9915a1-81b8-4cda-b6b6-1537607daf8a,same_team_normalized,1628997,Caleb Martin,True,False
+26NOV21LACDAL,DAL,Zaccharie Risacher,a4244555-a33c-46da-8c9f-de4e6b660bad,same_team_normalized,1642258,Zaccharie Risacher,True,False
+26NOV21LACDAL,DAL,P.J. Washington,b382638b-047d-4e8b-84ec-31c3c0fa87db,not_in_same_team_nba_or_espn_box,,,,
+26NOV21LACDAL,DAL,Kyrie Irving,c397aaf3-768c-48f2-9a6a-83d15e153123,same_team_normalized,202681,Kyrie Irving,True,False
+26NOV21LACDAL,DAL,Naji Marshall,f614a5c0-42ba-4187-b40a-e0c298d65091,same_team_normalized,1630230,Naji Marshall,True,False
+26NOV21LACDAL,DAL,Daniel Gafford,f7809899-1a37-42df-8c56-5029ca536e5b,same_team_normalized,1629655,Daniel Gafford,True,False
+26NOV21LACDAL,LAC,Brook Lopez,0be3d8cd-ec75-442f-9b05-b6acaac19315,same_team_normalized,201572,Brook Lopez,True,False
+26NOV21LACDAL,LAC,Rui Hachimura,42215952-20e6-4c4f-9f07-9f6ed2f0fa18,same_team_normalized,1629060,Rui Hachimura,True,False
+26NOV21LACDAL,LAC,Kris Dunn,614ded35-dec0-4703-aaad-1abb645ad47b,same_team_normalized,1627739,Kris Dunn,True,False
+26NOV21LACDAL,LAC,Darius Garland,94cad9c3-833e-410a-a028-6cd25fdb20d9,same_team_normalized,1629636,Darius Garland,True,False
+26NOV21LACDAL,LAC,Derrick Jones Jr.,a0efcc22-65e6-45a1-a474-6df949cd1613,same_team_normalized,1627884,Derrick Jones Jr.,True,False
+26NOV21LACDAL,LAC,Max Strus,e59d506e-4dfc-496b-87e1-f74fda25816d,same_team_normalized,1629622,Max Strus,True,False
+26NOV21LACDAL,LAC,Keaton Wagler,ee13277f-496f-4e6e-9324-b7d3db52673e,same_team_normalized,1643413,Keaton Wagler,True,False
+26NOV21MEMMIN,MEM,Taylor Hendricks,3783ab8b-6b24-48d3-835e-3d18b2ebd848,same_team_normalized,1641707,Taylor Hendricks,True,False
+26NOV21MEMMIN,MEM,Ty Jerome,49771603-2a9e-4029-b716-a0f32150dc14,same_team_normalized,1629660,Ty Jerome,True,False
+26NOV21MEMMIN,MEM,Cam Spencer,5b48c281-6f74-4ed0-9252-17fcd483d5c9,same_team_normalized,1642285,Cam Spencer,True,False
+26NOV21MEMMIN,MEM,Isaiah Stewart,60e91db8-8128-4e53-9b13-eabdf6913ab5,same_team_normalized,1630191,Isaiah Stewart,True,False
+26NOV21MEMMIN,MEM,Jaylen Wells,7ae937e9-691a-4645-9e65-29e0f5713858,same_team_normalized,1642377,Jaylen Wells,True,False
+26NOV21MEMMIN,MEM,Cedric Coward,fc56c21a-a5a1-4ac3-aa90-1eb74d41da9f,same_team_normalized,1642907,Cedric Coward,True,False
+26NOV21MEMMIN,MEM,Zach Edey,fe5a04a5-0dc7-4373-baf9-36c4bced83a5,same_team_normalized,1641744,Zach Edey,True,False
+26NOV21MEMMIN,MIN,LaMelo Ball,2b9f626b-3bc9-4d66-9ac9-9689f65fc7fc,same_team_normalized,1630163,LaMelo Ball,True,False
+26NOV21MEMMIN,MIN,Jaden McDaniels,4432f713-dfc6-47db-881d-bace88c4d9c1,same_team_normalized,1630183,Jaden McDaniels,True,False
+26NOV21MEMMIN,MIN,Joan Beringer,7b22d659-5c24-411c-937b-23352fdefff6,same_team_normalized,1642866,Joan Beringer,True,False
+26NOV21MEMMIN,MIN,Ayo Dosunmu,930f19e3-6885-4738-9dae-484cb321f64f,same_team_normalized,1630245,Ayo Dosunmu,True,False
+26NOV21MEMMIN,MIN,Trey Lyles,a8342900-d70e-4d8f-aa2c-5ae661a4771e,same_team_normalized,1626168,Trey Lyles,True,False
+26NOV21MEMMIN,MIN,Jonathan Kuminga,ad81c551-8dcc-4678-a547-523db6eac9e6,same_team_normalized,1630228,Jonathan Kuminga,True,False
+26NOV21MEMMIN,MIN,Bones Hyland,b7022c10-2203-4b3e-877d-f539c32e0532,same_team_normalized,1630538,Bones Hyland,True,False
+26NOV21MEMMIN,MIN,Terrence Shannon Jr.,ddef089e-567a-4057-a913-5c93bbd0ec91,same_team_normalized,1630545,Terrence Shannon Jr,True,False
+26NOV21MEMMIN,MIN,Rudy Gobert,e9c185a4-48f9-497a-9da5-03d763ab11a3,same_team_normalized,203497,Rudy Gobert,True,False
+26NOV21MILPHI,PHI,VJ Edgecombe,21e37a74-41d2-4c09-9f05-9b20a14ba88b,same_team_normalized,1642845,VJ Edgecombe,True,False
+26NOV21MILPHI,PHI,LeBron James,5631e46b-716c-4842-8607-a6ebf12fe029,same_team_normalized,2544,LeBron James,True,False
+26NOV21MILPHI,PHI,Joel Embiid,8aa20fec-25b0-47c8-bd26-efd64ee0826c,same_team_normalized,203954,Joel Embiid,True,False
+26NOV21MILPHI,PHI,Kentavious Caldwell-Pope,8bcb0399-a016-42af-bbc8-b701f99abb96,same_team_normalized,203484,Kentavious Caldwell-Pope,True,False
+26NOV21MILPHI,PHI,Tyrese Maxey,90456e7e-47d2-483c-afe5-b6bacec17b2f,same_team_normalized,1630178,Tyrese Maxey,True,False
+26NOV21MILPHI,PHI,Anfernee Simons,94894b15-fc9f-42e5-854c-4d2a6006c09b,same_team_normalized,1629014,Anfernee Simons,True,False
+26NOV21MILPHI,MIL,Kyle Kuzma,29359ac2-6049-4cf0-a4da-d8b5cc354ad5,same_team_normalized,1628398,Kyle Kuzma,True,False
+26NOV21MILPHI,MIL,Tyler Herro,3e3ceeda-5f54-4aa0-9ced-e8ff6cbcadf2,same_team_normalized,1629639,Tyler Herro,True,False
+26NOV21MILPHI,MIL,Brayden Burries,6452082a-873a-4dbd-bcc7-a70fa7dbcd3a,same_team_normalized,1643415,Brayden Burries,True,False
+26NOV21MILPHI,MIL,Myles Turner,a1339a5c-be69-4ad2-8db2-8a65c6bf1781,same_team_normalized,1626167,Myles Turner,True,False
+26NOV21MILPHI,MIL,Nate Ament,b1fab298-d0ea-4cd6-b436-6fe5c8ab071d,same_team_normalized,1643417,Nate Ament,True,False
+26NOV21MILPHI,MIL,Jaime Jaquez Jr.,c122b588-a524-4086-a34a-d74de87ff68e,same_team_normalized,1631170,Jaime Jaquez Jr.,True,False
+26NOV21MILPHI,MIL,Ryan Rollins,dab8637b-70f4-496d-9757-53ec9fe22533,same_team_normalized,1631157,Ryan Rollins,True,False
+26NOV21MILPHI,MIL,Kasparas Jakučionis,ef8f3722-308a-4ef9-beab-27afb7d067da,same_team_normalized,1642857,Kasparas Jakučionis,True,False
+26NOV21NOPSAS,SAS,Stephon Castle,3737a938-d72f-41bc-8098-e50c9334a4b5,same_team_normalized,1642264,Stephon Castle,True,False
+26NOV21NOPSAS,SAS,Julian Champagnie,5310feca-3879-45e1-987b-ff68729c3a6d,same_team_normalized,1630577,Julian Champagnie,True,False
+26NOV21NOPSAS,SAS,Keldon Johnson,8193b1fe-f78e-4709-9845-3e1b53dc66b7,same_team_normalized,1629640,Keldon Johnson,True,False
+26NOV21NOPSAS,SAS,Devin Vassell,98cb9106-25d8-4846-be07-d6f5e2403ad3,same_team_normalized,1630170,Devin Vassell,True,False
+26NOV21NOPSAS,SAS,Victor Wembanyama,b269496a-6cdf-466d-aa1a-c648b20591ae,same_team_normalized,1641705,Victor Wembanyama,True,False
+26NOV21NOPSAS,SAS,De'Aaron Fox,c995b1bb-82ab-4be9-aad1-6351b75e108a,same_team_normalized,1628368,De'Aaron Fox,True,False
+26NOV21NOPSAS,SAS,Harrison Barnes,eaa9ccb5-2e4c-48f2-bfae-964f5c56aa6e,same_team_normalized,203084,Harrison Barnes,True,False
+26NOV21NOPSAS,NOP,Herbert Jones,0261059a-dc81-43c2-b3ef-2a937da69c9b,same_team_normalized,1630529,Herbert Jones,True,False
+26NOV21NOPSAS,NOP,Derik Queen,1397dd83-6f8b-4ca4-85d8-4ddee4d50e42,same_team_normalized,1642852,Derik Queen,True,False
+26NOV21NOPSAS,NOP,Yves Missi,1400f958-a65e-4dac-8ce0-6cf6e6edafd7,same_team_normalized,1642274,Yves Missi,True,False
+26NOV21NOPSAS,NOP,Zion Williamson,220527f6-f6e9-46b3-92b4-ccd8e37ad577,espn_did_not_play,,,,True
+26NOV21NOPSAS,NOP,Saddiq Bey,a63c5df9-d7d6-4a12-93f2-10c7b4911c23,same_team_normalized,1630180,Saddiq Bey,True,False
+26NOV21NOPSAS,NOP,Jordan Poole,c2bd69e5-271d-47a0-829b-e63d6e655ed8,same_team_normalized,1629673,Jordan Poole,True,False
+26NOV21NOPSAS,NOP,Jeremiah Fears,fbb39d19-504e-42c6-af35-1f45ae8328c0,same_team_normalized,1642847,Jeremiah Fears,True,False
+26NOV21PORNYK,POR,Deni Avdija,0a9e0587-c565-41cc-93bd-74e1d1b1d375,same_team_normalized,1630166,Deni Avdija,True,False
+26NOV21PORNYK,POR,Toumani Camara,0ff276a5-115b-4407-94b7-37e21c11454a,same_team_normalized,1641739,Toumani Camara,True,False
+26NOV21PORNYK,POR,Donovan Clingan,80b360ed-9ea4-4cca-8ced-abba5c6a8471,same_team_normalized,1642270,Donovan Clingan,True,False
+26NOV21PORNYK,POR,Robert Williams III,aba92929-6fc0-476c-8462-35c5cf7a2cec,same_team_normalized,1629057,Robert Williams III,True,False
+26NOV21PORNYK,POR,Jrue Holiday,b75478af-67c3-4a19-9cee-b2930a77d78d,same_team_normalized,201950,Jrue Holiday,True,False
+26NOV21PORNYK,POR,Damian Lillard,d651c84e-3e8c-48eb-befa-9bfb8b5a060c,same_team_normalized,203081,Damian Lillard,True,False
+26NOV21PORNYK,POR,Sidy Cissoko,f1bdc817-0c46-4f47-8007-e5701780c18f,same_team_normalized,1631321,Sidy Cissoko,True,False
+26NOV21PORNYK,POR,Scoot Henderson,f7a10ceb-9ddc-4afc-aea0-8c67b8b1dc6d,same_team_normalized,1630703,Scoot Henderson,True,False
+26NOV21PORNYK,NYK,Karl-Anthony Towns,2410a7e1-07fb-494e-81b8-37e151d1ae00,not_in_same_team_nba_or_espn_box,,,,
+26NOV21PORNYK,NYK,Mikal Bridges,39374db0-6937-4ad5-bf39-7603700c9896,same_team_normalized,1628969,Mikal Bridges,True,False
+26NOV21PORNYK,NYK,Jalen Brunson,67413379-4f2e-4419-9a34-5518e4dfc22c,same_team_normalized,1628973,Jalen Brunson,True,False
+26NOV21PORNYK,NYK,Miles McBride,a5b8f7e8-2d48-42da-8ebb-8200ac9b0a07,same_team_normalized,1630540,Miles McBride,True,False
+26NOV21PORNYK,NYK,Landry Shamet,af13c6ca-a86b-4642-900e-3dfc90a2d607,same_team_normalized,1629013,Landry Shamet,True,False
+26NOV21PORNYK,NYK,OG Anunoby,db091682-1cde-47be-afa9-4669075bb504,not_in_same_team_nba_or_espn_box,,,,
+26NOV21PORNYK,NYK,Andre Drummond,dea3d9c3-c6fd-4f7a-bb80-ac4ae029c114,same_team_normalized,203083,Andre Drummond,True,False
+26NOV21PORNYK,NYK,Josh Hart,ee7a2d49-1c75-458b-992c-a5a2a60d5d12,same_team_normalized,1628404,Josh Hart,True,False
+26NOV22BOSGSW,GSW,Brandin Podziemski,18664b17-45cf-442b-858e-877eee059745,same_team_normalized,1641764,Brandin Podziemski,True,False
+26NOV22BOSGSW,GSW,Will Richard,1dac11cb-7913-4a15-b8e7-941df50b2fb5,same_team_normalized,1642954,Will Richard,True,False
+26NOV22BOSGSW,GSW,Draymond Green,2c42ea40-5090-4cf2-bc6c-f66f5b61ba14,same_team_normalized,203110,Draymond Green,True,False
+26NOV22BOSGSW,GSW,Charles Bassey,4d12a90a-dfe6-42f9-a1df-178d1d8b7d04,same_team_normalized,1629646,Charles Bassey,True,False
+26NOV22BOSGSW,GSW,Yaxel Lendeborg,5471cc95-f2b0-41d8-8ec9-0424375746ea,same_team_normalized,1642865,Yaxel Lendeborg,True,False
+26NOV22BOSGSW,GSW,De'Anthony Melton,6f08251f-1597-4eb0-bfe1-1fb3bf038b22,same_team_normalized,1629001,De'Anthony Melton,True,False
+26NOV22BOSGSW,GSW,Al Horford,92abd54e-0cbb-43ea-b4be-abcb4f5e2104,same_team_normalized,201143,Al Horford,True,False
+26NOV22BOSGSW,GSW,Georges Niang,a72022b3-5eee-4097-8086-ba3fae090a32,same_team_normalized,1627777,Georges Niang,True,False
+26NOV22BOSGSW,GSW,Gui Santos,de746546-c159-4ec4-aaa0-ae789e4565eb,same_team_normalized,1630611,Gui Santos,True,False
+26NOV22BOSGSW,BOS,Neemias Queta,16deb828-cf61-4d83-838e-8658730a0ffe,same_team_normalized,1629674,Neemias Queta,True,False
+26NOV22BOSGSW,BOS,Jordan Walsh,197dcf24-c55c-421c-b8b1-b744b7f09616,same_team_normalized,1641775,Jordan Walsh,True,False
+26NOV22BOSGSW,BOS,Jayson Tatum,5f251b4a-e9aa-4e22-b5df-157d80e606e6,same_team_normalized,1628369,Jayson Tatum,True,False
+26NOV22BOSGSW,BOS,Baylor Scheierman,5f51a9d7-093c-48f8-80c8-1fa29a7f39f1,same_team_normalized,1631248,Baylor Scheierman,True,False
+26NOV22BOSGSW,BOS,Hugo González,ad7c156e-90b4-4656-bf01-893bbd63b3d3,same_team_normalized,1642864,Hugo González,True,False
+26NOV22BOSGSW,BOS,Payton Pritchard,c4f4898b-4a7a-4849-8546-5bdc0af22927,same_team_normalized,1630202,Payton Pritchard,True,False
+26NOV22BOSGSW,BOS,Sam Hauser,ef5bd790-45f1-4c0f-b977-58009cf35208,same_team_normalized,1630573,Sam Hauser,True,False
+26NOV22BOSGSW,BOS,Luka Garza,fbcb18f9-9a5e-43f0-a622-b628d6422b48,same_team_normalized,1630568,Luka Garza,True,False
+26NOV22BOSGSW,BOS,Derrick White,fc551031-35e4-47a5-b9a3-052c0c56109f,same_team_normalized,1628401,Derrick White,True,False
+26NOV22DALUTA,DAL,Cooper Flagg,3b4ac2be-e186-4c72-a906-b7276d76422d,same_team_normalized,1642843,Cooper Flagg,True,False
+26NOV22DALUTA,DAL,Morez Johnson Jr.,53327486-393a-4488-bba4-2671fe6c9244,same_team_normalized,1643516,Morez Johnson Jr.,True,False
+26NOV22DALUTA,DAL,Caleb Martin,9e9915a1-81b8-4cda-b6b6-1537607daf8a,same_team_normalized,1628997,Caleb Martin,True,False
+26NOV22DALUTA,DAL,Zaccharie Risacher,a4244555-a33c-46da-8c9f-de4e6b660bad,same_team_normalized,1642258,Zaccharie Risacher,True,False
+26NOV22DALUTA,DAL,P.J. Washington,b382638b-047d-4e8b-84ec-31c3c0fa87db,not_in_same_team_nba_or_espn_box,,,,
+26NOV22DALUTA,DAL,Kyrie Irving,c397aaf3-768c-48f2-9a6a-83d15e153123,same_team_normalized,202681,Kyrie Irving,True,False
+26NOV22DALUTA,DAL,Naji Marshall,f614a5c0-42ba-4187-b40a-e0c298d65091,same_team_normalized,1630230,Naji Marshall,True,False
+26NOV22DALUTA,DAL,Daniel Gafford,f7809899-1a37-42df-8c56-5029ca536e5b,same_team_normalized,1629655,Daniel Gafford,True,False
+26NOV22DALUTA,UTA,Josh Green,69db2a9d-b98d-47aa-accf-d082d6daa2b6,same_team_normalized,1630182,Josh Green,True,False
+26NOV22DALUTA,UTA,Brice Sensabaugh,7619f24f-d512-47c2-9fb5-a5f1b30b7ef4,same_team_normalized,1641729,Brice Sensabaugh,True,False
+26NOV22DALUTA,UTA,Jaxson Hayes,7dd0d3fe-90a2-4bd7-aec4-197def28882a,same_team_normalized,1629637,Jaxson Hayes,True,False
+26NOV22DALUTA,UTA,Ace Bailey,8a27cdd3-a42b-498a-b453-c31c26a77068,same_team_normalized,1642846,Ace Bailey,True,False
+26NOV22DALUTA,UTA,Darryn Peterson,a3b4e61d-102b-460e-820a-63fcc9458650,same_team_normalized,1643408,Darryn Peterson,True,False
+26NOV22DALUTA,UTA,Keyonte George,bc6e3271-7095-427a-862f-24c9746e7cf7,same_team_normalized,1641718,Keyonte George,True,False
+26NOV22DENCHI,CHI,Tre Jones,0faf4911-89b0-49ae-a920-0912c6e6a92e,same_team_normalized,1630200,Tre Jones,True,False
+26NOV22DENCHI,CHI,Jalen Smith,37104adf-2343-40fe-8d8a-a11f89d037e8,same_team_normalized,1630188,Jalen Smith,True,False
+26NOV22DENCHI,CHI,Buddy Hield,383eab80-5509-470a-976d-3b960b1780fa,same_team_normalized,1627741,Buddy Hield,True,False
+26NOV22DENCHI,CHI,Norman Powell,61b8b43d-0169-4b1b-aeff-add33970adb4,not_in_same_team_nba_or_espn_box,,,,
+26NOV22DENCHI,CHI,Josh Giddey,a4baed3c-0021-407e-8448-a298594c2a83,same_team_normalized,1630581,Josh Giddey,True,False
+26NOV22DENCHI,CHI,Patrick Williams,a92fc5be-ca62-4f8c-b4dc-bd7b15cf755b,same_team_normalized,1630172,Patrick Williams,True,False
+26NOV22DENCHI,CHI,Matas Buzelis,abceeb28-05cc-48d9-bb9a-bd421c30dfe8,same_team_normalized,1641824,Matas Buzelis,True,False
+26NOV22DENCHI,CHI,Isaac Okoro,f8f0ddf3-54aa-4c03-97c8-233022cc5d3a,same_team_normalized,1630171,Isaac Okoro,True,False
+26NOV22DENCHI,DEN,DeMar DeRozan,11460f89-46da-4ee8-b5fe-8ca87ddb96e6,same_team_normalized,201942,DeMar DeRozan,True,False
+26NOV22DENCHI,DEN,Cameron Johnson,2540898e-4ca4-4b5a-a13e-7d075580c497,same_team_normalized,1629661,Cameron Johnson,True,False
+26NOV22DENCHI,DEN,Trevon Brazile,50028cf1-e811-4c15-89ca-51d66b6a557c,same_team_normalized,1642350,Trevon Brazile,True,False
+26NOV22DENCHI,DEN,Spencer Jones,67e9cbab-0d3d-430e-8dbe-dd6d66ce51ed,same_team_normalized,1642461,Spencer Jones,True,False
+26NOV22DENCHI,DEN,Nikola Jokić,7471d123-d5ac-4ab7-a1ed-01d3a0d00ee6,same_team_normalized,203999,Nikola Jokić,True,False
+26NOV22DENCHI,DEN,Christian Braun,a8c36a08-649c-47b7-83bd-cb0e8ba6e47c,same_team_normalized,1631128,Christian Braun,True,False
+26NOV22DENCHI,DEN,Jamal Murray,b68274ee-eaff-4793-a9fb-75f6db5561da,same_team_normalized,1627750,Jamal Murray,True,False
+26NOV22DENCHI,DEN,Aaron Gordon,b8dc25d7-9f85-44dd-9200-bea74ed23889,same_team_normalized,203932,Aaron Gordon,True,False
+26NOV22DETATL,DET,Cade Cunningham,0a8c3059-aa64-4871-8291-fff857a201af,same_team_normalized,1630595,Cade Cunningham,True,False
+26NOV22DETATL,DET,Kevin Huerter,33c2e858-9265-47f1-b048-fbab4a62f9c8,same_team_normalized,1628989,Kevin Huerter,True,False
+26NOV22DETATL,DET,John Collins,4bf6560d-e40d-4412-b8c4-de4de06b42ac,same_team_normalized,1628381,John Collins,True,False
+26NOV22DETATL,DET,Ausar Thompson,54277f13-99a5-4ee0-934a-2051f41ef6bc,same_team_normalized,1641709,Ausar Thompson,True,False
+26NOV22DETATL,DET,Daniss Jenkins,5ac2f6ed-c991-40a4-afa0-aff7c779b0d7,same_team_normalized,1642450,Daniss Jenkins,True,False
+26NOV22DETATL,DET,Paul Reed,968216f4-82ae-4763-9a71-6875cf126a23,same_team_normalized,1630194,Paul Reed,True,False
+26NOV22DETATL,DET,Isaiah Joe,c4cc3a86-4003-4ea8-941f-cc878aaad51f,same_team_normalized,1630198,Isaiah Joe,True,False
+26NOV22DETATL,ATL,Onyeka Okongwu,18c71a75-fa9c-458b-99a4-38de2b350233,same_team_normalized,1630168,Onyeka Okongwu,True,False
+26NOV22DETATL,ATL,Aaron Wiggins,7576d7ff-b42d-446f-bce0-71d63e8cd098,same_team_normalized,1630598,Aaron Wiggins,True,False
+26NOV22DETATL,ATL,Jalen Johnson,aad8a908-c093-4a62-bf38-d6c5bc8a40f5,same_team_normalized,1630552,Jalen Johnson,True,False
+26NOV22DETATL,ATL,Luguentz Dort,c5345be3-57de-4b6e-9089-5b7cbbf7f74c,same_team_normalized,1629652,Luguentz Dort,True,False
+26NOV22DETATL,ATL,Nickeil Alexander-Walker,f46826e2-8666-4ffa-a319-627149adc113,same_team_normalized,1629638,Nickeil Alexander-Walker,True,False
+26NOV22DETATL,ATL,Dyson Daniels,f61bdc80-8315-4d93-a488-71dc37ee3e8f,same_team_normalized,1630700,Dyson Daniels,True,False
+26NOV22INDNYK,NYK,Karl-Anthony Towns,2410a7e1-07fb-494e-81b8-37e151d1ae00,same_team_normalized,1626157,Karl-Anthony Towns,True,False
+26NOV22INDNYK,NYK,Mikal Bridges,39374db0-6937-4ad5-bf39-7603700c9896,same_team_normalized,1628969,Mikal Bridges,True,False
+26NOV22INDNYK,NYK,Jalen Brunson,67413379-4f2e-4419-9a34-5518e4dfc22c,same_team_normalized,1628973,Jalen Brunson,True,False
+26NOV22INDNYK,NYK,Landry Shamet,af13c6ca-a86b-4642-900e-3dfc90a2d607,same_team_normalized,1629013,Landry Shamet,True,False
+26NOV22INDNYK,NYK,Josh Hart,ee7a2d49-1c75-458b-992c-a5a2a60d5d12,same_team_normalized,1628404,Josh Hart,True,False
+26NOV22INDNYK,IND,Obi Toppin,03aba7fc-858c-4586-a231-3c1376afaee7,same_team_normalized,1630167,Obi Toppin,True,False
+26NOV22INDNYK,IND,Pascal Siakam,1c8ae3bd-88ae-4511-8622-9f9ac7d73de0,same_team_normalized,1627783,Pascal Siakam,True,False
+26NOV22INDNYK,IND,Aaron Nesmith,26987e0a-e5aa-4dd5-ae7a-569d92fd0de5,same_team_normalized,1630174,Aaron Nesmith,True,False
+26NOV22INDNYK,IND,Kelly Oubre Jr.,605cfa20-dc8e-4c44-90bd-1ee476ec4138,same_team_normalized,1626162,Kelly Oubre Jr.,True,False
+26NOV22INDNYK,IND,Ivica Zubac,6682cc79-5f4e-47a3-a4a9-f7235b68712c,same_team_normalized,1627826,Ivica Zubac,True,False
+26NOV22INDNYK,IND,Andrew Nembhard,ebe58f63-e571-4632-b569-ac0c69dd6218,same_team_normalized,1629614,Andrew Nembhard,True,False
+26NOV22OKCMIA,MIA,Davion Mitchell,1973aa06-c381-4a82-9bfd-7dd65f09a2fa,same_team_normalized,1630558,Davion Mitchell,True,False
+26NOV22OKCMIA,MIA,Klay Thompson,2f07473d-3b17-445c-811a-571e2e77025c,same_team_normalized,202691,Klay Thompson,True,False
+26NOV22OKCMIA,MIA,Giannis Antetokounmpo,6c376ad3-bb8c-499d-9745-f87b60e40d66,not_in_same_team_nba_or_espn_box,,,,
+26NOV22OKCMIA,MIA,Pelle Larsson,78e6400c-eb93-4089-922a-24d221108ee5,same_team_normalized,1641796,Pelle Larsson,True,False
+26NOV22OKCMIA,MIA,Ryan Conwell,8bb5c4c3-444d-4718-80da-6350905f6c5b,same_team_normalized,1643553,Ryan Conwell,True,False
+26NOV22OKCMIA,MIA,Bobby Portis,a91b092f-2de1-43af-ab71-fa41cf000e32,same_team_verified_alias,1626171,Bobby Portis Jr.,True,False
+26NOV22OKCMIA,MIA,Andrew Wiggins,aa9a6beb-2da4-4425-a295-07c6bb2940b7,same_team_normalized,203952,Andrew Wiggins,True,False
+26NOV22OKCMIA,MIA,Bam Adebayo,c8ecebb6-6e63-4564-9c1f-4ef048d1bf7e,same_team_normalized,1628389,Bam Adebayo,True,False
+26NOV22OKCMIA,OKC,Kenrich Williams,144c5239-29b4-4656-8862-088803bb760e,same_team_normalized,1629026,Kenrich Williams,True,False
+26NOV22OKCMIA,OKC,Ajay Mitchell,33b2a10d-1060-427a-98fe-ce1daf133441,same_team_normalized,1642349,Ajay Mitchell,True,False
+26NOV22OKCMIA,OKC,Isaiah Hartenstein,650a49ba-e80a-483c-a3c4-b5fe3f797d6b,same_team_normalized,1628392,Isaiah Hartenstein,True,False
+26NOV22OKCMIA,OKC,Bennett Stirtz,7358487b-7faa-4d6d-b002-06bf36f44f8a,same_team_normalized,1642892,Bennett Stirtz,True,False
+26NOV22OKCMIA,OKC,Aday Mara,7643f698-aea5-49db-8596-6bdde02fd68c,espn_did_not_play,,,,True
+26NOV22OKCMIA,OKC,Shai Gilgeous-Alexander,b40547da-b4d9-4d33-b795-32595ef9c473,not_in_same_team_nba_or_espn_box,,,,
+26NOV22OKCMIA,OKC,Jared McCain,b7d23c14-2760-4926-9400-a64144a6dbae,same_team_normalized,1642272,Jared McCain,True,False
+26NOV22ORLWAS,ORL,Franz Wagner,0432f2e8-9b8e-4324-a15d-c40aa0c79842,same_team_normalized,1630532,Franz Wagner,True,False
+26NOV22ORLWAS,ORL,Anthony Black,60bb439a-df6a-4fea-8312-4caa6a2c0fbe,same_team_normalized,1641710,Anthony Black,True,False
+26NOV22ORLWAS,ORL,Wendell Carter Jr.,708d8ae3-92df-416c-9629-917d1d20edd6,same_team_normalized,1628976,Wendell Carter Jr.,True,False
+26NOV22ORLWAS,ORL,Jalen Suggs,c382fa1a-0107-40fb-b0b7-03f1386f8797,same_team_normalized,1630591,Jalen Suggs,True,False
+26NOV22ORLWAS,ORL,Tristan da Silva,c692e967-4748-4212-9d05-f7f86b8dc5ea,same_team_normalized,1641783,Tristan da Silva,True,False
+26NOV22ORLWAS,ORL,Desmond Bane,ccb79bb0-64c9-46fe-9442-81a77ede2c47,same_team_normalized,1630217,Desmond Bane,True,False
+26NOV22ORLWAS,WAS,Kyshawn George,10928e3f-1742-43ea-aed9-42715199b0c4,same_team_normalized,1642273,Kyshawn George,True,False
+26NOV22ORLWAS,WAS,Bilal Coulibaly,2b9b4c52-7963-4bbc-820a-787f29642aa0,same_team_normalized,1641731,Bilal Coulibaly,True,False
+26NOV22ORLWAS,WAS,Trae Young,4aad249c-e551-45af-b759-d012f1daf436,same_team_normalized,1629027,Trae Young,True,False
+26NOV22ORLWAS,WAS,Anthony Davis,50cd523e-b363-4145-b038-10c3e7f5fc68,same_team_normalized,203076,Anthony Davis,True,False
+26NOV22ORLWAS,WAS,Alex Sarr,95ce1408-68a5-4025-975c-ac02d98e6830,same_team_normalized,1642259,Alex Sarr,True,False
+26NOV22ORLWAS,WAS,AJ Dybantsa,b04ee84c-7e5f-4f43-883b-3c7a6e11820d,same_team_normalized,1643407,AJ Dybantsa,True,False
+26NOV23BKNMIN,MIN,LaMelo Ball,2b9f626b-3bc9-4d66-9ac9-9689f65fc7fc,same_team_normalized,1630163,LaMelo Ball,True,False
+26NOV23BKNMIN,MIN,Jaden McDaniels,4432f713-dfc6-47db-881d-bace88c4d9c1,same_team_normalized,1630183,Jaden McDaniels,True,False
+26NOV23BKNMIN,MIN,Ayo Dosunmu,930f19e3-6885-4738-9dae-484cb321f64f,same_team_normalized,1630245,Ayo Dosunmu,True,False
+26NOV23BKNMIN,MIN,Trey Lyles,a8342900-d70e-4d8f-aa2c-5ae661a4771e,same_team_normalized,1626168,Trey Lyles,True,False
+26NOV23BKNMIN,MIN,Jonathan Kuminga,ad81c551-8dcc-4678-a547-523db6eac9e6,same_team_normalized,1630228,Jonathan Kuminga,True,False
+26NOV23BKNMIN,MIN,Bones Hyland,b7022c10-2203-4b3e-877d-f539c32e0532,same_team_normalized,1630538,Bones Hyland,True,False
+26NOV23BKNMIN,MIN,Terrence Shannon Jr.,ddef089e-567a-4057-a913-5c93bbd0ec91,same_team_normalized,1630545,Terrence Shannon Jr,True,False
+26NOV23BKNMIN,MIN,Rudy Gobert,e9c185a4-48f9-497a-9da5-03d763ab11a3,same_team_normalized,203497,Rudy Gobert,True,False
+26NOV23BKNMIN,BKN,Danny Wolf,09308e8f-d4d1-4f7b-aff1-eccb42552be3,same_team_normalized,1642874,Danny Wolf,True,False
+26NOV23BKNMIN,BKN,Mikel Brown Jr.,28f323ae-aed8-4347-865d-ae50dbd23774,same_team_normalized,1643414,Mikel Brown Jr.,True,False
+26NOV23BKNMIN,BKN,Julius Randle,2bf5e35d-4c07-42ff-bcc0-e2e7b05eab71,same_team_normalized,203944,Julius Randle,True,False
+26NOV23BKNMIN,BKN,Egor Dëmin,7a110972-5181-4479-ad48-c96ead96cce7,same_team_normalized,1642856,Egor Dëmin,True,False
+26NOV23BKNMIN,BKN,Moritz Wagner,af1aef60-b02f-4d7f-b9da-fc76ea7f6c31,same_team_normalized,1629021,Moritz Wagner,True,False
+26NOV23BKNMIN,BKN,Day'Ron Sharpe,bdc30a2b-ccdb-4476-a901-be2a0b9d08f0,same_team_normalized,1630549,Day'Ron Sharpe,True,False
+26NOV23BKNMIN,BKN,Michael Porter Jr.,e0945bc8-fa32-41e5-b85b-9155011bdd3b,same_team_normalized,1629008,Michael Porter Jr.,True,False
+26NOV23CLECHI,CHI,Tre Jones,0faf4911-89b0-49ae-a920-0912c6e6a92e,same_team_normalized,1630200,Tre Jones,True,False
+26NOV23CLECHI,CHI,Jalen Smith,37104adf-2343-40fe-8d8a-a11f89d037e8,same_team_normalized,1630188,Jalen Smith,True,False
+26NOV23CLECHI,CHI,Buddy Hield,383eab80-5509-470a-976d-3b960b1780fa,same_team_normalized,1627741,Buddy Hield,True,False
+26NOV23CLECHI,CHI,Nic Claxton,594d190f-a7a4-4b7c-9116-e2af0cbc99bd,same_team_normalized,1629651,Nic Claxton,True,False
+26NOV23CLECHI,CHI,Josh Giddey,a4baed3c-0021-407e-8448-a298594c2a83,same_team_normalized,1630581,Josh Giddey,True,False
+26NOV23CLECHI,CHI,Patrick Williams,a92fc5be-ca62-4f8c-b4dc-bd7b15cf755b,same_team_normalized,1630172,Patrick Williams,True,False
+26NOV23CLECHI,CHI,Matas Buzelis,abceeb28-05cc-48d9-bb9a-bd421c30dfe8,same_team_normalized,1641824,Matas Buzelis,True,False
+26NOV23CLECHI,CHI,Isaac Okoro,f8f0ddf3-54aa-4c03-97c8-233022cc5d3a,same_team_normalized,1630171,Isaac Okoro,True,False
+26NOV23CLECHI,CLE,Meleek Thomas,0aabbad2-cbaa-4f1e-9e16-03d4711b8394,same_team_normalized,1643509,Meleek Thomas,True,False
+26NOV23CLECHI,CLE,Sam Merrill,5e64b57d-17f7-46e7-af61-b749c276591f,same_team_normalized,1630241,Sam Merrill,True,False
+26NOV23CLECHI,CLE,Jarrett Allen,67a44479-d07a-4782-b8a8-c997f71f1327,same_team_normalized,1628386,Jarrett Allen,True,False
+26NOV23CLECHI,CLE,Donovan Mitchell,6daf79e8-b1ff-4208-83b1-ef4334d6f2c6,same_team_normalized,1628378,Donovan Mitchell,True,False
+26NOV23CLECHI,CLE,Jaylon Tyson,7709e8e3-d714-4bf9-8655-793857fe3e50,same_team_normalized,1642281,Jaylon Tyson,True,False
+26NOV23CLECHI,CLE,Peyton Watson,8e984869-9ba4-4b5c-98b6-f815ed76f9c8,same_team_normalized,1631212,Peyton Watson,True,False
+26NOV23CLECHI,CLE,James Harden,d5324b8e-901b-404d-bfef-a5f5d62bed85,same_team_normalized,201935,James Harden,True,False
+26NOV23CLECHI,CLE,Tyrese Proctor,dfbabd3c-b574-4d27-81a8-36653c7d06e9,same_team_normalized,1642878,Tyrese Proctor,True,False
+26NOV23LACHOU,HOU,Reed Sheppard,0399d93d-2926-4c73-b773-be04e4527221,same_team_normalized,1642263,Reed Sheppard,True,False
+26NOV23LACHOU,HOU,Fred VanVleet,3902d32a-809a-4cf1-9f85-7b9152c25209,same_team_normalized,1627832,Fred VanVleet,True,False
+26NOV23LACHOU,HOU,Kevin Durant,8e0accf8-4bfd-4f77-b11f-066cb119acdc,same_team_normalized,201142,Kevin Durant,True,False
+26NOV23LACHOU,HOU,Alperen Sengun,91e0c839-f764-41cc-b787-01591de2775f,same_team_normalized,1630578,Alperen Sengun,True,False
+26NOV23LACHOU,HOU,Jabari Smith Jr.,9dec6528-0fb1-4529-9a55-82650e04121b,same_team_normalized,1631095,Jabari Smith Jr.,True,False
+26NOV23LACHOU,HOU,Marcus Smart,a2901ab3-44f7-44b4-b9ee-1b7f88dcd3aa,same_team_normalized,203935,Marcus Smart,True,False
+26NOV23LACHOU,HOU,Amen Thompson,a7a8f83d-04d7-4b6f-aa3d-f50e09d9226b,same_team_normalized,1641708,Amen Thompson,True,False
+26NOV23LACHOU,LAC,Brook Lopez,0be3d8cd-ec75-442f-9b05-b6acaac19315,same_team_normalized,201572,Brook Lopez,True,False
+26NOV23LACHOU,LAC,Rui Hachimura,42215952-20e6-4c4f-9f07-9f6ed2f0fa18,same_team_normalized,1629060,Rui Hachimura,True,False
+26NOV23LACHOU,LAC,Kris Dunn,614ded35-dec0-4703-aaad-1abb645ad47b,same_team_normalized,1627739,Kris Dunn,True,False
+26NOV23LACHOU,LAC,Darius Garland,94cad9c3-833e-410a-a028-6cd25fdb20d9,same_team_normalized,1629636,Darius Garland,True,False
+26NOV23LACHOU,LAC,Brandon Ingram,95551002-8e7e-4af7-b21e-71c4efe0573e,same_team_normalized,1627742,Brandon Ingram,True,False
+26NOV23LACHOU,LAC,Derrick Jones Jr.,a0efcc22-65e6-45a1-a474-6df949cd1613,same_team_normalized,1627884,Derrick Jones Jr.,True,False
+26NOV23LACHOU,LAC,Max Strus,e59d506e-4dfc-496b-87e1-f74fda25816d,same_team_normalized,1629622,Max Strus,True,False
+26NOV23LACHOU,LAC,Keaton Wagler,ee13277f-496f-4e6e-9324-b7d3db52673e,same_team_normalized,1643413,Keaton Wagler,True,False
+26NOV23MEMCHA,MEM,Taylor Hendricks,3783ab8b-6b24-48d3-835e-3d18b2ebd848,same_team_normalized,1641707,Taylor Hendricks,True,False
+26NOV23MEMCHA,MEM,Ty Jerome,49771603-2a9e-4029-b716-a0f32150dc14,same_team_normalized,1629660,Ty Jerome,True,False
+26NOV23MEMCHA,MEM,Cam Spencer,5b48c281-6f74-4ed0-9252-17fcd483d5c9,same_team_normalized,1642285,Cam Spencer,True,False
+26NOV23MEMCHA,MEM,Isaiah Stewart,60e91db8-8128-4e53-9b13-eabdf6913ab5,same_team_normalized,1630191,Isaiah Stewart,True,False
+26NOV23MEMCHA,MEM,Jaylen Wells,7ae937e9-691a-4645-9e65-29e0f5713858,same_team_normalized,1642377,Jaylen Wells,True,False
+26NOV23MEMCHA,MEM,Cedric Coward,fc56c21a-a5a1-4ac3-aa90-1eb74d41da9f,same_team_normalized,1642907,Cedric Coward,True,False
+26NOV23MEMCHA,MEM,Zach Edey,fe5a04a5-0dc7-4373-baf9-36c4bced83a5,same_team_normalized,1641744,Zach Edey,True,False
+26NOV23MEMCHA,CHA,Coby White,0bcb0358-92a6-405a-8ba0-b41d69bd4da7,same_team_normalized,1629632,Coby White,True,False
+26NOV23MEMCHA,CHA,Naz Reid,15a36614-d0eb-4be8-af9f-4e79a32d4231,same_team_normalized,1629675,Naz Reid,True,False
+26NOV23MEMCHA,CHA,Brandon Miller,2a87f5ef-36b3-4f5e-8565-ea9f6c6820a2,same_team_normalized,1641706,Brandon Miller,True,False
+26NOV23MEMCHA,CHA,Moussa Diabaté,59801ae6-95af-47a0-b074-2ac1bce80c48,same_team_normalized,1631217,Moussa Diabaté,True,False
+26NOV23MEMCHA,CHA,Royce O'Neale,5ffee3f0-4e18-4bd7-b893-81f335111761,same_team_normalized,1626220,Royce O'Neale,True,False
+26NOV23MEMCHA,CHA,Ryan Kalkbrenner,88d788fe-5410-40c4-9193-b0e3e1af4f1f,same_team_normalized,1641750,Ryan Kalkbrenner,True,False
+26NOV23MEMCHA,CHA,Sion James,bf3e0f23-5690-485d-bca2-f3a04ff4766e,same_team_normalized,1642883,Sion James,True,False
+26NOV23MILTOR,MIL,Kyle Kuzma,29359ac2-6049-4cf0-a4da-d8b5cc354ad5,same_team_normalized,1628398,Kyle Kuzma,True,False
+26NOV23MILTOR,MIL,Tyler Herro,3e3ceeda-5f54-4aa0-9ced-e8ff6cbcadf2,same_team_normalized,1629639,Tyler Herro,True,False
+26NOV23MILTOR,MIL,Brayden Burries,6452082a-873a-4dbd-bcc7-a70fa7dbcd3a,same_team_normalized,1643415,Brayden Burries,True,False
+26NOV23MILTOR,MIL,Kel'el Ware,944fef39-3b80-4410-9771-525da20141a5,same_team_normalized,1642276,Kel'el Ware,True,False
+26NOV23MILTOR,MIL,Myles Turner,a1339a5c-be69-4ad2-8db2-8a65c6bf1781,same_team_normalized,1626167,Myles Turner,True,False
+26NOV23MILTOR,MIL,Nate Ament,b1fab298-d0ea-4cd6-b436-6fe5c8ab071d,same_team_normalized,1643417,Nate Ament,True,False
+26NOV23MILTOR,MIL,Jaime Jaquez Jr.,c122b588-a524-4086-a34a-d74de87ff68e,same_team_normalized,1631170,Jaime Jaquez Jr.,True,False
+26NOV23MILTOR,MIL,Ryan Rollins,dab8637b-70f4-496d-9757-53ec9fe22533,same_team_normalized,1631157,Ryan Rollins,True,False
+26NOV23MILTOR,MIL,Kasparas Jakučionis,ef8f3722-308a-4ef9-beab-27afb7d067da,same_team_normalized,1642857,Kasparas Jakučionis,True,False
+26NOV23MILTOR,TOR,Allen Graves,4b224b47-fe0d-44e6-9dbd-fde66acd950e,same_team_normalized,1643512,Allen Graves,True,False
+26NOV23MILTOR,TOR,Immanuel Quickley,81b37b7d-b0ec-4d2f-a97b-505763a51fd0,same_team_normalized,1630193,Immanuel Quickley,True,False
+26NOV23MILTOR,TOR,Jamison Battle,9d88c781-8100-4e55-be27-a39b97105be4,same_team_normalized,1642419,Jamison Battle,True,False
+26NOV23MILTOR,TOR,Ja'Kobe Walter,d06c2a48-5fdc-40f8-9e7c-5b98d534aa4f,same_team_normalized,1642266,Ja'Kobe Walter,True,False
+26NOV23MILTOR,TOR,Jakob Poeltl,d25e2502-71da-4cf4-9068-63c09a55777b,same_team_normalized,1627751,Jakob Poeltl,True,False
+26NOV23MILTOR,TOR,Collin Murray-Boyles,d9935a9e-93fb-438e-956b-3600b9b87170,same_team_normalized,1642867,Collin Murray-Boyles,True,False
+26NOV23MILTOR,TOR,Jamal Shead,f83d6641-0625-400e-a269-cd3e02d45813,same_team_normalized,1642347,Jamal Shead,True,False
+26NOV23MILTOR,TOR,Scottie Barnes,fb9a7f9e-8a0c-4e90-94e8-051dea709bef,same_team_normalized,1630567,Scottie Barnes,True,False
+26NOV23OKCIND,OKC,Kenrich Williams,144c5239-29b4-4656-8862-088803bb760e,same_team_normalized,1629026,Kenrich Williams,True,False
+26NOV23OKCIND,OKC,Ajay Mitchell,33b2a10d-1060-427a-98fe-ce1daf133441,same_team_normalized,1642349,Ajay Mitchell,True,False
+26NOV23OKCIND,OKC,Isaiah Hartenstein,650a49ba-e80a-483c-a3c4-b5fe3f797d6b,same_team_normalized,1628392,Isaiah Hartenstein,True,False
+26NOV23OKCIND,OKC,Bennett Stirtz,7358487b-7faa-4d6d-b002-06bf36f44f8a,same_team_normalized,1642892,Bennett Stirtz,True,False
+26NOV23OKCIND,OKC,Aday Mara,7643f698-aea5-49db-8596-6bdde02fd68c,espn_did_not_play,,,,True
+26NOV23OKCIND,OKC,Shai Gilgeous-Alexander,b40547da-b4d9-4d33-b795-32595ef9c473,same_team_normalized,1628983,Shai Gilgeous-Alexander,True,False
+26NOV23OKCIND,OKC,Jared McCain,b7d23c14-2760-4926-9400-a64144a6dbae,same_team_normalized,1642272,Jared McCain,True,False
+26NOV23OKCIND,IND,Obi Toppin,03aba7fc-858c-4586-a231-3c1376afaee7,same_team_normalized,1630167,Obi Toppin,True,False
+26NOV23OKCIND,IND,Pascal Siakam,1c8ae3bd-88ae-4511-8622-9f9ac7d73de0,same_team_normalized,1627783,Pascal Siakam,True,False
+26NOV23OKCIND,IND,Aaron Nesmith,26987e0a-e5aa-4dd5-ae7a-569d92fd0de5,espn_did_not_play,,,,True
+26NOV23OKCIND,IND,Quenton Jackson,5403dd0a-1369-40c9-8608-56edc6013196,same_team_normalized,1631245,Quenton Jackson,True,False
+26NOV23OKCIND,IND,Kelly Oubre Jr.,605cfa20-dc8e-4c44-90bd-1ee476ec4138,same_team_normalized,1626162,Kelly Oubre Jr.,True,False
+26NOV23OKCIND,IND,Ivica Zubac,6682cc79-5f4e-47a3-a4a9-f7235b68712c,same_team_normalized,1627826,Ivica Zubac,True,False
+26NOV23OKCIND,IND,Andrew Nembhard,ebe58f63-e571-4632-b569-ac0c69dd6218,same_team_normalized,1629614,Andrew Nembhard,True,False
+26NOV23PHXNOP,PHX,Oso Ighodaro,094d4fcb-01e2-405e-a7ee-1f0ec4c6840f,same_team_normalized,1642345,Oso Ighodaro,True,False
+26NOV23PHXNOP,PHX,Jordan Goodwin,31f47c5d-9201-4953-a3b9-c474734051bb,same_team_normalized,1630692,Jordan Goodwin,True,False
+26NOV23PHXNOP,PHX,Luke Kennard,3b01a74c-dbf7-4948-a75e-824710916ac9,same_team_normalized,1628379,Luke Kennard,True,False
+26NOV23PHXNOP,PHX,Devin Booker,3f978bca-a08f-4bf0-af43-279bfb8384d9,same_team_normalized,1626164,Devin Booker,True,False
+26NOV23PHXNOP,PHX,Collin Gillespie,43913e84-c766-46d4-922d-76c07d62beff,same_team_normalized,1631221,Collin Gillespie,True,False
+26NOV23PHXNOP,PHX,Dillon Brooks,4f37758f-6499-4692-b0d6-7c0aafc58cef,same_team_normalized,1628415,Dillon Brooks,True,False
+26NOV23PHXNOP,PHX,Jalen Green,5bd1435d-e77a-4202-bff3-6977979e10c1,same_team_normalized,1630224,Jalen Green,True,False
+26NOV23PHXNOP,PHX,Miles Bridges,6dc593c0-4411-4471-8d19-da2eb414e6fb,same_team_normalized,1628970,Miles Bridges,True,False
+26NOV23PHXNOP,NOP,Herbert Jones,0261059a-dc81-43c2-b3ef-2a937da69c9b,same_team_normalized,1630529,Herbert Jones,True,False
+26NOV23PHXNOP,NOP,Derik Queen,1397dd83-6f8b-4ca4-85d8-4ddee4d50e42,same_team_normalized,1642852,Derik Queen,True,False
+26NOV23PHXNOP,NOP,Yves Missi,1400f958-a65e-4dac-8ce0-6cf6e6edafd7,same_team_normalized,1642274,Yves Missi,True,False
+26NOV23PHXNOP,NOP,Zion Williamson,220527f6-f6e9-46b3-92b4-ccd8e37ad577,same_team_normalized,1629627,Zion Williamson,True,False
+26NOV23PHXNOP,NOP,Trey Murphy III,49ac8ed6-aad0-4703-aedb-b65dc8fcb086,same_team_normalized,1630530,Trey Murphy III,True,False
+26NOV23PHXNOP,NOP,Saddiq Bey,a63c5df9-d7d6-4a12-93f2-10c7b4911c23,same_team_normalized,1630180,Saddiq Bey,True,False
+26NOV23PHXNOP,NOP,Jeremiah Fears,fbb39d19-504e-42c6-af35-1f45ae8328c0,same_team_normalized,1642847,Jeremiah Fears,True,False
+26NOV23PORPHI,PHI,VJ Edgecombe,21e37a74-41d2-4c09-9f05-9b20a14ba88b,same_team_normalized,1642845,VJ Edgecombe,True,False
+26NOV23PORPHI,PHI,Dean Wade,22c635e6-e6ac-4e0f-bff6-a8b77e157103,same_team_normalized,1629731,Dean Wade,True,False
+26NOV23PORPHI,PHI,Jaylen Brown,417ef237-dcd0-46a2-8649-6ccbc78e3a4b,same_team_normalized,1627759,Jaylen Brown,True,False
+26NOV23PORPHI,PHI,Jabari Walker,43edc187-1d56-40bc-ba15-a7b200a08e8f,same_team_normalized,1631133,Jabari Walker,True,False
+26NOV23PORPHI,PHI,LeBron James,5631e46b-716c-4842-8607-a6ebf12fe029,same_team_normalized,2544,LeBron James,True,False
+26NOV23PORPHI,PHI,Joel Embiid,8aa20fec-25b0-47c8-bd26-efd64ee0826c,not_in_same_team_nba_or_espn_box,,,,
+26NOV23PORPHI,PHI,Kentavious Caldwell-Pope,8bcb0399-a016-42af-bbc8-b701f99abb96,same_team_normalized,203484,Kentavious Caldwell-Pope,True,False
+26NOV23PORPHI,PHI,Tyrese Maxey,90456e7e-47d2-483c-afe5-b6bacec17b2f,same_team_normalized,1630178,Tyrese Maxey,True,False
+26NOV23PORPHI,PHI,Anfernee Simons,94894b15-fc9f-42e5-854c-4d2a6006c09b,same_team_normalized,1629014,Anfernee Simons,True,False
+26NOV23PORPHI,POR,Deni Avdija,0a9e0587-c565-41cc-93bd-74e1d1b1d375,same_team_normalized,1630166,Deni Avdija,True,False
+26NOV23PORPHI,POR,Toumani Camara,0ff276a5-115b-4407-94b7-37e21c11454a,same_team_normalized,1641739,Toumani Camara,True,False
+26NOV23PORPHI,POR,Donovan Clingan,80b360ed-9ea4-4cca-8ced-abba5c6a8471,same_team_normalized,1642270,Donovan Clingan,True,False
+26NOV23PORPHI,POR,Jrue Holiday,b75478af-67c3-4a19-9cee-b2930a77d78d,same_team_normalized,201950,Jrue Holiday,True,False
+26NOV23PORPHI,POR,Damian Lillard,d651c84e-3e8c-48eb-befa-9bfb8b5a060c,same_team_normalized,203081,Damian Lillard,True,False
+26NOV23PORPHI,POR,Sidy Cissoko,f1bdc817-0c46-4f47-8007-e5701780c18f,same_team_normalized,1631321,Sidy Cissoko,True,False
+26NOV23PORPHI,POR,Scoot Henderson,f7a10ceb-9ddc-4afc-aea0-8c67b8b1dc6d,same_team_normalized,1630703,Scoot Henderson,True,False
+26NOV23SASSAC,SAC,Precious Achiuwa,06dc3030-152c-4e06-b359-9f64855a39dc,same_team_normalized,1630173,Precious Achiuwa,True,False
+26NOV23SASSAC,SAC,Domantas Sabonis,144e1e61-d50e-4325-8ff6-7a695f03446a,same_team_normalized,1627734,Domantas Sabonis,True,False
+26NOV23SASSAC,SAC,Darius Acuff Jr.,92c2c342-3862-425d-a670-7b6e5bb3a6a4,same_team_normalized,1643411,Darius Acuff Jr.,True,False
+26NOV23SASSAC,SAC,Keegan Murray,ab771c9f-a307-419b-a3d5-217074ab292c,same_team_normalized,1631099,Keegan Murray,True,False
+26NOV23SASSAC,SAC,Zach LaVine,b02cbe96-1ddf-40bc-9dec-7146c3350d61,same_team_normalized,203897,Zach LaVine,True,False
+26NOV23SASSAC,SAC,De'Andre Hunter,c9d2b49b-d13f-4f5e-b22c-9465a398b8c7,same_team_normalized,1629631,De'Andre Hunter,True,False
+26NOV23SASSAC,SAS,Luke Kornet,03768fde-7261-4f9a-8ee5-e0a2ff33c3c1,same_team_normalized,1628436,Luke Kornet,True,False
+26NOV23SASSAC,SAS,Stephon Castle,3737a938-d72f-41bc-8098-e50c9334a4b5,same_team_normalized,1642264,Stephon Castle,True,False
+26NOV23SASSAC,SAS,Julian Champagnie,5310feca-3879-45e1-987b-ff68729c3a6d,same_team_normalized,1630577,Julian Champagnie,True,False
+26NOV23SASSAC,SAS,Keldon Johnson,8193b1fe-f78e-4709-9845-3e1b53dc66b7,same_team_normalized,1629640,Keldon Johnson,True,False
+26NOV23SASSAC,SAS,Devin Vassell,98cb9106-25d8-4846-be07-d6f5e2403ad3,same_team_normalized,1630170,Devin Vassell,True,False
+26NOV23SASSAC,SAS,Victor Wembanyama,b269496a-6cdf-466d-aa1a-c648b20591ae,not_in_same_team_nba_or_espn_box,,,,
+26NOV23SASSAC,SAS,De'Aaron Fox,c995b1bb-82ab-4be9-aad1-6351b75e108a,not_in_same_team_nba_or_espn_box,,,,
+26NOV23SASSAC,SAS,Harrison Barnes,eaa9ccb5-2e4c-48f2-bfae-964f5c56aa6e,same_team_normalized,203084,Harrison Barnes,True,False
+26NOV23UTALAL,LAL,Luka Dončić,008856e0-b1ab-47f1-8df7-06e243f5f000,same_team_normalized,1629029,Luka Dončić,True,False
+26NOV23UTALAL,LAL,Sandro Mamukelashvili,14713689-92a3-4b09-b657-e49d2cbc31f0,same_team_normalized,1630572,Sandro Mamukelashvili,True,False
+26NOV23UTALAL,LAL,Quentin Grimes,1774828d-9afb-4643-81a8-af05aafa6866,same_team_normalized,1629656,Quentin Grimes,True,False
+26NOV23UTALAL,LAL,Ziaire Williams,465706f0-e83a-42ad-bddd-a4c2cd5fae91,same_team_normalized,1630533,Ziaire Williams,True,False
+26NOV23UTALAL,LAL,Jake LaRavia,75c2bd2a-ee4a-412c-9ba4-df98ca75805b,same_team_normalized,1631222,Jake LaRavia,True,False
+26NOV23UTALAL,LAL,Matisse Thybulle,c90b91a6-f684-4305-bf03-697ea7daf402,same_team_normalized,1629680,Matisse Thybulle,True,False
+26NOV23UTALAL,LAL,Collin Sexton,ea5c84e5-a9cf-48d2-8057-e57ce9ea2387,same_team_normalized,1629012,Collin Sexton,True,False
+26NOV23UTALAL,LAL,Walker Kessler,fa781441-5e6a-4a3d-9a3f-0af9ee263945,same_team_normalized,1631117,Walker Kessler,True,False
+26NOV23UTALAL,UTA,Josh Green,69db2a9d-b98d-47aa-accf-d082d6daa2b6,same_team_normalized,1630182,Josh Green,True,False
+26NOV23UTALAL,UTA,Brice Sensabaugh,7619f24f-d512-47c2-9fb5-a5f1b30b7ef4,same_team_normalized,1641729,Brice Sensabaugh,True,False
+26NOV23UTALAL,UTA,Ace Bailey,8a27cdd3-a42b-498a-b453-c31c26a77068,same_team_normalized,1642846,Ace Bailey,True,False
+26NOV23UTALAL,UTA,Darryn Peterson,a3b4e61d-102b-460e-820a-63fcc9458650,same_team_normalized,1643408,Darryn Peterson,True,False
+26NOV23UTALAL,UTA,Svi Mykhailiuk,a54465a9-fbb4-4fb1-866f-51054aeaa227,same_team_normalized,1629004,Svi Mykhailiuk,True,False
+26NOV23UTALAL,UTA,Keyonte George,bc6e3271-7095-427a-862f-24c9746e7cf7,same_team_normalized,1641718,Keyonte George,True,False
+26NOV23UTALAL,UTA,Mo Bamba,e3df5841-b0b7-4c1f-97c4-2d0e34b2986f,same_team_normalized,1628964,Mo Bamba,True,False
+26NOV24BOSWAS,WAS,Khris Middleton,08aa816a-180f-42cd-b498-9067f069ba70,same_team_normalized,203114,Khris Middleton,True,False
+26NOV24BOSWAS,WAS,Kyshawn George,10928e3f-1742-43ea-aed9-42715199b0c4,same_team_normalized,1642273,Kyshawn George,True,False
+26NOV24BOSWAS,WAS,Bilal Coulibaly,2b9b4c52-7963-4bbc-820a-787f29642aa0,same_team_normalized,1641731,Bilal Coulibaly,True,False
+26NOV24BOSWAS,WAS,Trae Young,4aad249c-e551-45af-b759-d012f1daf436,same_team_normalized,1629027,Trae Young,True,False
+26NOV24BOSWAS,WAS,Anthony Davis,50cd523e-b363-4145-b038-10c3e7f5fc68,same_team_normalized,203076,Anthony Davis,True,False
+26NOV24BOSWAS,WAS,Alex Sarr,95ce1408-68a5-4025-975c-ac02d98e6830,same_team_normalized,1642259,Alex Sarr,True,False
+26NOV24BOSWAS,WAS,AJ Dybantsa,b04ee84c-7e5f-4f43-883b-3c7a6e11820d,same_team_normalized,1643407,AJ Dybantsa,True,False
+26NOV24BOSWAS,BOS,Neemias Queta,16deb828-cf61-4d83-838e-8658730a0ffe,same_team_normalized,1629674,Neemias Queta,True,False
+26NOV24BOSWAS,BOS,Jayson Tatum,5f251b4a-e9aa-4e22-b5df-157d80e606e6,same_team_normalized,1628369,Jayson Tatum,True,False
+26NOV24BOSWAS,BOS,Hugo González,ad7c156e-90b4-4656-bf01-893bbd63b3d3,same_team_normalized,1642864,Hugo González,True,False
+26NOV24BOSWAS,BOS,Paul George,bcd4c0ae-6e30-47ea-a549-eb7f70b8147a,same_team_normalized,202331,Paul George,True,False
+26NOV24BOSWAS,BOS,Payton Pritchard,c4f4898b-4a7a-4849-8546-5bdc0af22927,same_team_normalized,1630202,Payton Pritchard,True,False
+26NOV24BOSWAS,BOS,Sam Hauser,ef5bd790-45f1-4c0f-b977-58009cf35208,same_team_normalized,1630573,Sam Hauser,True,False
+26NOV24BOSWAS,BOS,Derrick White,fc551031-35e4-47a5-b9a3-052c0c56109f,same_team_normalized,1628401,Derrick White,True,False
+26NOV24DALDEN,DAL,Cooper Flagg,3b4ac2be-e186-4c72-a906-b7276d76422d,same_team_normalized,1642843,Cooper Flagg,True,False
+26NOV24DALDEN,DAL,Morez Johnson Jr.,53327486-393a-4488-bba4-2671fe6c9244,same_team_normalized,1643516,Morez Johnson Jr.,True,False
+26NOV24DALDEN,DAL,Caleb Martin,9e9915a1-81b8-4cda-b6b6-1537607daf8a,same_team_normalized,1628997,Caleb Martin,True,False
+26NOV24DALDEN,DAL,Zaccharie Risacher,a4244555-a33c-46da-8c9f-de4e6b660bad,same_team_normalized,1642258,Zaccharie Risacher,True,False
+26NOV24DALDEN,DAL,P.J. Washington,b382638b-047d-4e8b-84ec-31c3c0fa87db,same_team_normalized,1629023,P.J. Washington,True,False
+26NOV24DALDEN,DAL,Kyrie Irving,c397aaf3-768c-48f2-9a6a-83d15e153123,same_team_normalized,202681,Kyrie Irving,True,False
+26NOV24DALDEN,DAL,Naji Marshall,f614a5c0-42ba-4187-b40a-e0c298d65091,same_team_normalized,1630230,Naji Marshall,True,False
+26NOV24DALDEN,DAL,Daniel Gafford,f7809899-1a37-42df-8c56-5029ca536e5b,same_team_normalized,1629655,Daniel Gafford,True,False
+26NOV24DALDEN,DEN,DeMar DeRozan,11460f89-46da-4ee8-b5fe-8ca87ddb96e6,same_team_normalized,201942,DeMar DeRozan,True,False
+26NOV24DALDEN,DEN,Cameron Johnson,2540898e-4ca4-4b5a-a13e-7d075580c497,same_team_normalized,1629661,Cameron Johnson,True,False
+26NOV24DALDEN,DEN,Nikola Jokić,7471d123-d5ac-4ab7-a1ed-01d3a0d00ee6,same_team_normalized,203999,Nikola Jokić,True,False
+26NOV24DALDEN,DEN,Christian Braun,a8c36a08-649c-47b7-83bd-cb0e8ba6e47c,same_team_normalized,1631128,Christian Braun,True,False
+26NOV24DALDEN,DEN,Jamal Murray,b68274ee-eaff-4793-a9fb-75f6db5561da,same_team_normalized,1627750,Jamal Murray,True,False
+26NOV24DALDEN,DEN,Aaron Gordon,b8dc25d7-9f85-44dd-9200-bea74ed23889,same_team_normalized,203932,Aaron Gordon,True,False
+26NOV24DETORL,ORL,Franz Wagner,0432f2e8-9b8e-4324-a15d-c40aa0c79842,same_team_normalized,1630532,Franz Wagner,True,False
+26NOV24DETORL,ORL,Anthony Black,60bb439a-df6a-4fea-8312-4caa6a2c0fbe,same_team_normalized,1641710,Anthony Black,True,False
+26NOV24DETORL,ORL,Wendell Carter Jr.,708d8ae3-92df-416c-9629-917d1d20edd6,same_team_normalized,1628976,Wendell Carter Jr.,True,False
+26NOV24DETORL,ORL,Nikola Vučević,9851168d-7c6c-4b3f-adcb-261a46e54c03,espn_did_not_play,,,,True
+26NOV24DETORL,ORL,Jalen Suggs,c382fa1a-0107-40fb-b0b7-03f1386f8797,same_team_normalized,1630591,Jalen Suggs,True,False
+26NOV24DETORL,ORL,Tristan da Silva,c692e967-4748-4212-9d05-f7f86b8dc5ea,same_team_normalized,1641783,Tristan da Silva,True,False
+26NOV24DETORL,ORL,Desmond Bane,ccb79bb0-64c9-46fe-9442-81a77ede2c47,same_team_normalized,1630217,Desmond Bane,True,False
+26NOV24DETORL,ORL,Goga Bitadze,d5a4e355-31c8-4420-b094-e276ca1a1866,same_team_normalized,1629048,Goga Bitadze,True,False
+26NOV24DETORL,DET,Cade Cunningham,0a8c3059-aa64-4871-8291-fff857a201af,espn_did_not_play,,,,True
+26NOV24DETORL,DET,Kevin Huerter,33c2e858-9265-47f1-b048-fbab4a62f9c8,same_team_normalized,1628989,Kevin Huerter,True,False
+26NOV24DETORL,DET,John Collins,4bf6560d-e40d-4412-b8c4-de4de06b42ac,same_team_normalized,1628381,John Collins,True,False
+26NOV24DETORL,DET,Ausar Thompson,54277f13-99a5-4ee0-934a-2051f41ef6bc,same_team_normalized,1641709,Ausar Thompson,True,False
+26NOV24DETORL,DET,Daniss Jenkins,5ac2f6ed-c991-40a4-afa0-aff7c779b0d7,same_team_normalized,1642450,Daniss Jenkins,True,False
+26NOV24DETORL,DET,Paul Reed,968216f4-82ae-4763-9a71-6875cf126a23,same_team_normalized,1630194,Paul Reed,True,False
+26NOV24DETORL,DET,Javonte Green,a49a4c93-ac16-4556-9cf5-fce719ca9208,same_team_normalized,1629750,Javonte Green,True,False
+26NOV24DETORL,DET,Isaiah Joe,c4cc3a86-4003-4ea8-941f-cc878aaad51f,same_team_normalized,1630198,Isaiah Joe,True,False
+26NOV25BKNMIL,MIL,Kyle Kuzma,29359ac2-6049-4cf0-a4da-d8b5cc354ad5,same_team_normalized,1628398,Kyle Kuzma,True,False
+26NOV25BKNMIL,MIL,Tyler Herro,3e3ceeda-5f54-4aa0-9ced-e8ff6cbcadf2,same_team_normalized,1629639,Tyler Herro,True,False
+26NOV25BKNMIL,MIL,Brayden Burries,6452082a-873a-4dbd-bcc7-a70fa7dbcd3a,same_team_normalized,1643415,Brayden Burries,True,False
+26NOV25BKNMIL,MIL,Kel'el Ware,944fef39-3b80-4410-9771-525da20141a5,same_team_normalized,1642276,Kel'el Ware,True,False
+26NOV25BKNMIL,MIL,Myles Turner,a1339a5c-be69-4ad2-8db2-8a65c6bf1781,same_team_normalized,1626167,Myles Turner,True,False
+26NOV25BKNMIL,MIL,Nate Ament,b1fab298-d0ea-4cd6-b436-6fe5c8ab071d,same_team_normalized,1643417,Nate Ament,True,False
+26NOV25BKNMIL,MIL,Jaime Jaquez Jr.,c122b588-a524-4086-a34a-d74de87ff68e,same_team_normalized,1631170,Jaime Jaquez Jr.,True,False
+26NOV25BKNMIL,MIL,Ryan Rollins,dab8637b-70f4-496d-9757-53ec9fe22533,same_team_normalized,1631157,Ryan Rollins,True,False
+26NOV25BKNMIL,BKN,Danny Wolf,09308e8f-d4d1-4f7b-aff1-eccb42552be3,same_team_normalized,1642874,Danny Wolf,True,False
+26NOV25BKNMIL,BKN,Mikel Brown Jr.,28f323ae-aed8-4347-865d-ae50dbd23774,same_team_normalized,1643414,Mikel Brown Jr.,True,False
+26NOV25BKNMIL,BKN,Julius Randle,2bf5e35d-4c07-42ff-bcc0-e2e7b05eab71,same_team_normalized,203944,Julius Randle,True,False
+26NOV25BKNMIL,BKN,Noah Clowney,4fd1dde0-5e9d-4a62-b083-9cefea82b869,same_team_normalized,1641730,Noah Clowney,True,False
+26NOV25BKNMIL,BKN,Egor Dëmin,7a110972-5181-4479-ad48-c96ead96cce7,same_team_normalized,1642856,Egor Dëmin,True,False
+26NOV25BKNMIL,BKN,Day'Ron Sharpe,bdc30a2b-ccdb-4476-a901-be2a0b9d08f0,same_team_normalized,1630549,Day'Ron Sharpe,True,False
+26NOV25BKNMIL,BKN,Michael Porter Jr.,e0945bc8-fa32-41e5-b85b-9155011bdd3b,same_team_normalized,1629008,Michael Porter Jr.,True,False
+26NOV25CHICHA,CHI,Tre Jones,0faf4911-89b0-49ae-a920-0912c6e6a92e,same_team_normalized,1630200,Tre Jones,True,False
+26NOV25CHICHA,CHI,Jalen Smith,37104adf-2343-40fe-8d8a-a11f89d037e8,not_in_same_team_nba_or_espn_box,,,,
+26NOV25CHICHA,CHI,Buddy Hield,383eab80-5509-470a-976d-3b960b1780fa,same_team_normalized,1627741,Buddy Hield,True,False
+26NOV25CHICHA,CHI,Nic Claxton,594d190f-a7a4-4b7c-9116-e2af0cbc99bd,same_team_normalized,1629651,Nic Claxton,True,False
+26NOV25CHICHA,CHI,Josh Giddey,a4baed3c-0021-407e-8448-a298594c2a83,same_team_normalized,1630581,Josh Giddey,True,False
+26NOV25CHICHA,CHI,Matas Buzelis,abceeb28-05cc-48d9-bb9a-bd421c30dfe8,same_team_normalized,1641824,Matas Buzelis,True,False
+26NOV25CHICHA,CHI,Isaac Okoro,f8f0ddf3-54aa-4c03-97c8-233022cc5d3a,same_team_normalized,1630171,Isaac Okoro,True,False
+26NOV25CHICHA,CHA,Grayson Allen,07a246cd-1c40-42f1-849e-58fbd7696c30,not_in_same_team_nba_or_espn_box,,,,
+26NOV25CHICHA,CHA,Coby White,0bcb0358-92a6-405a-8ba0-b41d69bd4da7,same_team_normalized,1629632,Coby White,True,False
+26NOV25CHICHA,CHA,Naz Reid,15a36614-d0eb-4be8-af9f-4e79a32d4231,same_team_normalized,1629675,Naz Reid,True,False
+26NOV25CHICHA,CHA,Brandon Miller,2a87f5ef-36b3-4f5e-8565-ea9f6c6820a2,same_team_normalized,1641706,Brandon Miller,True,False
+26NOV25CHICHA,CHA,Christian Anderson Jr.,2e980648-44fc-4ccb-896c-6888935fc5a7,same_team_verified_alias,1643515,Christian Anderson,True,
+26NOV25CHICHA,CHA,Moussa Diabaté,59801ae6-95af-47a0-b074-2ac1bce80c48,same_team_normalized,1631217,Moussa Diabaté,True,False
+26NOV25CHICHA,CHA,Royce O'Neale,5ffee3f0-4e18-4bd7-b893-81f335111761,same_team_normalized,1626220,Royce O'Neale,True,False
+26NOV25CHICHA,CHA,Sion James,bf3e0f23-5690-485d-bca2-f3a04ff4766e,same_team_normalized,1642883,Sion James,True,False
+26NOV25CLENYK,NYK,Karl-Anthony Towns,2410a7e1-07fb-494e-81b8-37e151d1ae00,same_team_normalized,1626157,Karl-Anthony Towns,True,False
+26NOV25CLENYK,NYK,Mikal Bridges,39374db0-6937-4ad5-bf39-7603700c9896,same_team_normalized,1628969,Mikal Bridges,True,False
+26NOV25CLENYK,NYK,Jalen Brunson,67413379-4f2e-4419-9a34-5518e4dfc22c,same_team_normalized,1628973,Jalen Brunson,True,False
+26NOV25CLENYK,NYK,Landry Shamet,af13c6ca-a86b-4642-900e-3dfc90a2d607,same_team_normalized,1629013,Landry Shamet,True,False
+26NOV25CLENYK,NYK,Andre Drummond,dea3d9c3-c6fd-4f7a-bb80-ac4ae029c114,same_team_normalized,203083,Andre Drummond,True,False
+26NOV25CLENYK,NYK,Josh Hart,ee7a2d49-1c75-458b-992c-a5a2a60d5d12,same_team_normalized,1628404,Josh Hart,True,False
+26NOV25CLENYK,CLE,Meleek Thomas,0aabbad2-cbaa-4f1e-9e16-03d4711b8394,same_team_normalized,1643509,Meleek Thomas,True,False
+26NOV25CLENYK,CLE,Sam Merrill,5e64b57d-17f7-46e7-af61-b749c276591f,same_team_normalized,1630241,Sam Merrill,True,False
+26NOV25CLENYK,CLE,Jarrett Allen,67a44479-d07a-4782-b8a8-c997f71f1327,same_team_normalized,1628386,Jarrett Allen,True,False
+26NOV25CLENYK,CLE,Donovan Mitchell,6daf79e8-b1ff-4208-83b1-ef4334d6f2c6,same_team_normalized,1628378,Donovan Mitchell,True,False
+26NOV25CLENYK,CLE,Peyton Watson,8e984869-9ba4-4b5c-98b6-f815ed76f9c8,same_team_normalized,1631212,Peyton Watson,True,False
+26NOV25CLENYK,CLE,James Harden,d5324b8e-901b-404d-bfef-a5f5d62bed85,same_team_normalized,201935,James Harden,True,False
+26NOV25CLENYK,CLE,Tyrese Proctor,dfbabd3c-b574-4d27-81a8-36653c7d06e9,same_team_normalized,1642878,Tyrese Proctor,True,False
+26NOV25LACMEM,MEM,Taylor Hendricks,3783ab8b-6b24-48d3-835e-3d18b2ebd848,same_team_normalized,1641707,Taylor Hendricks,True,False
+26NOV25LACMEM,MEM,Olivier-Maxence Prosper,41f8ada0-5160-4cff-b69e-a335d1a9eec7,same_team_normalized,1641765,Olivier-Maxence Prosper,True,False
+26NOV25LACMEM,MEM,Ty Jerome,49771603-2a9e-4029-b716-a0f32150dc14,same_team_normalized,1629660,Ty Jerome,True,False
+26NOV25LACMEM,MEM,Cam Spencer,5b48c281-6f74-4ed0-9252-17fcd483d5c9,same_team_normalized,1642285,Cam Spencer,True,False
+26NOV25LACMEM,MEM,Isaiah Stewart,60e91db8-8128-4e53-9b13-eabdf6913ab5,same_team_normalized,1630191,Isaiah Stewart,True,False
+26NOV25LACMEM,MEM,Jaylen Wells,7ae937e9-691a-4645-9e65-29e0f5713858,same_team_normalized,1642377,Jaylen Wells,True,False
+26NOV25LACMEM,MEM,Kris Murray,a867c548-86ed-4810-a289-a25576489f7f,same_team_normalized,1631200,Kris Murray,True,False
+26NOV25LACMEM,MEM,Cedric Coward,fc56c21a-a5a1-4ac3-aa90-1eb74d41da9f,same_team_normalized,1642907,Cedric Coward,True,False
+26NOV25LACMEM,MEM,Zach Edey,fe5a04a5-0dc7-4373-baf9-36c4bced83a5,same_team_normalized,1641744,Zach Edey,True,False
+26NOV25LACMEM,LAC,Brook Lopez,0be3d8cd-ec75-442f-9b05-b6acaac19315,same_team_normalized,201572,Brook Lopez,True,False
+26NOV25LACMEM,LAC,Rui Hachimura,42215952-20e6-4c4f-9f07-9f6ed2f0fa18,same_team_normalized,1629060,Rui Hachimura,True,False
+26NOV25LACMEM,LAC,Kobe Sanders,5fe0b2a4-3e64-4451-a42d-bec734ea1199,same_team_normalized,1642920,Kobe Sanders,False,False
+26NOV25LACMEM,LAC,Kris Dunn,614ded35-dec0-4703-aaad-1abb645ad47b,same_team_normalized,1627739,Kris Dunn,True,False
+26NOV25LACMEM,LAC,Darius Garland,94cad9c3-833e-410a-a028-6cd25fdb20d9,same_team_normalized,1629636,Darius Garland,True,False
+26NOV25LACMEM,LAC,Brandon Ingram,95551002-8e7e-4af7-b21e-71c4efe0573e,same_team_normalized,1627742,Brandon Ingram,True,False
+26NOV25LACMEM,LAC,Derrick Jones Jr.,a0efcc22-65e6-45a1-a474-6df949cd1613,same_team_normalized,1627884,Derrick Jones Jr.,True,False
+26NOV25LACMEM,LAC,Max Strus,e59d506e-4dfc-496b-87e1-f74fda25816d,same_team_normalized,1629622,Max Strus,True,False
+26NOV25MIAPHI,PHI,VJ Edgecombe,21e37a74-41d2-4c09-9f05-9b20a14ba88b,same_team_normalized,1642845,VJ Edgecombe,True,False
+26NOV25MIAPHI,PHI,Dean Wade,22c635e6-e6ac-4e0f-bff6-a8b77e157103,same_team_normalized,1629731,Dean Wade,True,False
+26NOV25MIAPHI,PHI,Jaylen Brown,417ef237-dcd0-46a2-8649-6ccbc78e3a4b,same_team_normalized,1627759,Jaylen Brown,True,False
+26NOV25MIAPHI,PHI,Jabari Walker,43edc187-1d56-40bc-ba15-a7b200a08e8f,same_team_normalized,1631133,Jabari Walker,True,False
+26NOV25MIAPHI,PHI,LeBron James,5631e46b-716c-4842-8607-a6ebf12fe029,same_team_normalized,2544,LeBron James,True,False
+26NOV25MIAPHI,PHI,Kentavious Caldwell-Pope,8bcb0399-a016-42af-bbc8-b701f99abb96,same_team_normalized,203484,Kentavious Caldwell-Pope,True,False
+26NOV25MIAPHI,PHI,Tyrese Maxey,90456e7e-47d2-483c-afe5-b6bacec17b2f,same_team_normalized,1630178,Tyrese Maxey,True,False
+26NOV25MIAPHI,PHI,Anfernee Simons,94894b15-fc9f-42e5-854c-4d2a6006c09b,same_team_normalized,1629014,Anfernee Simons,True,False
+26NOV25MIAPHI,MIA,Davion Mitchell,1973aa06-c381-4a82-9bfd-7dd65f09a2fa,same_team_normalized,1630558,Davion Mitchell,True,False
+26NOV25MIAPHI,MIA,Klay Thompson,2f07473d-3b17-445c-811a-571e2e77025c,same_team_normalized,202691,Klay Thompson,True,False
+26NOV25MIAPHI,MIA,Giannis Antetokounmpo,6c376ad3-bb8c-499d-9745-f87b60e40d66,same_team_normalized,203507,Giannis Antetokounmpo,True,False
+26NOV25MIAPHI,MIA,Pelle Larsson,78e6400c-eb93-4089-922a-24d221108ee5,same_team_normalized,1641796,Pelle Larsson,True,False
+26NOV25MIAPHI,MIA,Ryan Conwell,8bb5c4c3-444d-4718-80da-6350905f6c5b,same_team_normalized,1643553,Ryan Conwell,True,False
+26NOV25MIAPHI,MIA,Bobby Portis,a91b092f-2de1-43af-ab71-fa41cf000e32,same_team_verified_alias,1626171,Bobby Portis Jr.,True,False
+26NOV25MIAPHI,MIA,Andrew Wiggins,aa9a6beb-2da4-4425-a295-07c6bb2940b7,same_team_normalized,203952,Andrew Wiggins,True,False
+26NOV25MIAPHI,MIA,Bam Adebayo,c8ecebb6-6e63-4564-9c1f-4ef048d1bf7e,same_team_normalized,1628389,Bam Adebayo,True,False
+26NOV25MINOKC,MIN,LaMelo Ball,2b9f626b-3bc9-4d66-9ac9-9689f65fc7fc,same_team_normalized,1630163,LaMelo Ball,True,False
+26NOV25MINOKC,MIN,Jaden McDaniels,4432f713-dfc6-47db-881d-bace88c4d9c1,same_team_normalized,1630183,Jaden McDaniels,True,False
+26NOV25MINOKC,MIN,Ayo Dosunmu,930f19e3-6885-4738-9dae-484cb321f64f,same_team_normalized,1630245,Ayo Dosunmu,True,False
+26NOV25MINOKC,MIN,Trey Lyles,a8342900-d70e-4d8f-aa2c-5ae661a4771e,same_team_normalized,1626168,Trey Lyles,True,False
+26NOV25MINOKC,MIN,Jonathan Kuminga,ad81c551-8dcc-4678-a547-523db6eac9e6,same_team_normalized,1630228,Jonathan Kuminga,True,False
+26NOV25MINOKC,MIN,Bones Hyland,b7022c10-2203-4b3e-877d-f539c32e0532,same_team_normalized,1630538,Bones Hyland,True,False
+26NOV25MINOKC,MIN,Terrence Shannon Jr.,ddef089e-567a-4057-a913-5c93bbd0ec91,same_team_normalized,1630545,Terrence Shannon Jr,True,False
+26NOV25MINOKC,MIN,Rudy Gobert,e9c185a4-48f9-497a-9da5-03d763ab11a3,same_team_normalized,203497,Rudy Gobert,True,False
+26NOV25MINOKC,OKC,Kenrich Williams,144c5239-29b4-4656-8862-088803bb760e,same_team_normalized,1629026,Kenrich Williams,True,False
+26NOV25MINOKC,OKC,Ajay Mitchell,33b2a10d-1060-427a-98fe-ce1daf133441,same_team_normalized,1642349,Ajay Mitchell,True,False
+26NOV25MINOKC,OKC,Isaiah Hartenstein,650a49ba-e80a-483c-a3c4-b5fe3f797d6b,same_team_normalized,1628392,Isaiah Hartenstein,True,False
+26NOV25MINOKC,OKC,Bennett Stirtz,7358487b-7faa-4d6d-b002-06bf36f44f8a,same_team_normalized,1642892,Bennett Stirtz,True,False
+26NOV25MINOKC,OKC,Shai Gilgeous-Alexander,b40547da-b4d9-4d33-b795-32595ef9c473,same_team_normalized,1628983,Shai Gilgeous-Alexander,True,False
+26NOV25MINOKC,OKC,Jared McCain,b7d23c14-2760-4926-9400-a64144a6dbae,same_team_normalized,1642272,Jared McCain,True,False
+26NOV25PHXHOU,HOU,Reed Sheppard,0399d93d-2926-4c73-b773-be04e4527221,same_team_normalized,1642263,Reed Sheppard,True,False
+26NOV25PHXHOU,HOU,Fred VanVleet,3902d32a-809a-4cf1-9f85-7b9152c25209,same_team_normalized,1627832,Fred VanVleet,True,False
+26NOV25PHXHOU,HOU,Tari Eason,5fd6ece6-062c-465b-9a45-da012e1ba84a,same_team_normalized,1631106,Tari Eason,True,False
+26NOV25PHXHOU,HOU,Kevin Durant,8e0accf8-4bfd-4f77-b11f-066cb119acdc,same_team_normalized,201142,Kevin Durant,True,False
+26NOV25PHXHOU,HOU,Alperen Sengun,91e0c839-f764-41cc-b787-01591de2775f,same_team_normalized,1630578,Alperen Sengun,True,False
+26NOV25PHXHOU,HOU,Jabari Smith Jr.,9dec6528-0fb1-4529-9a55-82650e04121b,same_team_normalized,1631095,Jabari Smith Jr.,True,False
+26NOV25PHXHOU,HOU,Marcus Smart,a2901ab3-44f7-44b4-b9ee-1b7f88dcd3aa,same_team_normalized,203935,Marcus Smart,True,False
+26NOV25PHXHOU,HOU,Amen Thompson,a7a8f83d-04d7-4b6f-aa3d-f50e09d9226b,same_team_normalized,1641708,Amen Thompson,True,False
+26NOV25PHXHOU,PHX,Oso Ighodaro,094d4fcb-01e2-405e-a7ee-1f0ec4c6840f,same_team_normalized,1642345,Oso Ighodaro,True,False
+26NOV25PHXHOU,PHX,Jordan Goodwin,31f47c5d-9201-4953-a3b9-c474734051bb,same_team_normalized,1630692,Jordan Goodwin,True,False
+26NOV25PHXHOU,PHX,Devin Booker,3f978bca-a08f-4bf0-af43-279bfb8384d9,same_team_normalized,1626164,Devin Booker,True,False
+26NOV25PHXHOU,PHX,Collin Gillespie,43913e84-c766-46d4-922d-76c07d62beff,same_team_normalized,1631221,Collin Gillespie,True,False
+26NOV25PHXHOU,PHX,Dillon Brooks,4f37758f-6499-4692-b0d6-7c0aafc58cef,same_team_normalized,1628415,Dillon Brooks,True,False
+26NOV25PHXHOU,PHX,Jalen Green,5bd1435d-e77a-4202-bff3-6977979e10c1,same_team_normalized,1630224,Jalen Green,True,False
+26NOV25PHXHOU,PHX,Miles Bridges,6dc593c0-4411-4471-8d19-da2eb414e6fb,same_team_normalized,1628970,Miles Bridges,True,False
+26NOV25PHXHOU,PHX,Khaman Maluach,8c677e1a-09f0-4dab-9c20-161558ae282c,same_team_normalized,1642863,Khaman Maluach,True,False
+26NOV25SACGSW,GSW,Brandin Podziemski,18664b17-45cf-442b-858e-877eee059745,same_team_normalized,1641764,Brandin Podziemski,True,False
+26NOV25SACGSW,GSW,Draymond Green,2c42ea40-5090-4cf2-bc6c-f66f5b61ba14,same_team_normalized,203110,Draymond Green,True,False
+26NOV25SACGSW,GSW,Charles Bassey,4d12a90a-dfe6-42f9-a1df-178d1d8b7d04,same_team_normalized,1629646,Charles Bassey,True,False
+26NOV25SACGSW,GSW,Yaxel Lendeborg,5471cc95-f2b0-41d8-8ec9-0424375746ea,same_team_normalized,1642865,Yaxel Lendeborg,True,False
+26NOV25SACGSW,GSW,De'Anthony Melton,6f08251f-1597-4eb0-bfe1-1fb3bf038b22,same_team_normalized,1629001,De'Anthony Melton,True,False
+26NOV25SACGSW,SAC,Domantas Sabonis,144e1e61-d50e-4325-8ff6-7a695f03446a,same_team_normalized,1627734,Domantas Sabonis,True,False
+26NOV25SACGSW,SAC,Malik Monk,63416847-07a8-4bf1-b6cd-4243e0e76d8f,same_team_normalized,1628370,Malik Monk,True,False
+26NOV25SACGSW,SAC,Darius Acuff Jr.,92c2c342-3862-425d-a670-7b6e5bb3a6a4,same_team_normalized,1643411,Darius Acuff Jr.,True,False
+26NOV25SACGSW,SAC,Keegan Murray,ab771c9f-a307-419b-a3d5-217074ab292c,same_team_normalized,1631099,Keegan Murray,True,False
+26NOV25SACGSW,SAC,Zach LaVine,b02cbe96-1ddf-40bc-9dec-7146c3350d61,not_in_same_team_nba_or_espn_box,,,,
+26NOV25SACGSW,SAC,De'Andre Hunter,c9d2b49b-d13f-4f5e-b22c-9465a398b8c7,same_team_normalized,1629631,De'Andre Hunter,True,False
+26NOV25SASPOR,POR,Deni Avdija,0a9e0587-c565-41cc-93bd-74e1d1b1d375,same_team_normalized,1630166,Deni Avdija,True,False
+26NOV25SASPOR,POR,Toumani Camara,0ff276a5-115b-4407-94b7-37e21c11454a,same_team_normalized,1641739,Toumani Camara,True,False
+26NOV25SASPOR,POR,Donovan Clingan,80b360ed-9ea4-4cca-8ced-abba5c6a8471,same_team_normalized,1642270,Donovan Clingan,True,False
+26NOV25SASPOR,POR,Jrue Holiday,b75478af-67c3-4a19-9cee-b2930a77d78d,same_team_normalized,201950,Jrue Holiday,True,False
+26NOV25SASPOR,POR,Damian Lillard,d651c84e-3e8c-48eb-befa-9bfb8b5a060c,same_team_normalized,203081,Damian Lillard,True,False
+26NOV25SASPOR,POR,Sidy Cissoko,f1bdc817-0c46-4f47-8007-e5701780c18f,same_team_normalized,1631321,Sidy Cissoko,True,False
+26NOV25SASPOR,POR,Scoot Henderson,f7a10ceb-9ddc-4afc-aea0-8c67b8b1dc6d,same_team_normalized,1630703,Scoot Henderson,True,False
+26NOV25SASPOR,SAS,Stephon Castle,3737a938-d72f-41bc-8098-e50c9334a4b5,same_team_normalized,1642264,Stephon Castle,True,False
+26NOV25SASPOR,SAS,Julian Champagnie,5310feca-3879-45e1-987b-ff68729c3a6d,same_team_normalized,1630577,Julian Champagnie,True,False
+26NOV25SASPOR,SAS,Keldon Johnson,8193b1fe-f78e-4709-9845-3e1b53dc66b7,same_team_normalized,1629640,Keldon Johnson,True,False
+26NOV25SASPOR,SAS,Devin Vassell,98cb9106-25d8-4846-be07-d6f5e2403ad3,same_team_normalized,1630170,Devin Vassell,True,False
+26NOV25SASPOR,SAS,Victor Wembanyama,b269496a-6cdf-466d-aa1a-c648b20591ae,same_team_normalized,1641705,Victor Wembanyama,True,False
+26NOV25SASPOR,SAS,De'Aaron Fox,c995b1bb-82ab-4be9-aad1-6351b75e108a,not_in_same_team_nba_or_espn_box,,,,
+26NOV27ATLBOS,BOS,Neemias Queta,16deb828-cf61-4d83-838e-8658730a0ffe,same_team_normalized,1629674,Neemias Queta,True,False
+26NOV27ATLBOS,BOS,Jayson Tatum,5f251b4a-e9aa-4e22-b5df-157d80e606e6,same_team_normalized,1628369,Jayson Tatum,True,False
+26NOV27ATLBOS,BOS,Baylor Scheierman,5f51a9d7-093c-48f8-80c8-1fa29a7f39f1,same_team_normalized,1631248,Baylor Scheierman,True,False
+26NOV27ATLBOS,BOS,Hugo González,ad7c156e-90b4-4656-bf01-893bbd63b3d3,same_team_normalized,1642864,Hugo González,True,False
+26NOV27ATLBOS,BOS,Paul George,bcd4c0ae-6e30-47ea-a549-eb7f70b8147a,same_team_normalized,202331,Paul George,True,False
+26NOV27ATLBOS,BOS,Payton Pritchard,c4f4898b-4a7a-4849-8546-5bdc0af22927,same_team_normalized,1630202,Payton Pritchard,True,False
+26NOV27ATLBOS,BOS,Sam Hauser,ef5bd790-45f1-4c0f-b977-58009cf35208,same_team_normalized,1630573,Sam Hauser,True,False
+26NOV27ATLBOS,BOS,Derrick White,fc551031-35e4-47a5-b9a3-052c0c56109f,same_team_normalized,1628401,Derrick White,True,False
+26NOV27ATLBOS,ATL,Onyeka Okongwu,18c71a75-fa9c-458b-99a4-38de2b350233,same_team_normalized,1630168,Onyeka Okongwu,True,False
+26NOV27ATLBOS,ATL,Aaron Wiggins,7576d7ff-b42d-446f-bce0-71d63e8cd098,same_team_normalized,1630598,Aaron Wiggins,True,False
+26NOV27ATLBOS,ATL,Jalen Johnson,aad8a908-c093-4a62-bf38-d6c5bc8a40f5,same_team_normalized,1630552,Jalen Johnson,True,False
+26NOV27ATLBOS,ATL,Luguentz Dort,c5345be3-57de-4b6e-9089-5b7cbbf7f74c,same_team_normalized,1629652,Luguentz Dort,True,False
+26NOV27ATLBOS,ATL,Nickeil Alexander-Walker,f46826e2-8666-4ffa-a319-627149adc113,same_team_normalized,1629638,Nickeil Alexander-Walker,True,False
+26NOV27ATLBOS,ATL,Dyson Daniels,f61bdc80-8315-4d93-a488-71dc37ee3e8f,same_team_normalized,1630700,Dyson Daniels,True,False
+26NOV27BKNTOR,BKN,Danny Wolf,09308e8f-d4d1-4f7b-aff1-eccb42552be3,same_team_normalized,1642874,Danny Wolf,True,False
+26NOV27BKNTOR,BKN,Mikel Brown Jr.,28f323ae-aed8-4347-865d-ae50dbd23774,same_team_normalized,1643414,Mikel Brown Jr.,True,False
+26NOV27BKNTOR,BKN,Julius Randle,2bf5e35d-4c07-42ff-bcc0-e2e7b05eab71,same_team_normalized,203944,Julius Randle,True,False
+26NOV27BKNTOR,BKN,Noah Clowney,4fd1dde0-5e9d-4a62-b083-9cefea82b869,same_team_normalized,1641730,Noah Clowney,True,False
+26NOV27BKNTOR,BKN,Egor Dëmin,7a110972-5181-4479-ad48-c96ead96cce7,same_team_normalized,1642856,Egor Dëmin,True,False
+26NOV27BKNTOR,BKN,Day'Ron Sharpe,bdc30a2b-ccdb-4476-a901-be2a0b9d08f0,same_team_normalized,1630549,Day'Ron Sharpe,True,False
+26NOV27BKNTOR,BKN,Michael Porter Jr.,e0945bc8-fa32-41e5-b85b-9155011bdd3b,same_team_normalized,1629008,Michael Porter Jr.,True,False
+26NOV27BKNTOR,TOR,Allen Graves,4b224b47-fe0d-44e6-9dbd-fde66acd950e,same_team_normalized,1643512,Allen Graves,True,False
+26NOV27BKNTOR,TOR,Immanuel Quickley,81b37b7d-b0ec-4d2f-a97b-505763a51fd0,same_team_normalized,1630193,Immanuel Quickley,True,False
+26NOV27BKNTOR,TOR,Ja'Kobe Walter,d06c2a48-5fdc-40f8-9e7c-5b98d534aa4f,same_team_normalized,1642266,Ja'Kobe Walter,True,False
+26NOV27BKNTOR,TOR,Jakob Poeltl,d25e2502-71da-4cf4-9068-63c09a55777b,same_team_normalized,1627751,Jakob Poeltl,True,False
+26NOV27BKNTOR,TOR,Collin Murray-Boyles,d9935a9e-93fb-438e-956b-3600b9b87170,same_team_normalized,1642867,Collin Murray-Boyles,True,False
+26NOV27BKNTOR,TOR,Jamal Shead,f83d6641-0625-400e-a269-cd3e02d45813,same_team_normalized,1642347,Jamal Shead,True,False
+26NOV27BKNTOR,TOR,Scottie Barnes,fb9a7f9e-8a0c-4e90-94e8-051dea709bef,same_team_normalized,1630567,Scottie Barnes,True,False
+26NOV27DALPHX,DAL,Cooper Flagg,3b4ac2be-e186-4c72-a906-b7276d76422d,same_team_normalized,1642843,Cooper Flagg,True,False
+26NOV27DALPHX,DAL,Caleb Martin,9e9915a1-81b8-4cda-b6b6-1537607daf8a,same_team_normalized,1628997,Caleb Martin,True,False
+26NOV27DALPHX,DAL,Zaccharie Risacher,a4244555-a33c-46da-8c9f-de4e6b660bad,same_team_normalized,1642258,Zaccharie Risacher,True,False
+26NOV27DALPHX,DAL,P.J. Washington,b382638b-047d-4e8b-84ec-31c3c0fa87db,same_team_normalized,1629023,P.J. Washington,True,False
+26NOV27DALPHX,DAL,Kyrie Irving,c397aaf3-768c-48f2-9a6a-83d15e153123,not_in_same_team_nba_or_espn_box,,,,
+26NOV27DALPHX,DAL,Naji Marshall,f614a5c0-42ba-4187-b40a-e0c298d65091,same_team_normalized,1630230,Naji Marshall,True,False
+26NOV27DALPHX,DAL,Daniel Gafford,f7809899-1a37-42df-8c56-5029ca536e5b,same_team_normalized,1629655,Daniel Gafford,True,False
+26NOV27DALPHX,PHX,Oso Ighodaro,094d4fcb-01e2-405e-a7ee-1f0ec4c6840f,same_team_normalized,1642345,Oso Ighodaro,True,False
+26NOV27DALPHX,PHX,Jordan Goodwin,31f47c5d-9201-4953-a3b9-c474734051bb,same_team_normalized,1630692,Jordan Goodwin,True,False
+26NOV27DALPHX,PHX,Devin Booker,3f978bca-a08f-4bf0-af43-279bfb8384d9,same_team_normalized,1626164,Devin Booker,True,False
+26NOV27DALPHX,PHX,Collin Gillespie,43913e84-c766-46d4-922d-76c07d62beff,same_team_normalized,1631221,Collin Gillespie,True,False
+26NOV27DALPHX,PHX,Dillon Brooks,4f37758f-6499-4692-b0d6-7c0aafc58cef,same_team_normalized,1628415,Dillon Brooks,True,False
+26NOV27DALPHX,PHX,Jalen Green,5bd1435d-e77a-4202-bff3-6977979e10c1,same_team_normalized,1630224,Jalen Green,True,False
+26NOV27DALPHX,PHX,Miles Bridges,6dc593c0-4411-4471-8d19-da2eb414e6fb,same_team_normalized,1628970,Miles Bridges,True,False
+26NOV27DENUTA,UTA,Josh Green,69db2a9d-b98d-47aa-accf-d082d6daa2b6,same_team_normalized,1630182,Josh Green,True,False
+26NOV27DENUTA,UTA,Brice Sensabaugh,7619f24f-d512-47c2-9fb5-a5f1b30b7ef4,same_team_normalized,1641729,Brice Sensabaugh,True,False
+26NOV27DENUTA,UTA,Jaxson Hayes,7dd0d3fe-90a2-4bd7-aec4-197def28882a,same_team_normalized,1629637,Jaxson Hayes,True,False
+26NOV27DENUTA,UTA,Ace Bailey,8a27cdd3-a42b-498a-b453-c31c26a77068,same_team_normalized,1642846,Ace Bailey,True,False
+26NOV27DENUTA,UTA,Darryn Peterson,a3b4e61d-102b-460e-820a-63fcc9458650,same_team_normalized,1643408,Darryn Peterson,True,False
+26NOV27DENUTA,UTA,Svi Mykhailiuk,a54465a9-fbb4-4fb1-866f-51054aeaa227,same_team_normalized,1629004,Svi Mykhailiuk,True,False
+26NOV27DENUTA,UTA,Keyonte George,bc6e3271-7095-427a-862f-24c9746e7cf7,same_team_normalized,1641718,Keyonte George,True,False
+26NOV27DENUTA,UTA,Jusuf Nurkić,cbc365fe-ea91-4ddb-b25b-57806890404e,same_team_normalized,203994,Jusuf Nurkić,True,False
+26NOV27DENUTA,DEN,DeMar DeRozan,11460f89-46da-4ee8-b5fe-8ca87ddb96e6,same_team_normalized,201942,DeMar DeRozan,True,False
+26NOV27DENUTA,DEN,Cameron Johnson,2540898e-4ca4-4b5a-a13e-7d075580c497,same_team_normalized,1629661,Cameron Johnson,True,False
+26NOV27DENUTA,DEN,Spencer Jones,67e9cbab-0d3d-430e-8dbe-dd6d66ce51ed,same_team_normalized,1642461,Spencer Jones,True,False
+26NOV27DENUTA,DEN,Nikola Jokić,7471d123-d5ac-4ab7-a1ed-01d3a0d00ee6,same_team_normalized,203999,Nikola Jokić,True,False
+26NOV27DENUTA,DEN,Christian Braun,a8c36a08-649c-47b7-83bd-cb0e8ba6e47c,same_team_normalized,1631128,Christian Braun,True,False
+26NOV27DENUTA,DEN,Jamal Murray,b68274ee-eaff-4793-a9fb-75f6db5561da,same_team_normalized,1627750,Jamal Murray,True,False
+26NOV27DENUTA,DEN,Aaron Gordon,b8dc25d7-9f85-44dd-9200-bea74ed23889,same_team_normalized,203932,Aaron Gordon,True,False
+26NOV27GSWPOR,POR,Deni Avdija,0a9e0587-c565-41cc-93bd-74e1d1b1d375,same_team_normalized,1630166,Deni Avdija,True,False
+26NOV27GSWPOR,POR,Toumani Camara,0ff276a5-115b-4407-94b7-37e21c11454a,same_team_normalized,1641739,Toumani Camara,True,False
+26NOV27GSWPOR,POR,Donovan Clingan,80b360ed-9ea4-4cca-8ced-abba5c6a8471,same_team_normalized,1642270,Donovan Clingan,True,False
+26NOV27GSWPOR,POR,Jrue Holiday,b75478af-67c3-4a19-9cee-b2930a77d78d,same_team_normalized,201950,Jrue Holiday,True,False
+26NOV27GSWPOR,POR,Damian Lillard,d651c84e-3e8c-48eb-befa-9bfb8b5a060c,espn_did_not_play,,,,True
+26NOV27GSWPOR,POR,Sidy Cissoko,f1bdc817-0c46-4f47-8007-e5701780c18f,same_team_normalized,1631321,Sidy Cissoko,True,False
+26NOV27GSWPOR,POR,Scoot Henderson,f7a10ceb-9ddc-4afc-aea0-8c67b8b1dc6d,same_team_normalized,1630703,Scoot Henderson,True,False
+26NOV27GSWPOR,GSW,Brandin Podziemski,18664b17-45cf-442b-858e-877eee059745,same_team_normalized,1641764,Brandin Podziemski,True,False
+26NOV27GSWPOR,GSW,Draymond Green,2c42ea40-5090-4cf2-bc6c-f66f5b61ba14,same_team_normalized,203110,Draymond Green,True,False
+26NOV27GSWPOR,GSW,Charles Bassey,4d12a90a-dfe6-42f9-a1df-178d1d8b7d04,same_team_normalized,1629646,Charles Bassey,True,False
+26NOV27GSWPOR,GSW,Yaxel Lendeborg,5471cc95-f2b0-41d8-8ec9-0424375746ea,same_team_normalized,1642865,Yaxel Lendeborg,True,False
+26NOV27GSWPOR,GSW,De'Anthony Melton,6f08251f-1597-4eb0-bfe1-1fb3bf038b22,same_team_normalized,1629001,De'Anthony Melton,True,False
+26NOV27GSWPOR,GSW,Gui Santos,de746546-c159-4ec4-aaa0-ae789e4565eb,same_team_normalized,1630611,Gui Santos,True,False
+26NOV27LALSAS,LAL,Luka Dončić,008856e0-b1ab-47f1-8df7-06e243f5f000,same_team_normalized,1629029,Luka Dončić,True,False
+26NOV27LALSAS,LAL,Austin Reaves,0a8e255c-0588-49fd-9cfe-a4bd26dcf171,same_team_normalized,1630559,Austin Reaves,True,False
+26NOV27LALSAS,LAL,Quentin Grimes,1774828d-9afb-4643-81a8-af05aafa6866,same_team_normalized,1629656,Quentin Grimes,True,False
+26NOV27LALSAS,LAL,Ziaire Williams,465706f0-e83a-42ad-bddd-a4c2cd5fae91,same_team_normalized,1630533,Ziaire Williams,True,False
+26NOV27LALSAS,LAL,Jake LaRavia,75c2bd2a-ee4a-412c-9ba4-df98ca75805b,same_team_normalized,1631222,Jake LaRavia,True,False
+26NOV27LALSAS,LAL,Matisse Thybulle,c90b91a6-f684-4305-bf03-697ea7daf402,same_team_normalized,1629680,Matisse Thybulle,True,False
+26NOV27LALSAS,LAL,Collin Sexton,ea5c84e5-a9cf-48d2-8057-e57ce9ea2387,same_team_normalized,1629012,Collin Sexton,True,False
+26NOV27LALSAS,LAL,Walker Kessler,fa781441-5e6a-4a3d-9a3f-0af9ee263945,same_team_normalized,1631117,Walker Kessler,True,False
+26NOV27LALSAS,SAS,Stephon Castle,3737a938-d72f-41bc-8098-e50c9334a4b5,same_team_normalized,1642264,Stephon Castle,True,False
+26NOV27LALSAS,SAS,Julian Champagnie,5310feca-3879-45e1-987b-ff68729c3a6d,same_team_normalized,1630577,Julian Champagnie,True,False
+26NOV27LALSAS,SAS,Keldon Johnson,8193b1fe-f78e-4709-9845-3e1b53dc66b7,same_team_normalized,1629640,Keldon Johnson,True,False
+26NOV27LALSAS,SAS,Devin Vassell,98cb9106-25d8-4846-be07-d6f5e2403ad3,same_team_normalized,1630170,Devin Vassell,True,False
+26NOV27LALSAS,SAS,Victor Wembanyama,b269496a-6cdf-466d-aa1a-c648b20591ae,same_team_normalized,1641705,Victor Wembanyama,True,False
+26NOV27LALSAS,SAS,De'Aaron Fox,c995b1bb-82ab-4be9-aad1-6351b75e108a,same_team_normalized,1628368,De'Aaron Fox,True,False
+26NOV27LALSAS,SAS,Dylan Harper,fbbc0dd3-d175-4281-b220-f2e4a08be13e,same_team_normalized,1642844,Dylan Harper,True,False
+26NOV27MEMMIN,MEM,Taylor Hendricks,3783ab8b-6b24-48d3-835e-3d18b2ebd848,same_team_normalized,1641707,Taylor Hendricks,True,False
+26NOV27MEMMIN,MEM,Olivier-Maxence Prosper,41f8ada0-5160-4cff-b69e-a335d1a9eec7,same_team_normalized,1641765,Olivier-Maxence Prosper,True,False
+26NOV27MEMMIN,MEM,Ty Jerome,49771603-2a9e-4029-b716-a0f32150dc14,same_team_normalized,1629660,Ty Jerome,True,False
+26NOV27MEMMIN,MEM,Cam Spencer,5b48c281-6f74-4ed0-9252-17fcd483d5c9,same_team_normalized,1642285,Cam Spencer,True,False
+26NOV27MEMMIN,MEM,Jaylen Wells,7ae937e9-691a-4645-9e65-29e0f5713858,same_team_normalized,1642377,Jaylen Wells,True,False
+26NOV27MEMMIN,MEM,Kris Murray,a867c548-86ed-4810-a289-a25576489f7f,same_team_normalized,1631200,Kris Murray,True,False
+26NOV27MEMMIN,MEM,Cedric Coward,fc56c21a-a5a1-4ac3-aa90-1eb74d41da9f,same_team_normalized,1642907,Cedric Coward,True,False
+26NOV27MEMMIN,MEM,Zach Edey,fe5a04a5-0dc7-4373-baf9-36c4bced83a5,same_team_normalized,1641744,Zach Edey,True,False
+26NOV27MEMMIN,MIN,LaMelo Ball,2b9f626b-3bc9-4d66-9ac9-9689f65fc7fc,not_in_same_team_nba_or_espn_box,,,,
+26NOV27MEMMIN,MIN,Jaden McDaniels,4432f713-dfc6-47db-881d-bace88c4d9c1,same_team_normalized,1630183,Jaden McDaniels,True,False
+26NOV27MEMMIN,MIN,Joan Beringer,7b22d659-5c24-411c-937b-23352fdefff6,same_team_normalized,1642866,Joan Beringer,True,False
+26NOV27MEMMIN,MIN,Ayo Dosunmu,930f19e3-6885-4738-9dae-484cb321f64f,same_team_normalized,1630245,Ayo Dosunmu,True,False
+26NOV27MEMMIN,MIN,Trey Lyles,a8342900-d70e-4d8f-aa2c-5ae661a4771e,same_team_normalized,1626168,Trey Lyles,True,False
+26NOV27MEMMIN,MIN,Jonathan Kuminga,ad81c551-8dcc-4678-a547-523db6eac9e6,same_team_normalized,1630228,Jonathan Kuminga,True,False
+26NOV27MEMMIN,MIN,Bones Hyland,b7022c10-2203-4b3e-877d-f539c32e0532,same_team_normalized,1630538,Bones Hyland,True,False
+26NOV27MEMMIN,MIN,Terrence Shannon Jr.,ddef089e-567a-4057-a913-5c93bbd0ec91,same_team_normalized,1630545,Terrence Shannon Jr,True,False
+26NOV27MEMMIN,MIN,Rudy Gobert,e9c185a4-48f9-497a-9da5-03d763ab11a3,same_team_normalized,203497,Rudy Gobert,True,False
+26NOV27MIANYK,NYK,Karl-Anthony Towns,2410a7e1-07fb-494e-81b8-37e151d1ae00,same_team_normalized,1626157,Karl-Anthony Towns,True,False
+26NOV27MIANYK,NYK,Mikal Bridges,39374db0-6937-4ad5-bf39-7603700c9896,same_team_normalized,1628969,Mikal Bridges,True,False
+26NOV27MIANYK,NYK,Jalen Brunson,67413379-4f2e-4419-9a34-5518e4dfc22c,same_team_normalized,1628973,Jalen Brunson,True,False
+26NOV27MIANYK,NYK,Jose Alvarado,68b815b1-9fe7-4d69-b044-9b2bc40adc47,same_team_normalized,1630631,Jose Alvarado,True,False
+26NOV27MIANYK,NYK,Landry Shamet,af13c6ca-a86b-4642-900e-3dfc90a2d607,same_team_normalized,1629013,Landry Shamet,True,False
+26NOV27MIANYK,NYK,Josh Hart,ee7a2d49-1c75-458b-992c-a5a2a60d5d12,same_team_normalized,1628404,Josh Hart,True,False
+26NOV27MIANYK,MIA,Davion Mitchell,1973aa06-c381-4a82-9bfd-7dd65f09a2fa,same_team_normalized,1630558,Davion Mitchell,True,False
+26NOV27MIANYK,MIA,Klay Thompson,2f07473d-3b17-445c-811a-571e2e77025c,same_team_normalized,202691,Klay Thompson,True,False
+26NOV27MIANYK,MIA,Giannis Antetokounmpo,6c376ad3-bb8c-499d-9745-f87b60e40d66,same_team_normalized,203507,Giannis Antetokounmpo,True,False
+26NOV27MIANYK,MIA,Pelle Larsson,78e6400c-eb93-4089-922a-24d221108ee5,same_team_normalized,1641796,Pelle Larsson,True,False
+26NOV27MIANYK,MIA,Ryan Conwell,8bb5c4c3-444d-4718-80da-6350905f6c5b,same_team_normalized,1643553,Ryan Conwell,True,False
+26NOV27MIANYK,MIA,Bobby Portis,a91b092f-2de1-43af-ab71-fa41cf000e32,same_team_verified_alias,1626171,Bobby Portis Jr.,True,False
+26NOV27MIANYK,MIA,Andrew Wiggins,aa9a6beb-2da4-4425-a295-07c6bb2940b7,same_team_normalized,203952,Andrew Wiggins,True,False
+26NOV27MIANYK,MIA,Bam Adebayo,c8ecebb6-6e63-4564-9c1f-4ef048d1bf7e,same_team_normalized,1628389,Bam Adebayo,True,False
+26NOV27MILDET,MIL,Kyle Kuzma,29359ac2-6049-4cf0-a4da-d8b5cc354ad5,same_team_normalized,1628398,Kyle Kuzma,True,False
+26NOV27MILDET,MIL,Tyler Herro,3e3ceeda-5f54-4aa0-9ced-e8ff6cbcadf2,same_team_normalized,1629639,Tyler Herro,True,False
+26NOV27MILDET,MIL,Brayden Burries,6452082a-873a-4dbd-bcc7-a70fa7dbcd3a,same_team_normalized,1643415,Brayden Burries,True,False
+26NOV27MILDET,MIL,Kel'el Ware,944fef39-3b80-4410-9771-525da20141a5,same_team_normalized,1642276,Kel'el Ware,True,False
+26NOV27MILDET,MIL,Myles Turner,a1339a5c-be69-4ad2-8db2-8a65c6bf1781,same_team_normalized,1626167,Myles Turner,True,False
+26NOV27MILDET,MIL,Nate Ament,b1fab298-d0ea-4cd6-b436-6fe5c8ab071d,same_team_normalized,1643417,Nate Ament,True,False
+26NOV27MILDET,MIL,Jaime Jaquez Jr.,c122b588-a524-4086-a34a-d74de87ff68e,same_team_normalized,1631170,Jaime Jaquez Jr.,True,False
+26NOV27MILDET,MIL,Ryan Rollins,dab8637b-70f4-496d-9757-53ec9fe22533,same_team_normalized,1631157,Ryan Rollins,True,False
+26NOV27MILDET,DET,Kevin Huerter,33c2e858-9265-47f1-b048-fbab4a62f9c8,same_team_normalized,1628989,Kevin Huerter,True,False
+26NOV27MILDET,DET,John Collins,4bf6560d-e40d-4412-b8c4-de4de06b42ac,same_team_normalized,1628381,John Collins,True,False
+26NOV27MILDET,DET,Ausar Thompson,54277f13-99a5-4ee0-934a-2051f41ef6bc,same_team_normalized,1641709,Ausar Thompson,True,False
+26NOV27MILDET,DET,Daniss Jenkins,5ac2f6ed-c991-40a4-afa0-aff7c779b0d7,same_team_normalized,1642450,Daniss Jenkins,True,False
+26NOV27MILDET,DET,Ronald Holland II,7864645c-a818-47f6-8e3a-2f74c8e083e4,same_team_normalized,1641842,Ronald Holland II,True,False
+26NOV27MILDET,DET,Paul Reed,968216f4-82ae-4763-9a71-6875cf126a23,same_team_normalized,1630194,Paul Reed,True,False
+26NOV27MILDET,DET,Javonte Green,a49a4c93-ac16-4556-9cf5-fce719ca9208,same_team_normalized,1629750,Javonte Green,True,False
+26NOV27MILDET,DET,Isaiah Joe,c4cc3a86-4003-4ea8-941f-cc878aaad51f,same_team_normalized,1630198,Isaiah Joe,True,False
+26NOV27NOPLAC,NOP,Herbert Jones,0261059a-dc81-43c2-b3ef-2a937da69c9b,same_team_normalized,1630529,Herbert Jones,True,False
+26NOV27NOPLAC,NOP,Derik Queen,1397dd83-6f8b-4ca4-85d8-4ddee4d50e42,same_team_normalized,1642852,Derik Queen,True,False
+26NOV27NOPLAC,NOP,Yves Missi,1400f958-a65e-4dac-8ce0-6cf6e6edafd7,same_team_normalized,1642274,Yves Missi,True,False
+26NOV27NOPLAC,NOP,Zion Williamson,220527f6-f6e9-46b3-92b4-ccd8e37ad577,same_team_normalized,1629627,Zion Williamson,True,False
+26NOV27NOPLAC,NOP,Trey Murphy III,49ac8ed6-aad0-4703-aedb-b65dc8fcb086,same_team_normalized,1630530,Trey Murphy III,True,False
+26NOV27NOPLAC,NOP,Saddiq Bey,a63c5df9-d7d6-4a12-93f2-10c7b4911c23,same_team_normalized,1630180,Saddiq Bey,True,False
+26NOV27NOPLAC,NOP,Jordan Poole,c2bd69e5-271d-47a0-829b-e63d6e655ed8,same_team_normalized,1629673,Jordan Poole,True,False
+26NOV27NOPLAC,NOP,Jeremiah Fears,fbb39d19-504e-42c6-af35-1f45ae8328c0,same_team_normalized,1642847,Jeremiah Fears,True,False
+26NOV27NOPLAC,LAC,Brook Lopez,0be3d8cd-ec75-442f-9b05-b6acaac19315,same_team_normalized,201572,Brook Lopez,True,False
+26NOV27NOPLAC,LAC,Rui Hachimura,42215952-20e6-4c4f-9f07-9f6ed2f0fa18,same_team_normalized,1629060,Rui Hachimura,True,False
+26NOV27NOPLAC,LAC,Kris Dunn,614ded35-dec0-4703-aaad-1abb645ad47b,same_team_normalized,1627739,Kris Dunn,True,False
+26NOV27NOPLAC,LAC,Darius Garland,94cad9c3-833e-410a-a028-6cd25fdb20d9,same_team_normalized,1629636,Darius Garland,True,False
+26NOV27NOPLAC,LAC,Brandon Ingram,95551002-8e7e-4af7-b21e-71c4efe0573e,same_team_normalized,1627742,Brandon Ingram,True,False
+26NOV27NOPLAC,LAC,Derrick Jones Jr.,a0efcc22-65e6-45a1-a474-6df949cd1613,same_team_normalized,1627884,Derrick Jones Jr.,True,False
+26NOV27NOPLAC,LAC,Max Strus,e59d506e-4dfc-496b-87e1-f74fda25816d,same_team_normalized,1629622,Max Strus,True,False
+26NOV27NOPLAC,LAC,Keaton Wagler,ee13277f-496f-4e6e-9324-b7d3db52673e,same_team_normalized,1643413,Keaton Wagler,True,False
+26NOV27PHIIND,PHI,VJ Edgecombe,21e37a74-41d2-4c09-9f05-9b20a14ba88b,same_team_normalized,1642845,VJ Edgecombe,True,False
+26NOV27PHIIND,PHI,Dean Wade,22c635e6-e6ac-4e0f-bff6-a8b77e157103,not_in_same_team_nba_or_espn_box,,,,
+26NOV27PHIIND,PHI,LeBron James,5631e46b-716c-4842-8607-a6ebf12fe029,same_team_normalized,2544,LeBron James,True,False
+26NOV27PHIIND,PHI,Joel Embiid,8aa20fec-25b0-47c8-bd26-efd64ee0826c,same_team_normalized,203954,Joel Embiid,True,False
+26NOV27PHIIND,PHI,Kentavious Caldwell-Pope,8bcb0399-a016-42af-bbc8-b701f99abb96,same_team_normalized,203484,Kentavious Caldwell-Pope,True,False
+26NOV27PHIIND,PHI,Tyrese Maxey,90456e7e-47d2-483c-afe5-b6bacec17b2f,same_team_normalized,1630178,Tyrese Maxey,True,False
+26NOV27PHIIND,PHI,Anfernee Simons,94894b15-fc9f-42e5-854c-4d2a6006c09b,same_team_normalized,1629014,Anfernee Simons,True,False
+26NOV27PHIIND,IND,Obi Toppin,03aba7fc-858c-4586-a231-3c1376afaee7,same_team_normalized,1630167,Obi Toppin,True,False
+26NOV27PHIIND,IND,Pascal Siakam,1c8ae3bd-88ae-4511-8622-9f9ac7d73de0,same_team_normalized,1627783,Pascal Siakam,True,False
+26NOV27PHIIND,IND,Aaron Nesmith,26987e0a-e5aa-4dd5-ae7a-569d92fd0de5,same_team_normalized,1630174,Aaron Nesmith,True,False
+26NOV27PHIIND,IND,Quenton Jackson,5403dd0a-1369-40c9-8608-56edc6013196,same_team_normalized,1631245,Quenton Jackson,True,False
+26NOV27PHIIND,IND,Kelly Oubre Jr.,605cfa20-dc8e-4c44-90bd-1ee476ec4138,same_team_normalized,1626162,Kelly Oubre Jr.,True,False
+26NOV27PHIIND,IND,Ivica Zubac,6682cc79-5f4e-47a3-a4a9-f7235b68712c,same_team_normalized,1627826,Ivica Zubac,True,False
+26NOV27PHIIND,IND,Andrew Nembhard,ebe58f63-e571-4632-b569-ac0c69dd6218,same_team_normalized,1629614,Andrew Nembhard,True,False
+26NOV28BKNCHA,CHA,Grayson Allen,07a246cd-1c40-42f1-849e-58fbd7696c30,same_team_normalized,1628960,Grayson Allen,True,False
+26NOV28BKNCHA,CHA,Coby White,0bcb0358-92a6-405a-8ba0-b41d69bd4da7,same_team_normalized,1629632,Coby White,True,False
+26NOV28BKNCHA,CHA,Naz Reid,15a36614-d0eb-4be8-af9f-4e79a32d4231,same_team_normalized,1629675,Naz Reid,True,False
+26NOV28BKNCHA,CHA,Brandon Miller,2a87f5ef-36b3-4f5e-8565-ea9f6c6820a2,same_team_normalized,1641706,Brandon Miller,True,False
+26NOV28BKNCHA,CHA,Moussa Diabaté,59801ae6-95af-47a0-b074-2ac1bce80c48,espn_did_not_play,,,,True
+26NOV28BKNCHA,CHA,Royce O'Neale,5ffee3f0-4e18-4bd7-b893-81f335111761,same_team_normalized,1626220,Royce O'Neale,True,False
+26NOV28BKNCHA,CHA,Sion James,bf3e0f23-5690-485d-bca2-f3a04ff4766e,same_team_normalized,1642883,Sion James,True,False
+26NOV28BKNCHA,BKN,Danny Wolf,09308e8f-d4d1-4f7b-aff1-eccb42552be3,same_team_normalized,1642874,Danny Wolf,True,False
+26NOV28BKNCHA,BKN,Mikel Brown Jr.,28f323ae-aed8-4347-865d-ae50dbd23774,same_team_normalized,1643414,Mikel Brown Jr.,True,False
+26NOV28BKNCHA,BKN,Julius Randle,2bf5e35d-4c07-42ff-bcc0-e2e7b05eab71,same_team_normalized,203944,Julius Randle,True,False
+26NOV28BKNCHA,BKN,Noah Clowney,4fd1dde0-5e9d-4a62-b083-9cefea82b869,same_team_normalized,1641730,Noah Clowney,True,False
+26NOV28BKNCHA,BKN,Egor Dëmin,7a110972-5181-4479-ad48-c96ead96cce7,same_team_normalized,1642856,Egor Dëmin,True,False
+26NOV28BKNCHA,BKN,Day'Ron Sharpe,bdc30a2b-ccdb-4476-a901-be2a0b9d08f0,same_team_normalized,1630549,Day'Ron Sharpe,True,False
+26NOV28BKNCHA,BKN,Michael Porter Jr.,e0945bc8-fa32-41e5-b85b-9155011bdd3b,same_team_normalized,1629008,Michael Porter Jr.,True,False
+26NOV28INDCHI,CHI,Tre Jones,0faf4911-89b0-49ae-a920-0912c6e6a92e,same_team_normalized,1630200,Tre Jones,True,False
+26NOV28INDCHI,CHI,Zach Collins,2a5b8fd6-50da-499a-a50b-832f02dea356,espn_did_not_play,,,,True
+26NOV28INDCHI,CHI,Jalen Smith,37104adf-2343-40fe-8d8a-a11f89d037e8,same_team_normalized,1630188,Jalen Smith,True,False
+26NOV28INDCHI,CHI,Buddy Hield,383eab80-5509-470a-976d-3b960b1780fa,same_team_normalized,1627741,Buddy Hield,True,False
+26NOV28INDCHI,CHI,Nic Claxton,594d190f-a7a4-4b7c-9116-e2af0cbc99bd,same_team_normalized,1629651,Nic Claxton,True,False
+26NOV28INDCHI,CHI,Josh Giddey,a4baed3c-0021-407e-8448-a298594c2a83,not_in_same_team_nba_or_espn_box,,,,
+26NOV28INDCHI,CHI,Patrick Williams,a92fc5be-ca62-4f8c-b4dc-bd7b15cf755b,same_team_normalized,1630172,Patrick Williams,True,False
+26NOV28INDCHI,CHI,Matas Buzelis,abceeb28-05cc-48d9-bb9a-bd421c30dfe8,same_team_normalized,1641824,Matas Buzelis,True,False
+26NOV28INDCHI,CHI,Isaac Okoro,f8f0ddf3-54aa-4c03-97c8-233022cc5d3a,same_team_normalized,1630171,Isaac Okoro,True,False
+26NOV28INDCHI,IND,Obi Toppin,03aba7fc-858c-4586-a231-3c1376afaee7,same_team_normalized,1630167,Obi Toppin,True,False
+26NOV28INDCHI,IND,Pascal Siakam,1c8ae3bd-88ae-4511-8622-9f9ac7d73de0,same_team_normalized,1627783,Pascal Siakam,True,False
+26NOV28INDCHI,IND,Aaron Nesmith,26987e0a-e5aa-4dd5-ae7a-569d92fd0de5,same_team_normalized,1630174,Aaron Nesmith,True,False
+26NOV28INDCHI,IND,Kelly Oubre Jr.,605cfa20-dc8e-4c44-90bd-1ee476ec4138,same_team_normalized,1626162,Kelly Oubre Jr.,True,False
+26NOV28INDCHI,IND,Ivica Zubac,6682cc79-5f4e-47a3-a4a9-f7235b68712c,same_team_normalized,1627826,Ivica Zubac,True,False
+26NOV28INDCHI,IND,T.J. McConnell,7c7401cb-1476-4a60-9101-d16b48924c02,same_team_normalized,204456,T.J. McConnell,True,False
+26NOV28INDCHI,IND,Andrew Nembhard,ebe58f63-e571-4632-b569-ac0c69dd6218,same_team_normalized,1629614,Andrew Nembhard,True,False
+26NOV28OKCMIL,MIL,Kyle Kuzma,29359ac2-6049-4cf0-a4da-d8b5cc354ad5,not_in_same_team_nba_or_espn_box,,,,
+26NOV28OKCMIL,MIL,Tyler Herro,3e3ceeda-5f54-4aa0-9ced-e8ff6cbcadf2,not_in_same_team_nba_or_espn_box,,,,
+26NOV28OKCMIL,MIL,Brayden Burries,6452082a-873a-4dbd-bcc7-a70fa7dbcd3a,same_team_normalized,1643415,Brayden Burries,True,False
+26NOV28OKCMIL,MIL,Kel'el Ware,944fef39-3b80-4410-9771-525da20141a5,same_team_normalized,1642276,Kel'el Ware,True,False
+26NOV28OKCMIL,MIL,Myles Turner,a1339a5c-be69-4ad2-8db2-8a65c6bf1781,same_team_normalized,1626167,Myles Turner,True,False
+26NOV28OKCMIL,MIL,Nate Ament,b1fab298-d0ea-4cd6-b436-6fe5c8ab071d,same_team_normalized,1643417,Nate Ament,True,False
+26NOV28OKCMIL,MIL,Jaime Jaquez Jr.,c122b588-a524-4086-a34a-d74de87ff68e,not_in_same_team_nba_or_espn_box,,,,
+26NOV28OKCMIL,MIL,Ryan Rollins,dab8637b-70f4-496d-9757-53ec9fe22533,same_team_normalized,1631157,Ryan Rollins,True,False
+26NOV28OKCMIL,OKC,Kenrich Williams,144c5239-29b4-4656-8862-088803bb760e,same_team_normalized,1629026,Kenrich Williams,True,False
+26NOV28OKCMIL,OKC,Ajay Mitchell,33b2a10d-1060-427a-98fe-ce1daf133441,same_team_normalized,1642349,Ajay Mitchell,True,False
+26NOV28OKCMIL,OKC,Isaiah Hartenstein,650a49ba-e80a-483c-a3c4-b5fe3f797d6b,same_team_normalized,1628392,Isaiah Hartenstein,True,False
+26NOV28OKCMIL,OKC,Bennett Stirtz,7358487b-7faa-4d6d-b002-06bf36f44f8a,same_team_normalized,1642892,Bennett Stirtz,True,False
+26NOV28OKCMIL,OKC,Shai Gilgeous-Alexander,b40547da-b4d9-4d33-b795-32595ef9c473,same_team_normalized,1628983,Shai Gilgeous-Alexander,True,False
+26NOV28OKCMIL,OKC,Jared McCain,b7d23c14-2760-4926-9400-a64144a6dbae,same_team_normalized,1642272,Jared McCain,True,False
+26NOV28ORLWAS,ORL,Franz Wagner,0432f2e8-9b8e-4324-a15d-c40aa0c79842,same_team_normalized,1630532,Franz Wagner,True,False
+26NOV28ORLWAS,ORL,Anthony Black,60bb439a-df6a-4fea-8312-4caa6a2c0fbe,not_in_same_team_nba_or_espn_box,,,,
+26NOV28ORLWAS,ORL,Wendell Carter Jr.,708d8ae3-92df-416c-9629-917d1d20edd6,same_team_normalized,1628976,Wendell Carter Jr.,True,False
+26NOV28ORLWAS,ORL,Nikola Vučević,9851168d-7c6c-4b3f-adcb-261a46e54c03,same_team_normalized,202696,Nikola Vučević,True,False
+26NOV28ORLWAS,ORL,Jalen Suggs,c382fa1a-0107-40fb-b0b7-03f1386f8797,same_team_normalized,1630591,Jalen Suggs,True,False
+26NOV28ORLWAS,ORL,Tristan da Silva,c692e967-4748-4212-9d05-f7f86b8dc5ea,same_team_normalized,1641783,Tristan da Silva,True,False
+26NOV28ORLWAS,ORL,Desmond Bane,ccb79bb0-64c9-46fe-9442-81a77ede2c47,same_team_normalized,1630217,Desmond Bane,True,False
+26NOV28ORLWAS,ORL,Goga Bitadze,d5a4e355-31c8-4420-b094-e276ca1a1866,same_team_normalized,1629048,Goga Bitadze,True,False
+26NOV28ORLWAS,WAS,Khris Middleton,08aa816a-180f-42cd-b498-9067f069ba70,same_team_normalized,203114,Khris Middleton,True,False
+26NOV28ORLWAS,WAS,Kyshawn George,10928e3f-1742-43ea-aed9-42715199b0c4,same_team_normalized,1642273,Kyshawn George,True,False
+26NOV28ORLWAS,WAS,Bilal Coulibaly,2b9b4c52-7963-4bbc-820a-787f29642aa0,same_team_normalized,1641731,Bilal Coulibaly,True,False
+26NOV28ORLWAS,WAS,Deandre Ayton,30e25b93-8631-4a93-a536-5fda82c7706a,same_team_normalized,1629028,Deandre Ayton,True,False
+26NOV28ORLWAS,WAS,Trae Young,4aad249c-e551-45af-b759-d012f1daf436,same_team_normalized,1629027,Trae Young,True,False
+26NOV28ORLWAS,WAS,Anthony Davis,50cd523e-b363-4145-b038-10c3e7f5fc68,not_in_same_team_nba_or_espn_box,,,,
+26NOV28ORLWAS,WAS,Alex Sarr,95ce1408-68a5-4025-975c-ac02d98e6830,same_team_normalized,1642259,Alex Sarr,True,False
+26NOV28ORLWAS,WAS,AJ Dybantsa,b04ee84c-7e5f-4f43-883b-3c7a6e11820d,same_team_normalized,1643407,AJ Dybantsa,True,False
+26NOV28PHIHOU,PHI,VJ Edgecombe,21e37a74-41d2-4c09-9f05-9b20a14ba88b,same_team_normalized,1642845,VJ Edgecombe,True,False
+26NOV28PHIHOU,PHI,Jabari Walker,43edc187-1d56-40bc-ba15-a7b200a08e8f,same_team_normalized,1631133,Jabari Walker,True,False
+26NOV28PHIHOU,PHI,Kentavious Caldwell-Pope,8bcb0399-a016-42af-bbc8-b701f99abb96,same_team_normalized,203484,Kentavious Caldwell-Pope,True,False
+26NOV28PHIHOU,PHI,Tyrese Maxey,90456e7e-47d2-483c-afe5-b6bacec17b2f,same_team_normalized,1630178,Tyrese Maxey,True,False
+26NOV28PHIHOU,PHI,Anfernee Simons,94894b15-fc9f-42e5-854c-4d2a6006c09b,same_team_normalized,1629014,Anfernee Simons,True,False
+26NOV28PHIHOU,PHI,Adem Bona,f51d60f4-2633-4be8-b49c-d09a42c6051c,same_team_normalized,1641737,Adem Bona,True,False
+26NOV28PHIHOU,HOU,Reed Sheppard,0399d93d-2926-4c73-b773-be04e4527221,same_team_normalized,1642263,Reed Sheppard,True,False
+26NOV28PHIHOU,HOU,Fred VanVleet,3902d32a-809a-4cf1-9f85-7b9152c25209,same_team_normalized,1627832,Fred VanVleet,True,False
+26NOV28PHIHOU,HOU,Tari Eason,5fd6ece6-062c-465b-9a45-da012e1ba84a,same_team_normalized,1631106,Tari Eason,True,False
+26NOV28PHIHOU,HOU,Kevin Durant,8e0accf8-4bfd-4f77-b11f-066cb119acdc,same_team_normalized,201142,Kevin Durant,True,False
+26NOV28PHIHOU,HOU,Alperen Sengun,91e0c839-f764-41cc-b787-01591de2775f,same_team_normalized,1630578,Alperen Sengun,True,False
+26NOV28PHIHOU,HOU,Jabari Smith Jr.,9dec6528-0fb1-4529-9a55-82650e04121b,same_team_normalized,1631095,Jabari Smith Jr.,True,False
+26NOV28PHIHOU,HOU,Marcus Smart,a2901ab3-44f7-44b4-b9ee-1b7f88dcd3aa,same_team_normalized,203935,Marcus Smart,True,False
+26NOV28PHIHOU,HOU,Amen Thompson,a7a8f83d-04d7-4b6f-aa3d-f50e09d9226b,same_team_normalized,1641708,Amen Thompson,True,False
+26NOV29ATLNYK,NYK,Karl-Anthony Towns,2410a7e1-07fb-494e-81b8-37e151d1ae00,same_team_normalized,1626157,Karl-Anthony Towns,True,False
+26NOV29ATLNYK,NYK,Mikal Bridges,39374db0-6937-4ad5-bf39-7603700c9896,same_team_normalized,1628969,Mikal Bridges,True,False
+26NOV29ATLNYK,NYK,Jalen Brunson,67413379-4f2e-4419-9a34-5518e4dfc22c,same_team_normalized,1628973,Jalen Brunson,True,False
+26NOV29ATLNYK,NYK,Miles McBride,a5b8f7e8-2d48-42da-8ebb-8200ac9b0a07,same_team_normalized,1630540,Miles McBride,True,False
+26NOV29ATLNYK,NYK,Landry Shamet,af13c6ca-a86b-4642-900e-3dfc90a2d607,same_team_normalized,1629013,Landry Shamet,True,False
+26NOV29ATLNYK,NYK,OG Anunoby,db091682-1cde-47be-afa9-4669075bb504,same_team_normalized,1628384,OG Anunoby,True,False
+26NOV29ATLNYK,NYK,Josh Hart,ee7a2d49-1c75-458b-992c-a5a2a60d5d12,not_in_same_team_nba_or_espn_box,,,,
+26NOV29ATLNYK,ATL,Onyeka Okongwu,18c71a75-fa9c-458b-99a4-38de2b350233,same_team_normalized,1630168,Onyeka Okongwu,True,False
+26NOV29ATLNYK,ATL,Aaron Wiggins,7576d7ff-b42d-446f-bce0-71d63e8cd098,same_team_normalized,1630598,Aaron Wiggins,True,False
+26NOV29ATLNYK,ATL,Jalen Johnson,aad8a908-c093-4a62-bf38-d6c5bc8a40f5,same_team_normalized,1630552,Jalen Johnson,True,False
+26NOV29ATLNYK,ATL,Luguentz Dort,c5345be3-57de-4b6e-9089-5b7cbbf7f74c,same_team_normalized,1629652,Luguentz Dort,True,False
+26NOV29ATLNYK,ATL,Nickeil Alexander-Walker,f46826e2-8666-4ffa-a319-627149adc113,same_team_normalized,1629638,Nickeil Alexander-Walker,True,False
+26NOV29ATLNYK,ATL,Dyson Daniels,f61bdc80-8315-4d93-a488-71dc37ee3e8f,same_team_normalized,1630700,Dyson Daniels,True,False
+26NOV29BOSSAS,BOS,Neemias Queta,16deb828-cf61-4d83-838e-8658730a0ffe,same_team_normalized,1629674,Neemias Queta,True,False
+26NOV29BOSSAS,BOS,Jayson Tatum,5f251b4a-e9aa-4e22-b5df-157d80e606e6,same_team_normalized,1628369,Jayson Tatum,True,False
+26NOV29BOSSAS,BOS,Hugo González,ad7c156e-90b4-4656-bf01-893bbd63b3d3,same_team_normalized,1642864,Hugo González,True,False
+26NOV29BOSSAS,BOS,Paul George,bcd4c0ae-6e30-47ea-a549-eb7f70b8147a,same_team_normalized,202331,Paul George,True,False
+26NOV29BOSSAS,BOS,Payton Pritchard,c4f4898b-4a7a-4849-8546-5bdc0af22927,same_team_normalized,1630202,Payton Pritchard,True,False
+26NOV29BOSSAS,BOS,Sam Hauser,ef5bd790-45f1-4c0f-b977-58009cf35208,same_team_normalized,1630573,Sam Hauser,True,False
+26NOV29BOSSAS,BOS,Derrick White,fc551031-35e4-47a5-b9a3-052c0c56109f,same_team_normalized,1628401,Derrick White,True,False
+26NOV29BOSSAS,SAS,Stephon Castle,3737a938-d72f-41bc-8098-e50c9334a4b5,same_team_normalized,1642264,Stephon Castle,True,False
+26NOV29BOSSAS,SAS,Julian Champagnie,5310feca-3879-45e1-987b-ff68729c3a6d,same_team_normalized,1630577,Julian Champagnie,True,False
+26NOV29BOSSAS,SAS,Keldon Johnson,8193b1fe-f78e-4709-9845-3e1b53dc66b7,same_team_normalized,1629640,Keldon Johnson,True,False
+26NOV29BOSSAS,SAS,Devin Vassell,98cb9106-25d8-4846-be07-d6f5e2403ad3,same_team_normalized,1630170,Devin Vassell,True,False
+26NOV29BOSSAS,SAS,Victor Wembanyama,b269496a-6cdf-466d-aa1a-c648b20591ae,same_team_normalized,1641705,Victor Wembanyama,True,False
+26NOV29BOSSAS,SAS,De'Aaron Fox,c995b1bb-82ab-4be9-aad1-6351b75e108a,same_team_normalized,1628368,De'Aaron Fox,True,False
+26NOV29BOSSAS,SAS,Dylan Harper,fbbc0dd3-d175-4281-b220-f2e4a08be13e,same_team_normalized,1642844,Dylan Harper,True,False
+26NOV29DENTOR,TOR,Allen Graves,4b224b47-fe0d-44e6-9dbd-fde66acd950e,same_team_normalized,1643512,Allen Graves,True,False
+26NOV29DENTOR,TOR,Immanuel Quickley,81b37b7d-b0ec-4d2f-a97b-505763a51fd0,same_team_normalized,1630193,Immanuel Quickley,True,False
+26NOV29DENTOR,TOR,Ja'Kobe Walter,d06c2a48-5fdc-40f8-9e7c-5b98d534aa4f,same_team_normalized,1642266,Ja'Kobe Walter,True,False
+26NOV29DENTOR,TOR,Jakob Poeltl,d25e2502-71da-4cf4-9068-63c09a55777b,same_team_normalized,1627751,Jakob Poeltl,True,False
+26NOV29DENTOR,TOR,Collin Murray-Boyles,d9935a9e-93fb-438e-956b-3600b9b87170,same_team_normalized,1642867,Collin Murray-Boyles,True,False
+26NOV29DENTOR,TOR,Jamal Shead,f83d6641-0625-400e-a269-cd3e02d45813,same_team_normalized,1642347,Jamal Shead,True,False
+26NOV29DENTOR,TOR,Scottie Barnes,fb9a7f9e-8a0c-4e90-94e8-051dea709bef,same_team_normalized,1630567,Scottie Barnes,True,False
+26NOV29DENTOR,DEN,DeMar DeRozan,11460f89-46da-4ee8-b5fe-8ca87ddb96e6,same_team_normalized,201942,DeMar DeRozan,True,False
+26NOV29DENTOR,DEN,Cameron Johnson,2540898e-4ca4-4b5a-a13e-7d075580c497,same_team_normalized,1629661,Cameron Johnson,True,False
+26NOV29DENTOR,DEN,Spencer Jones,67e9cbab-0d3d-430e-8dbe-dd6d66ce51ed,same_team_normalized,1642461,Spencer Jones,True,False
+26NOV29DENTOR,DEN,Nikola Jokić,7471d123-d5ac-4ab7-a1ed-01d3a0d00ee6,same_team_normalized,203999,Nikola Jokić,True,False
+26NOV29DENTOR,DEN,Christian Braun,a8c36a08-649c-47b7-83bd-cb0e8ba6e47c,same_team_normalized,1631128,Christian Braun,True,False
+26NOV29DENTOR,DEN,Jamal Murray,b68274ee-eaff-4793-a9fb-75f6db5561da,same_team_normalized,1627750,Jamal Murray,True,False
+26NOV29DENTOR,DEN,Aaron Gordon,b8dc25d7-9f85-44dd-9200-bea74ed23889,same_team_normalized,203932,Aaron Gordon,True,False
+26NOV29LACGSW,GSW,Brandin Podziemski,18664b17-45cf-442b-858e-877eee059745,same_team_normalized,1641764,Brandin Podziemski,True,False
+26NOV29LACGSW,GSW,Will Richard,1dac11cb-7913-4a15-b8e7-941df50b2fb5,same_team_normalized,1642954,Will Richard,True,False
+26NOV29LACGSW,GSW,Draymond Green,2c42ea40-5090-4cf2-bc6c-f66f5b61ba14,same_team_normalized,203110,Draymond Green,True,False
+26NOV29LACGSW,GSW,Charles Bassey,4d12a90a-dfe6-42f9-a1df-178d1d8b7d04,same_team_normalized,1629646,Charles Bassey,True,False
+26NOV29LACGSW,GSW,Yaxel Lendeborg,5471cc95-f2b0-41d8-8ec9-0424375746ea,same_team_normalized,1642865,Yaxel Lendeborg,True,False
+26NOV29LACGSW,GSW,De'Anthony Melton,6f08251f-1597-4eb0-bfe1-1fb3bf038b22,same_team_normalized,1629001,De'Anthony Melton,True,False
+26NOV29LACGSW,GSW,Brandon Williams,81a9e528-797f-4742-94a7-6a0aab0cdee6,same_team_normalized,1630314,Brandon Williams,True,False
+26NOV29LACGSW,GSW,Al Horford,92abd54e-0cbb-43ea-b4be-abcb4f5e2104,same_team_normalized,201143,Al Horford,True,False
+26NOV29LACGSW,GSW,Gui Santos,de746546-c159-4ec4-aaa0-ae789e4565eb,same_team_normalized,1630611,Gui Santos,True,False
+26NOV29LACGSW,LAC,Brook Lopez,0be3d8cd-ec75-442f-9b05-b6acaac19315,same_team_normalized,201572,Brook Lopez,True,False
+26NOV29LACGSW,LAC,Rui Hachimura,42215952-20e6-4c4f-9f07-9f6ed2f0fa18,same_team_normalized,1629060,Rui Hachimura,True,False
+26NOV29LACGSW,LAC,Kris Dunn,614ded35-dec0-4703-aaad-1abb645ad47b,same_team_normalized,1627739,Kris Dunn,True,False
+26NOV29LACGSW,LAC,Darius Garland,94cad9c3-833e-410a-a028-6cd25fdb20d9,same_team_normalized,1629636,Darius Garland,True,False
+26NOV29LACGSW,LAC,Brandon Ingram,95551002-8e7e-4af7-b21e-71c4efe0573e,same_team_normalized,1627742,Brandon Ingram,True,False
+26NOV29LACGSW,LAC,Derrick Jones Jr.,a0efcc22-65e6-45a1-a474-6df949cd1613,same_team_normalized,1627884,Derrick Jones Jr.,True,False
+26NOV29LACGSW,LAC,Max Strus,e59d506e-4dfc-496b-87e1-f74fda25816d,same_team_normalized,1629622,Max Strus,True,False
+26NOV29LACGSW,LAC,Keaton Wagler,ee13277f-496f-4e6e-9324-b7d3db52673e,same_team_normalized,1643413,Keaton Wagler,True,False
+26NOV29LALMEM,MEM,Taylor Hendricks,3783ab8b-6b24-48d3-835e-3d18b2ebd848,same_team_normalized,1641707,Taylor Hendricks,True,False
+26NOV29LALMEM,MEM,Ty Jerome,49771603-2a9e-4029-b716-a0f32150dc14,same_team_normalized,1629660,Ty Jerome,True,False
+26NOV29LALMEM,MEM,Cam Spencer,5b48c281-6f74-4ed0-9252-17fcd483d5c9,same_team_normalized,1642285,Cam Spencer,True,False
+26NOV29LALMEM,MEM,Isaiah Stewart,60e91db8-8128-4e53-9b13-eabdf6913ab5,same_team_normalized,1630191,Isaiah Stewart,True,False
+26NOV29LALMEM,MEM,Jaylen Wells,7ae937e9-691a-4645-9e65-29e0f5713858,same_team_normalized,1642377,Jaylen Wells,True,False
+26NOV29LALMEM,MEM,Kris Murray,a867c548-86ed-4810-a289-a25576489f7f,same_team_normalized,1631200,Kris Murray,True,False
+26NOV29LALMEM,MEM,Cedric Coward,fc56c21a-a5a1-4ac3-aa90-1eb74d41da9f,same_team_normalized,1642907,Cedric Coward,True,False
+26NOV29LALMEM,LAL,Luka Dončić,008856e0-b1ab-47f1-8df7-06e243f5f000,same_team_normalized,1629029,Luka Dončić,True,False
+26NOV29LALMEM,LAL,Austin Reaves,0a8e255c-0588-49fd-9cfe-a4bd26dcf171,same_team_normalized,1630559,Austin Reaves,True,False
+26NOV29LALMEM,LAL,Quentin Grimes,1774828d-9afb-4643-81a8-af05aafa6866,same_team_normalized,1629656,Quentin Grimes,True,False
+26NOV29LALMEM,LAL,Ziaire Williams,465706f0-e83a-42ad-bddd-a4c2cd5fae91,same_team_normalized,1630533,Ziaire Williams,True,False
+26NOV29LALMEM,LAL,Jake LaRavia,75c2bd2a-ee4a-412c-9ba4-df98ca75805b,same_team_normalized,1631222,Jake LaRavia,True,False
+26NOV29LALMEM,LAL,Matisse Thybulle,c90b91a6-f684-4305-bf03-697ea7daf402,same_team_normalized,1629680,Matisse Thybulle,True,False
+26NOV29LALMEM,LAL,Walker Kessler,fa781441-5e6a-4a3d-9a3f-0af9ee263945,same_team_normalized,1631117,Walker Kessler,True,False
+26NOV29MIACLE,CLE,Meleek Thomas,0aabbad2-cbaa-4f1e-9e16-03d4711b8394,same_team_normalized,1643509,Meleek Thomas,True,False
+26NOV29MIACLE,CLE,Sam Merrill,5e64b57d-17f7-46e7-af61-b749c276591f,same_team_normalized,1630241,Sam Merrill,True,False
+26NOV29MIACLE,CLE,Jarrett Allen,67a44479-d07a-4782-b8a8-c997f71f1327,same_team_normalized,1628386,Jarrett Allen,True,False
+26NOV29MIACLE,CLE,Donovan Mitchell,6daf79e8-b1ff-4208-83b1-ef4334d6f2c6,same_team_normalized,1628378,Donovan Mitchell,True,False
+26NOV29MIACLE,CLE,Jaylon Tyson,7709e8e3-d714-4bf9-8655-793857fe3e50,same_team_normalized,1642281,Jaylon Tyson,True,False
+26NOV29MIACLE,CLE,Peyton Watson,8e984869-9ba4-4b5c-98b6-f815ed76f9c8,same_team_normalized,1631212,Peyton Watson,True,False
+26NOV29MIACLE,CLE,James Harden,d5324b8e-901b-404d-bfef-a5f5d62bed85,same_team_normalized,201935,James Harden,True,False
+26NOV29MIACLE,CLE,Tyrese Proctor,dfbabd3c-b574-4d27-81a8-36653c7d06e9,same_team_normalized,1642878,Tyrese Proctor,True,False
+26NOV29MIACLE,MIA,Davion Mitchell,1973aa06-c381-4a82-9bfd-7dd65f09a2fa,same_team_normalized,1630558,Davion Mitchell,True,False
+26NOV29MIACLE,MIA,Klay Thompson,2f07473d-3b17-445c-811a-571e2e77025c,same_team_normalized,202691,Klay Thompson,True,False
+26NOV29MIACLE,MIA,Giannis Antetokounmpo,6c376ad3-bb8c-499d-9745-f87b60e40d66,same_team_normalized,203507,Giannis Antetokounmpo,True,False
+26NOV29MIACLE,MIA,Pelle Larsson,78e6400c-eb93-4089-922a-24d221108ee5,same_team_normalized,1641796,Pelle Larsson,True,False
+26NOV29MIACLE,MIA,Ryan Conwell,8bb5c4c3-444d-4718-80da-6350905f6c5b,same_team_normalized,1643553,Ryan Conwell,True,False
+26NOV29MIACLE,MIA,Bobby Portis,a91b092f-2de1-43af-ab71-fa41cf000e32,same_team_verified_alias,1626171,Bobby Portis Jr.,True,False
+26NOV29MIACLE,MIA,Andrew Wiggins,aa9a6beb-2da4-4425-a295-07c6bb2940b7,same_team_normalized,203952,Andrew Wiggins,True,False
+26NOV29MIACLE,MIA,Bam Adebayo,c8ecebb6-6e63-4564-9c1f-4ef048d1bf7e,same_team_normalized,1628389,Bam Adebayo,True,False
+26NOV29MINSAC,MIN,Jaden McDaniels,4432f713-dfc6-47db-881d-bace88c4d9c1,same_team_normalized,1630183,Jaden McDaniels,True,False
+26NOV29MINSAC,MIN,Ayo Dosunmu,930f19e3-6885-4738-9dae-484cb321f64f,same_team_normalized,1630245,Ayo Dosunmu,True,False
+26NOV29MINSAC,MIN,Trey Lyles,a8342900-d70e-4d8f-aa2c-5ae661a4771e,same_team_normalized,1626168,Trey Lyles,True,False
+26NOV29MINSAC,MIN,Jonathan Kuminga,ad81c551-8dcc-4678-a547-523db6eac9e6,same_team_normalized,1630228,Jonathan Kuminga,True,False
+26NOV29MINSAC,MIN,Bones Hyland,b7022c10-2203-4b3e-877d-f539c32e0532,same_team_normalized,1630538,Bones Hyland,True,False
+26NOV29MINSAC,MIN,Terrence Shannon Jr.,ddef089e-567a-4057-a913-5c93bbd0ec91,same_team_normalized,1630545,Terrence Shannon Jr,True,False
+26NOV29MINSAC,MIN,Rudy Gobert,e9c185a4-48f9-497a-9da5-03d763ab11a3,same_team_normalized,203497,Rudy Gobert,True,False
+26NOV29MINSAC,SAC,Precious Achiuwa,06dc3030-152c-4e06-b359-9f64855a39dc,same_team_normalized,1630173,Precious Achiuwa,True,False
+26NOV29MINSAC,SAC,Domantas Sabonis,144e1e61-d50e-4325-8ff6-7a695f03446a,same_team_normalized,1627734,Domantas Sabonis,True,False
+26NOV29MINSAC,SAC,Malik Monk,63416847-07a8-4bf1-b6cd-4243e0e76d8f,same_team_normalized,1628370,Malik Monk,True,False
+26NOV29MINSAC,SAC,Darius Acuff Jr.,92c2c342-3862-425d-a670-7b6e5bb3a6a4,same_team_normalized,1643411,Darius Acuff Jr.,True,False
+26NOV29MINSAC,SAC,Emanuel Sharp,9edb974f-7f7b-42ab-88ec-5966bb1186df,same_team_normalized,1643567,Emanuel Sharp,True,False
+26NOV29MINSAC,SAC,Keegan Murray,ab771c9f-a307-419b-a3d5-217074ab292c,same_team_normalized,1631099,Keegan Murray,True,False
+26NOV29MINSAC,SAC,Zach LaVine,b02cbe96-1ddf-40bc-9dec-7146c3350d61,not_in_same_team_nba_or_espn_box,,,,
+26NOV29MINSAC,SAC,De'Andre Hunter,c9d2b49b-d13f-4f5e-b22c-9465a398b8c7,same_team_normalized,1629631,De'Andre Hunter,True,False
+26NOV29NOPPOR,POR,Deni Avdija,0a9e0587-c565-41cc-93bd-74e1d1b1d375,same_team_normalized,1630166,Deni Avdija,True,False
+26NOV29NOPPOR,POR,Toumani Camara,0ff276a5-115b-4407-94b7-37e21c11454a,same_team_normalized,1641739,Toumani Camara,True,False
+26NOV29NOPPOR,POR,Ja Morant,3956631b-53dc-4cd9-8521-c8a113c806fa,same_team_normalized,1629630,Ja Morant,True,False
+26NOV29NOPPOR,POR,Donovan Clingan,80b360ed-9ea4-4cca-8ced-abba5c6a8471,same_team_normalized,1642270,Donovan Clingan,True,False
+26NOV29NOPPOR,POR,Jrue Holiday,b75478af-67c3-4a19-9cee-b2930a77d78d,same_team_normalized,201950,Jrue Holiday,True,False
+26NOV29NOPPOR,POR,Sidy Cissoko,f1bdc817-0c46-4f47-8007-e5701780c18f,same_team_normalized,1631321,Sidy Cissoko,True,False
+26NOV29NOPPOR,POR,Scoot Henderson,f7a10ceb-9ddc-4afc-aea0-8c67b8b1dc6d,same_team_normalized,1630703,Scoot Henderson,True,False
+26NOV29NOPPOR,NOP,Herbert Jones,0261059a-dc81-43c2-b3ef-2a937da69c9b,same_team_normalized,1630529,Herbert Jones,True,False
+26NOV29NOPPOR,NOP,Yves Missi,1400f958-a65e-4dac-8ce0-6cf6e6edafd7,same_team_normalized,1642274,Yves Missi,True,False
+26NOV29NOPPOR,NOP,Zion Williamson,220527f6-f6e9-46b3-92b4-ccd8e37ad577,not_in_same_team_nba_or_espn_box,,,,
+26NOV29NOPPOR,NOP,Trey Murphy III,49ac8ed6-aad0-4703-aedb-b65dc8fcb086,same_team_normalized,1630530,Trey Murphy III,True,False
+26NOV29NOPPOR,NOP,Saddiq Bey,a63c5df9-d7d6-4a12-93f2-10c7b4911c23,same_team_normalized,1630180,Saddiq Bey,True,False
+26NOV29NOPPOR,NOP,Jordan Poole,c2bd69e5-271d-47a0-829b-e63d6e655ed8,same_team_normalized,1629673,Jordan Poole,True,False
+26NOV29NOPPOR,NOP,Jeremiah Fears,fbb39d19-504e-42c6-af35-1f45ae8328c0,same_team_normalized,1642847,Jeremiah Fears,True,False
+26NOV29ORLDET,ORL,Franz Wagner,0432f2e8-9b8e-4324-a15d-c40aa0c79842,same_team_normalized,1630532,Franz Wagner,True,False
+26NOV29ORLDET,ORL,Anthony Black,60bb439a-df6a-4fea-8312-4caa6a2c0fbe,same_team_normalized,1641710,Anthony Black,True,False
+26NOV29ORLDET,ORL,Wendell Carter Jr.,708d8ae3-92df-416c-9629-917d1d20edd6,same_team_normalized,1628976,Wendell Carter Jr.,True,False
+26NOV29ORLDET,ORL,Jalen Suggs,c382fa1a-0107-40fb-b0b7-03f1386f8797,same_team_normalized,1630591,Jalen Suggs,True,False
+26NOV29ORLDET,ORL,Tristan da Silva,c692e967-4748-4212-9d05-f7f86b8dc5ea,same_team_normalized,1641783,Tristan da Silva,True,False
+26NOV29ORLDET,ORL,Desmond Bane,ccb79bb0-64c9-46fe-9442-81a77ede2c47,same_team_normalized,1630217,Desmond Bane,True,False
+26NOV29ORLDET,DET,Kevin Huerter,33c2e858-9265-47f1-b048-fbab4a62f9c8,same_team_normalized,1628989,Kevin Huerter,True,False
+26NOV29ORLDET,DET,John Collins,4bf6560d-e40d-4412-b8c4-de4de06b42ac,same_team_normalized,1628381,John Collins,True,False
+26NOV29ORLDET,DET,Ausar Thompson,54277f13-99a5-4ee0-934a-2051f41ef6bc,same_team_normalized,1641709,Ausar Thompson,True,False
+26NOV29ORLDET,DET,Daniss Jenkins,5ac2f6ed-c991-40a4-afa0-aff7c779b0d7,same_team_normalized,1642450,Daniss Jenkins,True,False
+26NOV29ORLDET,DET,Paul Reed,968216f4-82ae-4763-9a71-6875cf126a23,same_team_normalized,1630194,Paul Reed,True,False
+26NOV29ORLDET,DET,Javonte Green,a49a4c93-ac16-4556-9cf5-fce719ca9208,same_team_normalized,1629750,Javonte Green,True,False
+26NOV29ORLDET,DET,Isaiah Joe,c4cc3a86-4003-4ea8-941f-cc878aaad51f,same_team_normalized,1630198,Isaiah Joe,True,False
+26NOV29PHXUTA,UTA,Josh Green,69db2a9d-b98d-47aa-accf-d082d6daa2b6,same_team_normalized,1630182,Josh Green,True,False
+26NOV29PHXUTA,UTA,Brice Sensabaugh,7619f24f-d512-47c2-9fb5-a5f1b30b7ef4,same_team_normalized,1641729,Brice Sensabaugh,True,False
+26NOV29PHXUTA,UTA,Ace Bailey,8a27cdd3-a42b-498a-b453-c31c26a77068,same_team_normalized,1642846,Ace Bailey,True,False
+26NOV29PHXUTA,UTA,Darryn Peterson,a3b4e61d-102b-460e-820a-63fcc9458650,same_team_normalized,1643408,Darryn Peterson,True,False
+26NOV29PHXUTA,UTA,Svi Mykhailiuk,a54465a9-fbb4-4fb1-866f-51054aeaa227,not_in_same_team_nba_or_espn_box,,,,
+26NOV29PHXUTA,UTA,Keyonte George,bc6e3271-7095-427a-862f-24c9746e7cf7,same_team_normalized,1641718,Keyonte George,True,False
+26NOV29PHXUTA,UTA,Jusuf Nurkić,cbc365fe-ea91-4ddb-b25b-57806890404e,same_team_normalized,203994,Jusuf Nurkić,True,False
+26NOV29PHXUTA,PHX,Oso Ighodaro,094d4fcb-01e2-405e-a7ee-1f0ec4c6840f,same_team_normalized,1642345,Oso Ighodaro,True,False
+26NOV29PHXUTA,PHX,Jordan Goodwin,31f47c5d-9201-4953-a3b9-c474734051bb,same_team_normalized,1630692,Jordan Goodwin,True,False
+26NOV29PHXUTA,PHX,Devin Booker,3f978bca-a08f-4bf0-af43-279bfb8384d9,same_team_normalized,1626164,Devin Booker,True,False
+26NOV29PHXUTA,PHX,Collin Gillespie,43913e84-c766-46d4-922d-76c07d62beff,same_team_normalized,1631221,Collin Gillespie,True,False
+26NOV29PHXUTA,PHX,Dillon Brooks,4f37758f-6499-4692-b0d6-7c0aafc58cef,same_team_normalized,1628415,Dillon Brooks,True,False
+26NOV29PHXUTA,PHX,Jalen Green,5bd1435d-e77a-4202-bff3-6977979e10c1,same_team_normalized,1630224,Jalen Green,True,False
+26NOV29PHXUTA,PHX,Miles Bridges,6dc593c0-4411-4471-8d19-da2eb414e6fb,same_team_normalized,1628970,Miles Bridges,True,False
+26NOV30BOSDAL,DAL,Cooper Flagg,3b4ac2be-e186-4c72-a906-b7276d76422d,same_team_normalized,1642843,Cooper Flagg,True,False
+26NOV30BOSDAL,DAL,Max Christie,4f13353c-1bad-49b6-8fe6-3530ad2d887a,same_team_normalized,1631108,Max Christie,True,False
+26NOV30BOSDAL,DAL,Morez Johnson Jr.,53327486-393a-4488-bba4-2671fe6c9244,same_team_normalized,1643516,Morez Johnson Jr.,True,False
+26NOV30BOSDAL,DAL,Zaccharie Risacher,a4244555-a33c-46da-8c9f-de4e6b660bad,same_team_normalized,1642258,Zaccharie Risacher,True,False
+26NOV30BOSDAL,DAL,P.J. Washington,b382638b-047d-4e8b-84ec-31c3c0fa87db,same_team_normalized,1629023,P.J. Washington,True,False
+26NOV30BOSDAL,DAL,Kyrie Irving,c397aaf3-768c-48f2-9a6a-83d15e153123,same_team_normalized,202681,Kyrie Irving,True,False
+26NOV30BOSDAL,DAL,Naji Marshall,f614a5c0-42ba-4187-b40a-e0c298d65091,same_team_normalized,1630230,Naji Marshall,True,False
+26NOV30BOSDAL,DAL,Daniel Gafford,f7809899-1a37-42df-8c56-5029ca536e5b,same_team_normalized,1629655,Daniel Gafford,True,False
+26NOV30BOSDAL,BOS,Neemias Queta,16deb828-cf61-4d83-838e-8658730a0ffe,same_team_normalized,1629674,Neemias Queta,True,False
+26NOV30BOSDAL,BOS,Jayson Tatum,5f251b4a-e9aa-4e22-b5df-157d80e606e6,same_team_normalized,1628369,Jayson Tatum,True,False
+26NOV30BOSDAL,BOS,Baylor Scheierman,5f51a9d7-093c-48f8-80c8-1fa29a7f39f1,same_team_normalized,1631248,Baylor Scheierman,True,False
+26NOV30BOSDAL,BOS,Hugo González,ad7c156e-90b4-4656-bf01-893bbd63b3d3,same_team_normalized,1642864,Hugo González,True,False
+26NOV30BOSDAL,BOS,Paul George,bcd4c0ae-6e30-47ea-a549-eb7f70b8147a,espn_did_not_play,,,,True
+26NOV30BOSDAL,BOS,Payton Pritchard,c4f4898b-4a7a-4849-8546-5bdc0af22927,same_team_normalized,1630202,Payton Pritchard,True,False
+26NOV30BOSDAL,BOS,Sam Hauser,ef5bd790-45f1-4c0f-b977-58009cf35208,same_team_normalized,1630573,Sam Hauser,True,False
+26NOV30BOSDAL,BOS,Derrick White,fc551031-35e4-47a5-b9a3-052c0c56109f,same_team_normalized,1628401,Derrick White,True,False
+26NOV30DENDET,DET,Kevin Huerter,33c2e858-9265-47f1-b048-fbab4a62f9c8,not_in_same_team_nba_or_espn_box,,,,
+26NOV30DENDET,DET,John Collins,4bf6560d-e40d-4412-b8c4-de4de06b42ac,same_team_normalized,1628381,John Collins,True,False
+26NOV30DENDET,DET,Ausar Thompson,54277f13-99a5-4ee0-934a-2051f41ef6bc,same_team_normalized,1641709,Ausar Thompson,True,False
+26NOV30DENDET,DET,Daniss Jenkins,5ac2f6ed-c991-40a4-afa0-aff7c779b0d7,same_team_normalized,1642450,Daniss Jenkins,True,False
+26NOV30DENDET,DET,Duncan Robinson,74de2700-bb3b-4770-98b7-4c20677814cf,same_team_normalized,1629130,Duncan Robinson,True,False
+26NOV30DENDET,DET,Paul Reed,968216f4-82ae-4763-9a71-6875cf126a23,espn_did_not_play,,,,True
+26NOV30DENDET,DET,Javonte Green,a49a4c93-ac16-4556-9cf5-fce719ca9208,same_team_normalized,1629750,Javonte Green,True,False
+26NOV30DENDET,DET,Isaiah Joe,c4cc3a86-4003-4ea8-941f-cc878aaad51f,same_team_normalized,1630198,Isaiah Joe,True,False
+26NOV30DENDET,DEN,DeMar DeRozan,11460f89-46da-4ee8-b5fe-8ca87ddb96e6,not_in_same_team_nba_or_espn_box,,,,
+26NOV30DENDET,DEN,Cameron Johnson,2540898e-4ca4-4b5a-a13e-7d075580c497,same_team_normalized,1629661,Cameron Johnson,True,False
+26NOV30DENDET,DEN,Nikola Jokić,7471d123-d5ac-4ab7-a1ed-01d3a0d00ee6,same_team_normalized,203999,Nikola Jokić,True,False
+26NOV30DENDET,DEN,Christian Braun,a8c36a08-649c-47b7-83bd-cb0e8ba6e47c,not_in_same_team_nba_or_espn_box,,,,
+26NOV30DENDET,DEN,Jamal Murray,b68274ee-eaff-4793-a9fb-75f6db5561da,not_in_same_team_nba_or_espn_box,,,,
+26NOV30DENDET,DEN,Aaron Gordon,b8dc25d7-9f85-44dd-9200-bea74ed23889,not_in_same_team_nba_or_espn_box,,,,
+26NOV30LALHOU,LAL,Luka Dončić,008856e0-b1ab-47f1-8df7-06e243f5f000,same_team_normalized,1629029,Luka Dončić,True,False
+26NOV30LALHOU,LAL,Austin Reaves,0a8e255c-0588-49fd-9cfe-a4bd26dcf171,same_team_normalized,1630559,Austin Reaves,True,False
+26NOV30LALHOU,LAL,Quentin Grimes,1774828d-9afb-4643-81a8-af05aafa6866,same_team_normalized,1629656,Quentin Grimes,True,False
+26NOV30LALHOU,LAL,Ziaire Williams,465706f0-e83a-42ad-bddd-a4c2cd5fae91,same_team_normalized,1630533,Ziaire Williams,True,False
+26NOV30LALHOU,LAL,Jake LaRavia,75c2bd2a-ee4a-412c-9ba4-df98ca75805b,same_team_normalized,1631222,Jake LaRavia,True,False
+26NOV30LALHOU,LAL,Matisse Thybulle,c90b91a6-f684-4305-bf03-697ea7daf402,same_team_normalized,1629680,Matisse Thybulle,True,False
+26NOV30LALHOU,LAL,Walker Kessler,fa781441-5e6a-4a3d-9a3f-0af9ee263945,same_team_normalized,1631117,Walker Kessler,True,False
+26NOV30LALHOU,HOU,Reed Sheppard,0399d93d-2926-4c73-b773-be04e4527221,same_team_normalized,1642263,Reed Sheppard,True,False
+26NOV30LALHOU,HOU,Fred VanVleet,3902d32a-809a-4cf1-9f85-7b9152c25209,same_team_normalized,1627832,Fred VanVleet,True,False
+26NOV30LALHOU,HOU,Tari Eason,5fd6ece6-062c-465b-9a45-da012e1ba84a,same_team_normalized,1631106,Tari Eason,True,False
+26NOV30LALHOU,HOU,Kevin Durant,8e0accf8-4bfd-4f77-b11f-066cb119acdc,same_team_normalized,201142,Kevin Durant,True,False
+26NOV30LALHOU,HOU,Alperen Sengun,91e0c839-f764-41cc-b787-01591de2775f,same_team_normalized,1630578,Alperen Sengun,True,False
+26NOV30LALHOU,HOU,Jabari Smith Jr.,9dec6528-0fb1-4529-9a55-82650e04121b,same_team_normalized,1631095,Jabari Smith Jr.,True,False
+26NOV30LALHOU,HOU,Marcus Smart,a2901ab3-44f7-44b4-b9ee-1b7f88dcd3aa,same_team_normalized,203935,Marcus Smart,True,False
+26NOV30LALHOU,HOU,Amen Thompson,a7a8f83d-04d7-4b6f-aa3d-f50e09d9226b,same_team_normalized,1641708,Amen Thompson,True,False
+26NOV30NOPSAC,SAC,Precious Achiuwa,06dc3030-152c-4e06-b359-9f64855a39dc,same_team_normalized,1630173,Precious Achiuwa,True,False
+26NOV30NOPSAC,SAC,Domantas Sabonis,144e1e61-d50e-4325-8ff6-7a695f03446a,same_team_normalized,1627734,Domantas Sabonis,True,False
+26NOV30NOPSAC,SAC,Malik Monk,63416847-07a8-4bf1-b6cd-4243e0e76d8f,espn_did_not_play,,,,True
+26NOV30NOPSAC,SAC,Darius Acuff Jr.,92c2c342-3862-425d-a670-7b6e5bb3a6a4,same_team_normalized,1643411,Darius Acuff Jr.,True,False
+26NOV30NOPSAC,SAC,Emanuel Sharp,9edb974f-7f7b-42ab-88ec-5966bb1186df,same_team_normalized,1643567,Emanuel Sharp,True,False
+26NOV30NOPSAC,SAC,Keegan Murray,ab771c9f-a307-419b-a3d5-217074ab292c,same_team_normalized,1631099,Keegan Murray,True,False
+26NOV30NOPSAC,SAC,Zach LaVine,b02cbe96-1ddf-40bc-9dec-7146c3350d61,not_in_same_team_nba_or_espn_box,,,,
+26NOV30NOPSAC,SAC,De'Andre Hunter,c9d2b49b-d13f-4f5e-b22c-9465a398b8c7,same_team_normalized,1629631,De'Andre Hunter,True,False
+26NOV30NOPSAC,NOP,Herbert Jones,0261059a-dc81-43c2-b3ef-2a937da69c9b,not_in_same_team_nba_or_espn_box,,,,
+26NOV30NOPSAC,NOP,Derik Queen,1397dd83-6f8b-4ca4-85d8-4ddee4d50e42,same_team_normalized,1642852,Derik Queen,True,False
+26NOV30NOPSAC,NOP,Yves Missi,1400f958-a65e-4dac-8ce0-6cf6e6edafd7,not_in_same_team_nba_or_espn_box,,,,
+26NOV30NOPSAC,NOP,Zion Williamson,220527f6-f6e9-46b3-92b4-ccd8e37ad577,same_team_normalized,1629627,Zion Williamson,True,False
+26NOV30NOPSAC,NOP,Trendon Watford,40a4cc2c-91d4-45c2-9324-d2a527c010f6,same_team_normalized,1630570,Trendon Watford,True,False
+26NOV30NOPSAC,NOP,Trey Murphy III,49ac8ed6-aad0-4703-aedb-b65dc8fcb086,not_in_same_team_nba_or_espn_box,,,,
+26NOV30NOPSAC,NOP,Saddiq Bey,a63c5df9-d7d6-4a12-93f2-10c7b4911c23,same_team_normalized,1630180,Saddiq Bey,True,False
+26NOV30NOPSAC,NOP,Jordan Poole,c2bd69e5-271d-47a0-829b-e63d6e655ed8,same_team_normalized,1629673,Jordan Poole,True,False
+26NOV30NOPSAC,NOP,Jeremiah Fears,fbb39d19-504e-42c6-af35-1f45ae8328c0,same_team_normalized,1642847,Jeremiah Fears,True,False
+26NOV30OKCBKN,BKN,Danny Wolf,09308e8f-d4d1-4f7b-aff1-eccb42552be3,same_team_normalized,1642874,Danny Wolf,True,False
+26NOV30OKCBKN,BKN,Mikel Brown Jr.,28f323ae-aed8-4347-865d-ae50dbd23774,same_team_normalized,1643414,Mikel Brown Jr.,True,False
+26NOV30OKCBKN,BKN,Julius Randle,2bf5e35d-4c07-42ff-bcc0-e2e7b05eab71,same_team_normalized,203944,Julius Randle,True,False
+26NOV30OKCBKN,BKN,Noah Clowney,4fd1dde0-5e9d-4a62-b083-9cefea82b869,same_team_normalized,1641730,Noah Clowney,True,False
+26NOV30OKCBKN,BKN,Egor Dëmin,7a110972-5181-4479-ad48-c96ead96cce7,same_team_normalized,1642856,Egor Dëmin,True,False
+26NOV30OKCBKN,BKN,Day'Ron Sharpe,bdc30a2b-ccdb-4476-a901-be2a0b9d08f0,same_team_normalized,1630549,Day'Ron Sharpe,True,False
+26NOV30OKCBKN,BKN,Michael Porter Jr.,e0945bc8-fa32-41e5-b85b-9155011bdd3b,same_team_normalized,1629008,Michael Porter Jr.,True,False
+26NOV30OKCBKN,OKC,Kenrich Williams,144c5239-29b4-4656-8862-088803bb760e,same_team_normalized,1629026,Kenrich Williams,True,False
+26NOV30OKCBKN,OKC,Ajay Mitchell,33b2a10d-1060-427a-98fe-ce1daf133441,same_team_normalized,1642349,Ajay Mitchell,True,False
+26NOV30OKCBKN,OKC,Isaiah Hartenstein,650a49ba-e80a-483c-a3c4-b5fe3f797d6b,same_team_normalized,1628392,Isaiah Hartenstein,True,False
+26NOV30OKCBKN,OKC,Bennett Stirtz,7358487b-7faa-4d6d-b002-06bf36f44f8a,same_team_normalized,1642892,Bennett Stirtz,True,False
+26NOV30OKCBKN,OKC,Shai Gilgeous-Alexander,b40547da-b4d9-4d33-b795-32595ef9c473,same_team_normalized,1628983,Shai Gilgeous-Alexander,True,False
+26NOV30OKCBKN,OKC,Jared McCain,b7d23c14-2760-4926-9400-a64144a6dbae,same_team_normalized,1642272,Jared McCain,True,False
+26NOV30SASMIL,MIL,Kyle Kuzma,29359ac2-6049-4cf0-a4da-d8b5cc354ad5,same_team_normalized,1628398,Kyle Kuzma,True,False
+26NOV30SASMIL,MIL,Tyler Herro,3e3ceeda-5f54-4aa0-9ced-e8ff6cbcadf2,same_team_normalized,1629639,Tyler Herro,True,False
+26NOV30SASMIL,MIL,Brayden Burries,6452082a-873a-4dbd-bcc7-a70fa7dbcd3a,same_team_normalized,1643415,Brayden Burries,True,False
+26NOV30SASMIL,MIL,Kel'el Ware,944fef39-3b80-4410-9771-525da20141a5,same_team_normalized,1642276,Kel'el Ware,True,False
+26NOV30SASMIL,MIL,Nate Ament,b1fab298-d0ea-4cd6-b436-6fe5c8ab071d,same_team_normalized,1643417,Nate Ament,True,False
+26NOV30SASMIL,MIL,Jaime Jaquez Jr.,c122b588-a524-4086-a34a-d74de87ff68e,not_in_same_team_nba_or_espn_box,,,,
+26NOV30SASMIL,MIL,Ryan Rollins,dab8637b-70f4-496d-9757-53ec9fe22533,same_team_normalized,1631157,Ryan Rollins,True,False
+26NOV30SASMIL,SAS,Luke Kornet,03768fde-7261-4f9a-8ee5-e0a2ff33c3c1,same_team_normalized,1628436,Luke Kornet,True,False
+26NOV30SASMIL,SAS,Stephon Castle,3737a938-d72f-41bc-8098-e50c9334a4b5,same_team_normalized,1642264,Stephon Castle,True,False
+26NOV30SASMIL,SAS,Julian Champagnie,5310feca-3879-45e1-987b-ff68729c3a6d,same_team_normalized,1630577,Julian Champagnie,True,False
+26NOV30SASMIL,SAS,Keldon Johnson,8193b1fe-f78e-4709-9845-3e1b53dc66b7,same_team_normalized,1629640,Keldon Johnson,True,False
+26NOV30SASMIL,SAS,Devin Vassell,98cb9106-25d8-4846-be07-d6f5e2403ad3,same_team_normalized,1630170,Devin Vassell,True,False
+26NOV30SASMIL,SAS,Victor Wembanyama,b269496a-6cdf-466d-aa1a-c648b20591ae,not_in_same_team_nba_or_espn_box,,,,
+26NOV30SASMIL,SAS,De'Aaron Fox,c995b1bb-82ab-4be9-aad1-6351b75e108a,same_team_normalized,1628368,De'Aaron Fox,True,False
+26NOV30SASMIL,SAS,Harrison Barnes,eaa9ccb5-2e4c-48f2-bfae-964f5c56aa6e,same_team_normalized,203084,Harrison Barnes,True,False
+26NOV30SASMIL,SAS,Dylan Harper,fbbc0dd3-d175-4281-b220-f2e4a08be13e,not_in_same_team_nba_or_espn_box,,,,
+26NOV30WASCHA,WAS,Kyshawn George,10928e3f-1742-43ea-aed9-42715199b0c4,same_team_normalized,1642273,Kyshawn George,True,False
+26NOV30WASCHA,WAS,Bilal Coulibaly,2b9b4c52-7963-4bbc-820a-787f29642aa0,same_team_normalized,1641731,Bilal Coulibaly,True,False
+26NOV30WASCHA,WAS,Trae Young,4aad249c-e551-45af-b759-d012f1daf436,same_team_normalized,1629027,Trae Young,True,False
+26NOV30WASCHA,WAS,Anthony Davis,50cd523e-b363-4145-b038-10c3e7f5fc68,same_team_normalized,203076,Anthony Davis,True,False
+26NOV30WASCHA,WAS,Alex Sarr,95ce1408-68a5-4025-975c-ac02d98e6830,same_team_normalized,1642259,Alex Sarr,True,False
+26NOV30WASCHA,WAS,AJ Dybantsa,b04ee84c-7e5f-4f43-883b-3c7a6e11820d,same_team_normalized,1643407,AJ Dybantsa,True,False
+26NOV30WASCHA,CHA,Grayson Allen,07a246cd-1c40-42f1-849e-58fbd7696c30,same_team_normalized,1628960,Grayson Allen,True,False
+26NOV30WASCHA,CHA,Coby White,0bcb0358-92a6-405a-8ba0-b41d69bd4da7,same_team_normalized,1629632,Coby White,True,False
+26NOV30WASCHA,CHA,Naz Reid,15a36614-d0eb-4be8-af9f-4e79a32d4231,same_team_normalized,1629675,Naz Reid,True,False
+26NOV30WASCHA,CHA,Brandon Miller,2a87f5ef-36b3-4f5e-8565-ea9f6c6820a2,same_team_normalized,1641706,Brandon Miller,True,False
+26NOV30WASCHA,CHA,Christian Anderson Jr.,2e980648-44fc-4ccb-896c-6888935fc5a7,same_team_verified_alias,1643515,Christian Anderson,True,
+26NOV30WASCHA,CHA,Moussa Diabaté,59801ae6-95af-47a0-b074-2ac1bce80c48,same_team_normalized,1631217,Moussa Diabaté,True,False
+26NOV30WASCHA,CHA,Grant Williams,840aa2b8-dc28-4a71-a899-76844bc24ebd,same_team_normalized,1629684,Grant Williams,True,False
+26NOV30WASCHA,CHA,Sion James,bf3e0f23-5690-485d-bca2-f3a04ff4766e,same_team_normalized,1642883,Sion James,True,False

@@ -1,0 +1,275 @@
+{
+  "all_three_show_both_bid_and_ask_ranges": 5,
+  "candle_requests": 33,
+  "comparable_triples": {
+    "at_least_2_cents": 0,
+    "evidence": {
+      "all three show quote range": 33,
+      "mixed quote range and volume-only": 17,
+      "volume only on all three": 6
+    },
+    "max_discount": 1.7630501576935282,
+    "median_discount": -4.288384129324448,
+    "medians": {
+      "decision_taker_fee": 1.61,
+      "linear_midpoint_residual": 4.875,
+      "logit_curvature_adjustment": -3.1183598372288053,
+      "middle_half_spread": 1.0,
+      "midpoint_residual": 0.9262204481899268,
+      "neighbor_bid_haircut": 2.142501181161254
+    },
+    "min_discount": -11.942789148369632,
+    "n": 56,
+    "positive_fee_inclusive": 2,
+    "stage": {
+      "middle half-spread": 1,
+      "midpoint residual below 3c": 47,
+      "neighbor bid haircut": 7,
+      "taker fee": 1
+    },
+    "stage_passes": {
+      "after_fee": 0,
+      "after_neighbor": 2,
+      "before_fee": 1,
+      "midpoint": 9
+    },
+    "threshold_flips_at_2dp": 0
+  },
+  "control_geometry_games": 3,
+  "eligibility": {
+    "comparable": 56,
+    "inactive candle": 151,
+    "invalid active book": 2,
+    "missing candle": 571,
+    "neighbor spread over 10c": 2
+  },
+  "evidence_by_triple_group": {
+    "all three show quote range": {
+      "at_least_2_cents": 0,
+      "evidence": {
+        "all three show quote range": 33
+      },
+      "max_discount": 0.5654356477020548,
+      "median_discount": -4.394856905525561,
+      "medians": {
+        "decision_taker_fee": 1.62,
+        "linear_midpoint_residual": 5.75,
+        "logit_curvature_adjustment": -4.406704747740079,
+        "middle_half_spread": 1.5,
+        "midpoint_residual": 1.3787615665296329,
+        "neighbor_bid_haircut": 2.511380280762829
+      },
+      "min_discount": -10.393895721805269,
+      "n": 33,
+      "positive_fee_inclusive": 1,
+      "stage": {
+        "middle half-spread": 1,
+        "midpoint residual below 3c": 26,
+        "neighbor bid haircut": 6
+      },
+      "stage_passes": {
+        "after_fee": 0,
+        "after_neighbor": 1,
+        "before_fee": 0,
+        "midpoint": 7
+      },
+      "threshold_flips_at_2dp": 0
+    },
+    "mixed quote range and volume-only": {
+      "at_least_2_cents": 0,
+      "evidence": {
+        "mixed quote range and volume-only": 17
+      },
+      "max_discount": -2.082048331905483,
+      "median_discount": -4.252570754787734,
+      "medians": {
+        "decision_taker_fee": 1.55,
+        "linear_midpoint_residual": 2.0,
+        "logit_curvature_adjustment": -3.085668422873063,
+        "middle_half_spread": 1.0,
+        "midpoint_residual": 0.5764691354437304,
+        "neighbor_bid_haircut": 1.8514993858915254
+      },
+      "min_discount": -11.942789148369632,
+      "n": 17,
+      "positive_fee_inclusive": 0,
+      "stage": {
+        "midpoint residual below 3c": 16,
+        "neighbor bid haircut": 1
+      },
+      "stage_passes": {
+        "after_fee": 0,
+        "after_neighbor": 0,
+        "before_fee": 0,
+        "midpoint": 1
+      },
+      "threshold_flips_at_2dp": 0
+    },
+    "volume only on all three": {
+      "at_least_2_cents": 0,
+      "evidence": {
+        "volume only on all three": 6
+      },
+      "max_discount": 1.7630501576935282,
+      "median_discount": -2.8494786381598343,
+      "medians": {
+        "decision_taker_fee": 1.5899999999999999,
+        "linear_midpoint_residual": 1.875,
+        "logit_curvature_adjustment": 0.16629185289692927,
+        "middle_half_spread": 0.5,
+        "midpoint_residual": -0.23762242678475687,
+        "neighbor_bid_haircut": 0.7539313807799157
+      },
+      "min_discount": -4.520236189886746,
+      "n": 6,
+      "positive_fee_inclusive": 1,
+      "stage": {
+        "midpoint residual below 3c": 5,
+        "taker fee": 1
+      },
+      "stage_passes": {
+        "after_fee": 0,
+        "after_neighbor": 1,
+        "before_fee": 1,
+        "midpoint": 1
+      },
+      "threshold_flips_at_2dp": 0
+    }
+  },
+  "fee_rounding_hurdle_flips": 0,
+  "game_bests": {
+    "at_least_2_cents": 0,
+    "evidence": {
+      "all three show quote range": 22,
+      "mixed quote range and volume-only": 6,
+      "volume only on all three": 5
+    },
+    "max_discount": 1.7630501576935282,
+    "median_discount": -3.375091508058162,
+    "medians": {
+      "decision_taker_fee": 1.62,
+      "linear_midpoint_residual": 5.0,
+      "logit_curvature_adjustment": -3.085668422873063,
+      "middle_half_spread": 1.0,
+      "midpoint_residual": 1.3787615665296329,
+      "neighbor_bid_haircut": 2.118403016586406
+    },
+    "min_discount": -10.393895721805269,
+    "n": 33,
+    "positive_fee_inclusive": 2,
+    "stage": {
+      "middle half-spread": 1,
+      "midpoint residual below 3c": 26,
+      "neighbor bid haircut": 5,
+      "taker fee": 1
+    },
+    "stage_passes": {
+      "after_fee": 0,
+      "after_neighbor": 2,
+      "before_fee": 1,
+      "midpoint": 7
+    },
+    "threshold_flips_at_2dp": 0
+  },
+  "game_first_obstacle_any_triple": {
+    "middle half-spread": 1,
+    "midpoint residual below 3c": 25,
+    "neighbor bid haircut": 6,
+    "taker fee": 1
+  },
+  "input_sha256": "f34b83c802b13959e40d06360b6a1e7186a8bd4c303eac5beadc65cdb6e26166",
+  "max_fee_rounding_component": 0.008799999999999919,
+  "noninteger_cent_closes": 0,
+  "original_vs_extension": {
+    "extension": {
+      "at_least_2_cents": 0,
+      "evidence": {
+        "all three show quote range": 2
+      },
+      "max_discount": -0.14962453051629865,
+      "median_discount": -2.25014707950659,
+      "medians": {
+        "decision_taker_fee": 1.37,
+        "linear_midpoint_residual": 7.5,
+        "logit_curvature_adjustment": -5.245686928520637,
+        "middle_half_spread": 0.75,
+        "midpoint_residual": 2.2543130714793627,
+        "neighbor_bid_haircut": 2.3844601509859524
+      },
+      "min_discount": -4.350669628496881,
+      "n": 2,
+      "positive_fee_inclusive": 0,
+      "stage": {
+        "midpoint residual below 3c": 2
+      },
+      "stage_passes": {
+        "after_fee": 0,
+        "after_neighbor": 0,
+        "before_fee": 0,
+        "midpoint": 0
+      },
+      "threshold_flips_at_2dp": 0
+    },
+    "original": {
+      "at_least_2_cents": 0,
+      "evidence": {
+        "all three show quote range": 20,
+        "mixed quote range and volume-only": 6,
+        "volume only on all three": 5
+      },
+      "max_discount": 1.7630501576935282,
+      "median_discount": -3.375091508058162,
+      "medians": {
+        "decision_taker_fee": 1.62,
+        "linear_midpoint_residual": 5.0,
+        "logit_curvature_adjustment": -3.085668422873063,
+        "middle_half_spread": 1.0,
+        "midpoint_residual": 1.3293409539451382,
+        "neighbor_bid_haircut": 2.118403016586406
+      },
+      "min_discount": -10.393895721805269,
+      "n": 31,
+      "positive_fee_inclusive": 2,
+      "stage": {
+        "middle half-spread": 1,
+        "midpoint residual below 3c": 24,
+        "neighbor bid haircut": 5,
+        "taker fee": 1
+      },
+      "stage_passes": {
+        "after_fee": 0,
+        "after_neighbor": 2,
+        "before_fee": 1,
+        "midpoint": 7
+      },
+      "threshold_flips_at_2dp": 0
+    }
+  },
+  "priceable_games": 33,
+  "quote_activity": {
+    "inactive": 439,
+    "range and volume": 37,
+    "range only": 358,
+    "volume only": 93
+  },
+  "quote_state": {
+    "inactive candle": 439,
+    "invalid active book": 2,
+    "missing candle": 799,
+    "usable": 486
+  },
+  "raw_close_precision_mismatches": 0,
+  "raw_nonempty_closes": 1854,
+  "source_statuses": {
+    "extension_statuses": {
+      "no discount": 2,
+      "no fresh comparable triple": 1
+    },
+    "original_statuses": {
+      "decision after snapshot": 1,
+      "no discount": 31,
+      "no fresh comparable triple": 71
+    },
+    "unique_listed_events": 105
+  }
+}

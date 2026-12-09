@@ -1,0 +1,19 @@
+{
+  "arrival_utc": "2026-12-09T15:01:00.000+00:00",
+  "decision_utc": "2026-12-09T15:00:00.000+00:00",
+  "event": "KX30YMORTW-26DEC10",
+  "freddie_release_utc": "2026-12-10T17:00:00.000+00:00",
+  "grade_deadline_utc": "2026-12-17T17:00:00.000+00:00",
+  "prior": {
+    "evidence": "30-year fixed-rate mortgage (FRM) averaged 7.21%",
+    "issue_et": "2026-12-03T12:00:00-05:00",
+    "original_issuer": "Freddie Mac",
+    "publisher": "GlobeNewswire",
+    "rate_percent": "7.21",
+    "release_date": "2026-12-03",
+    "url": "https://www.globenewswire.com/news-release/2026/12/03/3415130/0/en/mortgage-rates-hold-steady-at-7-21.html"
+  },
+  "prior_archive_sha256": "076e3c596f4dadc27bfa63e6a1457a3c6a6e07ef7f7709d4fdbf126b780a7866",
+  "protocol_sha256": "ed01af91fdc16a8fac73605bfc789eda3e7b8f6b15f59644daefcc24c0867368",
+  "registered_utc": "2026-12-08T21:11:54.216+00:00"
+}

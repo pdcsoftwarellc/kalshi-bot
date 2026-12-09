@@ -1,0 +1,25 @@
+{
+  "jobs": {
+    "com.kalshibot.research-mention-depth-books": {
+      "continuous": true,
+      "interval_seconds": null,
+      "plist": "/Users/hyperionpett/Library/LaunchAgents/com.kalshibot.research-mention-depth-books.plist",
+      "plist_sha256": "d86f3b1c8ea7777f69eb7ed8b64fb435f91044c7a92bc1748eaa1389383f2f81"
+    },
+    "com.kalshibot.research-mention-depth-review": {
+      "continuous": false,
+      "interval_seconds": 900,
+      "plist": "/Users/hyperionpett/Library/LaunchAgents/com.kalshibot.research-mention-depth-review.plist",
+      "plist_sha256": "59fd275f0df8ff283e03cfb6658fb557fbec6bbf855807c8add646f65f1878d8"
+    }
+  },
+  "raw_directory": "/Users/hyperionpett/code/kalshi-bot/data/raw/edge-forward-mention-depth",
+  "result_directory": "/Users/hyperionpett/code/kalshi-bot/research/results/edge-forward/mention-depth",
+  "runtime": "/Users/hyperionpett/code/kalshi-bot/data/raw/edge-forward-mention-depth-runtime",
+  "source_hashes": {
+    "mention_depth_capture": "d2c83976734f933f3a0851e3274cd5e6576eb19754a44492b7f6631f01370faa",
+    "mention_depth_review": "02b73ac767a212eed146aacbdd206d5a725c3ad17ac15682b7c9520a29917b2e",
+    "mentions_forward": "447a9d67cb2b832e5768f398cbecbe56d4902dc40c879ec347c21cb68806f2cf",
+    "mentions_forward_public": "7ed368d409e80694469683dcebd22ea32226cbbb2c598cfa20cc2e10ba64a385"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "url": "https://external-api.kalshi.com/trade-api/v2/events?series_ticker=KX30YMORTW&limit=200",
+  "server_date": "Tue, 08 Dec 2026 20:47:55 GMT",
+  "received": "2026-12-08T20:47:55.870017+00:00",
+  "sha256": "eebacc2e28c317ba2553af1b1db5ea22ba146a109e0f3ed509440bf405fc4e29"
+}

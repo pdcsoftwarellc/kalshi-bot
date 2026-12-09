@@ -1,0 +1,234 @@
+{
+  "eligible_for_pilot": false,
+  "fee_info": {
+    "received": 1796761585.891048,
+    "requests": [
+      1,
+      2,
+      3
+    ],
+    "values": {
+      "KXTXERCOTPEAKD": {
+        "changes": [],
+        "fee_multiplier": 1,
+        "fee_type": "quadratic"
+      },
+      "overrides": []
+    }
+  },
+  "hours": {
+    "0100": "49725.74",
+    "0200": "49213.70",
+    "0300": "49150.36",
+    "0400": "49509.27",
+    "0500": "50741.38",
+    "0600": "53337.62",
+    "0700": "56969.39",
+    "0800": "58545.29",
+    "0900": "57635.35",
+    "1000": "56348.22",
+    "1100": "54926.87",
+    "1200": "53702.86",
+    "1300": "52769.78",
+    "1400": "52259.59"
+  },
+  "listing": {
+    "markets": [
+      {
+        "close_time": "2026-12-09T05:55:00Z",
+        "event_ticker": "KXTXERCOTPEAKD-26DEC09",
+        "fee_waiver_expiration_time": null,
+        "floor_strike": 59500,
+        "open_time": "2026-12-08T05:55:00Z",
+        "status": "active",
+        "ticker": "KXTXERCOTPEAKD-26DEC09-T59500"
+      },
+      {
+        "close_time": "2026-12-09T05:55:00Z",
+        "event_ticker": "KXTXERCOTPEAKD-26DEC09",
+        "fee_waiver_expiration_time": null,
+        "floor_strike": 59000,
+        "open_time": "2026-12-08T05:55:00Z",
+        "status": "active",
+        "ticker": "KXTXERCOTPEAKD-26DEC09-T59000"
+      },
+      {
+        "close_time": "2026-12-09T05:55:00Z",
+        "event_ticker": "KXTXERCOTPEAKD-26DEC09",
+        "fee_waiver_expiration_time": null,
+        "floor_strike": 60500,
+        "open_time": "2026-12-08T05:55:00Z",
+        "status": "active",
+        "ticker": "KXTXERCOTPEAKD-26DEC09-T60500"
+      },
+      {
+        "close_time": "2026-12-09T05:55:00Z",
+        "event_ticker": "KXTXERCOTPEAKD-26DEC09",
+        "fee_waiver_expiration_time": null,
+        "floor_strike": 55000,
+        "open_time": "2026-12-08T05:55:00Z",
+        "status": "active",
+        "ticker": "KXTXERCOTPEAKD-26DEC09-T55000"
+      },
+      {
+        "close_time": "2026-12-09T05:55:00Z",
+        "event_ticker": "KXTXERCOTPEAKD-26DEC09",
+        "fee_waiver_expiration_time": null,
+        "floor_strike": 58000,
+        "open_time": "2026-12-08T05:55:00Z",
+        "status": "active",
+        "ticker": "KXTXERCOTPEAKD-26DEC09-T58000"
+      },
+      {
+        "close_time": "2026-12-09T05:55:00Z",
+        "event_ticker": "KXTXERCOTPEAKD-26DEC09",
+        "fee_waiver_expiration_time": null,
+        "floor_strike": 60000,
+        "open_time": "2026-12-08T05:55:00Z",
+        "status": "active",
+        "ticker": "KXTXERCOTPEAKD-26DEC09-T60000"
+      },
+      {
+        "close_time": "2026-12-09T05:55:00Z",
+        "event_ticker": "KXTXERCOTPEAKD-26DEC09",
+        "fee_waiver_expiration_time": null,
+        "floor_strike": 58500,
+        "open_time": "2026-12-08T05:55:00Z",
+        "status": "active",
+        "ticker": "KXTXERCOTPEAKD-26DEC09-T58500"
+      },
+      {
+        "close_time": "2026-12-09T05:55:00Z",
+        "event_ticker": "KXTXERCOTPEAKD-26DEC09",
+        "fee_waiver_expiration_time": null,
+        "floor_strike": 54000,
+        "open_time": "2026-12-08T05:55:00Z",
+        "status": "active",
+        "ticker": "KXTXERCOTPEAKD-26DEC09-T54000"
+      },
+      {
+        "close_time": "2026-12-09T05:55:00Z",
+        "event_ticker": "KXTXERCOTPEAKD-26DEC09",
+        "fee_waiver_expiration_time": null,
+        "floor_strike": 54500,
+        "open_time": "2026-12-08T05:55:00Z",
+        "status": "active",
+        "ticker": "KXTXERCOTPEAKD-26DEC09-T54500"
+      },
+      {
+        "close_time": "2026-12-09T05:55:00Z",
+        "event_ticker": "KXTXERCOTPEAKD-26DEC09",
+        "fee_waiver_expiration_time": null,
+        "floor_strike": 55500,
+        "open_time": "2026-12-08T05:55:00Z",
+        "status": "active",
+        "ticker": "KXTXERCOTPEAKD-26DEC09-T55500"
+      },
+      {
+        "close_time": "2026-12-09T05:55:00Z",
+        "event_ticker": "KXTXERCOTPEAKD-26DEC09",
+        "fee_waiver_expiration_time": null,
+        "floor_strike": 56000,
+        "open_time": "2026-12-08T05:55:00Z",
+        "status": "active",
+        "ticker": "KXTXERCOTPEAKD-26DEC09-T56000"
+      },
+      {
+        "close_time": "2026-12-09T05:55:00Z",
+        "event_ticker": "KXTXERCOTPEAKD-26DEC09",
+        "fee_waiver_expiration_time": null,
+        "floor_strike": 56500,
+        "open_time": "2026-12-08T05:55:00Z",
+        "status": "active",
+        "ticker": "KXTXERCOTPEAKD-26DEC09-T56500"
+      },
+      {
+        "close_time": "2026-12-09T05:55:00Z",
+        "event_ticker": "KXTXERCOTPEAKD-26DEC09",
+        "fee_waiver_expiration_time": null,
+        "floor_strike": 57000,
+        "open_time": "2026-12-08T05:55:00Z",
+        "status": "active",
+        "ticker": "KXTXERCOTPEAKD-26DEC09-T57000"
+      },
+      {
+        "close_time": "2026-12-09T05:55:00Z",
+        "event_ticker": "KXTXERCOTPEAKD-26DEC09",
+        "fee_waiver_expiration_time": null,
+        "floor_strike": 57500,
+        "open_time": "2026-12-08T05:55:00Z",
+        "status": "active",
+        "ticker": "KXTXERCOTPEAKD-26DEC09-T57500"
+      },
+      {
+        "close_time": "2026-12-09T05:55:00Z",
+        "event_ticker": "KXTXERCOTPEAKD-26DEC09",
+        "fee_waiver_expiration_time": null,
+        "floor_strike": 61000,
+        "open_time": "2026-12-08T05:55:00Z",
+        "status": "active",
+        "ticker": "KXTXERCOTPEAKD-26DEC09-T61000"
+      },
+      {
+        "close_time": "2026-12-09T05:55:00Z",
+        "event_ticker": "KXTXERCOTPEAKD-26DEC09",
+        "fee_waiver_expiration_time": null,
+        "floor_strike": 62000,
+        "open_time": "2026-12-08T05:55:00Z",
+        "status": "active",
+        "ticker": "KXTXERCOTPEAKD-26DEC09-T62000"
+      },
+      {
+        "close_time": "2026-12-09T05:55:00Z",
+        "event_ticker": "KXTXERCOTPEAKD-26DEC09",
+        "fee_waiver_expiration_time": null,
+        "floor_strike": 62500,
+        "open_time": "2026-12-08T05:55:00Z",
+        "status": "active",
+        "ticker": "KXTXERCOTPEAKD-26DEC09-T62500"
+      },
+      {
+        "close_time": "2026-12-09T05:55:00Z",
+        "event_ticker": "KXTXERCOTPEAKD-26DEC09",
+        "fee_waiver_expiration_time": null,
+        "floor_strike": 63000,
+        "open_time": "2026-12-08T05:55:00Z",
+        "status": "active",
+        "ticker": "KXTXERCOTPEAKD-26DEC09-T63000"
+      },
+      {
+        "close_time": "2026-12-09T05:55:00Z",
+        "event_ticker": "KXTXERCOTPEAKD-26DEC09",
+        "fee_waiver_expiration_time": null,
+        "floor_strike": 61500,
+        "open_time": "2026-12-08T05:55:00Z",
+        "status": "active",
+        "ticker": "KXTXERCOTPEAKD-26DEC09-T61500"
+      }
+    ],
+    "received": 1796761586.429179,
+    "requests": [
+      4
+    ]
+  },
+  "market": {
+    "close_time": "2026-12-09T05:55:00Z",
+    "event_ticker": "KXTXERCOTPEAKD-26DEC09",
+    "fee_waiver_expiration_time": null,
+    "floor_strike": 58000,
+    "open_time": "2026-12-08T05:55:00Z",
+    "status": "active",
+    "ticker": "KXTXERCOTPEAKD-26DEC09-T58000"
+  },
+  "source": {
+    "age": null,
+    "body_hash": "c8a88e907bf9b1c9d58a97958eb35fc159c0ae4d91e2efb653713a1a0e571b64",
+    "id": 5,
+    "last_modified": "Tue, 08 Dec 2026 20:19:59 GMT",
+    "received": 1796761586.513798,
+    "sent": 1796761586.433791,
+    "server_date": "Tue, 08 Dec 2026 20:26:26 GMT",
+    "status": 200
+  },
+  "source_clock": "2026-12-08T14:20:00-06:00"
+}

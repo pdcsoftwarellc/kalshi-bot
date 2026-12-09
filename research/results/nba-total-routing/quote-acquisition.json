@@ -1,0 +1,30 @@
+{
+  "arrival_states": {
+    "missing minute": 144,
+    "valid two-sided quote": 172
+  },
+  "cutoff": {
+    "market_positions_last_updated_ts": "2026-10-09T00:00:00Z",
+    "market_settled_ts": "2026-10-09T00:00:00Z",
+    "orders_updated_ts": "2026-11-24T00:00:00Z",
+    "trades_created_ts": "2026-10-09T00:00:00Z"
+  },
+  "decision_states": {
+    "missing minute": 166,
+    "valid two-sided quote": 150
+  },
+  "event_descriptors_found": 316,
+  "game_count": 170,
+  "matched": 158,
+  "request_keys": 32,
+  "requests_by_origin": {
+    "fresh": 25,
+    "owned": 7
+  },
+  "route_counts": {
+    "current": 316
+  },
+  "selection_sha256": "2b363f24f3aaa5d8b2a8cd9a1e3f1cba0aa72360fb0513c25e6d9f06a2da118d",
+  "tickers": 316,
+  "verified_event_or_waiver": 247
+}

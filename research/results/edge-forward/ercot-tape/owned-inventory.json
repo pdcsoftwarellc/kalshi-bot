@@ -1,0 +1,20 @@
+{
+  "recorded_utc": "2026-12-08T19:51:49.164505+00:00",
+  "cohort_sha256": "5345d255f5ff446e1ddc813dc290b1ead85f9e96a6f5015c96e0649a884b4348",
+  "fixed_tickers": 32,
+  "prior_registration_sha256": "9f91384aba21fb1f2d17b46c1aac274b0b892873fb01f0c2abc4ef0c255c7a09",
+  "owned_plain_cache_exact_ticker_inventory": {
+    "/Users/hyperionpett/code/kalshi-bot/data/raw/cost-research-v1": 23141,
+    "/Users/hyperionpett/code/kalshi-bot/data/raw/public-signal-replay": 44,
+    "/Users/hyperionpett/code/kalshi-bot/data/raw/web-ideas-2026-12-02": 88,
+    "/Users/hyperionpett/code/kalshi-bot/data/raw/forecast-band-2026-12-02": 3
+  },
+  "matching_files_for_any_exact_ticker": [],
+  "original_archived_ercot_direct_book_operating_days": [
+    "2026-12-07",
+    "2026-12-08"
+  ],
+  "original_ercot_cash_market_and_hourly_release_coverage_sha256": "991eefdae0b81b31d1bdea11dd14ab7824c39320310e7f1be9640bad718ac0ee",
+  "earlier_as_issued_inventory_sha256": "fe2a32310d23f0e71303e5079f72929a0a8a2e4204f92fc5e0979d4d9293de47",
+  "coverage": "No clock-matched direct book identified for the 32 fixed proxies in the audited sources. No present-day book endpoint was queried to recreate historical depth. Raw market-listing prices do not qualify."
+}

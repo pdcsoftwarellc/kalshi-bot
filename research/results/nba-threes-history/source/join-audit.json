@@ -1,0 +1,47 @@
+{
+  "aliases_added": {
+    "Bobby Portis": 6,
+    "Christian Anderson Jr.": 3
+  },
+  "cross_game_uuid_conflicts": 0,
+  "identity": {
+    "espn_did_not_play": 17,
+    "not_in_same_team_nba_or_espn_box": 51,
+    "same_team_normalized": 1405,
+    "same_team_verified_alias": 9
+  },
+  "input_sha256": {
+    "boards.json.gz": "167bfbaa9bd59542534cc0a5543d9334c21bd8c30cba2ea4eebd83c4224be5ad",
+    "espn_requests.json.gz": "15b99126fcbf3d0b0b6fdc19c1598de4c03c97c115fd45ca790b4c2dc0a4bb0d",
+    "identity-pairs.json.gz": "968b0742ab1ee43b3d1ba2ea4eb05bed7a06e0b81e91a74bb4555a87b9867b1b",
+    "q3.json.gz": "e4e06457c75606285191508ff886a39810e2c4f41e81e398da62c86026d0208b"
+  },
+  "settlement_by_series": {
+    "KXNBA3PT": {
+      "expected_payout_agrees": 6055,
+      "expected_payout_disagrees": 2,
+      "markets": 6342,
+      "matched_participant_settled_markets": 6057,
+      "no_verified_game_participant": 285,
+      "numerical_expiration_differs_from_official": 258,
+      "numerical_expiration_matches_official": 5799,
+      "numerical_expiration_value_rows": 6057,
+      "q3_already_reached_paid_full": 1595,
+      "q3_already_reached_paid_other": 1,
+      "threshold_already_reached_by_q3": 1596
+    },
+    "KXNBAPTS": {
+      "expected_payout_agrees": 5533,
+      "expected_payout_disagrees": 1,
+      "markets": 5795,
+      "matched_participant_settled_markets": 5534,
+      "no_verified_game_participant": 261,
+      "numerical_expiration_differs_from_official": 894,
+      "numerical_expiration_matches_official": 4640,
+      "numerical_expiration_value_rows": 5534,
+      "q3_already_reached_paid_full": 1328,
+      "q3_already_reached_paid_other": 1,
+      "threshold_already_reached_by_q3": 1329
+    }
+  }
+}

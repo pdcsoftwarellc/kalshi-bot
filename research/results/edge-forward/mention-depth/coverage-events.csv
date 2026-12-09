@@ -1,0 +1,3 @@
+event,date,ordinal,first_placement,terms,closed_set,final_windows,paired_complete,missing_books,status
+KXEARNINGSMENTIONCIEN-26DEC10,2026-12-10,1,1796775753.481174,4,False,False,False,0,waiting for complete event and public tape
+KXEARNINGSMENTIONCOST-26DEC10,2026-12-10,2,1796776000.3222325,5,True,False,False,0,waiting for complete event and public tape

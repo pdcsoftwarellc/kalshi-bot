@@ -1,0 +1,9 @@
+{
+  "content_length": 10363,
+  "http": 200,
+  "received": "2026-12-08T19:57:37.478Z",
+  "sent": "2026-12-08T19:57:37.215Z",
+  "server_date": "Tue, 08 Dec 2026 19:57:37 GMT",
+  "sha256": "da7f8fad68466c014ab8219429b230306aceec31c840659ef14c9fcd3418e4a5",
+  "url": "https://www.ercot.com/misdownload/servlets/mirDownload?mimic_duns=cdr&doclookupId=1305229319"
+}

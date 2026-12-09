@@ -1,0 +1,20 @@
+{
+  "book_received_at": "2026-12-08T19:40:16.156555+00:00",
+  "capture_worker_pid": 37307,
+  "event": "KXEARNINGSMENTIONCHWY-26DEC09",
+  "forward_events_added": 0,
+  "lag_seconds": 0.05466818809509277,
+  "no_bid_cents": "28.0000",
+  "no_bid_lots": "159.66",
+  "probe_type": "isolated queue and simulation clock, real anonymous book on excluded prior ticker",
+  "queued_at": "2026-12-08T19:40:16.064186+00:00",
+  "raw_response_sha256": "cda3b489acf923275da8bc8327c937dd2a7f6f549290ee1e0188701a6f248ff2",
+  "request_id": 1,
+  "sent_at": "2026-12-08T19:40:16.064443+00:00",
+  "source_path": "/Users/hyperionpett/code/kalshi-bot/data/raw/edge-forward-mention-depth/verification/1796758815987102",
+  "synthetic_placement_at": "2026-12-08T19:40:16.211223+00:00",
+  "ticker": "KXEARNINGSMENTIONCHWY-26DEC09-AUTO",
+  "tickers_requested": 12,
+  "yes_bid_cents": "71.0000",
+  "yes_bid_lots": "206.00"
+}

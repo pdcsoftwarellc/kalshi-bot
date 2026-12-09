@@ -1,0 +1,53 @@
+{
+  "archive_sha256": "ae70ec9f4272c96b76e5b7801707ed136b7bf74e2d9276a64fa7d9a7286b653b",
+  "book": {
+    "book_status": "two_sided",
+    "error": null,
+    "http_age": null,
+    "http_date": "Tue, 08 Dec 2026 21:11:03 GMT",
+    "label": "smoke-book",
+    "no_ask": "40",
+    "no_ask_size": "1",
+    "no_bid": "14",
+    "no_bid_size": "50",
+    "received": 1796764263.534056,
+    "sent": 1796764263.4587982,
+    "ticker": "KX30YMORTW-26DEC10-T7.21",
+    "valid": true,
+    "yes_ask": "86",
+    "yes_ask_size": "50",
+    "yes_bid": "60",
+    "yes_bid_size": "1"
+  },
+  "fee_info": {
+    "KX30YMORTW": {
+      "changes": [],
+      "fee_multiplier": 1,
+      "fee_type": "quadratic"
+    },
+    "overrides": []
+  },
+  "floor_percent": "7.21",
+  "historical_tier_smoke": {
+    "archive_sha256": "b7b2df308f93daf82612f6c7bf28fbb94f76f7aac35f4d86308ee08bd645fb80",
+    "market": "KX30YMORTW-26AUG27-T6.65",
+    "request_count": 2,
+    "route": "/historical/markets/KX30YMORTW-26AUG27-T6.65",
+    "value_percent": "6.66",
+    "yes_payout_dollars": "1.0000"
+  },
+  "http_requests": 7,
+  "listed_rows": 20,
+  "observation": "preflight on December 8 only; outside the forward observation",
+  "past_market_status": "finalized",
+  "past_settlement_ts": "2026-12-03T17:34:39.017052Z",
+  "past_ticker": "KX30YMORTW-26DEC03-T7.21",
+  "past_value_percent": "7.21",
+  "past_yes_settlement_dollars": "0.0000",
+  "preflight_no_fee_cents": 1.68,
+  "preflight_yes_fee_cents": 0.85,
+  "prior_percent": "7.21",
+  "selected_market": "KX30YMORTW-26DEC10-T7.21",
+  "stage_selection_received": 1796764263.4562712,
+  "tests": "python -m unittest research.next_edges.test_mortgage_week_exchange"
+}

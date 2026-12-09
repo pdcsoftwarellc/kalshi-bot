@@ -1,0 +1,20 @@
+{
+  "cache_key": "e41422ae310e2b78043fa88c229872ad20fa2ceae2f0adb68f04681539d92152",
+  "cutoff": {
+    "market_positions_last_updated_ts": "2026-10-09T00:00:00Z",
+    "market_settled_ts": "2026-10-09T00:00:00Z",
+    "orders_updated_ts": "2026-11-24T00:00:00Z",
+    "trades_created_ts": "2026-10-09T00:00:00Z"
+  },
+  "receipt": {
+    "body_file": "029c6f7efb23251c54dcd09000f6ec6f17a85beeef05081490126946ac4c2248.json.gz",
+    "http_date": "Tue, 08 Dec 2026 21:34:51 GMT",
+    "params": {},
+    "path": "/historical/cutoff",
+    "received_utc": "2026-12-08T21:34:51.716734+00:00",
+    "sent_utc": "2026-12-08T21:34:51.644416+00:00",
+    "sha256": "029c6f7efb23251c54dcd09000f6ec6f17a85beeef05081490126946ac4c2248",
+    "source": "public",
+    "source_file": null
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "initial_status": {
+    "complete_paired_events": 0,
+    "health": "ok",
+    "milestone_reached": false,
+    "observed_at": "2026-12-08T18:55:44.713629+00:00",
+    "registered_events": 0,
+    "remaining_to_30": 30
+  },
+  "launchctl": {
+    "last exit code": 0,
+    "run interval": 900,
+    "runs": 2
+  },
+  "offline_regression_checks": 5,
+  "pinned_parity": {
+    "candidate_control_mirror_term_nets_and_supported_trade_ids": "exact match",
+    "complete_terms": 122,
+    "terms": 142
+  },
+  "production_recorder_remains_running": true,
+  "public_get_integration": {
+    "control_net": 0,
+    "cutoff": {
+      "market_positions_last_updated_ts": "2026-10-09T00:00:00Z",
+      "market_settled_ts": "2026-10-09T00:00:00Z",
+      "orders_updated_ts": "2026-11-24T00:00:00Z",
+      "trades_created_ts": "2026-10-09T00:00:00Z"
+    },
+    "event": "KXEARNINGSMENTIONULTA-26DEC03",
+    "excluded_from_forward": true,
+    "final_tape": true,
+    "market_count": 18,
+    "mirror_net": -71.0,
+    "no_partial_lots": [
+      "0.50",
+      "0.12"
+    ],
+    "requests": 6,
+    "settlement_cents": 0.0,
+    "ticker": "KXEARNINGSMENTIONULTA-26DEC03-RARE",
+    "trade_records": 48
+  },
+  "research_label": "com.kalshibot.research-mentions-forward",
+  "synthetic_milestone": {
+    "checkpoint_unchanged_after_31st_completion": true,
+    "earlier_unresolved": 2,
+    "first_completed_pairs": 30,
+    "fractional_yes_payout_cents": 27.5,
+    "independent_checkpoint_replay": "verified",
+    "registered": 32
+  },
+  "verified_at": "2026-12-08T18:56:30.696045+00:00"
+}

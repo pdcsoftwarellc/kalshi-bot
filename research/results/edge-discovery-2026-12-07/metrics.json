@@ -1,0 +1,354 @@
+{
+  "Mentions flow": {
+    "calendar_months": {
+      "2026-11": {
+        "candidate_fill_evidence": 6,
+        "control_fill_evidence": 65,
+        "events": 16,
+        "paired_completed": 15
+      },
+      "2026-12": {
+        "candidate_fill_evidence": 4,
+        "control_fill_evidence": 60,
+        "events": 15,
+        "paired_completed": 12
+      }
+    },
+    "development": {
+      "best_event": "KXEARNINGSMENTIONROST-26NOV19",
+      "candidate_fills": 6,
+      "candidate_known": 16,
+      "control_fills": 62,
+      "control_known": 15,
+      "control_net": -225.0,
+      "control_net_per_event": -15.0,
+      "effective_sd_cents": 103.85962392326232,
+      "events": 16,
+      "improvement_ci97_5": [
+        -25.44,
+        67.1
+      ],
+      "matched": 0,
+      "net": 67.0,
+      "net_ci97_5": [
+        0.0,
+        13.222222222222221
+      ],
+      "net_per_event": 4.466666666666667,
+      "paid": 333.0,
+      "paired": 15,
+      "paired_dates": 5,
+      "paired_improvement": 19.466666666666665,
+      "power_events": 102530,
+      "return_ci97_5": [
+        15.83011583011583,
+        35.13513513513514
+      ],
+      "return_pct": 20.12012012012012,
+      "selected": 0,
+      "standalone_net_per_known_event": 4.1875,
+      "status": {
+        "capped placements": 16
+      },
+      "without_best_net": 1.0,
+      "without_best_paired": 9.928571428571429,
+      "without_best_return": 4.895104895104895,
+      "worse_net_per_event": 4.066666666666666,
+      "worse_paired": 23.2,
+      "worse_return": 17.99410029498525
+    },
+    "exploratory pooled": {
+      "best_event": "KXEARNINGSMENTIONVSCO-26DEC03",
+      "candidate_fills": 10,
+      "candidate_known": 28,
+      "control_fills": 115,
+      "control_known": 27,
+      "control_net": 334.0,
+      "control_net_per_event": 12.37037037037037,
+      "events": 28,
+      "improvement_ci97_5": [
+        -41.194670846394985,
+        46.904659090909085
+      ],
+      "matched": 0,
+      "net": 198.0,
+      "net_ci97_5": [
+        0.0,
+        13.966666666666667
+      ],
+      "net_per_event": 7.333333333333333,
+      "paid": 502.0,
+      "paired": 27,
+      "paired_dates": 8,
+      "paired_improvement": -5.037037037037037,
+      "return_ci97_5": [
+        15.83011583011583,
+        77.51479289940828
+      ],
+      "return_pct": 39.44223107569721,
+      "selected": 0,
+      "standalone_net_per_known_event": 7.071428571428571,
+      "status": {
+        "capped placements": 28
+      },
+      "without_best_net": 5.038461538461538,
+      "without_best_paired": 0.7307692307692307,
+      "without_best_return": 27.931769722814497,
+      "worse_net_per_event": 6.962962962962963,
+      "worse_paired": -1.1481481481481481,
+      "worse_return": 36.71875
+    },
+    "exploratory replication": {
+      "best_event": "KXEARNINGSMENTIONVSCO-26DEC03",
+      "candidate_fills": 4,
+      "candidate_known": 12,
+      "control_fills": 53,
+      "control_known": 12,
+      "control_net": 559.0,
+      "control_net_per_event": 46.583333333333336,
+      "events": 12,
+      "improvement_ci97_5": [
+        -54.0,
+        1.3333333333333333
+      ],
+      "matched": 0,
+      "net": 131.0,
+      "net_ci97_5": [
+        0.0,
+        16.375
+      ],
+      "net_per_event": 10.916666666666666,
+      "paid": 169.0,
+      "paired": 12,
+      "paired_dates": 3,
+      "paired_improvement": -35.666666666666664,
+      "return_ci97_5": [
+        77.51479289940828,
+        77.51479289940828
+      ],
+      "return_pct": 77.51479289940828,
+      "selected": 0,
+      "standalone_net_per_known_event": 10.916666666666666,
+      "status": {
+        "capped placements": 12
+      },
+      "without_best_net": 5.818181818181818,
+      "without_best_paired": -24.818181818181817,
+      "without_best_return": 47.05882352941177,
+      "worse_net_per_event": 10.583333333333334,
+      "worse_paired": -31.583333333333332,
+      "worse_return": 73.41040462427746
+    },
+    "future event": {
+      "candidate_known": 3,
+      "control_known": 0,
+      "events": 3,
+      "matched": 0,
+      "paired": 0,
+      "paired_dates": 0,
+      "selected": 0,
+      "standalone_net_per_known_event": 0.0,
+      "status": {
+        "capped placements": 3
+      }
+    },
+    "partial holdout": {
+      "candidate_known": 0,
+      "control_known": 0,
+      "events": 0,
+      "matched": 0,
+      "paired": 0,
+      "paired_dates": 0,
+      "selected": 0,
+      "standalone_net_per_known_event": null,
+      "status": {}
+    }
+  },
+  "NBA ladder": {
+    "calendar_months": {
+      "2026-11": {
+        "candidate_fill_evidence": 0,
+        "control_fill_evidence": 0,
+        "events": 68,
+        "paired_completed": 23
+      },
+      "2026-12": {
+        "candidate_fill_evidence": 0,
+        "control_fill_evidence": 0,
+        "events": 35,
+        "paired_completed": 8
+      }
+    },
+    "development": {
+      "best_event": "KXNBAPTS-26NOV21MILPHI",
+      "candidate_fills": 0,
+      "candidate_known": 23,
+      "control_fills": 0,
+      "control_known": 23,
+      "control_net": 0.0,
+      "control_net_per_event": 0.0,
+      "effective_sd_cents": 0.0,
+      "events": 68,
+      "improvement_ci97_5": [
+        0.0,
+        0.0
+      ],
+      "matched": 0,
+      "net": 0.0,
+      "net_ci97_5": [
+        0.0,
+        0.0
+      ],
+      "net_per_event": 0.0,
+      "paid": 0.0,
+      "paired": 23,
+      "paired_dates": 9,
+      "paired_improvement": 0.0,
+      "power_events": null,
+      "return_ci97_5": null,
+      "return_pct": null,
+      "selected": 0,
+      "standalone_net_per_known_event": 0.0,
+      "status": {
+        "no discount": 23,
+        "no fresh comparable triple": 45
+      },
+      "without_best_net": 0.0,
+      "without_best_paired": 0.0,
+      "without_best_return": null,
+      "worse_net_per_event": 0.0,
+      "worse_paired": 0.0,
+      "worse_return": null
+    },
+    "exploratory pooled": {
+      "best_event": "KXNBAPTS-26DEC01INDCLE",
+      "candidate_fills": 0,
+      "candidate_known": 31,
+      "control_fills": 0,
+      "control_known": 31,
+      "control_net": 0.0,
+      "control_net_per_event": 0.0,
+      "events": 101,
+      "improvement_ci97_5": [
+        0.0,
+        0.0
+      ],
+      "matched": 0,
+      "net": 0.0,
+      "net_ci97_5": [
+        0.0,
+        0.0
+      ],
+      "net_per_event": 0.0,
+      "paid": 0.0,
+      "paired": 31,
+      "paired_dates": 14,
+      "paired_improvement": 0.0,
+      "return_ci97_5": null,
+      "return_pct": null,
+      "selected": 0,
+      "standalone_net_per_known_event": 0.0,
+      "status": {
+        "no discount": 31,
+        "no fresh comparable triple": 70
+      },
+      "without_best_net": 0.0,
+      "without_best_paired": 0.0,
+      "without_best_return": null,
+      "worse_net_per_event": 0.0,
+      "worse_paired": 0.0,
+      "worse_return": null
+    },
+    "exploratory replication": {
+      "best_event": "KXNBAPTS-26DEC01INDCLE",
+      "candidate_fills": 0,
+      "candidate_known": 8,
+      "control_fills": 0,
+      "control_known": 8,
+      "control_net": 0.0,
+      "control_net_per_event": 0.0,
+      "events": 33,
+      "improvement_ci97_5": [
+        0.0,
+        0.0
+      ],
+      "matched": 0,
+      "net": 0.0,
+      "net_ci97_5": [
+        0.0,
+        0.0
+      ],
+      "net_per_event": 0.0,
+      "paid": 0.0,
+      "paired": 8,
+      "paired_dates": 5,
+      "paired_improvement": 0.0,
+      "return_ci97_5": null,
+      "return_pct": null,
+      "selected": 0,
+      "standalone_net_per_known_event": 0.0,
+      "status": {
+        "no discount": 8,
+        "no fresh comparable triple": 25
+      },
+      "without_best_net": 0.0,
+      "without_best_paired": 0.0,
+      "without_best_return": null,
+      "worse_net_per_event": 0.0,
+      "worse_paired": 0.0,
+      "worse_return": null
+    },
+    "future event": {
+      "candidate_known": 0,
+      "control_known": 0,
+      "events": 0,
+      "matched": 0,
+      "paired": 0,
+      "paired_dates": 0,
+      "selected": 0,
+      "standalone_net_per_known_event": null,
+      "status": {}
+    },
+    "partial holdout": {
+      "candidate_known": 0,
+      "control_known": 0,
+      "events": 2,
+      "matched": 0,
+      "paired": 0,
+      "paired_dates": 0,
+      "selected": 0,
+      "standalone_net_per_known_event": null,
+      "status": {
+        "decision after snapshot": 1,
+        "no fresh comparable triple": 1
+      }
+    }
+  },
+  "execution_check": {
+    "confusion": {
+      "proxy 0, actual 0": 6,
+      "proxy 0, actual 1": 2,
+      "proxy 1, actual 1": 7
+    },
+    "final": 0,
+    "missing": 0,
+    "terms": 15
+  },
+  "mirror_check": {
+    "both_filled": 108,
+    "events": 27,
+    "flow_passed": {
+      "no_net": 198.0,
+      "paired_fills": 10,
+      "terms": 10,
+      "yes_net": -156.0
+    },
+    "paper_yes_complete": 122,
+    "paper_yes_net": -471.0,
+    "strict_no_fills": 115,
+    "strict_no_net": 334.0,
+    "strict_yes_fills": 115,
+    "strict_yes_net": -471.0,
+    "terms": 122
+  }
+}

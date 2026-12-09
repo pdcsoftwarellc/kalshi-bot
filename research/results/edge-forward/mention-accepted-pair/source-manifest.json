@@ -1,0 +1,103 @@
+{
+  "account_log_sha256": "b274ed980e69938799a06244c75ac81bb0520dda8a7d57f65bea1388459d3bcb",
+  "c_read_completed": "2026-12-08T19:51:29.051558+00:00",
+  "c_source_mtime": "2026-12-08T19:51:27.312360+00:00",
+  "c_source_sha256": "6d9d4531b5b7f0a3ca17cab7970c62ac335aa6012c2445616b26de4cd644bb81",
+  "dated_fees": {
+    "KXEARNINGSMENTIONAVAV": {
+      "applicable_event_changes": [],
+      "sources": [
+        {
+          "received_by": "2026-12-08T00:03:29.318792+00:00",
+          "sha256": "6780c8eb7edbb5e1ca3b15166f17cef054befacb2cc8f4bc479c54074a9a2c18",
+          "source": "data/raw/edge-public-2026-12-07/511df03543463cf5ffff5b548bfc1cf8c591565462f14146b067d0ea46154a9b.json"
+        },
+        {
+          "received_by": "2026-12-08T00:03:34.644305+00:00",
+          "sha256": "4d755a11d76cd85bec7a4758a2d226815fd2a935a5563dbafae35ee9d373da45",
+          "source": "data/raw/edge-public-2026-12-07/69f2d2f5fc6f40ff4a7c4011a8a1a99a1e5491042256afbe3df892cfbbc65f1e.json"
+        },
+        {
+          "received_by": "2026-12-08T00:03:28.951890+00:00",
+          "sha256": "3685d39145258f8f6f99c6bebaf9739b7694caa64dae7d83efe4d104a75d2f04",
+          "source": "data/raw/edge-public-2026-12-07/b81d395d9ffc20f2f9261f11809d7a0c7210a6f37c88deee2469ac7ff04b8507.json"
+        }
+      ],
+      "terms": {
+        "changes": [],
+        "fee_multiplier": 1,
+        "fee_type": "quadratic"
+      }
+    },
+    "KXEARNINGSMENTIONAZO": {
+      "applicable_event_changes": [],
+      "sources": [
+        {
+          "received_by": "2026-12-08T00:03:29.409095+00:00",
+          "sha256": "5ffb08d81a9c8979f65c647b8657e5a79fa01390579cf0d29ace1b83cccdc482",
+          "source": "data/raw/edge-public-2026-12-07/3b049468909da8f7a48bc29d5c44a3cc7cd45a98ba676a96f4670ceb13b2d7f6.json"
+        },
+        {
+          "received_by": "2026-12-08T00:03:34.644305+00:00",
+          "sha256": "4d755a11d76cd85bec7a4758a2d226815fd2a935a5563dbafae35ee9d373da45",
+          "source": "data/raw/edge-public-2026-12-07/69f2d2f5fc6f40ff4a7c4011a8a1a99a1e5491042256afbe3df892cfbbc65f1e.json"
+        },
+        {
+          "received_by": "2026-12-08T00:03:29.799393+00:00",
+          "sha256": "6780c8eb7edbb5e1ca3b15166f17cef054befacb2cc8f4bc479c54074a9a2c18",
+          "source": "data/raw/edge-public-2026-12-07/fc36bc2ccd7c5f5d3fecc9139213ff2229f53768fc354d2993aed33025afd805.json"
+        }
+      ],
+      "terms": {
+        "changes": [],
+        "fee_multiplier": 1,
+        "fee_type": "quadratic"
+      }
+    },
+    "KXEARNINGSMENTIONTOL": {
+      "applicable_event_changes": [],
+      "sources": [
+        {
+          "received_by": "2026-12-08T00:03:32.669040+00:00",
+          "sha256": "315be4ba150623dac218e6ba696dc86451e7aee2b8d56de13c070d8373835f43",
+          "source": "data/raw/edge-public-2026-12-07/5b278e96b32572e4480d881a5bceb66fe2523c98bfb87e225f17c0be179787d8.json"
+        },
+        {
+          "received_by": "2026-12-08T00:03:34.644305+00:00",
+          "sha256": "4d755a11d76cd85bec7a4758a2d226815fd2a935a5563dbafae35ee9d373da45",
+          "source": "data/raw/edge-public-2026-12-07/69f2d2f5fc6f40ff4a7c4011a8a1a99a1e5491042256afbe3df892cfbbc65f1e.json"
+        },
+        {
+          "received_by": "2026-12-08T00:03:33.042588+00:00",
+          "sha256": "6780c8eb7edbb5e1ca3b15166f17cef054befacb2cc8f4bc479c54074a9a2c18",
+          "source": "data/raw/edge-public-2026-12-07/87a43f3ebfccb76c236dffeaeb617491419082fd7893929a211322f61073d29a.json"
+        }
+      ],
+      "terms": {
+        "changes": [],
+        "fee_multiplier": 1,
+        "fee_type": "quadratic"
+      }
+    }
+  },
+  "followthrough_sha256": "29d011595b81aa1cd6842f0e767298730fabb79f1821a3679e49f6c7736cb26c",
+  "inputs_sha256": "3e122653837dba2bed780edf352807a3e48e4efc0dbcb1a6c37ba4e403ca6c28",
+  "local_listing_receipt": "2026-12-08T02:46:08.438000+00:00",
+  "log_source_mtime": "2026-12-08T19:21:52.436890+00:00",
+  "log_source_sha256": "350776b110125b36245706cd7de465e3290012deb5d1d2532d15de880d6cf8b3",
+  "protocol_sha256": "6c4e5ede8781bbbabeff45aee05db0651dd8e3885de34ff2db995daa9714e648",
+  "source_files": {
+    "research/results/edge-forward/mentions-audit/fees.json": "3169d0e6ea781226c3c42a9040f26d9e91fdd338cbb8d9e8d8c4d63164c36065",
+    "research/results/edge-forward/mentions-audit/orders.json.gz": "2a29a5d794707b0726287373ab876105c66f4bad5df0053d9cec520e5d7688a1",
+    "research/results/edge-forward/mentions-audit/requests.json.gz": "a8187280fa4a4125d604b6ce268aa48f0743429b62e52370edfaaed0b26ab98a",
+    "research/results/edge-forward/mentions-audit/tape.json.gz": "61bb4d7e6554716b6851772537ac61b8413b4f2bf03e58cd5b3277f980f6b797",
+    "research/results/edge-search-120/mention_live_execution/orders.csv": "f24a9af431ff3ef152e561f5d0d6e2a84f51872fb2db3381d46c018a7015e68a",
+    "research/results/edge-search-120/mention_live_execution/orders.json.gz": "5673cd7a56539b59752a3181ee71a818b76418171e6e5389ea35e37fbdce0027",
+    "research/results/edge-search-120/mention_live_execution/requests.json.gz": "8f3deecb73d222a6e15e7bb4360421bd8ee1ea8467cb80dacc96ce82bc4332ff",
+    "research/results/edge-search-120/mention_live_execution/source_reconciliation.json": "fad1541cd6b15a3115ce57b65167a88d104e2d87fa2fb1e06145ac2835076096",
+    "research/results/edge-search-120/mention_live_execution/tape.json.gz": "3fd6164803c86060783bcabcea961c7cf45dfd83d139d9948e735672df08faad",
+    "research/results/edge-search-120/mention_live_execution/verification.json": "383ac47d45a77e4e07f57dd80f0e9b04511586c8389347fadebdb5a5740a5bea",
+    "research/results/edge-search-120/original_closeout/closing-receipt.json.gz": "25699f8c591fba13a4b6b098058214504c1caf466e1796e1af760c940b889ba8",
+    "research/results/edge-search-120/original_extension/new_mention_placements.json": "89318e5e21dc3971619cf53366da28a75819134703465b09db5fe029a5766985"
+  }
+}

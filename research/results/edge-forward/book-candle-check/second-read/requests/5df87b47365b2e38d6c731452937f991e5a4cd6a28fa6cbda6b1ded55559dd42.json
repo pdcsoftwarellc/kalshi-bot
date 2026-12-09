@@ -1,0 +1,13 @@
+{
+  "params": {
+    "end_ts": 1796694840,
+    "market_tickers": "KXTXERCOTPEAKD-26DEC08-T54000",
+    "period_interval": 1,
+    "start_ts": 1796694720
+  },
+  "received": 1796761330.5784671,
+  "sent": 1796761330.5011961,
+  "server_date": "Tue, 08 Dec 2026 20:22:10 GMT",
+  "sha256": "3b1c945c8263382e2f0623c1c5cf55ff84469a35076648b5ce2d1c89f1f5e092",
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?end_ts=1796694840&market_tickers=KXTXERCOTPEAKD-26DEC08-T54000&period_interval=1&start_ts=1796694720"
+}

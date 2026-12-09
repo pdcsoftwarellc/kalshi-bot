@@ -1,0 +1,122 @@
+{
+  "Dec 7 ERCOT": {
+    "containing": {
+      "direct_yes_one_lot": 0,
+      "known_direct": 3,
+      "missing_candle": 3,
+      "observations": 3
+    },
+    "previous": {
+      "direct_yes_one_lot": 0,
+      "known_direct": 3,
+      "missing_candle": 3,
+      "observations": 3
+    }
+  },
+  "Dec 8 ERCOT startup": {
+    "containing": {
+      "direct_yes_one_lot": 0,
+      "known_direct": 2,
+      "missing_candle": 2,
+      "observations": 2
+    },
+    "previous": {
+      "ask_availability_compared": 1,
+      "bid_difference_ge_1c": 0,
+      "bid_difference_ge_3c": 0,
+      "bid_inside_ohlc": 1,
+      "bid_observed": 1,
+      "bid_range_observed": 1,
+      "candle_no_valid_ask_direct_one_lot": 0,
+      "candle_no_valid_ask_direct_under_one": 1,
+      "candle_quoted_direct_one_lot": 0,
+      "candle_quoted_direct_under_one": 0,
+      "candles": 1,
+      "direct_yes_one_lot": 0,
+      "known_direct": 2,
+      "missing_candle": 1,
+      "observations": 2,
+      "valid_two_sided_candles": 0
+    }
+  },
+  "Mentions initial check": {
+    "containing": {
+      "direct_yes_one_lot": 12,
+      "known_direct": 12,
+      "missing_candle": 12,
+      "observations": 12
+    },
+    "previous": {
+      "direct_yes_one_lot": 12,
+      "known_direct": 12,
+      "missing_candle": 12,
+      "observations": 12
+    }
+  },
+  "Mentions second check": {
+    "containing": {
+      "direct_yes_one_lot": 39,
+      "known_direct": 60,
+      "missing_candle": 60,
+      "observations": 60
+    },
+    "previous": {
+      "direct_yes_one_lot": 39,
+      "known_direct": 60,
+      "missing_candle": 60,
+      "observations": 60
+    }
+  },
+  "NBA startup": {
+    "containing": {
+      "ask_availability_compared": 48,
+      "ask_difference_ge_1c": 3,
+      "ask_difference_ge_3c": 0,
+      "ask_inside_ohlc": 48,
+      "ask_observed": 48,
+      "ask_range_observed": 48,
+      "bid_difference_ge_1c": 4,
+      "bid_difference_ge_3c": 0,
+      "bid_inside_ohlc": 48,
+      "bid_observed": 48,
+      "bid_range_observed": 48,
+      "both_prices_exact": 44,
+      "both_prices_observed": 48,
+      "candle_no_valid_ask_direct_one_lot": 0,
+      "candle_no_valid_ask_direct_under_one": 0,
+      "candle_quoted_direct_one_lot": 48,
+      "candle_quoted_direct_under_one": 0,
+      "candles": 48,
+      "direct_yes_one_lot": 59,
+      "known_direct": 59,
+      "missing_candle": 11,
+      "observations": 59,
+      "valid_two_sided_candles": 48
+    },
+    "previous": {
+      "ask_availability_compared": 17,
+      "ask_difference_ge_1c": 1,
+      "ask_difference_ge_3c": 0,
+      "ask_inside_ohlc": 16,
+      "ask_observed": 17,
+      "ask_range_observed": 17,
+      "bid_difference_ge_1c": 0,
+      "bid_difference_ge_3c": 0,
+      "bid_inside_ohlc": 17,
+      "bid_observed": 17,
+      "bid_range_observed": 17,
+      "both_prices_exact": 16,
+      "both_prices_observed": 17,
+      "candle_no_valid_ask_direct_one_lot": 0,
+      "candle_no_valid_ask_direct_under_one": 0,
+      "candle_quoted_direct_one_lot": 17,
+      "candle_quoted_direct_under_one": 0,
+      "candles": 17,
+      "direct_yes_one_lot": 59,
+      "known_direct": 59,
+      "missing_candle": 42,
+      "observations": 59,
+      "valid_two_sided_candles": 17
+    }
+  }
+}

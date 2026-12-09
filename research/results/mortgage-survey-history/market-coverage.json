@@ -1,0 +1,753 @@
+{
+  "fees": {
+    "KX30YMORTW": {
+      "changes": [],
+      "fee_multiplier": 1,
+      "fee_type": "quadratic"
+    },
+    "overrides": []
+  },
+  "rows": [
+    {
+      "arrival_bar": null,
+      "arrival_utc": "2026-08-26T14:01:00.000Z",
+      "day": "2026-08-27",
+      "decision_bar": null,
+      "decision_utc": "2026-08-26T14:00:00.000Z",
+      "event": "KX30YMORTW-26AUG27",
+      "first_release": {
+        "evidence": "30-year fixed-rate mortgage (FRM) averaged 6.66%",
+        "issue_et": "2026-08-27T12:00:00-04:00",
+        "original_issuer": "Freddie Mac",
+        "publisher": "GlobeNewswire",
+        "rate_percent": "6.66",
+        "release_date": "2026-08-27",
+        "url": "https://www.globenewswire.com/news-release/2026/08/27/3352283/0/en/mortgage-rates-hold-steady.html"
+      },
+      "listed": 13,
+      "market": {
+        "close_time": "2026-08-27T15:59:00Z",
+        "event_ticker": "KX30YMORTW-26AUG27",
+        "expiration_value": "6.66",
+        "fee_waiver_expiration_time": null,
+        "floor_strike": 6.65,
+        "open_time": "2026-08-24T22:00:00Z",
+        "rules_primary": "If the average U.S. 30-year fixed-rate mortgage rate for Aug 27, 2026 is above 6.65%, then the market resolves to Yes.",
+        "rules_secondary": "The Underlying is the 30-Year Fixed-Rate Mortgage national average published by Freddie Mac in its Primary Mortgage Market Survey (PMMS) for Aug 27, 2026.\n\nFor a standard Thursday publication, the weekly measurement period runs from 12:00 a.m. ET on the preceding Thursday through 11:59 p.m. ET on Wednesday. The resulting national average is published Thursday at 12:00 p.m. ET. This market will use Freddie Mac's first published PMMS value for the specified week. Subsequent corrections or revisions made after expiration will not affect resolution.",
+        "settlement_ts": "2026-08-27T16:47:45.694998Z",
+        "settlement_value_dollars": "1.0000",
+        "ticker": "KX30YMORTW-26AUG27-T6.65"
+      },
+      "open_strict_strikes": 13,
+      "prior_freddie": {
+        "evidence": "30-year fixed-rate mortgage (FRM) averaged 6.65%",
+        "issue_et": "2026-08-20T12:00:00-04:00",
+        "original_issuer": "Freddie Mac",
+        "publisher": "GlobeNewswire",
+        "rate_percent": "6.65",
+        "release_date": "2026-08-20",
+        "url": "https://www.globenewswire.com/news-release/2026/08/20/3348688/0/en/mortgage-rates-decline-for-second-consecutive-week.html"
+      },
+      "public_prints_strict_after_arrival_15s": [],
+      "stratum": "historical extension"
+    },
+    {
+      "arrival_bar": null,
+      "arrival_utc": "2026-09-02T14:01:00.000Z",
+      "day": "2026-09-03",
+      "decision_bar": null,
+      "decision_utc": "2026-09-02T14:00:00.000Z",
+      "event": "KX30YMORTW-26SEP03",
+      "first_release": {
+        "evidence": "30-year fixed-rate mortgage (FRM) averaged 6.71%",
+        "issue_et": "2026-09-03T12:00:00-04:00",
+        "original_issuer": "Freddie Mac",
+        "publisher": "GlobeNewswire",
+        "rate_percent": "6.71",
+        "release_date": "2026-09-03",
+        "url": "https://www.globenewswire.com/news-release/2026/09/03/3356148/0/en/mortgage-rates-average-6-71.html"
+      },
+      "listed": 13,
+      "market": {
+        "close_time": "2026-09-03T15:59:00Z",
+        "event_ticker": "KX30YMORTW-26SEP03",
+        "expiration_value": "6.71",
+        "fee_waiver_expiration_time": null,
+        "floor_strike": 6.66,
+        "open_time": "2026-08-27T16:45:00Z",
+        "rules_primary": "If the average U.S. 30-year fixed-rate mortgage rate for Sep 3, 2026 is above \n\n6.66%, then the market resolves to Yes.",
+        "rules_secondary": "The Underlying is the 30-Year Fixed-Rate Mortgage national average published by Freddie Mac in its Primary Mortgage Market Survey (PMMS) for Sep 3, 2026.\n\nFor a standard Thursday publication, the weekly measurement period runs from 12:00 a.m. ET on the preceding Thursday through 11:59 p.m. ET on Wednesday. The resulting national average is published Thursday at 12:00 p.m. ET. This market will use Freddie Mac's first published PMMS value for the specified week. Subsequent corrections or revisions made after expiration will not affect resolution.",
+        "settlement_ts": "2026-09-03T16:36:55.03133Z",
+        "settlement_value_dollars": "1.0000",
+        "ticker": "KX30YMORTW-26SEP03-T6.66"
+      },
+      "open_strict_strikes": 13,
+      "prior_freddie": {
+        "evidence": "30-year fixed-rate mortgage (FRM) averaged 6.66%",
+        "issue_et": "2026-08-27T12:00:00-04:00",
+        "original_issuer": "Freddie Mac",
+        "publisher": "GlobeNewswire",
+        "rate_percent": "6.66",
+        "release_date": "2026-08-27",
+        "url": "https://www.globenewswire.com/news-release/2026/08/27/3352283/0/en/mortgage-rates-hold-steady.html"
+      },
+      "public_prints_strict_after_arrival_15s": [],
+      "stratum": "historical extension"
+    },
+    {
+      "arrival_bar": null,
+      "arrival_utc": "2026-09-09T14:01:00.000Z",
+      "day": "2026-09-10",
+      "decision_bar": null,
+      "decision_utc": "2026-09-09T14:00:00.000Z",
+      "event": "KX30YMORTW-26SEP10",
+      "first_release": {
+        "evidence": "30-year fixed-rate mortgage (FRM) averaged 6.76%",
+        "issue_et": "2026-09-10T12:00:00-04:00",
+        "original_issuer": "Freddie Mac",
+        "publisher": "GlobeNewswire",
+        "rate_percent": "6.76",
+        "release_date": "2026-09-10",
+        "url": "https://www.globenewswire.com/news-release/2026/09/10/3359803/0/en/mortgage-rates-average-6-76.html"
+      },
+      "listed": 13,
+      "market": {
+        "close_time": "2026-09-10T15:59:00Z",
+        "event_ticker": "KX30YMORTW-26SEP10",
+        "expiration_value": "6.76",
+        "fee_waiver_expiration_time": null,
+        "floor_strike": 6.71,
+        "open_time": "2026-09-04T00:00:00Z",
+        "rules_primary": "If the average U.S. 30-year fixed-rate mortgage rate for Sep 10, 2026 is above \n\n6.71%, then the market resolves to Yes.",
+        "rules_secondary": "The Underlying is the 30-Year Fixed-Rate Mortgage national average published by Freddie Mac in its Primary Mortgage Market Survey (PMMS) for Sep 10, 2026.\n\nFor a standard Thursday publication, the weekly measurement period runs from 12:00 a.m. ET on the preceding Thursday through 11:59 p.m. ET on Wednesday. The resulting national average is published Thursday at 12:00 p.m. ET. This market will use Freddie Mac's first published PMMS value for the specified week. Subsequent corrections or revisions made after expiration will not affect resolution.",
+        "settlement_ts": "2026-09-10T16:44:23.693402Z",
+        "settlement_value_dollars": "1.0000",
+        "ticker": "KX30YMORTW-26SEP10-T6.71"
+      },
+      "open_strict_strikes": 13,
+      "prior_freddie": {
+        "evidence": "30-year fixed-rate mortgage (FRM) averaged 6.71%",
+        "issue_et": "2026-09-03T12:00:00-04:00",
+        "original_issuer": "Freddie Mac",
+        "publisher": "GlobeNewswire",
+        "rate_percent": "6.71",
+        "release_date": "2026-09-03",
+        "url": "https://www.globenewswire.com/news-release/2026/09/03/3356148/0/en/mortgage-rates-average-6-71.html"
+      },
+      "public_prints_strict_after_arrival_15s": [],
+      "stratum": "historical extension"
+    },
+    {
+      "arrival_bar": null,
+      "arrival_utc": "2026-09-16T14:01:00.000Z",
+      "day": "2026-09-17",
+      "decision_bar": null,
+      "decision_utc": "2026-09-16T14:00:00.000Z",
+      "event": "KX30YMORTW-26SEP17",
+      "first_release": {
+        "evidence": "30-year fixed-rate mortgage (FRM) averaged 6.95%",
+        "issue_et": "2026-09-17T12:00:00-04:00",
+        "original_issuer": "Freddie Mac",
+        "publisher": "GlobeNewswire",
+        "rate_percent": "6.95",
+        "release_date": "2026-09-17",
+        "url": "https://www.globenewswire.com/news-release/2026/09/17/3364253/0/en/mortgage-rates-average-6-95.html"
+      },
+      "listed": 21,
+      "market": {
+        "close_time": "2026-09-17T15:59:00Z",
+        "event_ticker": "KX30YMORTW-26SEP17",
+        "expiration_value": "6.95",
+        "fee_waiver_expiration_time": null,
+        "floor_strike": 6.76,
+        "open_time": "2026-09-10T22:40:00Z",
+        "rules_primary": "If the average U.S. 30-year fixed-rate mortgage rate for Sep 17, 2026 is above \n\n6.76%, then the market resolves to Yes.",
+        "rules_secondary": "The Underlying is the 30-Year Fixed-Rate Mortgage national average published by Freddie Mac in its Primary Mortgage Market Survey (PMMS) for Sep 17, 2026.\n\nFor a standard Thursday publication, the weekly measurement period runs from 12:00 a.m. ET on the preceding Thursday through 11:59 p.m. ET on Wednesday. The resulting national average is published Thursday at 12:00 p.m. ET. This market will use Freddie Mac's first published PMMS value for the specified week. Subsequent corrections or revisions made after expiration will not affect resolution.",
+        "settlement_ts": "2026-09-17T16:46:54.558449Z",
+        "settlement_value_dollars": "1.0000",
+        "ticker": "KX30YMORTW-26SEP17-T6.76"
+      },
+      "open_strict_strikes": 13,
+      "prior_freddie": {
+        "evidence": "30-year fixed-rate mortgage (FRM) averaged 6.76%",
+        "issue_et": "2026-09-10T12:00:00-04:00",
+        "original_issuer": "Freddie Mac",
+        "publisher": "GlobeNewswire",
+        "rate_percent": "6.76",
+        "release_date": "2026-09-10",
+        "url": "https://www.globenewswire.com/news-release/2026/09/10/3359803/0/en/mortgage-rates-average-6-76.html"
+      },
+      "public_prints_strict_after_arrival_15s": [],
+      "stratum": "historical extension"
+    },
+    {
+      "arrival_bar": null,
+      "arrival_utc": "2026-09-23T14:01:00.000Z",
+      "day": "2026-09-24",
+      "decision_bar": null,
+      "decision_utc": "2026-09-23T14:00:00.000Z",
+      "event": "KX30YMORTW-26SEP24",
+      "first_release": {
+        "evidence": "30-year fixed-rate mortgage (FRM) averaged 7.03%",
+        "issue_et": "2026-09-24T12:00:00-04:00",
+        "original_issuer": "Freddie Mac",
+        "publisher": "GlobeNewswire",
+        "rate_percent": "7.03",
+        "release_date": "2026-09-24",
+        "url": "https://www.globenewswire.com/news-release/2026/09/24/3368592/0/en/mortgage-rates-average-7-03.html"
+      },
+      "listed": 15,
+      "market": {
+        "close_time": "2026-09-24T15:59:00Z",
+        "event_ticker": "KX30YMORTW-26SEP24",
+        "expiration_value": "7.03",
+        "fee_waiver_expiration_time": null,
+        "floor_strike": 6.95,
+        "open_time": "2026-09-17T17:00:00Z",
+        "rules_primary": "If the average U.S. 30-year fixed-rate mortgage rate for Sep 24, 2026 is above \n\n6.95%, then the market resolves to Yes.",
+        "rules_secondary": "The Underlying is the 30-Year Fixed-Rate Mortgage national average published by Freddie Mac in its Primary Mortgage Market Survey (PMMS) for Sep 24, 2026.\n\nFor a standard Thursday publication, the weekly measurement period runs from 12:00 a.m. ET on the preceding Thursday through 11:59 p.m. ET on Wednesday. The resulting national average is published Thursday at 12:00 p.m. ET. This market will use Freddie Mac's first published PMMS value for the specified week. Subsequent corrections or revisions made after expiration will not affect resolution.",
+        "settlement_ts": "2026-09-24T16:44:28.099744Z",
+        "settlement_value_dollars": "1.0000",
+        "ticker": "KX30YMORTW-26SEP24-T6.95"
+      },
+      "open_strict_strikes": 15,
+      "prior_freddie": {
+        "evidence": "30-year fixed-rate mortgage (FRM) averaged 6.95%",
+        "issue_et": "2026-09-17T12:00:00-04:00",
+        "original_issuer": "Freddie Mac",
+        "publisher": "GlobeNewswire",
+        "rate_percent": "6.95",
+        "release_date": "2026-09-17",
+        "url": "https://www.globenewswire.com/news-release/2026/09/17/3364253/0/en/mortgage-rates-average-6-95.html"
+      },
+      "public_prints_strict_after_arrival_15s": [],
+      "stratum": "historical extension"
+    },
+    {
+      "arrival_bar": null,
+      "arrival_utc": "2026-09-30T14:01:00.000Z",
+      "day": "2026-10-01",
+      "decision_bar": null,
+      "decision_utc": "2026-09-30T14:00:00.000Z",
+      "event": "KX30YMORTW-26OCT01",
+      "first_release": {
+        "evidence": "30-year fixed-rate mortgage (FRM) averaged 7.28%",
+        "issue_et": "2026-10-01T12:00:00-04:00",
+        "original_issuer": "Freddie Mac",
+        "publisher": "GlobeNewswire",
+        "rate_percent": "7.28",
+        "release_date": "2026-10-01",
+        "url": "https://www.globenewswire.com/news-release/2026/10/01/3373202/0/en/mortgage-rates-average-7-28.html"
+      },
+      "listed": 29,
+      "market": {
+        "close_time": "2026-10-01T15:59:00Z",
+        "event_ticker": "KX30YMORTW-26OCT01",
+        "expiration_value": "7.28",
+        "fee_waiver_expiration_time": null,
+        "floor_strike": 7.03,
+        "open_time": "2026-09-24T17:00:00Z",
+        "rules_primary": "If the average U.S. 30-year fixed-rate mortgage rate for Oct 1, 2026 is above \n\n7.03%, then the market resolves to Yes.",
+        "rules_secondary": "The Underlying is the 30-Year Fixed-Rate Mortgage national average published by Freddie Mac in its Primary Mortgage Market Survey (PMMS) for Oct 1, 2026.\n\nFor a standard Thursday publication, the weekly measurement period runs from 12:00 a.m. ET on the preceding Thursday through 11:59 p.m. ET on Wednesday. The resulting national average is published Thursday at 12:00 p.m. ET. This market will use Freddie Mac's first published PMMS value for the specified week. Subsequent corrections or revisions made after expiration will not affect resolution.",
+        "settlement_ts": "2026-10-01T16:35:04.020388Z",
+        "settlement_value_dollars": "1.0000",
+        "ticker": "KX30YMORTW-26OCT01-T7.03"
+      },
+      "open_strict_strikes": 22,
+      "prior_freddie": {
+        "evidence": "30-year fixed-rate mortgage (FRM) averaged 7.03%",
+        "issue_et": "2026-09-24T12:00:00-04:00",
+        "original_issuer": "Freddie Mac",
+        "publisher": "GlobeNewswire",
+        "rate_percent": "7.03",
+        "release_date": "2026-09-24",
+        "url": "https://www.globenewswire.com/news-release/2026/09/24/3368592/0/en/mortgage-rates-average-7-03.html"
+      },
+      "public_prints_strict_after_arrival_15s": [],
+      "stratum": "historical extension"
+    },
+    {
+      "arrival_bar": null,
+      "arrival_utc": "2026-10-07T14:01:00.000Z",
+      "day": "2026-10-08",
+      "decision_bar": null,
+      "decision_utc": "2026-10-07T14:00:00.000Z",
+      "event": "KX30YMORTW-26OCT08",
+      "first_release": {
+        "evidence": "30-year fixed-rate mortgage (FRM) averaged 7.40%",
+        "issue_et": "2026-10-08T12:00:00-04:00",
+        "original_issuer": "Freddie Mac",
+        "publisher": "GlobeNewswire",
+        "rate_percent": "7.40",
+        "release_date": "2026-10-08",
+        "url": "https://www.globenewswire.com/news-release/2026/10/08/3377537/0/en/index.html"
+      },
+      "listed": 20,
+      "market": {
+        "close_time": "2026-10-08T15:59:00Z",
+        "event_ticker": "KX30YMORTW-26OCT08",
+        "expiration_value": "7.40",
+        "fee_waiver_expiration_time": null,
+        "floor_strike": 7.3,
+        "open_time": "2026-10-01T17:00:00Z",
+        "rules_primary": "If the average U.S. 30-year fixed-rate mortgage rate for Oct 8, 2026 is above \n\n7.30%, then the market resolves to Yes.",
+        "rules_secondary": "The Underlying is the 30-Year Fixed-Rate Mortgage national average published by Freddie Mac in its Primary Mortgage Market Survey (PMMS) for Oct 8, 2026.\n\nFor a standard Thursday publication, the weekly measurement period runs from 12:00 a.m. ET on the preceding Thursday through 11:59 p.m. ET on Wednesday. The resulting national average is published Thursday at 12:00 p.m. ET. This market will use Freddie Mac's first published PMMS value for the specified week. Subsequent corrections or revisions made after expiration will not affect resolution.",
+        "settlement_ts": "2026-10-08T16:42:58.645356Z",
+        "settlement_value_dollars": "1.0000",
+        "ticker": "KX30YMORTW-26OCT08-T7.30"
+      },
+      "open_strict_strikes": 20,
+      "prior_freddie": {
+        "evidence": "30-year fixed-rate mortgage (FRM) averaged 7.28%",
+        "issue_et": "2026-10-01T12:00:00-04:00",
+        "original_issuer": "Freddie Mac",
+        "publisher": "GlobeNewswire",
+        "rate_percent": "7.28",
+        "release_date": "2026-10-01",
+        "url": "https://www.globenewswire.com/news-release/2026/10/01/3373202/0/en/mortgage-rates-average-7-28.html"
+      },
+      "public_prints_strict_after_arrival_15s": [],
+      "stratum": "historical extension"
+    },
+    {
+      "arrival_bar": {
+        "end_period_ts": 1791986460,
+        "open_interest_fp": "870.80",
+        "price": {
+          "previous_dollars": "0.2500"
+        },
+        "volume_fp": "0.00",
+        "yes_ask": {
+          "close_dollars": "0.2800",
+          "high_dollars": "0.2800",
+          "low_dollars": "0.2800",
+          "open_dollars": "0.2800"
+        },
+        "yes_bid": {
+          "close_dollars": "0.1300",
+          "high_dollars": "0.1500",
+          "low_dollars": "0.1300",
+          "open_dollars": "0.1500"
+        }
+      },
+      "arrival_utc": "2026-10-14T14:01:00.000Z",
+      "day": "2026-10-15",
+      "decision_bar": {
+        "end_period_ts": 1791986400,
+        "open_interest_fp": "870.80",
+        "price": {
+          "previous_dollars": "0.2500"
+        },
+        "volume_fp": "0.00",
+        "yes_ask": {
+          "close_dollars": "0.2800",
+          "high_dollars": "0.2800",
+          "low_dollars": "0.2800",
+          "open_dollars": "0.2800"
+        },
+        "yes_bid": {
+          "close_dollars": "0.1500",
+          "high_dollars": "0.1500",
+          "low_dollars": "0.1300",
+          "open_dollars": "0.1300"
+        }
+      },
+      "decision_utc": "2026-10-14T14:00:00.000Z",
+      "event": "KX30YMORTW-26OCT15",
+      "first_release": {
+        "evidence": "30-year fixed-rate mortgage (FRM) averaged 7.40%",
+        "issue_et": "2026-10-15T12:00:00-04:00",
+        "original_issuer": "Freddie Mac",
+        "publisher": "GlobeNewswire",
+        "rate_percent": "7.40",
+        "release_date": "2026-10-15",
+        "url": "https://www.globenewswire.com/news-release/2026/10/15/3381991/0/en/mortgage-rates-hold-steady-at-7-40.html"
+      },
+      "listed": 20,
+      "market": {
+        "close_time": "2026-10-15T15:59:00Z",
+        "event_ticker": "KX30YMORTW-26OCT15",
+        "expiration_value": "7.40",
+        "fee_waiver_expiration_time": null,
+        "floor_strike": 7.4,
+        "open_time": "2026-10-08T16:50:00Z",
+        "rules_primary": "If the average U.S. 30-year fixed-rate mortgage rate for Oct 15, 2026 is above \n\n7.40%, then the market resolves to Yes.",
+        "rules_secondary": "The Underlying is the 30-Year Fixed-Rate Mortgage national average published by Freddie Mac in its Primary Mortgage Market Survey (PMMS) for Oct 15, 2026.\n\nFor a standard Thursday publication, the weekly measurement period runs from 12:00 a.m. ET on the preceding Thursday through 11:59 p.m. ET on Wednesday. The resulting national average is published Thursday at 12:00 p.m. ET. This market will use Freddie Mac's first published PMMS value for the specified week. Subsequent corrections or revisions made after expiration will not affect resolution.",
+        "settlement_ts": "2026-10-15T16:37:11.780594Z",
+        "settlement_value_dollars": "0.0000",
+        "ticker": "KX30YMORTW-26OCT15-T7.40"
+      },
+      "open_strict_strikes": 19,
+      "prior_freddie": {
+        "evidence": "30-year fixed-rate mortgage (FRM) averaged 7.40%",
+        "issue_et": "2026-10-08T12:00:00-04:00",
+        "original_issuer": "Freddie Mac",
+        "publisher": "GlobeNewswire",
+        "rate_percent": "7.40",
+        "release_date": "2026-10-08",
+        "url": "https://www.globenewswire.com/news-release/2026/10/08/3377537/0/en/index.html"
+      },
+      "public_prints_strict_after_arrival_15s": [],
+      "stratum": "historical extension"
+    },
+    {
+      "arrival_bar": null,
+      "arrival_utc": "2026-10-21T14:01:00.000Z",
+      "day": "2026-10-22",
+      "decision_bar": null,
+      "decision_utc": "2026-10-21T14:00:00.000Z",
+      "event": "KX30YMORTW-26OCT22",
+      "first_release": {
+        "evidence": "30-year fixed-rate mortgage (FRM) averaged 7.32%",
+        "issue_et": "2026-10-22T12:00:00-04:00",
+        "original_issuer": "Freddie Mac",
+        "publisher": "GlobeNewswire",
+        "rate_percent": "7.32",
+        "release_date": "2026-10-22",
+        "url": "https://www.globenewswire.com/news-release/2026/10/22/3386709/0/en/mortgage-rates-decrease-to-7-32.html"
+      },
+      "listed": 26,
+      "market": {
+        "close_time": "2026-10-22T15:59:00Z",
+        "event_ticker": "KX30YMORTW-26OCT22",
+        "expiration_value": "7.32",
+        "fee_waiver_expiration_time": null,
+        "floor_strike": 7.4,
+        "open_time": "2026-10-15T17:00:00Z",
+        "rules_primary": "If the average U.S. 30-year fixed-rate mortgage rate for Oct 22, 2026 is above \n\n7.40%, then the market resolves to Yes.",
+        "rules_secondary": "The Underlying is the 30-Year Fixed-Rate Mortgage national average published by Freddie Mac in its Primary Mortgage Market Survey (PMMS) for Oct 22, 2026.\n\nFor a standard Thursday publication, the weekly measurement period runs from 12:00 a.m. ET on the preceding Thursday through 11:59 p.m. ET on Wednesday. The resulting national average is published Thursday at 12:00 p.m. ET. This market will use Freddie Mac's first published PMMS value for the specified week. Subsequent corrections or revisions made after expiration will not affect resolution.",
+        "settlement_ts": "2026-10-22T16:39:40.038261Z",
+        "settlement_value_dollars": "0.0000",
+        "ticker": "KX30YMORTW-26OCT22-T7.40"
+      },
+      "open_strict_strikes": 26,
+      "prior_freddie": {
+        "evidence": "30-year fixed-rate mortgage (FRM) averaged 7.40%",
+        "issue_et": "2026-10-15T12:00:00-04:00",
+        "original_issuer": "Freddie Mac",
+        "publisher": "GlobeNewswire",
+        "rate_percent": "7.40",
+        "release_date": "2026-10-15",
+        "url": "https://www.globenewswire.com/news-release/2026/10/15/3381991/0/en/mortgage-rates-hold-steady-at-7-40.html"
+      },
+      "public_prints_strict_after_arrival_15s": [],
+      "stratum": "historical extension"
+    },
+    {
+      "arrival_bar": null,
+      "arrival_utc": "2026-10-28T14:01:00.000Z",
+      "day": "2026-10-29",
+      "decision_bar": null,
+      "decision_utc": "2026-10-28T14:00:00.000Z",
+      "event": "KX30YMORTW-26OCT29",
+      "first_release": {
+        "evidence": "30-year fixed-rate mortgage (FRM) averaged 7.24%",
+        "issue_et": "2026-10-29T12:00:00-04:00",
+        "original_issuer": "Freddie Mac",
+        "publisher": "GlobeNewswire",
+        "rate_percent": "7.24",
+        "release_date": "2026-10-29",
+        "url": "https://www.globenewswire.com/news-release/2026/10/29/3391637/0/en/Mortgage-Rates-Decline-Further-to-7-24.html"
+      },
+      "listed": 20,
+      "market": {
+        "close_time": "2026-10-29T15:59:00Z",
+        "event_ticker": "KX30YMORTW-26OCT29",
+        "expiration_value": "7.24",
+        "fee_waiver_expiration_time": null,
+        "floor_strike": 7.32,
+        "open_time": "2026-10-22T16:30:00Z",
+        "rules_primary": "If the average U.S. 30-year fixed-rate mortgage rate for Oct 29, 2026 is above \n\n7.32%, then the market resolves to Yes.",
+        "rules_secondary": "The Underlying is the 30-Year Fixed-Rate Mortgage national average published by Freddie Mac in its Primary Mortgage Market Survey (PMMS) for Oct 29, 2026.\n\nFor a standard Thursday publication, the weekly measurement period runs from 12:00 a.m. ET on the preceding Thursday through 11:59 p.m. ET on Wednesday. The resulting national average is published Thursday at 12:00 p.m. ET. This market will use Freddie Mac's first published PMMS value for the specified week. Subsequent corrections or revisions made after expiration will not affect resolution.",
+        "settlement_ts": "2026-10-29T16:35:28.547485Z",
+        "settlement_value_dollars": "0.0000",
+        "ticker": "KX30YMORTW-26OCT29-T7.32"
+      },
+      "open_strict_strikes": 20,
+      "prior_freddie": {
+        "evidence": "30-year fixed-rate mortgage (FRM) averaged 7.32%",
+        "issue_et": "2026-10-22T12:00:00-04:00",
+        "original_issuer": "Freddie Mac",
+        "publisher": "GlobeNewswire",
+        "rate_percent": "7.32",
+        "release_date": "2026-10-22",
+        "url": "https://www.globenewswire.com/news-release/2026/10/22/3386709/0/en/mortgage-rates-decrease-to-7-32.html"
+      },
+      "public_prints_strict_after_arrival_15s": [],
+      "stratum": "historical extension"
+    },
+    {
+      "arrival_bar": null,
+      "arrival_utc": "2026-11-04T15:01:00.000Z",
+      "day": "2026-11-05",
+      "decision_bar": null,
+      "decision_utc": "2026-11-04T15:00:00.000Z",
+      "event": "KX30YMORTW-26NOV05",
+      "first_release": {
+        "evidence": "30-year fixed-rate mortgage (FRM) averaged 7.18%",
+        "issue_et": "2026-11-05T12:00:00-05:00",
+        "original_issuer": "Freddie Mac",
+        "publisher": "GlobeNewswire",
+        "rate_percent": "7.18",
+        "release_date": "2026-11-05",
+        "url": "https://www.globenewswire.com/news-release/2026/11/05/3396882/0/en/mortgage-rates-decline-for-third-consecutive-week-to-7-18.html"
+      },
+      "listed": 21,
+      "market": {
+        "close_time": "2026-11-05T16:59:00Z",
+        "event_ticker": "KX30YMORTW-26NOV05",
+        "expiration_value": "7.18%",
+        "fee_waiver_expiration_time": null,
+        "floor_strike": 7.24,
+        "open_time": "2026-10-29T17:00:00Z",
+        "rules_primary": "If the average U.S. 30-year fixed-rate mortgage rate for Nov 5, 2026 is above \n\n7.24%, then the market resolves to Yes.",
+        "rules_secondary": "The Underlying is the 30-Year Fixed-Rate Mortgage national average published by Freddie Mac in its Primary Mortgage Market Survey (PMMS) for Nov 5, 2026.\n\nFor a standard Thursday publication, the weekly measurement period runs from 12:00 a.m. ET on the preceding Thursday through 11:59 p.m. ET on Wednesday. The resulting national average is published Thursday at 12:00 p.m. ET. This market will use Freddie Mac's first published PMMS value for the specified week. Subsequent corrections or revisions made after expiration will not affect resolution.",
+        "settlement_ts": "2026-11-05T17:42:47.05402Z",
+        "settlement_value_dollars": "0.0000",
+        "ticker": "KX30YMORTW-26NOV05-T7.24"
+      },
+      "open_strict_strikes": 21,
+      "prior_freddie": {
+        "evidence": "30-year fixed-rate mortgage (FRM) averaged 7.24%",
+        "issue_et": "2026-10-29T12:00:00-04:00",
+        "original_issuer": "Freddie Mac",
+        "publisher": "GlobeNewswire",
+        "rate_percent": "7.24",
+        "release_date": "2026-10-29",
+        "url": "https://www.globenewswire.com/news-release/2026/10/29/3391637/0/en/Mortgage-Rates-Decline-Further-to-7-24.html"
+      },
+      "public_prints_strict_after_arrival_15s": [],
+      "stratum": "previously inspected"
+    },
+    {
+      "arrival_bar": null,
+      "arrival_utc": "2026-11-11T15:01:00.000Z",
+      "day": "2026-11-12",
+      "decision_bar": {
+        "end_period_ts": 1794409200,
+        "open_interest_fp": "514.10",
+        "price": {
+          "previous_dollars": "0.0200"
+        },
+        "volume_fp": "0.00",
+        "yes_ask": {
+          "close_dollars": "0.0500",
+          "high_dollars": "0.0500",
+          "low_dollars": "0.0500",
+          "open_dollars": "0.0500"
+        },
+        "yes_bid": {
+          "close_dollars": "0.0200",
+          "high_dollars": "0.0200",
+          "low_dollars": "0.0200",
+          "open_dollars": "0.0200"
+        }
+      },
+      "decision_utc": "2026-11-11T15:00:00.000Z",
+      "event": "KX30YMORTW-26NOV12",
+      "first_release": {
+        "evidence": "30-year fixed-rate mortgage (FRM) averaged 7.11%",
+        "issue_et": "2026-11-12T12:00:00-05:00",
+        "original_issuer": "Freddie Mac",
+        "publisher": "GlobeNewswire",
+        "rate_percent": "7.11",
+        "release_date": "2026-11-12",
+        "url": "https://www.globenewswire.com/news-release/2026/11/12/3402013/0/en/Mortgage-Rates-Decline-for-Fourth-Consecutive-Week-to-7-11.html"
+      },
+      "listed": 20,
+      "market": {
+        "close_time": "2026-11-12T16:59:00Z",
+        "event_ticker": "KX30YMORTW-26NOV12",
+        "expiration_value": "7.11",
+        "fee_waiver_expiration_time": null,
+        "floor_strike": 7.18,
+        "open_time": "2026-11-05T18:00:00Z",
+        "rules_primary": "If the average U.S. 30-year fixed-rate mortgage rate for Nov 12, 2026 is above \n\n7.18%, then the market resolves to Yes.",
+        "rules_secondary": "The Underlying is the 30-Year Fixed-Rate Mortgage national average published by Freddie Mac in its Primary Mortgage Market Survey (PMMS) for Nov 12, 2026.\n\nFor a standard Thursday publication, the weekly measurement period runs from 12:00 a.m. ET on the preceding Thursday through 11:59 p.m. ET on Wednesday. The resulting national average is published Thursday at 12:00 p.m. ET. This market will use Freddie Mac's first published PMMS value for the specified week. Subsequent corrections or revisions made after expiration will not affect resolution.",
+        "settlement_ts": "2026-11-12T17:52:39.617788Z",
+        "settlement_value_dollars": "0.0000",
+        "ticker": "KX30YMORTW-26NOV12-T7.18"
+      },
+      "open_strict_strikes": 20,
+      "prior_freddie": {
+        "evidence": "30-year fixed-rate mortgage (FRM) averaged 7.18%",
+        "issue_et": "2026-11-05T12:00:00-05:00",
+        "original_issuer": "Freddie Mac",
+        "publisher": "GlobeNewswire",
+        "rate_percent": "7.18",
+        "release_date": "2026-11-05",
+        "url": "https://www.globenewswire.com/news-release/2026/11/05/3396882/0/en/mortgage-rates-decline-for-third-consecutive-week-to-7-18.html"
+      },
+      "public_prints_strict_after_arrival_15s": [],
+      "stratum": "previously inspected"
+    },
+    {
+      "arrival_bar": {
+        "end_period_ts": 1795014060,
+        "open_interest_fp": "1899.00",
+        "price": {
+          "previous_dollars": "0.9900"
+        },
+        "volume_fp": "0.00",
+        "yes_ask": {
+          "close_dollars": "0.9900",
+          "high_dollars": "0.9900",
+          "low_dollars": "0.9900",
+          "open_dollars": "0.9900"
+        },
+        "yes_bid": {
+          "close_dollars": "0.9800",
+          "high_dollars": "0.9800",
+          "low_dollars": "0.9800",
+          "open_dollars": "0.9800"
+        }
+      },
+      "arrival_utc": "2026-11-18T15:01:00.000Z",
+      "day": "2026-11-19",
+      "decision_bar": {
+        "end_period_ts": 1795014000,
+        "open_interest_fp": "1899.00",
+        "price": {
+          "previous_dollars": "0.9900"
+        },
+        "volume_fp": "0.00",
+        "yes_ask": {
+          "close_dollars": "0.9900",
+          "high_dollars": "1.0000",
+          "low_dollars": "0.9900",
+          "open_dollars": "0.9900"
+        },
+        "yes_bid": {
+          "close_dollars": "0.9800",
+          "high_dollars": "0.9800",
+          "low_dollars": "0.9800",
+          "open_dollars": "0.9800"
+        }
+      },
+      "decision_utc": "2026-11-18T15:00:00.000Z",
+      "event": "KX30YMORTW-26NOV19",
+      "first_release": {
+        "evidence": "30-year fixed-rate mortgage (FRM) averaged 7.28%",
+        "issue_et": "2026-11-19T12:00:00-05:00",
+        "original_issuer": "Freddie Mac",
+        "publisher": "GlobeNewswire",
+        "rate_percent": "7.28",
+        "release_date": "2026-11-19",
+        "url": "https://www.globenewswire.com/news-release/2026/11/19/3406994/0/en/mortgage-rates-average-7-28.html"
+      },
+      "listed": 35,
+      "market": {
+        "close_time": "2026-11-19T16:59:00Z",
+        "event_ticker": "KX30YMORTW-26NOV19",
+        "expiration_value": "7.28",
+        "fee_waiver_expiration_time": null,
+        "floor_strike": 7.11,
+        "open_time": "2026-11-12T22:00:00Z",
+        "rules_primary": "If the average U.S. 30-year fixed-rate mortgage rate for Nov 19, 2026 is above 7.11%, then the market resolves to Yes.",
+        "rules_secondary": "The Underlying is the 30-Year Fixed-Rate Mortgage national average published by Freddie Mac in its Primary Mortgage Market Survey (PMMS) for Nov 19, 2026.\n\nFor a standard Thursday publication, the weekly measurement period runs from 12:00 a.m. ET on the preceding Thursday through 11:59 p.m. ET on Wednesday. The resulting national average is published Thursday at 12:00 p.m. ET. This market will use Freddie Mac's first published PMMS value for the specified week. Subsequent corrections or revisions made after expiration will not affect resolution.",
+        "settlement_ts": "2026-11-19T17:46:49.10281Z",
+        "settlement_value_dollars": "1.0000",
+        "ticker": "KX30YMORTW-26NOV19-T7.11"
+      },
+      "open_strict_strikes": 35,
+      "prior_freddie": {
+        "evidence": "30-year fixed-rate mortgage (FRM) averaged 7.11%",
+        "issue_et": "2026-11-12T12:00:00-05:00",
+        "original_issuer": "Freddie Mac",
+        "publisher": "GlobeNewswire",
+        "rate_percent": "7.11",
+        "release_date": "2026-11-12",
+        "url": "https://www.globenewswire.com/news-release/2026/11/12/3402013/0/en/Mortgage-Rates-Decline-for-Fourth-Consecutive-Week-to-7-11.html"
+      },
+      "public_prints_strict_after_arrival_15s": [],
+      "stratum": "previously inspected"
+    },
+    {
+      "arrival_bar": {
+        "end_period_ts": 1796223660,
+        "open_interest_fp": "64.16",
+        "price": {
+          "previous_dollars": "0.1500"
+        },
+        "volume_fp": "0.00",
+        "yes_ask": {
+          "close_dollars": "0.6100",
+          "high_dollars": "0.6200",
+          "low_dollars": "0.6100",
+          "open_dollars": "0.6100"
+        },
+        "yes_bid": {
+          "close_dollars": "0.2000",
+          "high_dollars": "0.2000",
+          "low_dollars": "0.2000",
+          "open_dollars": "0.2000"
+        }
+      },
+      "arrival_utc": "2026-12-02T15:01:00.000Z",
+      "day": "2026-12-03",
+      "decision_bar": {
+        "end_period_ts": 1796223600,
+        "open_interest_fp": "64.16",
+        "price": {
+          "previous_dollars": "0.1500"
+        },
+        "volume_fp": "0.00",
+        "yes_ask": {
+          "close_dollars": "0.6100",
+          "high_dollars": "0.6300",
+          "low_dollars": "0.6100",
+          "open_dollars": "0.6300"
+        },
+        "yes_bid": {
+          "close_dollars": "0.2000",
+          "high_dollars": "0.2000",
+          "low_dollars": "0.2000",
+          "open_dollars": "0.2000"
+        }
+      },
+      "decision_utc": "2026-12-02T15:00:00.000Z",
+      "event": "KX30YMORTW-26DEC03",
+      "first_release": {
+        "evidence": "30-year fixed-rate mortgage (FRM) averaged 7.21%",
+        "issue_et": "2026-12-03T12:00:00-05:00",
+        "original_issuer": "Freddie Mac",
+        "publisher": "GlobeNewswire",
+        "rate_percent": "7.21",
+        "release_date": "2026-12-03",
+        "url": "https://www.globenewswire.com/news-release/2026/12/03/3415130/0/en/mortgage-rates-hold-steady-at-7-21.html"
+      },
+      "listed": 20,
+      "market": {
+        "close_time": "2026-12-03T16:59:00Z",
+        "event_ticker": "KX30YMORTW-26DEC03",
+        "expiration_value": "7.21",
+        "fee_waiver_expiration_time": null,
+        "floor_strike": 7.21,
+        "open_time": "2026-11-25T20:30:00Z",
+        "rules_primary": "If the average U.S. 30-year fixed-rate mortgage rate for Dec 3, 2026 is above 7.21%, then the market resolves to Yes.",
+        "rules_secondary": "The Underlying is the 30-Year Fixed-Rate Mortgage national average published by Freddie Mac in its Primary Mortgage Market Survey (PMMS) for Dec 3, 2026.\n\nFor a standard Thursday publication, the weekly measurement period runs from 12:00 a.m. ET on the preceding Thursday through 11:59 p.m. ET on Wednesday. The resulting national average is published Thursday at 12:00 p.m. ET. This market will use Freddie Mac's first published PMMS value for the specified week. Subsequent corrections or revisions made after expiration will not affect resolution.",
+        "settlement_ts": "2026-12-03T17:34:39.017052Z",
+        "settlement_value_dollars": "0.0000",
+        "ticker": "KX30YMORTW-26DEC03-T7.21"
+      },
+      "open_strict_strikes": 20,
+      "prior_freddie": {
+        "evidence": "30-year fixed-rate mortgage (FRM) averaged 7.21%",
+        "issue_et": "2026-11-25T12:00:00-05:00",
+        "original_issuer": "Freddie Mac",
+        "publisher": "GlobeNewswire",
+        "rate_percent": "7.21",
+        "release_date": "2026-11-25",
+        "url": "https://www.globenewswire.com/news-release/2026/11/25/3410486/0/en/mortgage-rates-dip-to-7-21.html"
+      },
+      "public_prints_strict_after_arrival_15s": [],
+      "stratum": "previously inspected"
+    }
+  ],
+  "runtime_cutoff": {
+    "market_positions_last_updated_ts": "2026-10-09T00:00:00Z",
+    "market_settled_ts": "2026-10-09T00:00:00Z",
+    "orders_updated_ts": "2026-11-24T00:00:00Z",
+    "trades_created_ts": "2026-10-09T00:00:00Z"
+  }
+}

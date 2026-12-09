@@ -1,0 +1,214 @@
+{
+  "all": {
+    "all_terms": {
+      "dates": 8,
+      "dual": 317,
+      "dual_net": 995,
+      "events": 28,
+      "negative": 38,
+      "net": -90,
+      "positive": 268,
+      "single": 39,
+      "single_gains": 3,
+      "single_losses": 1088,
+      "single_net": -1085,
+      "terms": 356,
+      "total_cost": 31890,
+      "zero": 50
+    },
+    "model": {
+      "brier_model": 0.10571599314510143,
+      "brier_null": 0.10600220757787111,
+      "constant_retained": 138,
+      "date_resamples_total": 6435,
+      "descriptive_constant_net_improvement_per_event": 2.5,
+      "discarded_mass": 0.00010645389556884766,
+      "model_retained": 137,
+      "ood_brier_gain": {
+        "estimate": 0.000286214432769709,
+        "simultaneous_interval": [
+          -0.006113694442139911,
+          0.0018204777443918915
+        ]
+      },
+      "ood_net_improvement_per_event": {
+        "estimate": 2.357142857142857,
+        "simultaneous_interval": [
+          -8.764705882352942,
+          14.378378378378379
+        ]
+      },
+      "retained_resample_count": 6378
+    },
+    "noncrossing": {
+      "dates": 8,
+      "dual": 267,
+      "dual_net": 995,
+      "events": 28,
+      "negative": 35,
+      "net": -58,
+      "positive": 268,
+      "single": 36,
+      "single_gains": 3,
+      "single_losses": 1056,
+      "single_net": -1053,
+      "terms": 303,
+      "total_cost": 26858,
+      "zero": 0
+    },
+    "self_crossing": {
+      "dates": 8,
+      "dual": 50,
+      "dual_net": 0,
+      "events": 21,
+      "negative": 3,
+      "net": -32,
+      "positive": 0,
+      "single": 3,
+      "single_gains": 0,
+      "single_losses": 32,
+      "single_net": -32,
+      "terms": 53,
+      "total_cost": 5032,
+      "zero": 50
+    },
+    "timing": {
+      "adverse_first_side": {
+        "no": 26,
+        "yes": 12
+      },
+      "dual_first_side": {
+        "no": 184,
+        "yes": 133
+      },
+      "dual_gaps_under_2s": 0,
+      "first_side": {
+        "no": 211,
+        "yes": 145
+      },
+      "max_gap_seconds": 162483.131922,
+      "median_gap_seconds": 43487.71766,
+      "min_gap_seconds": 23.636004,
+      "profitable_single": [
+        {
+          "net": 3,
+          "side": "no",
+          "ticker": "KXNVDAMENTION-26DEC01-OPEN"
+        }
+      ]
+    }
+  },
+  "asof": "2026-12-07T23:46:17Z",
+  "dates": [
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
+  ],
+  "excluded_new_events": true,
+  "first_five": {
+    "all_terms": {
+      "dates": 8,
+      "dual": 108,
+      "dual_net": 409,
+      "events": 27,
+      "negative": 14,
+      "net": -137,
+      "positive": 100,
+      "single": 14,
+      "single_gains": 0,
+      "single_losses": 546,
+      "single_net": -546,
+      "terms": 122,
+      "total_cost": 10937,
+      "zero": 8
+    },
+    "model": {
+      "brier_model": 0.11180680722876701,
+      "brier_null": 0.10906853558499731,
+      "constant_retained": 36,
+      "date_resamples_total": 6435,
+      "descriptive_constant_net_improvement_per_event": -1.7407407407407407,
+      "discarded_mass": 0.0022701025009155273,
+      "model_retained": 23,
+      "ood_brier_gain": {
+        "estimate": -0.0027382716437697077,
+        "simultaneous_interval": [
+          -0.04934180285259679,
+          0.0118875523106805
+        ]
+      },
+      "ood_net_improvement_per_event": {
+        "estimate": -1.7037037037037037,
+        "simultaneous_interval": [
+          -6.277777777777778,
+          11.731707317073171
+        ]
+      },
+      "retained_resample_count": 6210
+    },
+    "noncrossing": {
+      "dates": 8,
+      "dual": 100,
+      "dual_net": 409,
+      "events": 27,
+      "negative": 14,
+      "net": -137,
+      "positive": 100,
+      "single": 14,
+      "single_gains": 0,
+      "single_losses": 546,
+      "single_net": -546,
+      "terms": 114,
+      "total_cost": 10137,
+      "zero": 0
+    },
+    "self_crossing": {
+      "dates": 5,
+      "dual": 8,
+      "dual_net": 0,
+      "events": 6,
+      "negative": 0,
+      "net": 0,
+      "positive": 0,
+      "single": 0,
+      "single_gains": 0,
+      "single_losses": 0,
+      "single_net": 0,
+      "terms": 8,
+      "total_cost": 800,
+      "zero": 8
+    },
+    "timing": {
+      "adverse_first_side": {
+        "no": 7,
+        "yes": 7
+      },
+      "dual_first_side": {
+        "no": 62,
+        "yes": 46
+      },
+      "dual_gaps_under_2s": 0,
+      "first_side": {
+        "no": 69,
+        "yes": 53
+      },
+      "max_gap_seconds": 159208.274605,
+      "median_gap_seconds": 45995.5246545,
+      "min_gap_seconds": 154.091054,
+      "profitable_single": []
+    }
+  },
+  "max_event_day_included": "2026-12-03",
+  "protocol_sha256": "d14c3ef00af3a7e0cf68840aa98ecaac81b79dd3636c5e44c65e8d6f14013769",
+  "source": "mentions-accounting-169e1c8d.tar.gz",
+  "source_bundle_sha256": "56cee13057a31dcc5fca915490c302c8f2bda00d4d668c5b9bcddf4367b88bab",
+  "source_sha256": {
+    "order-ledger.csv": "260e404149271e6de2d4de2c61dc54168c9cccf75c371c4525383da0ee87e9c5",
+    "orders.json.gz": "2a29a5d794707b0726287373ab876105c66f4bad5df0053d9cec520e5d7688a1"
+  }
+}

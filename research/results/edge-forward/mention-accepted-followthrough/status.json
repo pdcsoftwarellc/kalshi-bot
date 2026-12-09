@@ -1,0 +1,35 @@
+{
+  "account_states": {
+    "executed": 11,
+    "resting": 11
+  },
+  "as_of": "2026-12-08T20:18:37.024128+00:00",
+  "completed_events": 0,
+  "completed_postable_terms": 0,
+  "completed_terms": 0,
+  "crossing_terms": 2,
+  "cumulative_public_gets": 0,
+  "deadline_utc": "2026-12-23T00:00:00+00:00",
+  "last_public_gets": 0,
+  "missing_terms": 0,
+  "net_cents_per_complete_event": null,
+  "open_partials": 0,
+  "pair_net_cents": null,
+  "per_term_states": {
+    "pending_local_or_public_grade": 22
+  },
+  "physically_postable_pair_net_cents": null,
+  "postable_target_terms": 20,
+  "real_NO_quantity_observed": "11.0",
+  "registered_sha256": "8892cc15a658de4a7ef04b4917588e998a5330e7485e98bdf517c88edc219288",
+  "rejected_or_cancelled": 0,
+  "report_path": "/Users/hyperionpett/code/kalshi-bot/research/results/edge-forward/mention-accepted-followthrough/report.md",
+  "source_read_error": null,
+  "state": "collecting",
+  "target_events": 5,
+  "target_terms": 22,
+  "terminal_marker": null,
+  "terminal_report": null,
+  "ungraded_terms": 22,
+  "working_terms": 22
+}

@@ -1,0 +1,121 @@
+{
+  "book_checks": [
+    {
+      "best_yes_ask_cents": null,
+      "best_yes_bid_cents": "99.0000",
+      "displayed_yes_ask_size": "0",
+      "received_utc": "2026-12-08T01:53:16.111Z"
+    },
+    {
+      "best_yes_ask_cents": null,
+      "best_yes_bid_cents": "99.0000",
+      "displayed_yes_ask_size": "0",
+      "received_utc": "2026-12-08T01:54:18.397Z"
+    },
+    {
+      "best_yes_ask_cents": null,
+      "best_yes_bid_cents": "99.0000",
+      "displayed_yes_ask_size": "0",
+      "received_utc": "2026-12-08T02:20:05.514Z"
+    }
+  ],
+  "candidate_fee_cents": 0,
+  "candidate_fills": 0,
+  "candidate_pnl_cents": 0,
+  "cash_control_pnl_cents": 0,
+  "exchange": {
+    "close_utc": "2026-12-08T05:55:00Z",
+    "cutoff_request": 3,
+    "expiration_value": "55133.08",
+    "market_cutoff": "2026-10-09T00:00:00Z",
+    "payout_cents": "100.0000",
+    "receipt": {
+      "age": null,
+      "body_hash": "a4b30395eaf9d496b770717d03ceb222b5bdda4a08bfd5960b2809ba0eb19b37",
+      "id": 4,
+      "last_modified": null,
+      "received": 1796758399.2803252,
+      "sent": 1796758399.208169,
+      "server_date": "Tue, 08 Dec 2026 19:33:19 GMT",
+      "status": 200
+    },
+    "result": "yes",
+    "settled_utc": "2026-12-08T14:30:59.011756Z",
+    "ticker": "KXTXERCOTPEAKD-26DEC08-T54000"
+  },
+  "first_official_document": "1308006579",
+  "first_official_published": "2026-12-08T05:50:00-06:00",
+  "later_preliminary": {
+    "changed_hours": 0,
+    "largest_downward_revision_mw": "0",
+    "largest_upr_revision_mw": "0",
+    "matched_window_final_peak_mw": "55100.87",
+    "official_minus_preliminary_mw": {
+      "0100": "0.00",
+      "0200": "0.00",
+      "0300": "0.00",
+      "0400": "0.00",
+      "0500": "0.00",
+      "0600": "0.00",
+      "0700": "0.00",
+      "0800": "0.00",
+      "0900": "0.00",
+      "1000": "0.00",
+      "1100": "0.00",
+      "1200": "0.00",
+      "1300": "0.00",
+      "1400": "0.00",
+      "1500": "0.00",
+      "1600": "0.00",
+      "1700": "0.00",
+      "1800": "0.00",
+      "1900": "0.00",
+      "2000": "0.00"
+    },
+    "paired_hours": 20,
+    "preliminary_peak_mw": "55100.87",
+    "received_utc": "2026-12-08T02:20:05.352Z",
+    "source_clock": "2026-12-07T20:20:00-06:00"
+  },
+  "official_minus_early_peak_mw": "401.15",
+  "official_minus_later_peak_mw": "32.21",
+  "official_peak_hours": [
+    "2100"
+  ],
+  "official_peak_mw": "55133.08",
+  "older_preliminary": {
+    "changed_hours": 0,
+    "largest_downward_revision_mw": "0",
+    "largest_upr_revision_mw": "0",
+    "matched_window_final_peak_mw": "54731.93",
+    "official_minus_preliminary_mw": {
+      "0100": "0.00",
+      "0200": "0.00",
+      "0300": "0.00",
+      "0400": "0.00",
+      "0500": "0.00",
+      "0600": "0.00",
+      "0700": "0.00",
+      "0800": "0.00",
+      "0900": "0.00",
+      "1000": "0.00",
+      "1100": "0.00",
+      "1200": "0.00",
+      "1300": "0.00",
+      "1400": "0.00",
+      "1500": "0.00",
+      "1600": "0.00",
+      "1700": "0.00",
+      "1800": "0.00",
+      "1900": "0.00"
+    },
+    "paired_hours": 19,
+    "preliminary_peak_mw": "54731.93",
+    "received_utc": "2026-12-08T01:53:16.190Z",
+    "source_clock": "2026-12-07T19:20:00-06:00"
+  },
+  "operating_day": "2026-12-07",
+  "paired_improvement_cents": 0,
+  "part_of_new_30_day_cohort": false,
+  "ticker": "KXTXERCOTPEAKD-26DEC08-T54000"
+}

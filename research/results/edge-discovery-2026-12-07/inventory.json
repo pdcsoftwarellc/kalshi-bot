@@ -1,0 +1,4523 @@
+{
+  "actual_points_orders": 0,
+  "asof_utc": "2026-12-07T23:46:17Z",
+  "benchmark": {
+    "cents_per_signal": 4.052631578947368,
+    "ci95": [
+      -22.98064579836082,
+      43.04291287386215
+    ],
+    "days": 14,
+    "events": 38,
+    "fill_pct": 31.57894736842105,
+    "fills": 12,
+    "lift": 18.20330969267139,
+    "net_cents": 154.0,
+    "paid_cents": 846.0,
+    "signals": 38,
+    "wins": 10,
+    "without_best": 15.236875800256078,
+    "worse": 16.550116550116556
+  },
+  "benchmark_rows": [
+    [
+      "KXNCAAWBGAME-26NOV19JMUUVA",
+      "2026-11-19",
+      68.99999999999999,
+      100.0
+    ],
+    [
+      "KXNCAAWBGAME-26NOV19LINWUIC",
+      "2026-11-19",
+      0,
+      0
+    ],
+    [
+      "KXNCAAWBGAME-26NOV20RIDWAG",
+      "2026-11-20",
+      0,
+      0
+    ],
+    [
+      "KXNCAAWBGAME-26NOV20STANWASH",
+      "2026-11-20",
+      0,
+      0
+    ],
+    [
+      "KXNCAAWBGAME-26NOV20IDSTLMU",
+      "2026-11-20",
+      72.0,
+      100.0
+    ],
+    [
+      "KXNCAAWBGAME-26NOV21GONZHAW",
+      "2026-11-21",
+      70.0,
+      100.0
+    ],
+    [
+      "KXNCAAWBGAME-26NOV22PEPPRICE",
+      "2026-11-22",
+      0,
+      0
+    ],
+    [
+      "KXNCAAWBGAME-26NOV23UVAOKLA",
+      "2026-11-23",
+      0,
+      0
+    ],
+    [
+      "KXNCAAWBGAME-26NOV23GONZCAL",
+      "2026-11-23",
+      66.99999999999999,
+      100.0
+    ],
+    [
+      "KXNCAAWBGAME-26NOV24GMULONG",
+      "2026-11-24",
+      73.0,
+      0.0
+    ],
+    [
+      "KXNCAAWBGAME-26NOV24NEBC",
+      "2026-11-24",
+      0,
+      0
+    ],
+    [
+      "KXNCAAWBGAME-26NOV26GRAMCSU",
+      "2026-11-26",
+      0,
+      0
+    ],
+    [
+      "KXNCAAWBGAME-26NOV27SJURICH",
+      "2026-11-27",
+      70.0,
+      0.0
+    ],
+    [
+      "KXNCAAWBGAME-26NOV27BELISU",
+      "2026-11-27",
+      0,
+      0
+    ],
+    [
+      "KXNCAAWBGAME-26NOV28TCUMSST",
+      "2026-11-28",
+      0,
+      0
+    ],
+    [
+      "KXNCAAWBGAME-26NOV28NDSUMCNS",
+      "2026-11-28",
+      0,
+      0
+    ],
+    [
+      "KXNCAAWBGAME-26NOV28AAMUNCCU",
+      "2026-11-28",
+      73.0,
+      100.0
+    ],
+    [
+      "KXNCAAWBGAME-26NOV28BSUMIZZ",
+      "2026-11-28",
+      74.00000000000001,
+      100.0
+    ],
+    [
+      "KXNCAAWBGAME-26NOV28FRESUTA",
+      "2026-11-28",
+      65.0,
+      100.0
+    ],
+    [
+      "KXNCAAWBGAME-26NOV29VCUFSU",
+      "2026-11-29",
+      0,
+      0
+    ],
+    [
+      "KXNCAAWBGAME-26DEC02LSUUNC",
+      "2026-12-02",
+      0,
+      0
+    ],
+    [
+      "KXNCAAWBGAME-26DEC02SMCNMSU",
+      "2026-12-02",
+      71.0,
+      100.0
+    ],
+    [
+      "KXNCAAWBGAME-26DEC03MRSHTNTC",
+      "2026-12-03",
+      68.99999999999999,
+      100.0
+    ],
+    [
+      "KXNCAAWBGAME-26DEC03CHSWIN",
+      "2026-12-03",
+      0,
+      0
+    ],
+    [
+      "KXNCAAWBGAME-26DEC03TOWSCOPP",
+      "2026-12-03",
+      0,
+      0
+    ],
+    [
+      "KXNCAAWBGAME-26DEC03OKLASYR",
+      "2026-12-03",
+      0,
+      0
+    ],
+    [
+      "KXNCAAWBGAME-26DEC03DEPVILL",
+      "2026-12-03",
+      0,
+      0
+    ],
+    [
+      "KXNCAAWBGAME-26DEC03SCARDUKE",
+      "2026-12-03",
+      0,
+      0
+    ],
+    [
+      "KXNCAAWBGAME-26DEC03MOSUKU",
+      "2026-12-03",
+      0,
+      0
+    ],
+    [
+      "KXNCAAWBGAME-26DEC03SDSUSCU",
+      "2026-12-03",
+      0,
+      0
+    ],
+    [
+      "KXNCAAWBGAME-26DEC04HOFPV",
+      "2026-12-04",
+      0,
+      0
+    ],
+    [
+      "KXNCAAWBGAME-26DEC04HARVWVU",
+      "2026-12-04",
+      0,
+      0
+    ],
+    [
+      "KXNCAAWBGAME-26DEC04HALLBUT",
+      "2026-12-04",
+      0,
+      0
+    ],
+    [
+      "KXNCAAWBGAME-26DEC05OSURUTG",
+      "2026-12-05",
+      0,
+      0
+    ],
+    [
+      "KXNCAAWBGAME-26DEC05INDNW",
+      "2026-12-05",
+      0,
+      0
+    ],
+    [
+      "KXNCAAWBGAME-26DEC05MICHOKLA",
+      "2026-12-05",
+      0,
+      0
+    ],
+    [
+      "KXNCAAWBGAME-26DEC05ILLWIS",
+      "2026-12-05",
+      0,
+      0
+    ],
+    [
+      "KXNCAAWBGAME-26DEC05MDCONN",
+      "2026-12-05",
+      73.0,
+      100.0
+    ]
+  ],
+  "cost_cache_counts": {
+    "no target string": 22617,
+    "potential target": 524
+  },
+  "gaps_over_90s": [
+    [
+      1795352267.805721,
+      1795352366.711319
+    ],
+    [
+      1795417390.070079,
+      1795417592.5520692
+    ],
+    [
+      1795431945.5002959,
+      1795432037.010432
+    ],
+    [
+      1795511882.791193,
+      1795512006.1726751
+    ],
+    [
+      1795552983.247353,
+      1795553107.031434
+    ],
+    [
+      1795591605.509769,
+      1795591735.848345
+    ],
+    [
+      1795631989.398852,
+      1795632086.0463529
+    ],
+    [
+      1795680948.6595032,
+      1795681481.182785
+    ],
+    [
+      1795792848.0758212,
+      1795792954.5224729
+    ],
+    [
+      1795831004.759197,
+      1795831134.064557
+    ],
+    [
+      1795910595.0291042,
+      1795910724.250078
+    ],
+    [
+      1795987515.9058938,
+      1795987615.4263418
+    ],
+    [
+      1796026859.1929018,
+      1796026988.171596
+    ],
+    [
+      1796066801.7538629,
+      1796066900.05491
+    ],
+    [
+      1796144922.120403,
+      1796145019.7721431
+    ],
+    [
+      1796183277.4503858,
+      1796183373.493713
+    ],
+    [
+      1796196363.7353191,
+      1796196582.584951
+    ],
+    [
+      1796222701.2729778,
+      1796222824.400689
+    ],
+    [
+      1796261439.405113,
+      1796261536.931668
+    ],
+    [
+      1796300442.768214,
+      1796300539.361583
+    ],
+    [
+      1796339845.132847,
+      1796339976.7119749
+    ],
+    [
+      1796349595.8231528,
+      1796349794.9078898
+    ],
+    [
+      1796379486.243226,
+      1796379618.741174
+    ],
+    [
+      1796458658.173717,
+      1796458776.619633
+    ],
+    [
+      1796495561.298321,
+      1796495678.402886
+    ],
+    [
+      1796632220.135927,
+      1796632316.624662
+    ]
+  ],
+  "heartbeat_by_utc_date": {
+    "2026-11-21": {
+      "beats": 1820,
+      "first": 1795278027.84734,
+      "last": 1795305585.465058
+    },
+    "2026-11-22": {
+      "beats": 5702,
+      "first": 1795305600.633878,
+      "last": 1795391995.770984
+    },
+    "2026-11-23": {
+      "beats": 5698,
+      "first": 1795392010.166064,
+      "last": 1795478387.2896461
+    },
+    "2026-11-24": {
+      "beats": 5698,
+      "first": 1795478402.444489,
+      "last": 1795564799.0389278
+    },
+    "2026-11-25": {
+      "beats": 5698,
+      "first": 1795564814.206099,
+      "last": 1795651193.858552
+    },
+    "2026-11-26": {
+      "beats": 5669,
+      "first": 1795651208.354136,
+      "last": 1795737598.779083
+    },
+    "2026-11-27": {
+      "beats": 5707,
+      "first": 1795737613.814583,
+      "last": 1795823987.910445
+    },
+    "2026-11-28": {
+      "beats": 5701,
+      "first": 1795824003.081593,
+      "last": 1795910398.482837
+    },
+    "2026-11-29": {
+      "beats": 5695,
+      "first": 1795910413.626414,
+      "last": 1795996796.177909
+    },
+    "2026-11-30": {
+      "beats": 5698,
+      "first": 1795996811.329948,
+      "last": 1796083184.901809
+    },
+    "2026-12-01": {
+      "beats": 5704,
+      "first": 1796083200.058041,
+      "last": 1796169589.4698272
+    },
+    "2026-12-02": {
+      "beats": 5687,
+      "first": 1796169604.668163,
+      "last": 1796255993.044884
+    },
+    "2026-12-03": {
+      "beats": 5694,
+      "first": 1796256008.254577,
+      "last": 1796342396.754566
+    },
+    "2026-12-04": {
+      "beats": 5690,
+      "first": 1796342412.393153,
+      "last": 1796428794.083134
+    },
+    "2026-12-05": {
+      "beats": 5699,
+      "first": 1796428809.249419,
+      "last": 1796515190.306061
+    },
+    "2026-12-06": {
+      "beats": 5700,
+      "first": 1796515205.458969,
+      "last": 1796601591.251786
+    },
+    "2026-12-07": {
+      "beats": 5644,
+      "first": 1796601606.2239969,
+      "last": 1796687175.207676
+    }
+  },
+  "inputs": {
+    "paper/journal.jsonl": "0545f813e524d852d534cabecbe932bb1afc1f1735f9d799493eae9728d4b92c",
+    "paper/mentions.json": "e02912b17947bf0f94867d3fe787ca0f4334ecf859783c8f7b8827cfa55218de",
+    "paper/state.json": "bb1aa2f3321c09e643bd35dab2894fbebd56dddcf1e60682bbf4a29b4d6c34c5",
+    "processed/2026-12-06-promotion-review-112835/journal.jsonl": "9804ede1ea7770de6173173e90dd79602a00761095c3b71b11881b44f80d6f58",
+    "processed/2026-12-06-promotion-review-112835/state.json": "1cfc114cffaef74a912531623c219455961684caad6a30c0c330eef352325fac",
+    "raw/live-games-heartbeat/2026-11-21.jsonl": "a94bba7e73a9de45435e638a30dea666b8de2c25c5d42608ad68b13a58935e9a",
+    "raw/live-games-heartbeat/2026-11-22.jsonl": "f152672ef6c9b4de96fd0e8022f52c164adf59078708197eac175a4a55cddcd3",
+    "raw/live-games-heartbeat/2026-11-23.jsonl": "afdd16298088e92000e48ef4ab34ff8916150e851d097b8e23b6c3ccc090be4c",
+    "raw/live-games-heartbeat/2026-11-24.jsonl": "77f829e0b590bfd3e94d4161b25f5caf9d2f1db1dd85635defdb6e0b51ad8995",
+    "raw/live-games-heartbeat/2026-11-25.jsonl": "474e4b75e73f0a7bdb121abf12fc86a9da5eb570e397d727f9f7cfab71c4c234",
+    "raw/live-games-heartbeat/2026-11-26.jsonl": "d287dfa8e7da9f0dd2a1a070d4b2bda5c276c705eb315578525465b4e0260a5c",
+    "raw/live-games-heartbeat/2026-11-27.jsonl": "66c582a2408eb4cb03477f2d630af3101873d6a297c50bd07446f7454a7adf52",
+    "raw/live-games-heartbeat/2026-11-28.jsonl": "d126bc9df8d7e4645dcd082e20a2616141bc4e6249b7d35c5bd34473a548fce8",
+    "raw/live-games-heartbeat/2026-11-29.jsonl": "2dbec05e450cec844ed8a19301e5c4e57f4c7fdb635fad8fb53aa40394925817",
+    "raw/live-games-heartbeat/2026-11-30.jsonl": "13f51c9c4d871d7fc8513323c6753ba7185db34c03a65136451338402c9399c9",
+    "raw/live-games-heartbeat/2026-12-01.jsonl": "fbc48d6189d4c200640574bd78ac0a56c965088074b28bded39256b6fe5df7db",
+    "raw/live-games-heartbeat/2026-12-02.jsonl": "198002fb9188a6b5b4453638d51c9a16460446a060e7b204b0536ea47c4533dc",
+    "raw/live-games-heartbeat/2026-12-03.jsonl": "204d222f0214c3a711bf7723f6add084ace423371d85f57dbdf48967efefef4b",
+    "raw/live-games-heartbeat/2026-12-04.jsonl": "3681e27ed762f4e7a7f0c2727a3e42f45fc3a62450243106f03130d46686f48c",
+    "raw/live-games-heartbeat/2026-12-05.jsonl": "1bade5501b9ae84fcf08faf2bc6c6c319d91563928afe81f503f82dcc2da80cc",
+    "raw/live-games-heartbeat/2026-12-06.jsonl": "4b3fbfc8c1c8f971966f16a1a2e3b72ee408e8f2c44850888a4cd91b37eb08cb",
+    "raw/live-games-heartbeat/2026-12-07.jsonl": "2ce5f58257765647f5d0a26ff347654049abcff392dbd04de205913c549ff9c4",
+    "raw/live-games/2026-11-21.jsonl": "14dfeb52bcab980ca929efd3ba2b6772e2df95d60f5853a3b054ee5f5f000168",
+    "raw/live-games/2026-11-22.jsonl": "100d0f7ad743cccdc54d9abfc89e5e071d159a5a09979fcbc97af5d73d1eb4e7",
+    "raw/live-games/2026-11-23.jsonl": "1e83d8112179e76f0bb7adf6937a9f9bd1de34d89186fad7b39c5bbfe9824dbb",
+    "raw/live-games/2026-11-24.jsonl": "f1b0749953450dcae302e48aa3ef3a823ff3674ef598f6cbd32c9bd426d7eb70",
+    "raw/live-games/2026-11-25.jsonl": "3f10ffed9ed29723a7304adabaa7abcf36408265e2171aaa44e6591ee6b56890",
+    "raw/live-games/2026-11-26.jsonl": "e6ed47a8b2ae0bb44e8b85e41d660db9092f2d4dec35d1adaf4d3b417637d96d",
+    "raw/live-games/2026-11-27.jsonl": "68bc7eef43e600b311ea234230714b6163f7b9c3138a1d0c604219bd3000f05c",
+    "raw/live-games/2026-11-28.jsonl": "e943000a75f742cab692779e6f4347300a505b3eb88acef091fded3d32eb54c9",
+    "raw/live-games/2026-11-29.jsonl": "63701a106f08f047de425bd8adc40e060a108fc5d2613b8ff2a63ff61dab9f3a",
+    "raw/live-games/2026-11-30.jsonl": "7b2dd6b30a58983fe8195c886afbe3da1f961531b955f5929d4d11e91c6232de",
+    "raw/live-games/2026-12-01.jsonl": "f45ec18a4a3b9ab0b22a00f6f6cd598c426e8350aa4c8ec3c87386002b452cec",
+    "raw/live-games/2026-12-02.jsonl": "6f9364912a60132a0c6f52a03dd9020ae8dc211796639252b80077dcd3b833ec",
+    "raw/live-games/2026-12-03.jsonl": "554968ae83db889fc15feff906efdd323c84b428084b6c67c22b303370136bb1",
+    "raw/live-games/2026-12-04.jsonl": "c5660260dacb70d47ff21dba859e501c9348f1870a2807b77e0dc8d4747f2de6",
+    "raw/live-games/2026-12-05.jsonl": "cda1c825513a002e729982532bd7240c0790768f925939f99d77b405b4d92978",
+    "raw/live-games/2026-12-06.jsonl": "1cb63590f4584ee9a6bfed0cf0ed071dca8b912378e5cda6812817eb046e001c",
+    "raw/live-games/2026-12-07.jsonl": "48dd397107bedc4d1c694696ce5a5220b218fae0e41a5c81692c7a312693fd33"
+  },
+  "journal_kinds": {
+    "fill": 644,
+    "live_error": 86,
+    "live_fill": 90,
+    "live_order": 604,
+    "live_skip": 69,
+    "order": 3747,
+    "settle": 3732,
+    "skip": 644
+  },
+  "mentions": {
+    "KXBARRMENTION-26NOV19": [
+      {
+        "actual_checked": 1795122434.459563,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 3,
+        "mid": 24.0,
+        "mirror_placed": 1795057703.913992,
+        "no": 75,
+        "paper_no": "expired",
+        "paper_yes": "settled",
+        "paper_yes_net": -23.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1795057703.913992,
+        "spread": 4,
+        "ticker": "KXBARRMENTION-26NOV19-TARI",
+        "yes": 23
+      },
+      {
+        "actual_checked": 1795122474.550238,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 13,
+        "mid": 31.0,
+        "mirror_placed": 1795057735.949989,
+        "no": 67,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 71.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1795057735.949989,
+        "spread": 6,
+        "ticker": "KXBARRMENTION-26NOV19-FINA",
+        "yes": 29
+      },
+      {
+        "actual_checked": 1795122490.5270011,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 17,
+        "mid": 64.5,
+        "mirror_placed": 1795057743.9588091,
+        "no": 35,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 36.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1795057743.9588091,
+        "spread": 3,
+        "ticker": "KXBARRMENTION-26NOV19-DATA",
+        "yes": 64
+      },
+      {
+        "actual_checked": 1795122498.534373,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 19,
+        "mid": 58.0,
+        "mirror_placed": 1795057747.9703538,
+        "no": 41,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -57.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1795057747.9703538,
+        "spread": 4,
+        "ticker": "KXBARRMENTION-26NOV19-CYBE",
+        "yes": 57
+      },
+      {
+        "actual_checked": 1795122514.543315,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 23,
+        "mid": 24.0,
+        "mirror_placed": 1795057755.974741,
+        "no": 68,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 84.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1795057755.974741,
+        "spread": 18,
+        "ticker": "KXBARRMENTION-26NOV19-BANK",
+        "yes": 16
+      }
+    ],
+    "KXEARNINGSMENTIONADI-26NOV24": [
+      {
+        "actual_checked": 1795540285.079038,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 389,
+        "mid": 31.0,
+        "mirror_placed": 1795394037.921588,
+        "no": 68,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -30.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1795394037.921588,
+        "spread": 4,
+        "ticker": "KXEARNINGSMENTIONADI-26NOV24-TARI",
+        "yes": 30
+      },
+      {
+        "actual_checked": 1795540309.968802,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 391,
+        "mid": 69.0,
+        "mirror_placed": 1795394042.0317097,
+        "no": 30,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -68.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1795394042.0317097,
+        "spread": 4,
+        "ticker": "KXEARNINGSMENTIONADI-26NOV24-SUPP",
+        "yes": 68
+      },
+      {
+        "actual_checked": 1795540322.3860621,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 393,
+        "mid": 70.5,
+        "mirror_placed": 1795394046.041771,
+        "no": 28,
+        "paper_no": "settled",
+        "paper_yes": "expired",
+        "paper_yes_net": null,
+        "paper_yes_payout": 1.0,
+        "placed": 1795394046.041771,
+        "spread": 5,
+        "ticker": "KXEARNINGSMENTIONADI-26NOV24-SOFT",
+        "yes": 69
+      },
+      {
+        "actual_checked": 1795540334.674866,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 395,
+        "mid": 45.0,
+        "mirror_placed": 1795394050.1873665,
+        "no": 52,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -42.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1795394050.1873665,
+        "spread": 8,
+        "ticker": "KXEARNINGSMENTIONADI-26NOV24-SIGN",
+        "yes": 42
+      },
+      {
+        "actual_checked": 1795540342.975008,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 397,
+        "mid": 74.5,
+        "mirror_placed": 1795394054.3361065,
+        "no": 23,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 28.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1795394054.3361065,
+        "spread": 7,
+        "ticker": "KXEARNINGSMENTIONADI-26NOV24-ROBO",
+        "yes": 72
+      }
+    ],
+    "KXEARNINGSMENTIONANF-26NOV24": [
+      {
+        "actual_checked": 1795534477.082079,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 427,
+        "mid": 68.5,
+        "mirror_placed": 1795394279.0745995,
+        "no": 29,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 34.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1795394279.0745995,
+        "spread": 7,
+        "ticker": "KXEARNINGSMENTIONANF-26NOV24-INTE",
+        "yes": 66
+      },
+      {
+        "actual_checked": 1795534518.288126,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 437,
+        "mid": 60.5,
+        "mirror_placed": 1795394299.4197881,
+        "no": 38,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 41.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1795394299.4197881,
+        "spread": 5,
+        "ticker": "KXEARNINGSMENTIONANF-26NOV24-BABY",
+        "yes": 59
+      }
+    ],
+    "KXEARNINGSMENTIONAVAV-26DEC08": [
+      {
+        "actual_checked": 1796686799.002147,
+        "actual_cost": 0.0,
+        "actual_fees": 0.0,
+        "actual_filled": 0.0,
+        "actual_final": false,
+        "id": 1119,
+        "mid": 63.0,
+        "mirror_placed": 1796602097.5922272,
+        "no": 35,
+        "paper_no": "open",
+        "paper_yes": "filled",
+        "paper_yes_net": null,
+        "paper_yes_payout": null,
+        "placed": 1796602097.5922272,
+        "spread": 6,
+        "ticker": "KXEARNINGSMENTIONAVAV-26DEC08-TAIW",
+        "yes": 61
+      },
+      {
+        "actual_checked": 1796686807.148923,
+        "actual_cost": 0.0,
+        "actual_fees": 0.0,
+        "actual_filled": 0.0,
+        "actual_final": false,
+        "id": 1121,
+        "mid": 60.5,
+        "mirror_placed": 1796602101.7545285,
+        "no": 37,
+        "paper_no": "open",
+        "paper_yes": "filled",
+        "paper_yes_net": null,
+        "paper_yes_payout": null,
+        "placed": 1796602101.7545285,
+        "spread": 7,
+        "ticker": "KXEARNINGSMENTIONAVAV-26DEC08-TAIL",
+        "yes": 58
+      },
+      {
+        "actual_checked": 1796686855.60482,
+        "actual_cost": 0.56,
+        "actual_fees": 0.0,
+        "actual_filled": 1.0,
+        "actual_final": false,
+        "id": 1123,
+        "mid": 41.5,
+        "mirror_placed": 1796602109.9527996,
+        "no": 56,
+        "paper_no": "filled",
+        "paper_yes": "open",
+        "paper_yes_net": null,
+        "paper_yes_payout": null,
+        "placed": 1796602109.9527996,
+        "spread": 7,
+        "ticker": "KXEARNINGSMENTIONAVAV-26DEC08-SPAC",
+        "yes": 39
+      },
+      {
+        "actual_checked": 1796686859.808325,
+        "actual_cost": 0.76,
+        "actual_fees": 0.0,
+        "actual_filled": 1.0,
+        "actual_final": false,
+        "id": 1125,
+        "mid": 24.0,
+        "mirror_placed": 1796602114.0998278,
+        "no": 76,
+        "paper_no": "filled",
+        "paper_yes": "open",
+        "paper_yes_net": null,
+        "paper_yes_payout": null,
+        "placed": 1796602114.0998278,
+        "spread": 2,
+        "ticker": "KXEARNINGSMENTIONAVAV-26DEC08-ROBO",
+        "yes": 24
+      },
+      {
+        "actual_checked": 1796686863.691183,
+        "actual_cost": 0.0,
+        "actual_fees": 0.0,
+        "actual_filled": 0.0,
+        "actual_final": false,
+        "id": 1127,
+        "mid": 38.0,
+        "mirror_placed": 1796602118.2499166,
+        "no": 60,
+        "paper_no": "open",
+        "paper_yes": "open",
+        "paper_yes_net": null,
+        "paper_yes_payout": null,
+        "placed": 1796602118.2499166,
+        "spread": 6,
+        "ticker": "KXEARNINGSMENTIONAVAV-26DEC08-REDD",
+        "yes": 36
+      }
+    ],
+    "KXEARNINGSMENTIONAZO-26DEC08": [
+      {
+        "actual_checked": 1796687125.9603379,
+        "actual_cost": 0.27,
+        "actual_fees": 0.0,
+        "actual_filled": 1.0,
+        "actual_final": false,
+        "id": 1143,
+        "mid": 70.5,
+        "mirror_placed": 1796602234.418527,
+        "no": 27,
+        "paper_no": "filled",
+        "paper_yes": "filled",
+        "paper_yes_net": null,
+        "paper_yes_payout": null,
+        "placed": 1796602234.418527,
+        "spread": 7,
+        "ticker": "KXEARNINGSMENTIONAZO-26DEC08-USED",
+        "yes": 68
+      },
+      {
+        "actual_checked": 1796687130.053083,
+        "actual_cost": 0.0,
+        "actual_fees": 0.0,
+        "actual_filled": 0.0,
+        "actual_final": false,
+        "id": 1145,
+        "mid": 26.0,
+        "mirror_placed": 1796602238.5990582,
+        "no": 73,
+        "paper_no": "open",
+        "paper_yes": "open",
+        "paper_yes_net": null,
+        "paper_yes_payout": null,
+        "placed": 1796602238.5990582,
+        "spread": 4,
+        "ticker": "KXEARNINGSMENTIONAZO-26DEC08-TAXR",
+        "yes": 25
+      },
+      {
+        "actual_checked": 1796687138.081799,
+        "actual_cost": 0.59,
+        "actual_fees": 0.0,
+        "actual_filled": 1.0,
+        "actual_final": false,
+        "id": 1149,
+        "mid": 40.5,
+        "mirror_placed": 1796602263.466518,
+        "no": 59,
+        "paper_no": "open",
+        "paper_yes": "filled",
+        "paper_yes_net": null,
+        "paper_yes_payout": null,
+        "placed": 1796602263.466518,
+        "spread": 3,
+        "ticker": "KXEARNINGSMENTIONAZO-26DEC08-IEEP",
+        "yes": 40
+      },
+      {
+        "actual_checked": 1796687142.230381,
+        "actual_cost": 0.5,
+        "actual_fees": 0.0,
+        "actual_filled": 1.0,
+        "actual_final": false,
+        "id": 1151,
+        "mid": 48.0,
+        "mirror_placed": 1796602267.6158378,
+        "no": 50,
+        "paper_no": "filled",
+        "paper_yes": "filled",
+        "paper_yes_net": null,
+        "paper_yes_payout": null,
+        "placed": 1796602267.6158378,
+        "spread": 6,
+        "ticker": "KXEARNINGSMENTIONAZO-26DEC08-HEAD",
+        "yes": 46
+      },
+      {
+        "actual_checked": 1796687146.214258,
+        "actual_cost": 0.28,
+        "actual_fees": 0.0,
+        "actual_filled": 1.0,
+        "actual_final": false,
+        "id": 1153,
+        "mid": 70.0,
+        "mirror_placed": 1796602271.7667532,
+        "no": 28,
+        "paper_no": "open",
+        "paper_yes": "filled",
+        "paper_yes_net": null,
+        "paper_yes_payout": null,
+        "placed": 1796602271.7667532,
+        "spread": 6,
+        "ticker": "KXEARNINGSMENTIONAZO-26DEC08-FX",
+        "yes": 68
+      }
+    ],
+    "KXEARNINGSMENTIONBJ-26NOV20": [
+      {
+        "actual_checked": 1795197617.028568,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 33,
+        "mid": 67.5,
+        "mirror_placed": 1795058240.385951,
+        "no": 30,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 35.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1795058240.385951,
+        "spread": 7,
+        "ticker": "KXEARNINGSMENTIONBJ-26NOV20-ROTT",
+        "yes": 65
+      },
+      {
+        "actual_checked": 1795197821.330349,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 41,
+        "mid": 32.0,
+        "mirror_placed": 1795058260.406097,
+        "no": 67,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -31.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1795058260.406097,
+        "spread": 4,
+        "ticker": "KXEARNINGSMENTIONBJ-26NOV20-EGG",
+        "yes": 31
+      },
+      {
+        "actual_checked": 1795197837.342298,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 43,
+        "mid": 36.0,
+        "mirror_placed": 1795058272.4129438,
+        "no": 62,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -34.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1795058272.4129438,
+        "spread": 6,
+        "ticker": "KXEARNINGSMENTIONBJ-26NOV20-CURB",
+        "yes": 34
+      },
+      {
+        "actual_checked": 1795197845.35983,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 45,
+        "mid": 20.0,
+        "mirror_placed": 1795058276.408761,
+        "no": 77,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -17.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1795058276.408761,
+        "spread": 8,
+        "ticker": "KXEARNINGSMENTIONBJ-26NOV20-ASKB",
+        "yes": 17
+      }
+    ],
+    "KXEARNINGSMENTIONBULL-26NOV19": [
+      {
+        "actual_checked": 1795137043.1015942,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 47,
+        "mid": 43.5,
+        "mirror_placed": 1795058384.518823,
+        "no": 49,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -36.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1795058384.518823,
+        "spread": 17,
+        "ticker": "KXEARNINGSMENTIONBULL-26NOV19-TOKE",
+        "yes": 36
+      },
+      {
+        "actual_checked": 1795137051.1060271,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 49,
+        "mid": 68.0,
+        "mirror_placed": 1795058388.590799,
+        "no": 28,
+        "paper_no": "settled",
+        "paper_yes": "expired",
+        "paper_yes_net": null,
+        "paper_yes_payout": 1.0,
+        "placed": 1795058388.590799,
+        "spread": 10,
+        "ticker": "KXEARNINGSMENTIONBULL-26NOV19-THAI",
+        "yes": 64
+      },
+      {
+        "actual_checked": 1795137059.1142652,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 51,
+        "mid": 29.0,
+        "mirror_placed": 1795058392.5235698,
+        "no": 63,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 79.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1795058392.5235698,
+        "spread": 18,
+        "ticker": "KXEARNINGSMENTIONBULL-26NOV19-TAMP",
+        "yes": 21
+      },
+      {
+        "actual_checked": 1795137067.15519,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 53,
+        "mid": 40.5,
+        "mirror_placed": 1795058396.527403,
+        "no": 55,
+        "paper_no": "settled",
+        "paper_yes": "expired",
+        "paper_yes_net": null,
+        "paper_yes_payout": 1.0,
+        "placed": 1795058396.527403,
+        "spread": 11,
+        "ticker": "KXEARNINGSMENTIONBULL-26NOV19-TAIL",
+        "yes": 36
+      },
+      {
+        "actual_checked": 1795137075.125058,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 55,
+        "mid": 33.5,
+        "mirror_placed": 1795058400.6221151,
+        "no": 60,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -27.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1795058400.6221151,
+        "spread": 15,
+        "ticker": "KXEARNINGSMENTIONBULL-26NOV19-STAK",
+        "yes": 27
+      }
+    ],
+    "KXEARNINGSMENTIONCRM-26DEC02": [
+      {
+        "actual_checked": 1796260437.041514,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 743,
+        "mid": 57.5,
+        "mirror_placed": 1796085678.5525723,
+        "no": 40,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -55.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1796085678.5525723,
+        "spread": 7,
+        "ticker": "KXEARNINGSMENTIONCRM-26DEC02-TOKE",
+        "yes": 55
+      },
+      {
+        "actual_checked": 1796260445.226889,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 745,
+        "mid": 50.5,
+        "mirror_placed": 1796085682.7265618,
+        "no": 48,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -49.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1796085682.7265618,
+        "spread": 5,
+        "ticker": "KXEARNINGSMENTIONCRM-26DEC02-TABL",
+        "yes": 49
+      },
+      {
+        "actual_checked": 1796260453.524151,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 747,
+        "mid": 25.5,
+        "mirror_placed": 1796085686.8541398,
+        "no": 72,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -23.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1796085686.8541398,
+        "spread": 7,
+        "ticker": "KXEARNINGSMENTIONCRM-26DEC02-SLACK",
+        "yes": 23
+      },
+      {
+        "actual_checked": 1796260470.088026,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 751,
+        "mid": 72.0,
+        "mirror_placed": 1796085703.3887517,
+        "no": 28,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 28.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1796085703.3887517,
+        "spread": 2,
+        "ticker": "KXEARNINGSMENTIONCRM-26DEC02-MCP",
+        "yes": 72
+      },
+      {
+        "actual_checked": 1796260519.837093,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 763,
+        "mid": 72.5,
+        "mirror_placed": 1796085728.131576,
+        "no": 27,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 28.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1796085728.131576,
+        "spread": 3,
+        "ticker": "KXEARNINGSMENTIONCRM-26DEC02-COPI",
+        "yes": 72
+      }
+    ],
+    "KXEARNINGSMENTIONDE-26NOV25": [
+      {
+        "actual_checked": 1795624774.32357,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 561,
+        "mid": 20.0,
+        "mirror_placed": 1795488939.609591,
+        "no": 80,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 80.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1795488939.609591,
+        "spread": 2,
+        "ticker": "KXEARNINGSMENTIONDE-26NOV25-WEAT",
+        "yes": 20
+      },
+      {
+        "actual_checked": 1795624782.590244,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 563,
+        "mid": 43.5,
+        "mirror_placed": 1795488943.7461832,
+        "no": 55,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 58.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1795488943.7461832,
+        "spread": 5,
+        "ticker": "KXEARNINGSMENTIONDE-26NOV25-WARR",
+        "yes": 42
+      },
+      {
+        "actual_checked": 1795624799.070285,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 567,
+        "mid": 78.0,
+        "mirror_placed": 1795488952.0034244,
+        "no": 20,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 24.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1795488952.0034244,
+        "spread": 6,
+        "ticker": "KXEARNINGSMENTIONDE-26NOV25-TAIL",
+        "yes": 76
+      },
+      {
+        "actual_checked": 1795624807.376522,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 569,
+        "mid": 25.0,
+        "mirror_placed": 1795488956.1415763,
+        "no": 74,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -24.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1795488956.1415763,
+        "spread": 4,
+        "ticker": "KXEARNINGSMENTIONDE-26NOV25-REPA",
+        "yes": 24
+      },
+      {
+        "actual_checked": 1795624815.671626,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 571,
+        "mid": 68.0,
+        "mirror_placed": 1795488960.2719796,
+        "no": 31,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -67.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1795488960.2719796,
+        "spread": 4,
+        "ticker": "KXEARNINGSMENTIONDE-26NOV25-OIL",
+        "yes": 67
+      }
+    ],
+    "KXEARNINGSMENTIONDELL-26NOV24": [
+      {
+        "actual_checked": 1795577149.7746701,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 443,
+        "mid": 73.0,
+        "mirror_placed": 1795394617.8801737,
+        "no": 24,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 30.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1795394617.8801737,
+        "spread": 8,
+        "ticker": "KXEARNINGSMENTIONDELL-26NOV24-TAIL",
+        "yes": 70
+      },
+      {
+        "actual_checked": 1795577290.2514,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 449,
+        "mid": 43.5,
+        "mirror_placed": 1795394630.3176332,
+        "no": 55,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 58.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1795394630.3176332,
+        "spread": 5,
+        "ticker": "KXEARNINGSMENTIONDELL-26NOV24-POWE",
+        "yes": 42
+      },
+      {
+        "actual_checked": 1795577298.471194,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 451,
+        "mid": 73.0,
+        "mirror_placed": 1795394634.454108,
+        "no": 25,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 29.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1795394634.454108,
+        "spread": 6,
+        "ticker": "KXEARNINGSMENTIONDELL-26NOV24-NVID",
+        "yes": 71
+      },
+      {
+        "actual_checked": 1795577315.0532439,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 453,
+        "mid": 56.5,
+        "mirror_placed": 1795394642.8178961,
+        "no": 41,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -54.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1795394642.8178961,
+        "spread": 7,
+        "ticker": "KXEARNINGSMENTIONDELL-26NOV24-LIGH",
+        "yes": 54
+      },
+      {
+        "actual_checked": 1795577339.856267,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 455,
+        "mid": 78.0,
+        "mirror_placed": 1795394646.8787448,
+        "no": 19,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 25.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1795394646.8787448,
+        "spread": 8,
+        "ticker": "KXEARNINGSMENTIONDELL-26NOV24-INFL",
+        "yes": 75
+      }
+    ],
+    "KXEARNINGSMENTIONDKS-26NOV24": [
+      {
+        "actual_checked": 1795532001.549875,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 469,
+        "mid": 42.5,
+        "mirror_placed": 1795394795.500258,
+        "no": 57,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -42.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1795394795.500258,
+        "spread": 3,
+        "ticker": "KXEARNINGSMENTIONDKS-26NOV24-TARI",
+        "yes": 42
+      },
+      {
+        "actual_checked": 1795532059.122692,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 483,
+        "mid": 73.0,
+        "mirror_placed": 1795394832.770856,
+        "no": 26,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -72.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1795394832.770856,
+        "spread": 4,
+        "ticker": "KXEARNINGSMENTIONDKS-26NOV24-ADID",
+        "yes": 72
+      }
+    ],
+    "KXEARNINGSMENTIONDOCUSIGN-26DEC03": [
+      {
+        "actual_checked": 1796347121.7556338,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 851,
+        "mid": 28.0,
+        "mirror_placed": 1796172129.2596912,
+        "no": 72,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -28.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1796172129.2596912,
+        "spread": 2,
+        "ticker": "KXEARNINGSMENTIONDOCUSIGN-26DEC03-OPEX",
+        "yes": 28
+      },
+      {
+        "actual_checked": 1796347183.727314,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 855,
+        "mid": 59.0,
+        "mirror_placed": 1796172137.560706,
+        "no": 38,
+        "paper_no": "settled",
+        "paper_yes": "expired",
+        "paper_yes_net": null,
+        "paper_yes_payout": 1.0,
+        "placed": 1796172137.560706,
+        "spread": 8,
+        "ticker": "KXEARNINGSMENTIONDOCUSIGN-26DEC03-MCP",
+        "yes": 56
+      },
+      {
+        "actual_checked": 1796347204.499273,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 857,
+        "mid": 41.5,
+        "mirror_placed": 1796172141.7106833,
+        "no": 55,
+        "paper_no": "settled",
+        "paper_yes": "expired",
+        "paper_yes_net": null,
+        "paper_yes_payout": 1.0,
+        "placed": 1796172141.7106833,
+        "spread": 9,
+        "ticker": "KXEARNINGSMENTIONDOCUSIGN-26DEC03-IRIS",
+        "yes": 38
+      },
+      {
+        "actual_checked": 1796347229.300069,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 863,
+        "mid": 30.0,
+        "mirror_placed": 1796172154.1998627,
+        "no": 70,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -30.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1796172154.1998627,
+        "spread": 2,
+        "ticker": "KXEARNINGSMENTIONDOCUSIGN-26DEC03-CONT",
+        "yes": 30
+      },
+      {
+        "actual_checked": 1796347237.5987961,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 865,
+        "mid": 59.0,
+        "mirror_placed": 1796172158.3919466,
+        "no": 39,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 43.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1796172158.3919466,
+        "spread": 6,
+        "ticker": "KXEARNINGSMENTIONDOCUSIGN-26DEC03-AGEN",
+        "yes": 57
+      }
+    ],
+    "KXEARNINGSMENTIONDOLLARGENERAL-26DEC03": [
+      {
+        "actual_checked": 1796315978.943222,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 877,
+        "mid": 74.5,
+        "mirror_placed": 1796172461.160322,
+        "no": 25,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -74.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1796172461.160322,
+        "spread": 3,
+        "ticker": "KXEARNINGSMENTIONDOLLARGENERAL-26DEC03-PROJ",
+        "yes": 74
+      },
+      {
+        "actual_checked": 1796315987.279594,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 879,
+        "mid": 67.5,
+        "mirror_placed": 1796172465.309106,
+        "no": 29,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 36.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1796172465.309106,
+        "spread": 9,
+        "ticker": "KXEARNINGSMENTIONDOLLARGENERAL-26DEC03-PRIV",
+        "yes": 64
+      },
+      {
+        "actual_checked": 1796315456.6852212,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 991,
+        "mid": 35.5,
+        "mirror_placed": 1796177896.541727,
+        "no": 64,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -35.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1796177896.541727,
+        "spread": 3,
+        "ticker": "KXEARNINGSMENTIONDOLLARGENERAL-26DEC03-HALL",
+        "yes": 35
+      }
+    ],
+    "KXEARNINGSMENTIONHPE-26NOV23": [
+      {
+        "actual_checked": 1795486938.482408,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 349,
+        "mid": 59.0,
+        "mirror_placed": 1795305760.94884,
+        "no": 40,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -58.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1795305760.94884,
+        "spread": 4,
+        "ticker": "KXEARNINGSMENTIONHPE-26NOV23-SASE",
+        "yes": 58
+      },
+      {
+        "actual_checked": 1795486946.8273332,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 351,
+        "mid": 24.5,
+        "mirror_placed": 1795305765.0974855,
+        "no": 75,
+        "paper_no": "expired",
+        "paper_yes": "settled",
+        "paper_yes_net": -24.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1795305765.0974855,
+        "spread": 3,
+        "ticker": "KXEARNINGSMENTIONHPE-26NOV23-QUAN",
+        "yes": 24
+      },
+      {
+        "actual_checked": 1795486963.336123,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 355,
+        "mid": 48.5,
+        "mirror_placed": 1795305777.609972,
+        "no": 51,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 52.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1795305777.609972,
+        "spread": 3,
+        "ticker": "KXEARNINGSMENTIONHPE-26NOV23-MORP",
+        "yes": 48
+      },
+      {
+        "actual_checked": 1795486971.512218,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 357,
+        "mid": 64.5,
+        "mirror_placed": 1795305781.6786826,
+        "no": 35,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 36.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1795305781.6786826,
+        "spread": 3,
+        "ticker": "KXEARNINGSMENTIONHPE-26NOV23-HELI",
+        "yes": 64
+      },
+      {
+        "actual_checked": 1795486979.860966,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 359,
+        "mid": 47.5,
+        "mirror_placed": 1795305785.8008025,
+        "no": 52,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -47.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1795305785.8008025,
+        "spread": 3,
+        "ticker": "KXEARNINGSMENTIONHPE-26NOV23-GOVE",
+        "yes": 47
+      }
+    ],
+    "KXEARNINGSMENTIONINTU-26NOV19": [
+      {
+        "actual_checked": 1795136206.353009,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 75,
+        "mid": 73.0,
+        "mirror_placed": 1795058804.9680882,
+        "no": 25,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -71.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1795058804.9680882,
+        "spread": 6,
+        "ticker": "KXEARNINGSMENTIONINTU-26NOV19-TURB",
+        "yes": 71
+      },
+      {
+        "actual_checked": 1795136214.361672,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 77,
+        "mid": 29.5,
+        "mirror_placed": 1795058812.977791,
+        "no": 68,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 73.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1795058812.977791,
+        "spread": 7,
+        "ticker": "KXEARNINGSMENTIONINTU-26NOV19-QUIC2",
+        "yes": 27
+      },
+      {
+        "actual_checked": 1795136238.3839328,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 83,
+        "mid": 39.5,
+        "mirror_placed": 1795058824.9965131,
+        "no": 56,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 65.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1795058824.9965131,
+        "spread": 11,
+        "ticker": "KXEARNINGSMENTIONINTU-26NOV19-OPEN",
+        "yes": 35
+      },
+      {
+        "actual_checked": 1795136282.49343,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 93,
+        "mid": 29.0,
+        "mirror_placed": 1795058849.021455,
+        "no": 68,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 74.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1795058849.021455,
+        "spread": 8,
+        "ticker": "KXEARNINGSMENTIONINTU-26NOV19-ANTH",
+        "yes": 26
+      },
+      {
+        "actual_checked": 1795136294.437346,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 95,
+        "mid": 73.0,
+        "mirror_placed": 1795058853.112782,
+        "no": 25,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 29.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1795058853.112782,
+        "spread": 6,
+        "ticker": "KXEARNINGSMENTIONINTU-26NOV19-AGEN",
+        "yes": 71
+      }
+    ],
+    "KXEARNINGSMENTIONKR-26DEC03": [
+      {
+        "actual_checked": 1796315303.2968802,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 889,
+        "mid": 57.5,
+        "mirror_placed": 1796172937.623333,
+        "no": 41,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -56.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1796172937.623333,
+        "spread": 5,
+        "ticker": "KXEARNINGSMENTIONKR-26DEC03-TARF",
+        "yes": 56
+      },
+      {
+        "actual_checked": 1796315311.5833669,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 891,
+        "mid": 79.0,
+        "mirror_placed": 1796172941.7743335,
+        "no": 18,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -76.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1796172941.7743335,
+        "spread": 8,
+        "ticker": "KXEARNINGSMENTIONKR-26DEC03-SNAP",
+        "yes": 76
+      },
+      {
+        "actual_checked": 1796315344.7469661,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 899,
+        "mid": 62.5,
+        "mirror_placed": 1796172958.3752258,
+        "no": 37,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 38.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1796172958.3752258,
+        "spread": 3,
+        "ticker": "KXEARNINGSMENTIONKR-26DEC03-INST",
+        "yes": 62
+      },
+      {
+        "actual_checked": 1796315377.867796,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 907,
+        "mid": 61.5,
+        "mirror_placed": 1796172974.9479873,
+        "no": 37,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -60.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1796172974.9479873,
+        "spread": 5,
+        "ticker": "KXEARNINGSMENTIONKR-26DEC03-DEFL",
+        "yes": 60
+      }
+    ],
+    "KXEARNINGSMENTIONM-26DEC02": [
+      {
+        "actual_checked": 1796231243.535346,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 775,
+        "mid": 55.0,
+        "mirror_placed": 1796086295.8350616,
+        "no": 43,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -53.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1796086295.8350616,
+        "spread": 6,
+        "ticker": "KXEARNINGSMENTIONM-26DEC02-REIM",
+        "yes": 53
+      },
+      {
+        "actual_checked": 1796231297.486348,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 779,
+        "mid": 71.0,
+        "mirror_placed": 1796086304.210108,
+        "no": 27,
+        "paper_no": "settled",
+        "paper_yes": "expired",
+        "paper_yes_net": null,
+        "paper_yes_payout": 1.0,
+        "placed": 1796086304.210108,
+        "spread": 6,
+        "ticker": "KXEARNINGSMENTIONM-26DEC02-PRIV",
+        "yes": 69
+      },
+      {
+        "actual_checked": 1796231322.376982,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 785,
+        "mid": 76.0,
+        "mirror_placed": 1796086316.5759025,
+        "no": 23,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 25.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1796086316.5759025,
+        "spread": 4,
+        "ticker": "KXEARNINGSMENTIONM-26DEC02-HEAD",
+        "yes": 75
+      },
+      {
+        "actual_checked": 1796231330.5839071,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 787,
+        "mid": 77.5,
+        "mirror_placed": 1796086324.8779156,
+        "no": 21,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -76.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1796086324.8779156,
+        "spread": 5,
+        "ticker": "KXEARNINGSMENTIONM-26DEC02-CHIN",
+        "yes": 76
+      },
+      {
+        "actual_checked": 1796231338.8892999,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 789,
+        "mid": 70.5,
+        "mirror_placed": 1796086329.0273426,
+        "no": 29,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 30.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1796086329.0273426,
+        "spread": 3,
+        "ticker": "KXEARNINGSMENTIONM-26DEC02-AUTO",
+        "yes": 70
+      }
+    ],
+    "KXEARNINGSMENTIONMRVL-26DEC01": [
+      {
+        "actual_checked": 1796173572.2618592,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 681,
+        "mid": 28.0,
+        "mirror_placed": 1795996997.342564,
+        "no": 71,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -27.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1795996997.342564,
+        "spread": 4,
+        "ticker": "KXEARNINGSMENTIONMRVL-26DEC01-XCON",
+        "yes": 27
+      },
+      {
+        "actual_checked": 1796173580.5582862,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 683,
+        "mid": 36.5,
+        "mirror_placed": 1795997001.4899998,
+        "no": 62,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -35.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1795997001.4899998,
+        "spread": 5,
+        "ticker": "KXEARNINGSMENTIONMRVL-26DEC01-WARR",
+        "yes": 35
+      },
+      {
+        "actual_checked": 1796173588.897877,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 685,
+        "mid": 49.0,
+        "mirror_placed": 1795997009.8115604,
+        "no": 48,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 54.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1795997009.8115604,
+        "spread": 8,
+        "ticker": "KXEARNINGSMENTIONMRVL-26DEC01-TERA",
+        "yes": 46
+      },
+      {
+        "actual_checked": 1796173597.129132,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 687,
+        "mid": 80.0,
+        "mirror_placed": 1795997018.0907373,
+        "no": 19,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 21.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1795997018.0907373,
+        "spread": 4,
+        "ticker": "KXEARNINGSMENTIONMRVL-26DEC01-PREP",
+        "yes": 79
+      },
+      {
+        "actual_checked": 1796173605.444257,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 689,
+        "mid": 20.0,
+        "mirror_placed": 1795997022.2422187,
+        "no": 77,
+        "paper_no": "expired",
+        "paper_yes": "settled",
+        "paper_yes_net": -17.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1795997022.2422187,
+        "spread": 8,
+        "ticker": "KXEARNINGSMENTIONMRVL-26DEC01-POLA",
+        "yes": 17
+      }
+    ],
+    "KXEARNINGSMENTIONPATH-26DEC03": [
+      {
+        "actual_checked": 1796346922.648086,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 911,
+        "mid": 44.0,
+        "mirror_placed": 1796173903.5716171,
+        "no": 53,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -41.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1796173903.5716171,
+        "spread": 8,
+        "ticker": "KXEARNINGSMENTIONPATH-26DEC03-SNOW",
+        "yes": 41
+      },
+      {
+        "actual_checked": 1796346951.6910741,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 913,
+        "mid": 39.5,
+        "mirror_placed": 1796173907.7218745,
+        "no": 59,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 62.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1796173907.7218745,
+        "spread": 5,
+        "ticker": "KXEARNINGSMENTIONPATH-26DEC03-SAP",
+        "yes": 38
+      },
+      {
+        "actual_checked": 1796346968.284888,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 915,
+        "mid": 38.5,
+        "mirror_placed": 1796173915.962273,
+        "no": 59,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -36.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1796173915.962273,
+        "spread": 7,
+        "ticker": "KXEARNINGSMENTIONPATH-26DEC03-MSFT",
+        "yes": 36
+      },
+      {
+        "actual_checked": 1796347001.3905568,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 923,
+        "mid": 64.5,
+        "mirror_placed": 1796173936.7112584,
+        "no": 33,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -62.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1796173936.7112584,
+        "spread": 7,
+        "ticker": "KXEARNINGSMENTIONPATH-26DEC03-CLAU",
+        "yes": 62
+      },
+      {
+        "actual_checked": 1796347042.854502,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 927,
+        "mid": 73.5,
+        "mirror_placed": 1796173945.0207195,
+        "no": 24,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 29.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1796173945.0207195,
+        "spread": 7,
+        "ticker": "KXEARNINGSMENTIONPATH-26DEC03-BUYB",
+        "yes": 71
+      }
+    ],
+    "KXEARNINGSMENTIONROST-26NOV19": [
+      {
+        "actual_checked": 1795136426.565901,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 97,
+        "mid": 34.0,
+        "mirror_placed": 1795059337.5456378,
+        "no": 66,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 66.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1795059337.5456378,
+        "spread": 2,
+        "ticker": "KXEARNINGSMENTIONROST-26NOV19-TEXA",
+        "yes": 34
+      },
+      {
+        "actual_checked": 1795136438.572557,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 99,
+        "mid": 25.0,
+        "mirror_placed": 1795059341.523968,
+        "no": 73,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 77.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1795059341.523968,
+        "spread": 6,
+        "ticker": "KXEARNINGSMENTIONROST-26NOV19-SELF",
+        "yes": 23
+      },
+      {
+        "actual_checked": 1795136490.624304,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 107,
+        "mid": 51.5,
+        "mirror_placed": 1795059357.5440168,
+        "no": 47,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -50.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1795059357.5440168,
+        "spread": 5,
+        "ticker": "KXEARNINGSMENTIONROST-26NOV19-NEWY",
+        "yes": 50
+      },
+      {
+        "actual_checked": 1795136935.0349,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 111,
+        "mid": 62.0,
+        "mirror_placed": 1795059365.547596,
+        "no": 36,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 40.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1795059365.547596,
+        "spread": 6,
+        "ticker": "KXEARNINGSMENTIONROST-26NOV19-FLYW",
+        "yes": 60
+      },
+      {
+        "actual_checked": 1795136943.01664,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 113,
+        "mid": 20.0,
+        "mirror_placed": 1795059369.552355,
+        "no": 78,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -18.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1795059369.552355,
+        "spread": 6,
+        "ticker": "KXEARNINGSMENTIONROST-26NOV19-DRES",
+        "yes": 18
+      }
+    ],
+    "KXEARNINGSMENTIONRY-26DEC03": [
+      {
+        "actual_checked": 1796316148.936567,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 931,
+        "mid": 73.0,
+        "mirror_placed": 1796174695.5926025,
+        "no": 24,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 30.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1796174695.5926025,
+        "spread": 8,
+        "ticker": "KXEARNINGSMENTIONRY-26DEC03-VOLA",
+        "yes": 70
+      },
+      {
+        "actual_checked": 1796316165.526047,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 935,
+        "mid": 73.0,
+        "mirror_placed": 1796174703.8922925,
+        "no": 25,
+        "paper_no": "expired",
+        "paper_yes": "settled",
+        "paper_yes_net": -71.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1796174703.8922925,
+        "spread": 6,
+        "ticker": "KXEARNINGSMENTIONRY-26DEC03-TAIL",
+        "yes": 71
+      },
+      {
+        "actual_checked": 1796316173.72971,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 937,
+        "mid": 70.5,
+        "mirror_placed": 1796174712.3246381,
+        "no": 29,
+        "paper_no": "settled",
+        "paper_yes": "expired",
+        "paper_yes_net": null,
+        "paper_yes_payout": 1.0,
+        "placed": 1796174712.3246381,
+        "spread": 3,
+        "ticker": "KXEARNINGSMENTIONRY-26DEC03-RETE",
+        "yes": 70
+      },
+      {
+        "actual_checked": 1796316182.019103,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 939,
+        "mid": 65.5,
+        "mirror_placed": 1796174716.3432636,
+        "no": 32,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 37.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1796174716.3432636,
+        "spread": 7,
+        "ticker": "KXEARNINGSMENTIONRY-26DEC03-RENE",
+        "yes": 63
+      },
+      {
+        "actual_checked": 1796316190.292917,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 941,
+        "mid": 46.5,
+        "mirror_placed": 1796174720.5295434,
+        "no": 50,
+        "paper_no": "expired",
+        "paper_yes": "settled",
+        "paper_yes_net": -43.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1796174720.5295434,
+        "spread": 9,
+        "ticker": "KXEARNINGSMENTIONRY-26DEC03-RECE",
+        "yes": 43
+      }
+    ],
+    "KXEARNINGSMENTIONSJM-26NOV24": [
+      {
+        "actual_checked": 1795534600.564012,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 489,
+        "mid": 39.5,
+        "mirror_placed": 1795395486.9637225,
+        "no": 58,
+        "paper_no": "expired",
+        "paper_yes": "settled",
+        "paper_yes_net": -37.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1795395486.9637225,
+        "spread": 7,
+        "ticker": "KXEARNINGSMENTIONSJM-26NOV24-PRIV",
+        "yes": 37
+      },
+      {
+        "actual_checked": 1795534617.073256,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 493,
+        "mid": 79.0,
+        "mirror_placed": 1795395495.1072257,
+        "no": 20,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 22.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1795395495.1072257,
+        "spread": 4,
+        "ticker": "KXEARNINGSMENTIONSJM-26NOV24-MEOW",
+        "yes": 78
+      },
+      {
+        "actual_checked": 1795534633.583713,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 497,
+        "mid": 73.0,
+        "mirror_placed": 1795395503.2027736,
+        "no": 27,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 27.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1795395503.2027736,
+        "spread": 2,
+        "ticker": "KXEARNINGSMENTIONSJM-26NOV24-FOLG",
+        "yes": 73
+      },
+      {
+        "actual_checked": 1795534641.811185,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 499,
+        "mid": 22.0,
+        "mirror_placed": 1795395511.294853,
+        "no": 77,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -21.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1795395511.294853,
+        "spread": 4,
+        "ticker": "KXEARNINGSMENTIONSJM-26NOV24-DIVE",
+        "yes": 21
+      },
+      {
+        "actual_checked": 1795534650.099259,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 501,
+        "mid": 79.0,
+        "mirror_placed": 1795395515.3660374,
+        "no": 18,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 24.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1795395515.3660374,
+        "spread": 8,
+        "ticker": "KXEARNINGSMENTIONSJM-26NOV24-DEFL",
+        "yes": 76
+      }
+    ],
+    "KXEARNINGSMENTIONSNOW-26DEC02": [
+      {
+        "actual_checked": 1796260897.174786,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 801,
+        "mid": 56.5,
+        "mirror_placed": 1796086934.4975154,
+        "no": 41,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 46.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1796086934.4975154,
+        "spread": 7,
+        "ticker": "KXEARNINGSMENTIONSNOW-26DEC02-OPNS",
+        "yes": 54
+      },
+      {
+        "actual_checked": 1796260905.4528189,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 803,
+        "mid": 62.5,
+        "mirror_placed": 1796086938.6600063,
+        "no": 37,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -62.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1796086938.6600063,
+        "spread": 3,
+        "ticker": "KXEARNINGSMENTIONSNOW-26DEC02-OPEN",
+        "yes": 62
+      },
+      {
+        "actual_checked": 1796260913.7208629,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 805,
+        "mid": 47.0,
+        "mirror_placed": 1796086942.8611288,
+        "no": 50,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 56.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1796086942.8611288,
+        "spread": 8,
+        "ticker": "KXEARNINGSMENTIONSNOW-26DEC02-NATO",
+        "yes": 44
+      },
+      {
+        "actual_checked": 1796260922.011143,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 807,
+        "mid": 23.0,
+        "mirror_placed": 1796086947.0317233,
+        "no": 76,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 78.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1796086947.0317233,
+        "spread": 4,
+        "ticker": "KXEARNINGSMENTIONSNOW-26DEC02-ICEB",
+        "yes": 22
+      },
+      {
+        "actual_checked": 1796260938.578812,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 811,
+        "mid": 55.0,
+        "mirror_placed": 1796086959.3987772,
+        "no": 42,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 48.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1796086959.3987772,
+        "spread": 8,
+        "ticker": "KXEARNINGSMENTIONSNOW-26DEC02-CORTE",
+        "yes": 52
+      }
+    ],
+    "KXEARNINGSMENTIONTOL-26DEC08": [
+      {
+        "actual_checked": 1796686212.399703,
+        "actual_cost": 0.65,
+        "actual_fees": 0.0,
+        "actual_filled": 1.0,
+        "actual_final": false,
+        "id": 1163,
+        "mid": 33.0,
+        "mirror_placed": 1796603258.8165019,
+        "no": 65,
+        "paper_no": "filled",
+        "paper_yes": "open",
+        "paper_yes_net": null,
+        "paper_yes_payout": null,
+        "placed": 1796603258.8165019,
+        "spread": 6,
+        "ticker": "KXEARNINGSMENTIONTOL-26DEC08-TARI",
+        "yes": 31
+      },
+      {
+        "actual_checked": 1796686236.846535,
+        "actual_cost": 0.0,
+        "actual_fees": 0.0,
+        "actual_filled": 0.0,
+        "actual_final": false,
+        "id": 1171,
+        "mid": 69.0,
+        "mirror_placed": 1796603275.4652908,
+        "no": 28,
+        "paper_no": "open",
+        "paper_yes": "filled",
+        "paper_yes_net": null,
+        "paper_yes_payout": null,
+        "placed": 1796603275.4652908,
+        "spread": 8,
+        "ticker": "KXEARNINGSMENTIONTOL-26DEC08-LUMB",
+        "yes": 66
+      },
+      {
+        "actual_checked": 1796686241.007324,
+        "actual_cost": 0.0,
+        "actual_fees": 0.0,
+        "actual_filled": 0.0,
+        "actual_final": false,
+        "id": 1173,
+        "mid": 70.0,
+        "mirror_placed": 1796603279.6633742,
+        "no": 28,
+        "paper_no": "open",
+        "paper_yes": "open",
+        "paper_yes_net": null,
+        "paper_yes_payout": null,
+        "placed": 1796603279.6633742,
+        "spread": 6,
+        "ticker": "KXEARNINGSMENTIONTOL-26DEC08-LAND",
+        "yes": 68
+      },
+      {
+        "actual_checked": 1796686261.3009531,
+        "actual_cost": 0.28,
+        "actual_fees": 0.0,
+        "actual_filled": 1.0,
+        "actual_final": false,
+        "id": 1175,
+        "mid": 69.0,
+        "mirror_placed": 1796603287.8681836,
+        "no": 28,
+        "paper_no": "filled",
+        "paper_yes": "open",
+        "paper_yes_net": null,
+        "paper_yes_payout": null,
+        "placed": 1796603287.8681836,
+        "spread": 8,
+        "ticker": "KXEARNINGSMENTIONTOL-26DEC08-FLOR",
+        "yes": 66
+      },
+      {
+        "actual_checked": 1796686297.937053,
+        "actual_cost": 0.49,
+        "actual_fees": 0.0,
+        "actual_filled": 1.0,
+        "actual_final": false,
+        "id": 1177,
+        "mid": 49.0,
+        "mirror_placed": 1796603292.0195596,
+        "no": 49,
+        "paper_no": "filled",
+        "paper_yes": "filled",
+        "paper_yes_net": null,
+        "paper_yes_payout": null,
+        "placed": 1796603292.0195596,
+        "spread": 6,
+        "ticker": "KXEARNINGSMENTIONTOL-26DEC08-CUST",
+        "yes": 47
+      }
+    ],
+    "KXEARNINGSMENTIONULTA-26DEC03": [
+      {
+        "actual_checked": 1796347308.101696,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 963,
+        "mid": 20.5,
+        "mirror_placed": 1796177158.1017785,
+        "no": 77,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -18.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1796177158.1017785,
+        "spread": 7,
+        "ticker": "KXEARNINGSMENTIONULTA-26DEC03-TIME",
+        "yes": 18
+      },
+      {
+        "actual_checked": 1796346395.974355,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 969,
+        "mid": 36.0,
+        "mirror_placed": 1796177174.701574,
+        "no": 62,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 66.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1796177174.701574,
+        "spread": 6,
+        "ticker": "KXEARNINGSMENTIONULTA-26DEC03-STOR",
+        "yes": 34
+      },
+      {
+        "actual_checked": 1796346404.258092,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 971,
+        "mid": 77.5,
+        "mirror_placed": 1796177178.851776,
+        "no": 20,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 25.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1796177178.851776,
+        "spread": 7,
+        "ticker": "KXEARNINGSMENTIONULTA-26DEC03-REWA",
+        "yes": 75
+      },
+      {
+        "actual_checked": 1796346412.5634649,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 973,
+        "mid": 74.0,
+        "mirror_placed": 1796177183.0347407,
+        "no": 23,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -71.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1796177183.0347407,
+        "spread": 8,
+        "ticker": "KXEARNINGSMENTIONULTA-26DEC03-RARE",
+        "yes": 71
+      },
+      {
+        "actual_checked": 1796346429.105174,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 977,
+        "mid": 67.5,
+        "mirror_placed": 1796177191.3007758,
+        "no": 30,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -65.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1796177191.3007758,
+        "spread": 7,
+        "ticker": "KXEARNINGSMENTIONULTA-26DEC03-KBEA",
+        "yes": 65
+      }
+    ],
+    "KXEARNINGSMENTIONURBN-26NOV24": [
+      {
+        "actual_checked": 1795577484.325888,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 507,
+        "mid": 54.0,
+        "mirror_placed": 1795395740.1617742,
+        "no": 44,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -52.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1795395740.1617742,
+        "spread": 6,
+        "ticker": "KXEARNINGSMENTIONURBN-26NOV24-SUPP",
+        "yes": 52
+      },
+      {
+        "actual_checked": 1795577492.631223,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 509,
+        "mid": 52.5,
+        "mirror_placed": 1795395744.2314303,
+        "no": 46,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -51.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1795395744.2314303,
+        "spread": 5,
+        "ticker": "KXEARNINGSMENTIONURBN-26NOV24-STOR",
+        "yes": 51
+      },
+      {
+        "actual_checked": 1795577500.909218,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 511,
+        "mid": 60.5,
+        "mirror_placed": 1795395748.3774726,
+        "no": 37,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -58.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1795395748.3774726,
+        "spread": 7,
+        "ticker": "KXEARNINGSMENTIONURBN-26NOV24-REFU",
+        "yes": 58
+      },
+      {
+        "actual_checked": 1795577509.1906931,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 513,
+        "mid": 60.5,
+        "mirror_placed": 1795395752.5215087,
+        "no": 39,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 40.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1795395752.5215087,
+        "spread": 3,
+        "ticker": "KXEARNINGSMENTIONURBN-26NOV24-MIDD",
+        "yes": 60
+      },
+      {
+        "actual_checked": 1795577517.473378,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 515,
+        "mid": 63.0,
+        "mirror_placed": 1795395756.6665297,
+        "no": 34,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 40.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1795395756.6665297,
+        "spread": 8,
+        "ticker": "KXEARNINGSMENTIONURBN-26NOV24-INTE",
+        "yes": 60
+      }
+    ],
+    "KXEARNINGSMENTIONVSCO-26DEC03": [
+      {
+        "actual_checked": 1796315738.776035,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 993,
+        "mid": 60.5,
+        "mirror_placed": 1796180985.2832265,
+        "no": 38,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 41.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1796180985.2832265,
+        "spread": 5,
+        "ticker": "KXEARNINGSMENTIONVSCO-26DEC03-VALE",
+        "yes": 59
+      },
+      {
+        "actual_checked": 1796315771.825112,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 999,
+        "mid": 71.5,
+        "mirror_placed": 1796180997.7081451,
+        "no": 26,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -69.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1796180997.7081451,
+        "spread": 7,
+        "ticker": "KXEARNINGSMENTIONVSCO-26DEC03-TAIL",
+        "yes": 69
+      },
+      {
+        "actual_checked": 1796315779.987048,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 1001,
+        "mid": 61.0,
+        "mirror_placed": 1796181001.8600209,
+        "no": 36,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -58.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1796181001.8600209,
+        "spread": 8,
+        "ticker": "KXEARNINGSMENTIONVSCO-26DEC03-STON",
+        "yes": 58
+      },
+      {
+        "actual_checked": 1796315792.413842,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 1003,
+        "mid": 53.0,
+        "mirror_placed": 1796181006.008307,
+        "no": 45,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -51.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1796181006.008307,
+        "spread": 6,
+        "ticker": "KXEARNINGSMENTIONVSCO-26DEC03-SPOR",
+        "yes": 51
+      },
+      {
+        "actual_checked": 1796315800.708878,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 1005,
+        "mid": 64.0,
+        "mirror_placed": 1796181010.1581042,
+        "no": 33,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -61.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1796181010.1581042,
+        "spread": 8,
+        "ticker": "KXEARNINGSMENTIONVSCO-26DEC03-PINK",
+        "yes": 61
+      }
+    ],
+    "KXEARNINGSMENTIONWMT-26NOV19": [
+      {
+        "actual_checked": 1795193913.1405299,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 127,
+        "mid": 49.5,
+        "mirror_placed": 1795060038.512573,
+        "no": 49,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -48.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1795060038.512573,
+        "spread": 5,
+        "ticker": "KXEARNINGSMENTIONWMT-26NOV19-PRES",
+        "yes": 48
+      },
+      {
+        "actual_checked": 1795193945.257749,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 133,
+        "mid": 31.0,
+        "mirror_placed": 1795060054.518517,
+        "no": 68,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -30.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1795060054.518517,
+        "spread": 4,
+        "ticker": "KXEARNINGSMENTIONWMT-26NOV19-DRON",
+        "yes": 30
+      },
+      {
+        "actual_checked": 1795193953.1810482,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 135,
+        "mid": 24.5,
+        "mirror_placed": 1795060058.5260649,
+        "no": 74,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -23.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1795060058.5260649,
+        "spread": 5,
+        "ticker": "KXEARNINGSMENTIONWMT-26NOV19-COMP",
+        "yes": 23
+      },
+      {
+        "actual_checked": 1795193981.217152,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 141,
+        "mid": 25.5,
+        "mirror_placed": 1795060078.562507,
+        "no": 74,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -25.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1795060078.562507,
+        "spread": 3,
+        "ticker": "KXEARNINGSMENTIONWMT-26NOV19-AUTO",
+        "yes": 25
+      }
+    ],
+    "KXEARNINGSMENTIONZM-26NOV23": [
+      {
+        "actual_checked": 1795486806.3916311,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 373,
+        "mid": 27.5,
+        "mirror_placed": 1795306349.7320662,
+        "no": 71,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 74.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1795306349.7320662,
+        "spread": 5,
+        "ticker": "KXEARNINGSMENTIONZM-26NOV23-OPEN",
+        "yes": 26
+      },
+      {
+        "actual_checked": 1795486814.710675,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 375,
+        "mid": 78.0,
+        "mirror_placed": 1795306353.8793736,
+        "no": 21,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 23.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1795306353.8793736,
+        "spread": 4,
+        "ticker": "KXEARNINGSMENTIONZM-26NOV23-MICR",
+        "yes": 77
+      },
+      {
+        "actual_checked": 1795486822.9084852,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 377,
+        "mid": 70.0,
+        "mirror_placed": 1795306358.0086858,
+        "no": 29,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 31.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1795306358.0086858,
+        "spread": 4,
+        "ticker": "KXEARNINGSMENTIONZM-26NOV23-GOOG",
+        "yes": 69
+      }
+    ],
+    "KXEARNINGSMENTIONZS-26NOV24": [
+      {
+        "actual_checked": 1796686500.2722502,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 533,
+        "mid": 69.5,
+        "mirror_placed": 1795396322.458052,
+        "no": 28,
+        "paper_no": "open",
+        "paper_yes": "filled",
+        "paper_yes_net": null,
+        "paper_yes_payout": null,
+        "placed": 1795396322.458052,
+        "spread": 7,
+        "ticker": "KXEARNINGSMENTIONZS-26NOV24-TAIL",
+        "yes": 67
+      },
+      {
+        "actual_checked": 1796686674.289551,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 537,
+        "mid": 27.0,
+        "mirror_placed": 1795396330.748245,
+        "no": 70,
+        "paper_no": "filled",
+        "paper_yes": "filled",
+        "paper_yes_net": null,
+        "paper_yes_payout": null,
+        "placed": 1795396330.748245,
+        "spread": 8,
+        "ticker": "KXEARNINGSMENTIONZS-26NOV24-PUBL",
+        "yes": 24
+      },
+      {
+        "actual_checked": 1796685557.22854,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 539,
+        "mid": 21.0,
+        "mirror_placed": 1795396334.8564491,
+        "no": 79,
+        "paper_no": "filled",
+        "paper_yes": "filled",
+        "paper_yes_net": null,
+        "paper_yes_payout": null,
+        "placed": 1795396334.8564491,
+        "spread": 2,
+        "ticker": "KXEARNINGSMENTIONZS-26NOV24-NVID",
+        "yes": 21
+      },
+      {
+        "actual_checked": 1796685569.5296671,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 541,
+        "mid": 35.0,
+        "mirror_placed": 1795396338.9731483,
+        "no": 62,
+        "paper_no": "filled",
+        "paper_yes": "filled",
+        "paper_yes_net": null,
+        "paper_yes_payout": null,
+        "placed": 1795396338.9731483,
+        "spread": 8,
+        "ticker": "KXEARNINGSMENTIONZS-26NOV24-MCP",
+        "yes": 32
+      },
+      {
+        "actual_checked": 1796686114.926406,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 545,
+        "mid": 47.5,
+        "mirror_placed": 1795396347.1704583,
+        "no": 51,
+        "paper_no": "open",
+        "paper_yes": "filled",
+        "paper_yes_net": null,
+        "paper_yes_payout": null,
+        "placed": 1795396347.1704583,
+        "spread": 5,
+        "ticker": "KXEARNINGSMENTIONZS-26NOV24-GOOG",
+        "yes": 46
+      }
+    ],
+    "KXJENSENMENTION-26DEC03": [
+      {
+        "actual_checked": 1796327779.5752509,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 1023,
+        "mid": 28.0,
+        "mirror_placed": 1796264195.4932382,
+        "no": 72,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -28.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1796264195.4932382,
+        "spread": 2,
+        "ticker": "KXJENSENMENTION-26DEC03-TSMC",
+        "yes": 28
+      },
+      {
+        "actual_checked": 1796327804.262673,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 1029,
+        "mid": 50.0,
+        "mirror_placed": 1796264207.9443066,
+        "no": 47,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": 53.0,
+        "paper_yes_payout": 1.0,
+        "placed": 1796264207.9443066,
+        "spread": 8,
+        "ticker": "KXJENSENMENTION-26DEC03-SUPP",
+        "yes": 47
+      },
+      {
+        "actual_checked": 1796327812.609192,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 1031,
+        "mid": 32.0,
+        "mirror_placed": 1796264212.0920157,
+        "no": 67,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -31.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1796264212.0920157,
+        "spread": 4,
+        "ticker": "KXJENSENMENTION-26DEC03-OPEN",
+        "yes": 31
+      },
+      {
+        "actual_checked": 1796327845.710912,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 1039,
+        "mid": 76.0,
+        "mirror_placed": 1796264228.692117,
+        "no": 24,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -76.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1796264228.692117,
+        "spread": 2,
+        "ticker": "KXJENSENMENTION-26DEC03-HUAW",
+        "yes": 76
+      },
+      {
+        "actual_checked": 1796327854.0299678,
+        "actual_cost": null,
+        "actual_fees": null,
+        "actual_filled": null,
+        "actual_final": false,
+        "id": 1041,
+        "mid": 77.0,
+        "mirror_placed": 1796264232.85114,
+        "no": 22,
+        "paper_no": "settled",
+        "paper_yes": "settled",
+        "paper_yes_net": -76.0,
+        "paper_yes_payout": 0.0,
+        "placed": 1796264232.85114,
+        "spread": 4,
+        "ticker": "KXJENSENMENTION-26DEC03-H200",
+        "yes": 76
+      }
+    ]
+  },
+  "nba": {
+    "KXNBAPTS-26DEC01ATLMIA": {
+      "decision": 1796169600.0,
+      "heartbeat": 1796169589.4698272,
+      "listing_quote_ts": 1796168711.4799821,
+      "reason": "ok",
+      "rows": 369,
+      "schedule_seen": 1796168711.8907368,
+      "tip": 1796171400.0
+    },
+    "KXNBAPTS-26DEC01INDCLE": {
+      "decision": 1796167800.0,
+      "heartbeat": 1796167789.103414,
+      "listing_quote_ts": 1796167289.5387971,
+      "reason": "ok",
+      "rows": 344,
+      "schedule_seen": 1796167290.049928,
+      "tip": 1796169600.0
+    },
+    "KXNBAPTS-26DEC01LACPHX": {
+      "decision": 1796175000.0,
+      "heartbeat": 1796174988.42469,
+      "listing_quote_ts": 1796174110.715212,
+      "reason": "ok",
+      "rows": 345,
+      "schedule_seen": 1796174111.215607,
+      "tip": 1796176800.0
+    },
+    "KXNBAPTS-26DEC01MEMPHI": {
+      "decision": 1796167800.0,
+      "heartbeat": 1796167789.103414,
+      "listing_quote_ts": 1796167259.329648,
+      "reason": "ok",
+      "rows": 330,
+      "schedule_seen": 1796167259.8433611,
+      "tip": 1796169600.0
+    },
+    "KXNBAPTS-26DEC01MINPOR": {
+      "decision": 1796182200.0,
+      "heartbeat": 1796182188.340783,
+      "listing_quote_ts": 1796181431.754339,
+      "reason": "ok",
+      "rows": 349,
+      "schedule_seen": 1796181432.213922,
+      "tip": 1796184000.0
+    },
+    "KXNBAPTS-26DEC01NYKCHI": {
+      "decision": 1796171400.0,
+      "heartbeat": 1796171389.237846,
+      "listing_quote_ts": 1796170511.754516,
+      "reason": "ok",
+      "rows": 318,
+      "schedule_seen": 1796170512.270397,
+      "tip": 1796173200.0
+    },
+    "KXNBAPTS-26DEC01TORHOU": {
+      "decision": 1796173200.0,
+      "heartbeat": 1796173189.428671,
+      "listing_quote_ts": 1796172311.277602,
+      "reason": "ok",
+      "rows": 349,
+      "schedule_seen": 1796172311.7690508,
+      "tip": 1796175000.0
+    },
+    "KXNBAPTS-26DEC01UTAGSW": {
+      "decision": 1796178600.0,
+      "heartbeat": 1796178589.377436,
+      "listing_quote_ts": 1796177710.3926861,
+      "reason": "ok",
+      "rows": 360,
+      "schedule_seen": 1796177710.887069,
+      "tip": 1796180400.0
+    },
+    "KXNBAPTS-26DEC02BKNOKC": {
+      "decision": 1796257800.0,
+      "heartbeat": 1796257793.934356,
+      "listing_quote_ts": 1796256900.4171479,
+      "reason": "ok",
+      "rows": 348,
+      "schedule_seen": 1796256900.9125051,
+      "tip": 1796259600.0
+    },
+    "KXNBAPTS-26DEC02CHABOS": {
+      "decision": 1796256000.0,
+      "heartbeat": 1796255993.044884,
+      "listing_quote_ts": 1796255100.0942342,
+      "reason": "ok",
+      "rows": 332,
+      "schedule_seen": 1796255100.613159,
+      "tip": 1796257800.0
+    },
+    "KXNBAPTS-26DEC02DENPHI": {
+      "decision": 1796254200.0,
+      "heartbeat": 1796254193.192199,
+      "listing_quote_ts": 1796253300.5560918,
+      "reason": "ok",
+      "rows": 304,
+      "schedule_seen": 1796253300.986222,
+      "tip": 1796256000.0
+    },
+    "KXNBAPTS-26DEC02INDATL": {
+      "decision": 1796257800.0,
+      "heartbeat": 1796257793.934356,
+      "listing_quote_ts": 1796256900.4171479,
+      "reason": "ok",
+      "rows": 332,
+      "schedule_seen": 1796256900.9125051,
+      "tip": 1796259600.0
+    },
+    "KXNBAPTS-26DEC02LALNOP": {
+      "decision": 1796257800.0,
+      "heartbeat": 1796257793.934356,
+      "listing_quote_ts": 1796257142.596555,
+      "reason": "ok",
+      "rows": 375,
+      "schedule_seen": 1796257143.11309,
+      "tip": 1796259600.0
+    },
+    "KXNBAPTS-26DEC02MEMDET": {
+      "decision": 1796254200.0,
+      "heartbeat": 1796254193.192199,
+      "listing_quote_ts": 1796253844.770495,
+      "reason": "ok",
+      "rows": 375,
+      "schedule_seen": 1796253845.187278,
+      "tip": 1796256000.0
+    },
+    "KXNBAPTS-26DEC02MINLAC": {
+      "decision": 1796266800.0,
+      "heartbeat": 1796266799.4837189,
+      "listing_quote_ts": 1796266299.8190331,
+      "reason": "ok",
+      "rows": 364,
+      "schedule_seen": 1796266300.215235,
+      "tip": 1796268600.0
+    },
+    "KXNBAPTS-26DEC02NYKMIL": {
+      "decision": 1796257800.0,
+      "heartbeat": 1796257793.934356,
+      "listing_quote_ts": 1796257233.407062,
+      "reason": "ok",
+      "rows": 311,
+      "schedule_seen": 1796257233.915489,
+      "tip": 1796259600.0
+    },
+    "KXNBAPTS-26DEC02ORLDAL": {
+      "decision": 1796257800.0,
+      "heartbeat": 1796257793.934356,
+      "listing_quote_ts": 1796256900.4171479,
+      "reason": "ok",
+      "rows": 359,
+      "schedule_seen": 1796256900.9125051,
+      "tip": 1796259600.0
+    },
+    "KXNBAPTS-26DEC02SACPHX": {
+      "decision": 1796261400.0,
+      "heartbeat": 1796261394.063018,
+      "listing_quote_ts": 1796261090.9731772,
+      "reason": "ok",
+      "rows": 322,
+      "schedule_seen": 1796261091.498517,
+      "tip": 1796263200.0
+    },
+    "KXNBAPTS-26DEC02TORSAS": {
+      "decision": 1796257800.0,
+      "heartbeat": 1796257793.934356,
+      "listing_quote_ts": 1796257475.617367,
+      "reason": "ok",
+      "rows": 387,
+      "schedule_seen": 1796257476.110104,
+      "tip": 1796259600.0
+    },
+    "KXNBAPTS-26DEC03CLECHI": {
+      "decision": 1796344200.0,
+      "heartbeat": 1796344195.7903502,
+      "listing_quote_ts": 1796343908.225257,
+      "reason": "ok",
+      "rows": 366,
+      "schedule_seen": 1796343908.6945238,
+      "tip": 1796346000.0
+    },
+    "KXNBAPTS-26DEC03UTAPOR": {
+      "decision": 1796351400.0,
+      "heartbeat": 1796351395.767512,
+      "listing_quote_ts": 1796350593.7190368,
+      "reason": "ok",
+      "rows": 360,
+      "schedule_seen": 1796350594.084969,
+      "tip": 1796353200.0
+    },
+    "KXNBAPTS-26DEC03WASMIA": {
+      "decision": 1796342400.0,
+      "heartbeat": 1796342396.754566,
+      "listing_quote_ts": 1796342199.553098,
+      "reason": "ok",
+      "rows": 353,
+      "schedule_seen": 1796342199.9969091,
+      "tip": 1796344200.0
+    },
+    "KXNBAPTS-26DEC04PHIATL": {
+      "decision": 1796427000.0,
+      "heartbeat": 1796426993.706461,
+      "listing_quote_ts": 1796426781.531179,
+      "reason": "ok",
+      "rows": 343,
+      "schedule_seen": 1796426781.949557,
+      "tip": 1796428800.0
+    },
+    "KXNBAPTS-26DEC04SASDAL": {
+      "decision": 1796436000.0,
+      "heartbeat": 1796435994.230882,
+      "listing_quote_ts": 1796435101.258055,
+      "reason": "ok",
+      "rows": 358,
+      "schedule_seen": 1796435101.673922,
+      "tip": 1796437800.0
+    },
+    "KXNBAPTS-26DEC05BOSDET": {
+      "decision": 1796515200.0,
+      "heartbeat": 1796515190.306061,
+      "listing_quote_ts": 1796514313.0111969,
+      "reason": "ok",
+      "rows": 353,
+      "schedule_seen": 1796514315.8072891,
+      "tip": 1796517000.0
+    },
+    "KXNBAPTS-26DEC05MEMPOR": {
+      "decision": 1796524200.0,
+      "heartbeat": 1796524189.866646,
+      "listing_quote_ts": 1796523313.2792041,
+      "reason": "ok",
+      "rows": 306,
+      "schedule_seen": 1796523313.695849,
+      "tip": 1796526000.0
+    },
+    "KXNBAPTS-26DEC06LACMIN": {
+      "decision": 1796599800.0,
+      "heartbeat": 1796599791.5518541,
+      "listing_quote_ts": 1796599397.8942552,
+      "reason": "ok",
+      "rows": 387,
+      "schedule_seen": 1796599398.2832232,
+      "tip": 1796601600.0
+    },
+    "KXNBAPTS-26DEC06LALOKC": {
+      "decision": 1796599800.0,
+      "heartbeat": 1796599791.5518541,
+      "listing_quote_ts": 1796598913.8095942,
+      "reason": "ok",
+      "rows": 334,
+      "schedule_seen": 1796598914.205804,
+      "tip": 1796601600.0
+    },
+    "KXNBAPTS-26DEC06MILUTA": {
+      "decision": 1796592600.0,
+      "heartbeat": 1796592591.835073,
+      "listing_quote_ts": 1796591926.0643148,
+      "reason": "ok",
+      "rows": 364,
+      "schedule_seen": 1796591926.465636,
+      "tip": 1796594400.0
+    },
+    "KXNBAPTS-26DEC06ORLCLE": {
+      "decision": 1796596200.0,
+      "heartbeat": 1796596192.1451101,
+      "listing_quote_ts": 1796595526.20495,
+      "reason": "ok",
+      "rows": 344,
+      "schedule_seen": 1796595526.5464551,
+      "tip": 1796598000.0
+    },
+    "KXNBAPTS-26DEC06PHXHOU": {
+      "decision": 1796587200.0,
+      "heartbeat": 1796587191.100492,
+      "listing_quote_ts": 1796586302.999323,
+      "reason": "ok",
+      "rows": 326,
+      "schedule_seen": 1796586303.483357,
+      "tip": 1796589000.0
+    },
+    "KXNBAPTS-26DEC06SACDEN": {
+      "decision": 1796607000.0,
+      "heartbeat": 1796606989.896514,
+      "listing_quote_ts": 1796606550.754755,
+      "reason": "ok",
+      "rows": 300,
+      "schedule_seen": 1796606551.185428,
+      "tip": 1796608800.0
+    },
+    "KXNBAPTS-26DEC06WASNYK": {
+      "decision": 1796596200.0,
+      "heartbeat": 1796596192.1451101,
+      "listing_quote_ts": 1796596176.584457,
+      "reason": "ok",
+      "rows": 380,
+      "schedule_seen": 1796596177.038539,
+      "tip": 1796598000.0
+    },
+    "KXNBAPTS-26DEC07CHATOR": {
+      "decision": null,
+      "listing_quote_ts": 1796687114.0984352,
+      "reason": "decision after snapshot",
+      "rows": 1,
+      "schedule_seen": 1796687114.4335518,
+      "tip": 1796689800.0
+    },
+    "KXNBAPTS-26DEC07MIAIND": {
+      "decision": 1796686200.0,
+      "heartbeat": 1796686195.749402,
+      "listing_quote_ts": 1796686120.091383,
+      "reason": "ok",
+      "rows": 6,
+      "schedule_seen": 1796686120.526485,
+      "tip": 1796688000.0
+    },
+    "KXNBAPTS-26NOV21BOSSAC": {
+      "decision": 1795314600.0,
+      "heartbeat": 1795314591.657873,
+      "listing_quote_ts": 1795314591.1816099,
+      "reason": "ok",
+      "rows": 384,
+      "schedule_seen": 1795314591.657873,
+      "tip": 1795316400.0
+    },
+    "KXNBAPTS-26NOV21LACDAL": {
+      "decision": 1795307400.0,
+      "heartbeat": 1795307398.115752,
+      "listing_quote_ts": 1795306506.532234,
+      "reason": "ok",
+      "rows": 345,
+      "schedule_seen": 1795306507.051302,
+      "tip": 1795309200.0
+    },
+    "KXNBAPTS-26NOV21MEMMIN": {
+      "decision": 1795307400.0,
+      "heartbeat": 1795307398.115752,
+      "listing_quote_ts": 1795306506.532234,
+      "reason": "ok",
+      "rows": 302,
+      "schedule_seen": 1795306507.051302,
+      "tip": 1795309200.0
+    },
+    "KXNBAPTS-26NOV21MILPHI": {
+      "decision": 1795282200.0,
+      "heartbeat": 1795282198.087143,
+      "listing_quote_ts": 1795282091.671204,
+      "reason": "ok",
+      "rows": 363,
+      "schedule_seen": 1795282092.1619232,
+      "tip": 1795284000.0
+    },
+    "KXNBAPTS-26NOV21NOPSAS": {
+      "decision": 1795307400.0,
+      "heartbeat": 1795307398.115752,
+      "listing_quote_ts": 1795306642.831218,
+      "reason": "ok",
+      "rows": 309,
+      "schedule_seen": 1795306643.9838028,
+      "tip": 1795309200.0
+    },
+    "KXNBAPTS-26NOV21PORNYK": {
+      "decision": 1795305600.0,
+      "heartbeat": 1795305585.465058,
+      "listing_quote_ts": 1795305192.3785868,
+      "reason": "ok",
+      "rows": 352,
+      "schedule_seen": 1795305192.8978188,
+      "tip": 1795307400.0
+    },
+    "KXNBAPTS-26NOV22BOSGSW": {
+      "decision": 1795395600.0,
+      "heartbeat": 1795395591.408711,
+      "listing_quote_ts": 1795395440.3548338,
+      "reason": "ok",
+      "rows": 372,
+      "schedule_seen": 1795395440.800125,
+      "tip": 1795397400.0
+    },
+    "KXNBAPTS-26NOV22DALUTA": {
+      "decision": 1795390200.0,
+      "heartbeat": 1795390197.477685,
+      "listing_quote_ts": 1795390181.88667,
+      "reason": "ok",
+      "rows": 353,
+      "schedule_seen": 1795390183.006633,
+      "tip": 1795392000.0
+    },
+    "KXNBAPTS-26NOV22DENCHI": {
+      "decision": 1795390200.0,
+      "heartbeat": 1795390197.477685,
+      "listing_quote_ts": 1795389321.049812,
+      "reason": "ok",
+      "rows": 381,
+      "schedule_seen": 1795389322.1773329,
+      "tip": 1795392000.0
+    },
+    "KXNBAPTS-26NOV22DETATL": {
+      "decision": 1795377600.0,
+      "heartbeat": 1795377590.355658,
+      "listing_quote_ts": 1795376712.1099908,
+      "reason": "ok",
+      "rows": 336,
+      "schedule_seen": 1795376712.722424,
+      "tip": 1795379400.0
+    },
+    "KXNBAPTS-26NOV22INDNYK": {
+      "decision": 1795393800.0,
+      "heartbeat": 1795393793.96468,
+      "listing_quote_ts": 1795393763.183839,
+      "reason": "ok",
+      "rows": 344,
+      "schedule_seen": 1795393763.635888,
+      "tip": 1795395600.0
+    },
+    "KXNBAPTS-26NOV22OKCMIA": {
+      "decision": 1795386600.0,
+      "heartbeat": 1795386586.6571012,
+      "listing_quote_ts": 1795385708.367672,
+      "reason": "ok",
+      "rows": 325,
+      "schedule_seen": 1795385708.7943301,
+      "tip": 1795388400.0
+    },
+    "KXNBAPTS-26NOV22ORLWAS": {
+      "decision": 1795390200.0,
+      "heartbeat": 1795390197.477685,
+      "listing_quote_ts": 1795390091.113458,
+      "reason": "ok",
+      "rows": 316,
+      "schedule_seen": 1795390091.558857,
+      "tip": 1795392000.0
+    },
+    "KXNBAPTS-26NOV23BKNMIN": {
+      "decision": 1795478400.0,
+      "heartbeat": 1795478387.2896461,
+      "listing_quote_ts": 1795477887.797172,
+      "reason": "ok",
+      "rows": 323,
+      "schedule_seen": 1795477888.244482,
+      "tip": 1795480200.0
+    },
+    "KXNBAPTS-26NOV23CLECHI": {
+      "decision": 1795480200.0,
+      "heartbeat": 1795480188.735245,
+      "listing_quote_ts": 1795480036.3821309,
+      "reason": "ok",
+      "rows": 367,
+      "schedule_seen": 1795480036.874142,
+      "tip": 1795482000.0
+    },
+    "KXNBAPTS-26NOV23LACHOU": {
+      "decision": 1795482000.0,
+      "heartbeat": 1795481989.620815,
+      "listing_quote_ts": 1795481852.869954,
+      "reason": "ok",
+      "rows": 320,
+      "schedule_seen": 1795481853.340008,
+      "tip": 1795483800.0
+    },
+    "KXNBAPTS-26NOV23MEMCHA": {
+      "decision": 1795476600.0,
+      "heartbeat": 1795476587.145472,
+      "listing_quote_ts": 1795475709.77597,
+      "reason": "ok",
+      "rows": 343,
+      "schedule_seen": 1795475710.2277398,
+      "tip": 1795478400.0
+    },
+    "KXNBAPTS-26NOV23MILTOR": {
+      "decision": 1795478400.0,
+      "heartbeat": 1795478387.2896461,
+      "listing_quote_ts": 1795477509.682838,
+      "reason": "ok",
+      "rows": 364,
+      "schedule_seen": 1795477510.1275918,
+      "tip": 1795480200.0
+    },
+    "KXNBAPTS-26NOV23OKCIND": {
+      "decision": 1795478400.0,
+      "heartbeat": 1795478387.2896461,
+      "listing_quote_ts": 1795477509.682838,
+      "reason": "ok",
+      "rows": 303,
+      "schedule_seen": 1795477510.1275918,
+      "tip": 1795480200.0
+    },
+    "KXNBAPTS-26NOV23PHXNOP": {
+      "decision": 1795480200.0,
+      "heartbeat": 1795480188.735245,
+      "listing_quote_ts": 1795480142.387006,
+      "reason": "ok",
+      "rows": 424,
+      "schedule_seen": 1795480142.857543,
+      "tip": 1795482000.0
+    },
+    "KXNBAPTS-26NOV23PORPHI": {
+      "decision": 1795476600.0,
+      "heartbeat": 1795476587.145472,
+      "listing_quote_ts": 1795476420.3524559,
+      "reason": "ok",
+      "rows": 303,
+      "schedule_seen": 1795476420.788054,
+      "tip": 1795478400.0
+    },
+    "KXNBAPTS-26NOV23SASSAC": {
+      "decision": 1795487400.0,
+      "heartbeat": 1795487391.355031,
+      "listing_quote_ts": 1795487375.8401878,
+      "reason": "ok",
+      "rows": 321,
+      "schedule_seen": 1795487376.3191009,
+      "tip": 1795489200.0
+    },
+    "KXNBAPTS-26NOV23UTALAL": {
+      "decision": 1795487400.0,
+      "heartbeat": 1795487391.355031,
+      "listing_quote_ts": 1795487269.870018,
+      "reason": "ok",
+      "rows": 363,
+      "schedule_seen": 1795487270.3456361,
+      "tip": 1795489200.0
+    },
+    "KXNBAPTS-26NOV24BOSWAS": {
+      "decision": 1795566600.0,
+      "heartbeat": 1795566599.692966,
+      "listing_quote_ts": 1795565706.623326,
+      "reason": "ok",
+      "rows": 289,
+      "schedule_seen": 1795565707.086276,
+      "tip": 1795568400.0
+    },
+    "KXNBAPTS-26NOV24DALDEN": {
+      "decision": 1795573800.0,
+      "heartbeat": 1795573785.578608,
+      "listing_quote_ts": 1795572907.580935,
+      "reason": "ok",
+      "rows": 313,
+      "schedule_seen": 1795572908.063484,
+      "tip": 1795575600.0
+    },
+    "KXNBAPTS-26NOV24DETORL": {
+      "decision": 1795563000.0,
+      "heartbeat": 1795562998.582808,
+      "listing_quote_ts": 1795562105.6803331,
+      "reason": "ok",
+      "rows": 297,
+      "schedule_seen": 1795562106.179734,
+      "tip": 1795564800.0
+    },
+    "KXNBAPTS-26NOV25BKNMIL": {
+      "decision": 1795653000.0,
+      "heartbeat": 1795652993.472188,
+      "listing_quote_ts": 1795652100.913316,
+      "reason": "ok",
+      "rows": 289,
+      "schedule_seen": 1795652101.398646,
+      "tip": 1795654800.0
+    },
+    "KXNBAPTS-26NOV25CHICHA": {
+      "decision": 1795649400.0,
+      "heartbeat": 1795649392.585523,
+      "listing_quote_ts": 1795649392.11281,
+      "reason": "ok",
+      "rows": 334,
+      "schedule_seen": 1795649392.585523,
+      "tip": 1795651200.0
+    },
+    "KXNBAPTS-26NOV25CLENYK": {
+      "decision": 1795651200.0,
+      "heartbeat": 1795651193.858552,
+      "listing_quote_ts": 1795650299.869222,
+      "reason": "ok",
+      "rows": 293,
+      "schedule_seen": 1795650300.367975,
+      "tip": 1795653000.0
+    },
+    "KXNBAPTS-26NOV25LACMEM": {
+      "decision": 1795653000.0,
+      "heartbeat": 1795652993.472188,
+      "listing_quote_ts": 1795652100.913316,
+      "reason": "ok",
+      "rows": 266,
+      "schedule_seen": 1795652101.398646,
+      "tip": 1795654800.0
+    },
+    "KXNBAPTS-26NOV25MIAPHI": {
+      "decision": 1795642200.0,
+      "heartbeat": 1795642189.4512908,
+      "listing_quote_ts": 1795642173.8572521,
+      "reason": "ok",
+      "rows": 292,
+      "schedule_seen": 1795642174.314503,
+      "tip": 1795644000.0
+    },
+    "KXNBAPTS-26NOV25MINOKC": {
+      "decision": 1795651200.0,
+      "heartbeat": 1795651193.858552,
+      "listing_quote_ts": 1795650299.869222,
+      "reason": "ok",
+      "rows": 314,
+      "schedule_seen": 1795650300.367975,
+      "tip": 1795653000.0
+    },
+    "KXNBAPTS-26NOV25PHXHOU": {
+      "decision": 1795654800.0,
+      "heartbeat": 1795654793.432087,
+      "listing_quote_ts": 1795653900.465194,
+      "reason": "ok",
+      "rows": 320,
+      "schedule_seen": 1795653900.96643,
+      "tip": 1795656600.0
+    },
+    "KXNBAPTS-26NOV25SACGSW": {
+      "decision": 1795660200.0,
+      "heartbeat": 1795660194.4867032,
+      "listing_quote_ts": 1795659301.15226,
+      "reason": "ok",
+      "rows": 287,
+      "schedule_seen": 1795659301.631823,
+      "tip": 1795662000.0
+    },
+    "KXNBAPTS-26NOV25SASPOR": {
+      "decision": 1795660200.0,
+      "heartbeat": 1795660194.4867032,
+      "listing_quote_ts": 1795660193.97309,
+      "reason": "ok",
+      "rows": 325,
+      "schedule_seen": 1795660194.4867032,
+      "tip": 1795662000.0
+    },
+    "KXNBAPTS-26NOV27ATLBOS": {
+      "decision": 1795825800.0,
+      "heartbeat": 1795825787.99947,
+      "listing_quote_ts": 1795824910.2293792,
+      "reason": "ok",
+      "rows": 317,
+      "schedule_seen": 1795824910.6622772,
+      "tip": 1795827600.0
+    },
+    "KXNBAPTS-26NOV27BKNTOR": {
+      "decision": 1795824000.0,
+      "heartbeat": 1795823987.910445,
+      "listing_quote_ts": 1795823291.746652,
+      "reason": "ok",
+      "rows": 341,
+      "schedule_seen": 1795823292.18829,
+      "tip": 1795825800.0
+    },
+    "KXNBAPTS-26NOV27DALPHX": {
+      "decision": 1795829400.0,
+      "heartbeat": 1795829386.929485,
+      "listing_quote_ts": 1795828751.6309109,
+      "reason": "ok",
+      "rows": 359,
+      "schedule_seen": 1795828752.070924,
+      "tip": 1795831200.0
+    },
+    "KXNBAPTS-26NOV27DENUTA": {
+      "decision": 1795831200.0,
+      "heartbeat": 1795831193.7365918,
+      "listing_quote_ts": 1795830309.033567,
+      "reason": "ok",
+      "rows": 327,
+      "schedule_seen": 1795830309.495331,
+      "tip": 1795833000.0
+    },
+    "KXNBAPTS-26NOV27GSWPOR": {
+      "decision": 1795831200.0,
+      "heartbeat": 1795831193.7365918,
+      "listing_quote_ts": 1795830309.033567,
+      "reason": "ok",
+      "rows": 326,
+      "schedule_seen": 1795830309.495331,
+      "tip": 1795833000.0
+    },
+    "KXNBAPTS-26NOV27LALSAS": {
+      "decision": 1795831200.0,
+      "heartbeat": 1795831193.7365918,
+      "listing_quote_ts": 1795830324.085325,
+      "reason": "ok",
+      "rows": 372,
+      "schedule_seen": 1795830324.505625,
+      "tip": 1795833000.0
+    },
+    "KXNBAPTS-26NOV27MEMMIN": {
+      "decision": 1795827600.0,
+      "heartbeat": 1795827587.8319669,
+      "listing_quote_ts": 1795826710.1678889,
+      "reason": "ok",
+      "rows": 318,
+      "schedule_seen": 1795826710.633196,
+      "tip": 1795829400.0
+    },
+    "KXNBAPTS-26NOV27MIANYK": {
+      "decision": 1795822200.0,
+      "heartbeat": 1795822187.7751622,
+      "listing_quote_ts": 1795822066.179719,
+      "reason": "ok",
+      "rows": 386,
+      "schedule_seen": 1795822066.605974,
+      "tip": 1795824000.0
+    },
+    "KXNBAPTS-26NOV27MILDET": {
+      "decision": 1795824000.0,
+      "heartbeat": 1795823987.910445,
+      "listing_quote_ts": 1795823110.1592379,
+      "reason": "ok",
+      "rows": 320,
+      "schedule_seen": 1795823110.607182,
+      "tip": 1795825800.0
+    },
+    "KXNBAPTS-26NOV27NOPLAC": {
+      "decision": 1795831200.0,
+      "heartbeat": 1795831193.7365918,
+      "listing_quote_ts": 1795830309.033567,
+      "reason": "ok",
+      "rows": 354,
+      "schedule_seen": 1795830309.495331,
+      "tip": 1795833000.0
+    },
+    "KXNBAPTS-26NOV27PHIIND": {
+      "decision": 1795824000.0,
+      "heartbeat": 1795823987.910445,
+      "listing_quote_ts": 1795823972.32813,
+      "reason": "ok",
+      "rows": 328,
+      "schedule_seen": 1795823972.752388,
+      "tip": 1795825800.0
+    },
+    "KXNBAPTS-26NOV28BKNCHA": {
+      "decision": 1795905000.0,
+      "heartbeat": 1795904997.794752,
+      "listing_quote_ts": 1795904301.74278,
+      "reason": "ok",
+      "rows": 359,
+      "schedule_seen": 1795904302.2009878,
+      "tip": 1795906800.0
+    },
+    "KXNBAPTS-26NOV28INDCHI": {
+      "decision": 1795912200.0,
+      "heartbeat": 1795912192.0349991,
+      "listing_quote_ts": 1795911873.8123899,
+      "reason": "ok",
+      "rows": 354,
+      "schedule_seen": 1795911874.350802,
+      "tip": 1795914000.0
+    },
+    "KXNBAPTS-26NOV28OKCMIL": {
+      "decision": 1795912200.0,
+      "heartbeat": 1795912192.0349991,
+      "listing_quote_ts": 1795911586.249515,
+      "reason": "ok",
+      "rows": 318,
+      "schedule_seen": 1795911586.733567,
+      "tip": 1795914000.0
+    },
+    "KXNBAPTS-26NOV28ORLWAS": {
+      "decision": 1795901400.0,
+      "heartbeat": 1795901398.4445078,
+      "listing_quote_ts": 1795901337.414494,
+      "reason": "ok",
+      "rows": 332,
+      "schedule_seen": 1795901337.8712971,
+      "tip": 1795903200.0
+    },
+    "KXNBAPTS-26NOV28PHIHOU": {
+      "decision": 1795914000.0,
+      "heartbeat": 1795913991.518878,
+      "listing_quote_ts": 1795913113.767678,
+      "reason": "ok",
+      "rows": 282,
+      "schedule_seen": 1795913114.224563,
+      "tip": 1795915800.0
+    },
+    "KXNBAPTS-26NOV29ATLNYK": {
+      "decision": 1795991400.0,
+      "heartbeat": 1795991395.3314,
+      "listing_quote_ts": 1795990925.878772,
+      "reason": "ok",
+      "rows": 321,
+      "schedule_seen": 1795990926.22418,
+      "tip": 1795993200.0
+    },
+    "KXNBAPTS-26NOV29BOSSAS": {
+      "decision": 1795984200.0,
+      "heartbeat": 1795984187.452928,
+      "listing_quote_ts": 1795984141.6699479,
+      "reason": "ok",
+      "rows": 337,
+      "schedule_seen": 1795984142.124994,
+      "tip": 1795986000.0
+    },
+    "KXNBAPTS-26NOV29DENTOR": {
+      "decision": 1795991400.0,
+      "heartbeat": 1795991395.3314,
+      "listing_quote_ts": 1795990820.004013,
+      "reason": "ok",
+      "rows": 352,
+      "schedule_seen": 1795990820.363188,
+      "tip": 1795993200.0
+    },
+    "KXNBAPTS-26NOV29LACGSW": {
+      "decision": 1796000400.0,
+      "heartbeat": 1796000397.104546,
+      "listing_quote_ts": 1795999504.0070689,
+      "reason": "ok",
+      "rows": 297,
+      "schedule_seen": 1795999504.386346,
+      "tip": 1796002200.0
+    },
+    "KXNBAPTS-26NOV29LALMEM": {
+      "decision": 1795984200.0,
+      "heartbeat": 1795984187.452928,
+      "listing_quote_ts": 1795983310.0163891,
+      "reason": "ok",
+      "rows": 320,
+      "schedule_seen": 1795983310.499302,
+      "tip": 1795986000.0
+    },
+    "KXNBAPTS-26NOV29MIACLE": {
+      "decision": 1795982400.0,
+      "heartbeat": 1795982387.271594,
+      "listing_quote_ts": 1795981509.037799,
+      "reason": "ok",
+      "rows": 386,
+      "schedule_seen": 1795981509.504473,
+      "tip": 1795984200.0
+    },
+    "KXNBAPTS-26NOV29MINSAC": {
+      "decision": 1796002200.0,
+      "heartbeat": 1796002197.170563,
+      "listing_quote_ts": 1796001637.37456,
+      "reason": "ok",
+      "rows": 346,
+      "schedule_seen": 1796001637.750537,
+      "tip": 1796004000.0
+    },
+    "KXNBAPTS-26NOV29NOPPOR": {
+      "decision": 1795991400.0,
+      "heartbeat": 1795991395.3314,
+      "listing_quote_ts": 1795991167.9192162,
+      "reason": "ok",
+      "rows": 410,
+      "schedule_seen": 1795991168.582716,
+      "tip": 1795993200.0
+    },
+    "KXNBAPTS-26NOV29ORLDET": {
+      "decision": 1795991400.0,
+      "heartbeat": 1795991395.3314,
+      "listing_quote_ts": 1795991198.086574,
+      "reason": "ok",
+      "rows": 380,
+      "schedule_seen": 1795991198.527162,
+      "tip": 1795993200.0
+    },
+    "KXNBAPTS-26NOV29PHXUTA": {
+      "decision": 1795987800.0,
+      "heartbeat": 1795987795.026688,
+      "listing_quote_ts": 1795986910.439601,
+      "reason": "ok",
+      "rows": 343,
+      "schedule_seen": 1795986910.8927228,
+      "tip": 1795989600.0
+    },
+    "KXNBAPTS-26NOV30BOSDAL": {
+      "decision": 1796085000.0,
+      "heartbeat": 1796084998.2322838,
+      "listing_quote_ts": 1796084107.564723,
+      "reason": "ok",
+      "rows": 334,
+      "schedule_seen": 1796084108.006162,
+      "tip": 1796086800.0
+    },
+    "KXNBAPTS-26NOV30DENDET": {
+      "decision": 1796081400.0,
+      "heartbeat": 1796081385.6845598,
+      "listing_quote_ts": 1796080628.897443,
+      "reason": "ok",
+      "rows": 338,
+      "schedule_seen": 1796080629.345393,
+      "tip": 1796083200.0
+    },
+    "KXNBAPTS-26NOV30LALHOU": {
+      "decision": 1796083200.0,
+      "heartbeat": 1796083184.901809,
+      "listing_quote_ts": 1796082307.79772,
+      "reason": "ok",
+      "rows": 350,
+      "schedule_seen": 1796082308.2389498,
+      "tip": 1796085000.0
+    },
+    "KXNBAPTS-26NOV30NOPSAC": {
+      "decision": 1796092200.0,
+      "heartbeat": 1796092194.821453,
+      "listing_quote_ts": 1796091303.516619,
+      "reason": "ok",
+      "rows": 370,
+      "schedule_seen": 1796091304.1170912,
+      "tip": 1796094000.0
+    },
+    "KXNBAPTS-26NOV30OKCBKN": {
+      "decision": 1796083200.0,
+      "heartbeat": 1796083184.901809,
+      "listing_quote_ts": 1796082307.79772,
+      "reason": "ok",
+      "rows": 305,
+      "schedule_seen": 1796082308.2389498,
+      "tip": 1796085000.0
+    },
+    "KXNBAPTS-26NOV30SASMIL": {
+      "decision": 1796085000.0,
+      "heartbeat": 1796084998.2322838,
+      "listing_quote_ts": 1796084484.929217,
+      "reason": "ok",
+      "rows": 305,
+      "schedule_seen": 1796084485.307084,
+      "tip": 1796086800.0
+    },
+    "KXNBAPTS-26NOV30WASCHA": {
+      "decision": 1796081400.0,
+      "heartbeat": 1796081385.6845598,
+      "listing_quote_ts": 1796080507.887582,
+      "reason": "ok",
+      "rows": 330,
+      "schedule_seen": 1796080508.318558,
+      "tip": 1796083200.0
+    }
+  },
+  "owned_matches": {
+    "KXNBAPTS-26NOV28ORLWAS-ORLABLACK0-10": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-ORLABLACK0-15": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-ORLABLACK0-20": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-ORLABLACK0-25": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-ORLDBANE3-10": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-ORLDBANE3-15": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-ORLDBANE3-20": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-ORLDBANE3-25": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-ORLDBANE3-30": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-ORLFWAGNER22-15": {
+      "candlesticks": [
+        "80de0e77755c7255a5dd26b0faf6bc12b98559b14821ae0c7ed5b35ecf9b0fe6.json"
+      ],
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-ORLFWAGNER22-20": {
+      "candlesticks": [
+        "48e2f36af44e06ff7f3bb4ab552abe3c920cb4eb270a72f43fdf690c7edca29a.json"
+      ],
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-ORLFWAGNER22-25": {
+      "candlesticks": [
+        "320e87d50941e707ff8fc896f20ace77bfb6411bc1758a3542c348227581d291.json"
+      ],
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-ORLFWAGNER22-30": {
+      "candlesticks": [
+        "fb8063825ba63a6efd8d078c0ca3bd5eac8145c66139ef191146a7aa4d9e3330.json"
+      ],
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-ORLFWAGNER22-35": {
+      "candlesticks": [
+        "72ddc502b716fe29ef01d50f0df88ea3c63be70e476d5a316cab9d3f456aa45a.json"
+      ],
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-ORLGBITADZE35-10": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-ORLGBITADZE35-15": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-ORLGBITADZE35-20": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-ORLGBITADZE35-5": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-ORLJSUGGS4-10": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-ORLJSUGGS4-15": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-ORLJSUGGS4-20": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-ORLNVUCEVIC9-10": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-ORLNVUCEVIC9-15": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-ORLNVUCEVIC9-20": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-ORLNVUCEVIC9-5": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-ORLTDASILVA23-10": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-ORLTDASILVA23-15": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-ORLTDASILVA23-20": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-ORLTDASILVA23-25": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-ORLWCARTER34-10": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-ORLWCARTER34-15": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-ORLWCARTER34-20": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-WASADAVIS23-15": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-WASADAVIS23-20": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-WASADAVIS23-25": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-WASADAVIS23-30": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-WASADYBANTSA4-10": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-WASADYBANTSA4-15": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-WASADYBANTSA4-20": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-WASADYBANTSA4-25": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-WASADYBANTSA4-30": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-WASASARR20-10": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-WASASARR20-15": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-WASASARR20-20": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-WASASARR20-5": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-WASBCOULIBALY0-10": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-WASBCOULIBALY0-15": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-WASBCOULIBALY0-20": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-WASBCOULIBALY0-5": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-WASDAYTON8-10": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-WASDAYTON8-15": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-WASDAYTON8-5": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-WASKGEORGE18-10": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-WASKGEORGE18-15": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-WASKGEORGE18-20": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-WASKGEORGE18-25": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-WASKMIDDLETON22-10": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-WASKMIDDLETON22-15": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-WASKMIDDLETON22-5": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-WASTYOUNG3-10": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-WASTYOUNG3-15": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-WASTYOUNG3-20": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    },
+    "KXNBAPTS-26NOV28ORLWAS-WASTYOUNG3-25": {
+      "markets": [
+        "79dfd9da3a6eaa4ac5a165a61ab45e39aa57c69dc6baba682c36c78241838925.json"
+      ]
+    }
+  },
+  "snapshot": "169e1c8db167fb7114aba203e3b16e5b1bebaedd8d513d512298265482c65ab0"
+}

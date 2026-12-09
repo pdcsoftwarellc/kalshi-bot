@@ -1,0 +1,20 @@
+{
+  "research/edge_search_120/a_protocol_20261208T0056Z.md": "1b9cdbe31c564332407c4832c16ec04a6dc3bff7fbd30bf448752728f53cd722",
+  "research/results/edge-search-120/a_inventory/cutoff_fees.json": "b96b5d1d5746498e56104507d01e5ec6d75dfb1e4cafc850ff2373c67128b461",
+  "research/results/edge-search-120/a_inventory/candles_cutoff.json": "ceb730547622f858c2f9211c81b30b560c544a96e9c4479018b42367506b845c",
+  "research/results/edge-search-120/a_inventory/trades_cutoff.json": "ceb730547622f858c2f9211c81b30b560c544a96e9c4479018b42367506b845c",
+  "research/results/edge-search-120/a_inventory/previously_seen.json.gz": "bab9334a1cd99736c2a3fe14917b042d818ea67bf771592d4267c05c1def063e",
+  "research/results/edge-search-120/a_inventory/listings_requests.json.gz": "ecf7e168c521c5065c2ab7438252463f373afdcd950ab7545454762610391762",
+  "research/results/edge-search-120/a_inventory/candles_requests.json.gz": "324d1cc0d2d9690a4069e718e06810235f49216152035d6354447dfc7ab60aa3",
+  "research/results/edge-search-120/a_inventory/trades_requests.json.gz": "12d8a7041088b90d0f68afc32cb95a1ee3d5d50f3f69ebc0bae04715f38e22d8",
+  "research/results/edge-search-120/a_epl/listings.json.gz": "e2f02b264e0579bac99b3cdf6e7ee8711440cf8b1cef72c3bc2414dc496aaced",
+  "research/results/edge-search-120/a_epl/minutes.json.gz": "1dcb187aa862afa51ec35e4b24a2d5c73186b45d61d07a89d2337a9872fa133a",
+  "research/results/edge-search-120/a_epl/trade_windows.json.gz": "656fbb0b8ae7bdc87b208b701255b155dd90643a8cee86a4ee9f07e9b13fd81d",
+  "research/results/edge-search-120/a_epl/event_ledger.csv": "0d3f15c488a515a48c99d154c9222a7fb92553aae9c67d8bd6716cb10a46e87b",
+  "research/results/edge-search-120/a_epl/score.json": "295ff1c4a8c6bb6d421486be12badeba8bef714a7f0cc2ca6860033173768888",
+  "research/results/edge-search-120/a_laliga/listings.json.gz": "eea6c5fc7d44b5f60711e6e10f79ec0c13bb1c9d18717ed8a9168040fc1e4178",
+  "research/results/edge-search-120/a_laliga/minutes.json.gz": "b90143fb3b2ed889794b5d13862f50fb02fcae418c9fba578c44edfdb00cc264",
+  "research/results/edge-search-120/a_laliga/trade_windows.json.gz": "7053d17b66195a8e355f83fc28de4022a515e77f9b04e76cdadb71b1ae4fa365",
+  "research/results/edge-search-120/a_laliga/event_ledger.csv": "4ec7e36535545ca644942f2802e1f3677101259285783792cb8269a2c7a2ec4b",
+  "research/results/edge-search-120/a_laliga/score.json": "ab9959ae0da22648106baa191c460c4f1621033f19635b45fb6e10a5eaf4d7e6"
+}

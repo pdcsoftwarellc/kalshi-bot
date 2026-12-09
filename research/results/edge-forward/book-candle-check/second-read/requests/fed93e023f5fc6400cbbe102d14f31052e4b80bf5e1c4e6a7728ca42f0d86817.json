@@ -1,0 +1,13 @@
+{
+  "params": {
+    "end_ts": 1796758860,
+    "include_latest_before_start": "false",
+    "period_interval": 1,
+    "start_ts": 1796755200
+  },
+  "received": 1796761339.809855,
+  "sent": 1796761339.734349,
+  "server_date": "Tue, 08 Dec 2026 20:22:19 GMT",
+  "sha256": "28e7d388be3ada6dfe82336c4d618cb87a3ee301e2e88e789dfc6a9ee52cef2a",
+  "url": "https://external-api.kalshi.com/trade-api/v2/series/KXEARNINGSMENTIONCHWY/markets/KXEARNINGSMENTIONCHWY-26DEC09-AUTO/candlesticks?period_interval=1&start_ts=1796755200&end_ts=1796758860&include_latest_before_start=false"
+}

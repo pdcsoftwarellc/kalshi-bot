@@ -1,0 +1,44 @@
+{
+  "additional_events_after_first_30": 0,
+  "book_coverage_reasons": {
+    "usable": 9
+  },
+  "boundary": "2026-12-08T19:33:05+00:00",
+  "capture": {
+    "active_queue": 3,
+    "error": null,
+    "health": "ok",
+    "last_get": {
+      "attempted": 13,
+      "error": null,
+      "receipt": 27,
+      "received": 1796776031.018077,
+      "sent": 1796776030.970305,
+      "status": 200,
+      "usable_books": 13
+    },
+    "last_source_read": "2026-12-09T00:30:07.143148+00:00",
+    "observed_at": "2026-12-09T00:30:08.897310+00:00",
+    "pid": 36923,
+    "source_mtime": 1796776206.9997926
+  },
+  "capture_requests": {
+    "all_book_gets": 27,
+    "successful_book_gets": 27
+  },
+  "complete_paired_events": 0,
+  "completed_market_windows": 0,
+  "errors": {},
+  "health": "ok",
+  "matched_preplacement_books": 9,
+  "milestone_reached": false,
+  "missing_preplacement_books": 0,
+  "new_eligible_terms": 9,
+  "observed_at": "2026-12-09T00:30:19.085491+00:00",
+  "queue_first_seen_after_placement": 0,
+  "queue_never_seen": 0,
+  "registered_events": 2,
+  "remaining_to_30": 30,
+  "request_in_flight_while_placed": 0,
+  "review_path": null
+}

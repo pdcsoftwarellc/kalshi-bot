@@ -1,0 +1,86 @@
+{
+  "activity_subset": {
+    "average_control_cost_cents": 52.52,
+    "average_router_cost_cents": 52.52,
+    "date_interval_97p5": [
+      0.0,
+      0.0
+    ],
+    "dates": 5,
+    "ex_best_cents_per_game": 0.0,
+    "games": 5,
+    "gross_savings_cents": 0.0,
+    "removed_best_game": "26NOV18WASTOR",
+    "savings_cents_per_game": 0.0,
+    "stressed_savings_cents_per_game": 0.0,
+    "switch_reversed": 0,
+    "switch_savings_positive": 0,
+    "switch_savings_zero": 0,
+    "switched": 0
+  },
+  "all_four_active": 5,
+  "all_four_quotes": 25,
+  "all_games": 170,
+  "arrival_pairs": 46,
+  "board_coverage": {
+    "precise": {
+      "arrival": 83,
+      "decision": 74
+    },
+    "standard": {
+      "arrival": 89,
+      "decision": 76
+    }
+  },
+  "comparable": {
+    "average_control_cost_cents": 51.76520000000001,
+    "average_router_cost_cents": 51.76520000000001,
+    "date_interval_97p5": [
+      0.0,
+      0.0
+    ],
+    "dates": 13,
+    "ex_best_cents_per_game": 0.0,
+    "games": 25,
+    "gross_savings_cents": 0.0,
+    "removed_best_game": "26NOV13OKCLAC",
+    "savings_cents_per_game": 0.0,
+    "stressed_savings_cents_per_game": 0.0,
+    "switch_reversed": 0,
+    "switch_savings_positive": 0,
+    "switch_savings_zero": 0,
+    "switched": 0
+  },
+  "dates": 25,
+  "decision_pairs": 41,
+  "decision_switches_observed": 0,
+  "decision_switches_without_complete_arrival": 0,
+  "matched_games": 158,
+  "median_precise_minus_standard_ask_cents": 3.0,
+  "selection_statuses": {
+    "matched": 158,
+    "no_identical_open_precise_strike": 4,
+    "no_open_standard_strike": 1,
+    "precise_terms_differ": 7
+  },
+  "standard_ask_strictly_cheaper_decisions": 41,
+  "verified_fee_subset": {
+    "average_control_cost_cents": 51.567692307692305,
+    "average_router_cost_cents": 51.567692307692305,
+    "date_interval_97p5": [
+      0.0,
+      0.0
+    ],
+    "dates": 9,
+    "ex_best_cents_per_game": 0.0,
+    "games": 13,
+    "gross_savings_cents": 0.0,
+    "removed_best_game": "26NOV13OKCLAC",
+    "savings_cents_per_game": 0.0,
+    "stressed_savings_cents_per_game": 0.0,
+    "switch_reversed": 0,
+    "switch_savings_positive": 0,
+    "switch_savings_zero": 0,
+    "switched": 0
+  }
+}

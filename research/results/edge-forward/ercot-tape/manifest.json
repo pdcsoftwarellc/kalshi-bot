@@ -1,0 +1,13 @@
+{
+  "research/edge_forward/ercot_tape.py": "3b91b12ff1c695b13a0eb743cafd5ce73cbf5c5ef85f4980f4a112770b454a0f",
+  "research/edge_forward/ercot_tape_protocol.md": "9f91384aba21fb1f2d17b46c1aac274b0b892873fb01f0c2abc4ef0c255c7a09",
+  "research/edge_forward/ercot_tape_test.py": "6e366788653f7de59b4a33a6295b071d6c50143f870a000d3593ced0a0121d77",
+  "research/results/edge-forward/ercot-tape/fixed-cohort.json": "5345d255f5ff446e1ddc813dc290b1ead85f9e96a6f5015c96e0649a884b4348",
+  "research/results/edge-forward/ercot-tape/owned-inventory.json": "1e751daa5f676efcabe65c523984a5cca271523f86446a884b46425cac432331",
+  "research/results/edge-forward/ercot-tape/public-tape.json.gz": "e357d58f52456991d7bb983ec64034a78274a802f7ac89531d4c3cc007ee1d85",
+  "research/results/edge-forward/ercot-tape/reconciliation.json": "fc6f65f9528ca5cc5e4988cc4507f4bca0d8123321735f7339b8b7b254059b23",
+  "research/results/edge-forward/ercot-tape/report.md": "5bf2508a93975421320bda9006cb1b9d790eb1a868d5e0a564b7f6d8e2b9a4c6",
+  "research/results/edge-forward/ercot-tape/summary.json": "00acb760e89e60eac776b6cf52333286f3c26fb1b01e15c785cdb5fb1fc78b6f",
+  "research/results/edge-forward/ercot-tape/trade-ledger.csv": "d849b571b9366f0b8e7bd80aa1469a86df12e9315905a0ca7c7e73ffad21b323",
+  "research/results/edge-forward/ercot-tape/windows-by-day.csv": "7c2c8c8d4b4a0ea89fde4cc4427eeba20b4db8f7673f3eca633262b30aaef1b2"
+}

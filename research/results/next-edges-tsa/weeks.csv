@@ -1,0 +1,10 @@
+sunday,decision_utc,daily_listed,weekly_listed,counts_known,six_day_sum,exchange_counts_known,tsa_counts_known,unknown_days,archive_capture_utc,archive_latest_day,weekly_bars,weekly_inactive,weekly_bad_active,weekly_fresh,daily_bars,daily_inactive,daily_bad_active,daily_fresh,bracketed,priced_pairs,decision_gap,selected_weekly,selected_daily,arrival_cost,conditional_net_at_arrival,settled_pair_net,rounded_first_print_week,settled_weekly_average,basis_passengers,first_print_days,status
+2026-10-11,2026-10-11T22:00:00+00:00,15,21,4,,0,4,2026-10-09|2026-10-10,2026-10-11T12:15:18+00:00,2026-10-08,0,0,0,0,2,2,0,0,,,,,,,,,,2571565,,3,missing pre-decision counts
+2026-10-18,2026-10-18T22:00:00+00:00,15,21,4,,4,4,2026-10-16|2026-10-17,2026-10-18T10:15:23+00:00,2026-10-15,0,0,0,0,0,0,0,0,,,,,,,,,2630931,2630931,0,7,missing pre-decision counts
+2026-10-25,2026-10-25T22:00:00+00:00,15,21,4,,4,4,2026-10-23|2026-10-24,2026-10-25T10:15:37+00:00,2026-10-22,0,0,0,0,0,0,0,0,,,,,,,,,2523600,2523600,0,7,missing pre-decision counts
+2026-11-01,2026-11-01T23:00:00+00:00,15,21,4,,4,4,2026-10-30|2026-10-31,2026-11-01T13:15:14+00:00,2026-10-29,1,0,0,1,0,0,0,0,,,,,,,,,2255246,2255246,0,7,missing pre-decision counts
+2026-11-08,2026-11-08T23:00:00+00:00,15,21,4,,4,4,2026-11-06|2026-11-07,2026-11-08T16:16:30+00:00,2026-11-05,1,0,0,1,0,0,0,0,,,,,,,,,2354851,2354851,0,7,missing pre-decision counts
+2026-11-15,2026-11-15T23:00:00+00:00,15,21,4,,4,4,2026-11-13|2026-11-14,2026-11-15T16:51:23+00:00,2026-11-12,2,0,0,2,0,0,0,0,,,,,,,,,2317821,2317821,0,7,missing pre-decision counts
+2026-11-22,2026-11-22T23:00:00+00:00,15,21,4,,4,4,2026-11-20|2026-11-21,2026-11-22T20:59:51+00:00,2026-11-19,3,1,0,2,0,0,0,0,,,,,,,,,2455750,2455750,0,7,missing pre-decision counts
+2026-11-29,2026-11-29T23:00:00+00:00,15,21,6,14614573,6,5,,2026-11-29T09:15:21+00:00,2026-11-27,3,1,0,2,0,0,0,0,4,0,,,,,,,2522635,2522635,0,7,missing comparable fresh quotes
+2026-12-06,2026-12-06T23:00:00+00:00,15,21,4,,4,4,2026-12-04|2026-12-05,2026-12-06T09:15:19+00:00,2026-12-03,2,1,0,1,1,0,0,1,,,,,,,,,2282253,2282253,0,7,missing pre-decision counts

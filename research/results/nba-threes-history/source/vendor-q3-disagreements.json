@@ -1,0 +1,30 @@
+[
+  {
+    "espn_game_id": "401909327",
+    "espn_id": "3134907",
+    "espn_points": 8,
+    "espn_threes": 2,
+    "game_suffix": "26NOV27MILDET",
+    "name": "Kyle Kuzma",
+    "name_match": "direct",
+    "nba_id": "1628398",
+    "nba_points": 11,
+    "nba_threes": 3,
+    "status": "positive_disagreement",
+    "team": "MIL"
+  },
+  {
+    "espn_game_id": "401909327",
+    "espn_id": "4432848",
+    "espn_points": 17,
+    "espn_threes": 2,
+    "game_suffix": "26NOV27MILDET",
+    "name": "Jaime Jaquez Jr.",
+    "name_match": "direct",
+    "nba_id": "1631170",
+    "nba_points": 14,
+    "nba_threes": 1,
+    "status": "positive_disagreement",
+    "team": "MIL"
+  }
+]

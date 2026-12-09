@@ -1,0 +1,2888 @@
+{
+  "00c7c949dce235e774de8ee60fae1671b9cb853fb53ef5af90dffc2b8b793592": {
+    "file_time_utc": "2026-12-08T00:31:44.610958+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795810884,
+      "min_ts": 1795810824,
+      "ticker": "KXNCAAMBGAME-26NOV27COLGHOF-HOF"
+    },
+    "path": "/markets/trades",
+    "sha256": "2231f94344e785ae58f642fd57c24c67d3497d9c66aa6a9a847a14ba45202c00",
+    "source": "public"
+  },
+  "015efc4ced5f2e8fbbd41e85df34929046c6dee8c7818fd1e5d2a3d5eed51d5f": {
+    "file_time_utc": "2026-12-08T00:30:55.522998+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795294270,
+      "min_ts": 1795294210,
+      "ticker": "KXNCAAMBGAME-26NOV21PENNLAS-LAS"
+    },
+    "path": "/markets/trades",
+    "sha256": "b6f1c5d253812b23a8fc65046b4393c1663c8638d436acf21d0c6b017f7f897d",
+    "source": "public"
+  },
+  "016ea5ca1e8fa98e57ebf712123a34fc8caf81e5c51d5bfbc827249a6a690d27": {
+    "file_time_utc": "2026-12-08T00:31:14.712633+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795560688,
+      "min_ts": 1795560628,
+      "ticker": "KXNCAAMBGAME-26NOV24QUCWOF-QUC"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "030a191062cf8f641d9044f335431b9a84793f83c2efc7b516c6f5b114040871": {
+    "file_time_utc": "2026-12-08T00:31:28.202626+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795639876,
+      "min_ts": 1795639816,
+      "ticker": "KXNCAAMBGAME-26NOV25PRINLIB-LIB"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "032c629234e451ec51ecfc3f9e9eac1990d5b90ea7cc177c6731bacf46588879": {
+    "file_time_utc": "2026-12-08T00:30:59.712692+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795373471,
+      "min_ts": 1795373411,
+      "ticker": "KXNCAAMBGAME-26NOV22WYODUQ-WYO"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "034966a5032968ef96369982e9d5cf4dfc594b6b0babcde081221acd0715fadc": {
+    "file_time_utc": "2026-12-08T00:31:00.401823+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795375274,
+      "min_ts": 1795375214,
+      "ticker": "KXNCAAMBGAME-26NOV22RMUNMSU-RMU"
+    },
+    "path": "/markets/trades",
+    "sha256": "a6112c047bdffc06a299a160603ff3910ce2c4afd7b0149da43566e4399105e7",
+    "source": "public"
+  },
+  "036329b2445ce150ce9d8e419a8ee88700a8c7d71be2fddc43c172f90ea22a69": {
+    "file_time_utc": "2026-12-08T00:31:56.832775+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795985479,
+      "min_ts": 1795985419,
+      "ticker": "KXNCAAMBGAME-26NOV29IONABRY-BRY"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "039f2f62c159b6024b370fbf1233e8cde70a5d3b8498b83d08cf59910223a09e": {
+    "file_time_utc": "2026-12-08T00:31:45.391273+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795819870,
+      "min_ts": 1795819810,
+      "ticker": "KXNCAAMBGAME-26NOV27TOWSPENN-TOWS"
+    },
+    "path": "/markets/trades",
+    "sha256": "8081d2a7708002d160dec4085c0fdcb61d9a4e254b9d4e5810a7e02528ffa18d",
+    "source": "public"
+  },
+  "04a8289d99786a7bd4557e2591065c4ba741bbd8abc1741ab6619dd9f3247f46": {
+    "file_time_utc": "2026-12-08T00:30:58.894943+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795369874,
+      "min_ts": 1795369814,
+      "ticker": "KXNCAAMBGAME-26NOV22WIUCAN-CAN"
+    },
+    "path": "/markets/trades",
+    "sha256": "7a30a24e782f1f6385ecf7ce8bbde7823e97080bfe30613e16c28936bcf168ab",
+    "source": "public"
+  },
+  "0658bc93882be75cd6068d988156e6d9be1883dfb9268f25ee6c829762dee52c": {
+    "file_time_utc": "2026-12-08T00:31:50.606480+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795891879,
+      "min_ts": 1795891819,
+      "ticker": "KXNCAAMBGAME-26NOV28GASOUNCA-GASO"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "079cce09a6cdff748f06f6ef771bc6154929374461b46381e84e6c8945acf2c2": {
+    "file_time_utc": "2026-12-08T00:30:54.301532+00:00",
+    "params": {
+      "series_ticker": "KXNCAAMBGAME",
+      "show_historical": "true"
+    },
+    "path": "/series/fee_changes",
+    "sha256": "28b7ad60b8e6679f0f1ae461c3b5db8490c6b5e007d16ff33704e280e2cbbe26",
+    "source": "public"
+  },
+  "07d430c062e0e4310492b6fe9f0c78f9a17a527070cc7c2d815c91b84998d6ae": {
+    "file_time_utc": "2026-12-08T00:31:04.670786+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795378874,
+      "min_ts": 1795378814,
+      "ticker": "KXNCAAMBGAME-26NOV22MHUALBY-ALBY"
+    },
+    "path": "/markets/trades",
+    "sha256": "c190345dfc7724e31ef5652b12a3f28d8130dbe6a9d4f2e30d392433d64e61bf",
+    "source": "public"
+  },
+  "090221de7ce22b993fda9af812b4113a22b5b94d2f19d12f345659b5938b13ac": {
+    "file_time_utc": "2026-12-08T00:31:08.464392+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795454480,
+      "min_ts": 1795454420,
+      "ticker": "KXNCAAMBGAME-26NOV23INSTECU-ECU"
+    },
+    "path": "/markets/trades",
+    "sha256": "257289e34d2cb56f4fe32c3aed241dddd6ef4827e8eaafcbba31c09760b63ede",
+    "source": "public"
+  },
+  "097827b8b71a67c65d67677d306e33d0d283bbfe4a2dead912bb842809b41273": {
+    "file_time_utc": "2026-12-08T00:31:44.774576+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795823474,
+      "min_ts": 1795823414,
+      "ticker": "KXNCAAMBGAME-26NOV27WVUUNC-UNC"
+    },
+    "path": "/markets/trades",
+    "sha256": "91adff5e94904c0c8963fcb94f66d0a7876e39e41e751c8ee3adea9cf46835b6",
+    "source": "public"
+  },
+  "0a0e85e9c9d440aeb5c4b8cfa0a5b5142c56d74603ebf7c0e1f00b000d1c9396": {
+    "file_time_utc": "2026-12-08T00:31:13.495533+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795549881,
+      "min_ts": 1795549821,
+      "ticker": "KXNCAAMBGAME-26NOV24UNDDET-DET"
+    },
+    "path": "/markets/trades",
+    "sha256": "aeccd634e87ebba49d779c8beb18fe81df386880fcb056bcd1e4388303e82f38",
+    "source": "public"
+  },
+  "0ae62a9707cf846c004ff67ec13dd17e3a3219fc3c0949c390cdf0d37fd5c206": {
+    "file_time_utc": "2026-12-08T00:32:10.222924+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796170880,
+      "min_ts": 1796170820,
+      "ticker": "KXNCAAMBGAME-26DEC01ARKUNC-ARK"
+    },
+    "path": "/markets/trades",
+    "sha256": "6f17984b6984b72e2f9b32d97bb3095bcf6a24d9c8d61366fae0403e06cea148",
+    "source": "public"
+  },
+  "0bae2a1bda51be6dd6adc642a58732c975e8dd9c77719ee35f4d2ad34ff5fd34": {
+    "file_time_utc": "2026-12-08T00:31:22.093530+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795560689,
+      "min_ts": 1795560629,
+      "ticker": "KXNCAAMBGAME-26NOV24DEPPUR-DEP"
+    },
+    "path": "/markets/trades",
+    "sha256": "925c3052fb433a3f69b9dc25b03cc3fb33de5702b1868bbaca6c2e15faefd2fa",
+    "source": "public"
+  },
+  "0c46ed83206a9409e53b5132a6c5bfb61b4bd4a91b1237cf12cba6c6706d6b36": {
+    "file_time_utc": "2026-12-08T00:32:16.015644+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796511082,
+      "min_ts": 1796511022,
+      "ticker": "KXNCAAMBGAME-26DEC05UTRGVUNO-UTRGV"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "0e11204721e8e9db1595309fc149a9c7dddc8be886d80eb1bff3bdddcaffaf72": {
+    "file_time_utc": "2026-12-08T00:32:09.667454+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796178079,
+      "min_ts": 1796178019,
+      "ticker": "KXNCAAMBGAME-26DEC01DUKEFLA-DUKE"
+    },
+    "path": "/markets/trades",
+    "sha256": "b14c71e25ae5a2bb88d1903ed17896ebf011eaa631d5f05631947476eca11a0d",
+    "source": "public"
+  },
+  "0efe885f11a2bd2c20a9f70f5974cf344b20fdbd922ef2f1668547068994a901": {
+    "file_time_utc": "2026-12-08T00:31:11.748281+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795540874,
+      "min_ts": 1795540814,
+      "ticker": "KXNCAAMBGAME-26NOV24BELAKR-AKR"
+    },
+    "path": "/markets/trades",
+    "sha256": "a6c1eaf3c4b8c4ff92b7e4260cc14a827745cd86706904d7e47663d63a14e3e6",
+    "source": "public"
+  },
+  "1228a01a6c1441e89e6f4ad432f967aae47d29fcde2dd42e989cefade6a7b76c": {
+    "file_time_utc": "2026-12-08T00:31:34.074063+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795652476,
+      "min_ts": 1795652416,
+      "ticker": "KXNCAAMBGAME-26NOV25WAKEMSST-MSST"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "1272b221d7e3346712ad81b0f3508e6aca741baf0c0cac97913310c0b23a013a": {
+    "file_time_utc": "2026-12-08T00:32:15.928158+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796514680,
+      "min_ts": 1796514620,
+      "ticker": "KXNCAAMBGAME-26DEC05SDSTAC-AC"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "133015e867e7d5183ccd652a2068f28ac964c4acf1cd84fdf2c8ee765e235251": {
+    "file_time_utc": "2026-12-08T00:31:56.111775+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795989087,
+      "min_ts": 1795989027,
+      "ticker": "KXNCAAMBGAME-26NOV29FGCUUNO-FGCU"
+    },
+    "path": "/markets/trades",
+    "sha256": "871659d89b56d09c351f3a0837afc2de0011d1778fbd94806490bb05fd609e60",
+    "source": "public"
+  },
+  "13924d3ec489a5d7f44977f60fb3531f13f8fdfde16e95defc4c6711d278d2e1": {
+    "file_time_utc": "2026-12-08T00:31:00.307063+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795373475,
+      "min_ts": 1795373415,
+      "ticker": "KXNCAAMBGAME-26NOV22UTUSDAK-SDAK"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "14be78750102ef0291f7d6af93dc659990d0a6314b715347d0dfcf3f2d755da1": {
+    "file_time_utc": "2026-12-08T00:30:56.014030+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795297875,
+      "min_ts": 1795297815,
+      "ticker": "KXNCAAMBGAME-26NOV21NICHUSM-NICH"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "15bab83ade4163fd305766a2beba2d81991e58daea269bfceff22cfea150dc6e": {
+    "file_time_utc": "2026-12-08T00:31:12.799858+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795540875,
+      "min_ts": 1795540815,
+      "ticker": "KXNCAAMBGAME-26NOV24SELAUNCO-UNCO"
+    },
+    "path": "/markets/trades",
+    "sha256": "7d13609c90eb2eb2e91784ea0f117b0d1adb4e7c9f005f918736a4b66d0c3661",
+    "source": "public"
+  },
+  "15eb2d7451898df8d826dd5a8336ebdaee25ff4776989a63c1dc53df9077c591": {
+    "file_time_utc": "2026-12-08T00:31:54.804846+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795980070,
+      "min_ts": 1795980010,
+      "ticker": "KXNCAAMBGAME-26NOV29UVMHOF-HOF"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "15f077325fc1a6e694b710035898bfd187d766a5666c3b19604f9dab872c0595": {
+    "file_time_utc": "2026-12-08T00:31:11.088929+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795477885,
+      "min_ts": 1795477825,
+      "ticker": "KXNCAAMBGAME-26NOV23GASONKU-NKU"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "17237487ee4787143082f6a580606181fd1be29f5d977f3374029e279fc0f5c8": {
+    "file_time_utc": "2026-12-08T00:31:24.377062+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795575070,
+      "min_ts": 1795575010,
+      "ticker": "KXNCAAMBGAME-26NOV24BAYALA-ALA"
+    },
+    "path": "/markets/trades",
+    "sha256": "b80123887a502380ec97181e4109e83f00e188e6a6a7252aface922428f9e347",
+    "source": "public"
+  },
+  "17cf0403a332ad468a47571224c3dfcf2946ceaf1455ce33d15aa7b6d74fed81": {
+    "file_time_utc": "2026-12-08T00:31:43.492559+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795810883,
+      "min_ts": 1795810823,
+      "ticker": "KXNCAAMBGAME-26NOV27OREMD-ORE"
+    },
+    "path": "/markets/trades",
+    "sha256": "12ff93791efa90dd4e9af7a8e5906552ce1394bb0aec4b2d5a814cb7934cd7d3",
+    "source": "public"
+  },
+  "19ef2ac0d20a3fc177ac83bca6879fe96e78ff3a2b58b64f155e55c73c462067": {
+    "file_time_utc": "2026-12-08T00:31:01.013935+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795369873,
+      "min_ts": 1795369813,
+      "ticker": "KXNCAAMBGAME-26NOV22TOWSAMER-AMER"
+    },
+    "path": "/markets/trades",
+    "sha256": "dd6bd5b100dbc0921b48c6ca7cf1c285e11d0f63ce696c741f4582c371c04fd4",
+    "source": "public"
+  },
+  "1a521dca0b7eb230e5d7f0acc862552458dd60078618edef52f41ef2ca1d832c": {
+    "file_time_utc": "2026-12-08T00:31:25.900505+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795627269,
+      "min_ts": 1795627209,
+      "ticker": "KXNCAAMBGAME-26NOV25YALEWRST-WRST"
+    },
+    "path": "/markets/trades",
+    "sha256": "aafefe66a7931f09f93d81908c18e43ad3648962d43bcd8aa21fea85252c0881",
+    "source": "public"
+  },
+  "1ae3b1aa6509248f725bf83f9dbb86c6ee692bd9342c9024348282cddfb9b4e9": {
+    "file_time_utc": "2026-12-08T00:31:35.197896+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795708267,
+      "min_ts": 1795708207,
+      "ticker": "KXNCAAMBGAME-26NOV26UGACIN-CIN"
+    },
+    "path": "/markets/trades",
+    "sha256": "bba4e47e9c15eac0c198fcaf760292426bc6330344bb4ae8753e2ec28d902af9",
+    "source": "public"
+  },
+  "1b87d018b4cf6078dd067d812d54257301d353a375038cf2be63ecb93567c98e": {
+    "file_time_utc": "2026-12-08T00:30:55.617450+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795294271,
+      "min_ts": 1795294211,
+      "ticker": "KXNCAAMBGAME-26NOV21CARKJAC-CARK"
+    },
+    "path": "/markets/trades",
+    "sha256": "d87c389da122d545199684dbe827aa8398f4de57653a62a9ba69a9401e0ff6f3",
+    "source": "public"
+  },
+  "1ec575a8cb0265388f4f73c5b3adba4ec504f2ebf5ea9637f4e476014585cb12": {
+    "file_time_utc": "2026-12-08T00:31:58.092859+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796169069,
+      "min_ts": 1796169009,
+      "ticker": "KXNCAAMBGAME-26DEC01MERGAST-MER"
+    },
+    "path": "/markets/trades",
+    "sha256": "e5c34902790053218c1a62fcd5a18c351c090775b9788775c72fbd97daa50c25",
+    "source": "public"
+  },
+  "21fb8b80768ff165d408d7297e489989eece4a802bb6353e1b46335d9c3abdbb": {
+    "file_time_utc": "2026-12-08T00:31:42.151862+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795805481,
+      "min_ts": 1795805421,
+      "ticker": "KXNCAAMBGAME-26NOV27MELMC-LMC"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "2215da25a1e2edb53f15a241e289af1cd299a5893f8e08eec393670d0a5c942d": {
+    "file_time_utc": "2026-12-08T00:32:17.349242+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796525472,
+      "min_ts": 1796525412,
+      "ticker": "KXNCAAMBGAME-26DEC05CSUCOLO-COLO"
+    },
+    "path": "/markets/trades",
+    "sha256": "ddc72c9a8f5694cfd227df2fa3af59673c89653ccfa9771d5564256b849dc9c7",
+    "source": "public"
+  },
+  "24365cd0497806e0b9569f6cb1c7b91554f2b65148bb37f7b1d7e29b3390bf09": {
+    "file_time_utc": "2026-12-08T00:31:46.894299+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795888278,
+      "min_ts": 1795888218,
+      "ticker": "KXNCAAMBGAME-26NOV28WOFPFW-PFW"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "2701660829ff909a45c40e71058ea64e9a4a434f6d29160ea372bf2594dd27f7": {
+    "file_time_utc": "2026-12-08T00:30:59.687734+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795308674,
+      "min_ts": 1795308614,
+      "ticker": "KXNCAAMBGAME-26NOV21VALPTROY-VALP"
+    },
+    "path": "/markets/trades",
+    "sha256": "492226c3e6f0ba2590750a341ca88c6b3850773a67aa05c39b114ffd79896774",
+    "source": "public"
+  },
+  "27a9bf2a27402ce7d212d738f80330f99d0efeb0e72f14c0616b2d35e0fe029e": {
+    "file_time_utc": "2026-12-08T00:31:24.657547+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795582224,
+      "min_ts": 1795582164,
+      "ticker": "KXNCAAMBGAME-26NOV25COLOSTAN-COLO"
+    },
+    "path": "/markets/trades",
+    "sha256": "fea7449bf2ff8ef4c2af2f135f44057ca67832832a3a3a34866bd8ea0d9c6f05",
+    "source": "public"
+  },
+  "28319f4f9549149830a44a042d26f4d0b25f4fad82efff51368276dcb127b818": {
+    "file_time_utc": "2026-12-08T00:31:57.905698+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795994472,
+      "min_ts": 1795994412,
+      "ticker": "KXNCAAMBGAME-26NOV29DRKEUNT-DRKE"
+    },
+    "path": "/markets/trades",
+    "sha256": "f9f5bdf094ac1aed0f558703706a6bc617a15ea290668d0bd91775f20fbb86e0",
+    "source": "public"
+  },
+  "2878369d0970dfecac06148876880f2dda55e34e6447209ba228410346b7eed3": {
+    "file_time_utc": "2026-12-08T00:31:44.251611+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795816270,
+      "min_ts": 1795816210,
+      "ticker": "KXNCAAMBGAME-26NOV27TXAMMARQ-MARQ"
+    },
+    "path": "/markets/trades",
+    "sha256": "111367b566fa4312168294107e3072ce6f6d7a11b2571e68bd603449181a1f2e",
+    "source": "public"
+  },
+  "29d5ceb0c122fd8e3a684b92d31fd1224a656b981d02178900f10ff835fd70b9": {
+    "file_time_utc": "2026-12-08T00:30:57.210055+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795308675,
+      "min_ts": 1795308615,
+      "ticker": "KXNCAAMBGAME-26NOV21AMCCORU-AMCC"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "2a13563a01823eb9b69673cd5db62f263cbbab3abcd6346494a4aa42c07cab5c": {
+    "file_time_utc": "2026-12-08T00:31:41.987717+00:00",
+    "params": {
+      "end_ts": 1795804200,
+      "period_interval": 1,
+      "start_ts": 1795804140
+    },
+    "path": "/series/KXNCAAMBGAME/markets/KXNCAAMBGAME-26NOV27MEMWAKE-MEM/candlesticks",
+    "sha256": "5286c3d88723978bcb500847fa6e2842d792c9e23761816b970d7dc928a5fc0b",
+    "source": "public"
+  },
+  "2a2db1a53299e5f1a6dfbec64e6263513abb6b68ed35542653e49bc60f4022cd": {
+    "file_time_utc": "2026-12-08T00:32:14.520887+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796506581,
+      "min_ts": 1796506521,
+      "ticker": "KXNCAAMBGAME-26DEC05TEMPENN-PENN"
+    },
+    "path": "/markets/trades",
+    "sha256": "747d24d913da4073e284d5ded81a17dab4f62f14b47ab15e8ee73a476349179a",
+    "source": "public"
+  },
+  "2dd31cda0c5e66ca93ab92e127792f26ef4c72d612a3c2b3599c69fa6e554e9e": {
+    "file_time_utc": "2026-12-08T00:31:51.920496+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795899070,
+      "min_ts": 1795899010,
+      "ticker": "KXNCAAMBGAME-26NOV28MASSLAMER-AMER"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "2f1ced9890771d6d9017ee21634feb6148b013e0f562bac5b87eb333e720fbcd": {
+    "file_time_utc": "2026-12-08T00:31:31.730593+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795643473,
+      "min_ts": 1795643413,
+      "ticker": "KXNCAAMBGAME-26NOV25PRSTUCRV-UCRV"
+    },
+    "path": "/markets/trades",
+    "sha256": "87d7a3bfa450341ac7df1d928519c6a33418ff3b3c30fa13443c5b24f70b28ea",
+    "source": "public"
+  },
+  "3028e7a29fb15e882bf8db584bc1c192e4d196ff422e2588a149c6490449ee01": {
+    "file_time_utc": "2026-12-08T00:31:27.613481+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795621881,
+      "min_ts": 1795621821,
+      "ticker": "KXNCAAMBGAME-26NOV25RICEOHIO-OHIO"
+    },
+    "path": "/markets/trades",
+    "sha256": "5e6d5d68604710b9302688616cd79936bed7efd88da7902aab65b4dea95ac1b9",
+    "source": "public"
+  },
+  "3066a186b2ae57b966017e463e71f8171f51608f706c0de4f40c713254dcb79d": {
+    "file_time_utc": "2026-12-08T00:31:10.181320+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795467080,
+      "min_ts": 1795467020,
+      "ticker": "KXNCAAMBGAME-26NOV23TULNGAST-GAST"
+    },
+    "path": "/markets/trades",
+    "sha256": "8cc0d65f93ae7eabbcbdb761290551ea702ee969d6772d1a7fa43b368747a345",
+    "source": "public"
+  },
+  "32e88f5e125c9a06a80e90914858d1b4727eac65286a0912fe319c08280e09a5": {
+    "file_time_utc": "2026-12-08T00:31:23.510618+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795564296,
+      "min_ts": 1795564236,
+      "ticker": "KXNCAAMBGAME-26NOV24CAMPCCAR-CAMP"
+    },
+    "path": "/markets/trades",
+    "sha256": "5ba23b15fc27c54109d177cfbe295fe73dbfbd4be11c20981c262a63c0f64dc4",
+    "source": "public"
+  },
+  "339044c815ccac9e52d348ee6bcf8ef2b87006f40c04d07796974a9256d37b39": {
+    "file_time_utc": "2026-12-08T00:31:46.869637+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795888276,
+      "min_ts": 1795888216,
+      "ticker": "KXNCAAMBGAME-26NOV28UVMCOLG-UVM"
+    },
+    "path": "/markets/trades",
+    "sha256": "14bc7275b01a5ec3cdb6ad5914fe4f308b96a847e80a5e63cc13f719886c38aa",
+    "source": "public"
+  },
+  "35f88d081ee7af4328221ebb49a28450fc8d81a647fa83168de804ae180f8709": {
+    "file_time_utc": "2026-12-08T00:31:27.171985+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795634486,
+      "min_ts": 1795634426,
+      "ticker": "KXNCAAMBGAME-26NOV25TXAMXAV-TXAM"
+    },
+    "path": "/markets/trades",
+    "sha256": "07dfda823e6d3fd608cd1fab013cb88aa9c101467a690b40d6471a72b06751df",
+    "source": "public"
+  },
+  "35fca1ce5df3db26aa66fa818690b23ffbadcac8e8331b9a55eefed6b639937a": {
+    "file_time_utc": "2026-12-08T00:31:26.979424+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795632680,
+      "min_ts": 1795632620,
+      "ticker": "KXNCAAMBGAME-26NOV25MANNJIT-MAN"
+    },
+    "path": "/markets/trades",
+    "sha256": "a0142923d847d8bcecdae8187478a6ff3e2346130048f6f38244e654b0554ed3",
+    "source": "public"
+  },
+  "361274b09ff17eaa6817426761f0dca0a3d7d1fe6a0ed09da18975b2f65c7954": {
+    "file_time_utc": "2026-12-08T00:31:43.393599+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795809076,
+      "min_ts": 1795809016,
+      "ticker": "KXNCAAMBGAME-26NOV27TXSTLT-LT"
+    },
+    "path": "/markets/trades",
+    "sha256": "910b90d1ab476457de2e152a04082cf6a8aa002a781593a54e2faa205690e062",
+    "source": "public"
+  },
+  "370b2b9d202b7ca50d5b3e8f55a7b28782eaefa83c872cb0397f59f9b1d4f8b3": {
+    "file_time_utc": "2026-12-08T00:31:35.578177+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795715468,
+      "min_ts": 1795715408,
+      "ticker": "KXNCAAMBGAME-26NOV26MDSDSU-MD"
+    },
+    "path": "/markets/trades",
+    "sha256": "db1a3d14f6dd174faac3e512598a5286a9c074db95e95fcb9c563192578d2865",
+    "source": "public"
+  },
+  "3716bf1f67f857df06868718ac08f8f09a2b2cc7b6748f1c3b9f4ee51f2b8da5": {
+    "file_time_utc": "2026-12-08T00:31:46.989156+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795888279,
+      "min_ts": 1795888219,
+      "ticker": "KXNCAAMBGAME-26NOV28NCCUWEBB-NCCU"
+    },
+    "path": "/markets/trades",
+    "sha256": "497f191a84976fb2a5e8ca224fb51f1475d9d644f5e06ae3aaf0e05f701fccf0",
+    "source": "public"
+  },
+  "37ae389935c2dfac30d93ff76bf1493d1af440cfb807492cd4ba84bfead854ec": {
+    "file_time_utc": "2026-12-08T00:32:16.109758+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796514680,
+      "min_ts": 1796514620,
+      "ticker": "KXNCAAMBGAME-26DEC05CHSOSCST-CHSO"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "38546fb71e6e47c9d16bc4bdcd8508fe9fa8d14459a18cf974cd175cdb0e579a": {
+    "file_time_utc": "2026-12-08T00:31:09.774611+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795472477,
+      "min_ts": 1795472417,
+      "ticker": "KXNCAAMBGAME-26NOV23TEMUTM-TEM"
+    },
+    "path": "/markets/trades",
+    "sha256": "e023e1739fa2762f4c30fa90aa9dbbf6730cafa08b3bfb742a33e5097f850b5a",
+    "source": "public"
+  },
+  "3a70e5772dac405557947d49e0b16903daf41d9cec0e795971884f50b70ded75": {
+    "file_time_utc": "2026-12-08T00:31:27.353156+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795638083,
+      "min_ts": 1795638023,
+      "ticker": "KXNCAAMBGAME-26NOV25ARSTFIU-ARST"
+    },
+    "path": "/markets/trades",
+    "sha256": "602f8a066fd8491b5ae349253a8dd7ffe8c50e64fc5cd55c286679ca9121fd1f",
+    "source": "public"
+  },
+  "3b3e0804df88da78309ca991b6c78f0077fddc05c5fd942ad5cc545329b3d8b6": {
+    "file_time_utc": "2026-12-08T00:32:01.675946+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796169071,
+      "min_ts": 1796169011,
+      "ticker": "KXNCAAMBGAME-26DEC01IOWAPUR-IOWA"
+    },
+    "path": "/markets/trades",
+    "sha256": "cd14aa6d20e5a22ed87ee4cff8e3ff58d2ed1860bfd072b58d5e35963e2622b7",
+    "source": "public"
+  },
+  "3b7238bf83502b6eb411ab6d056894699432161f873dbf6384386bc91f1363e8": {
+    "file_time_utc": "2026-12-08T00:31:37.442243+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795740675,
+      "min_ts": 1795740615,
+      "ticker": "KXNCAAMBGAME-26NOV26JVSTUCD-JVST"
+    },
+    "path": "/markets/trades",
+    "sha256": "76d938c10b5919afc82f1c91f51387279584d71daea6e80183c9720d77d7a7cd",
+    "source": "public"
+  },
+  "3bb645f11423e75b224fa1de5bee7d81761863af8c1eb71e7335b366815dcdea": {
+    "file_time_utc": "2026-12-08T00:32:09.991333+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796253671,
+      "min_ts": 1796253611,
+      "ticker": "KXNCAAMBGAME-26DEC02RMUIUIN-IUIN"
+    },
+    "path": "/markets/trades",
+    "sha256": "db93b586bfc8416af67153882e06a2be3d65b2b4d21c6e88fff1101d51a56d1c",
+    "source": "public"
+  },
+  "3cda78282d408b149f93ed26d67116506c8597f0a45e0f59489410846d641825": {
+    "file_time_utc": "2026-12-08T00:32:17.443658+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796530881,
+      "min_ts": 1796530821,
+      "ticker": "KXNCAAMBGAME-26DEC05GONZUCLA-UCLA"
+    },
+    "path": "/markets/trades",
+    "sha256": "dc02550c6e96ec1c22216b65c492f8b8299ff8f5911e0144014b928049898191",
+    "source": "public"
+  },
+  "3cf82f1cd799bbc5254f8f3f4857f4e8ecf9f3f9aaea49982ccd727e4c26ace5": {
+    "file_time_utc": "2026-12-08T00:31:50.798776+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795897282,
+      "min_ts": 1795897222,
+      "ticker": "KXNCAAMBGAME-26NOV28BUFFTOWS-BUFF"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "3fd908e02ecf5d3cf092deeabc5566dcb714ad6401cf07de8533688378ca7188": {
+    "file_time_utc": "2026-12-08T00:31:13.412236+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795477886,
+      "min_ts": 1795477826,
+      "ticker": "KXNCAAMBGAME-26NOV23ILSTSCU-ILST"
+    },
+    "path": "/markets/trades",
+    "sha256": "512a65fb333bb918cc6f912477ac477441d554fc52a8285768473f1e67cc59a3",
+    "source": "public"
+  },
+  "412b8ca2cf8460261be3039269566d6fa6eadac62cd763e89d5eebef9ac117b4": {
+    "file_time_utc": "2026-12-08T00:32:17.537051+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796579467,
+      "min_ts": 1796579407,
+      "ticker": "KXNCAAMBGAME-26DEC06PRINNE-PRIN"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "417ddfb3d9185b42167cac743371f55dd94ca283a9fb58c3e87c6f75f35288cd": {
+    "file_time_utc": "2026-12-08T00:32:13.306565+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796255498,
+      "min_ts": 1796255438,
+      "ticker": "KXNCAAMBGAME-26DEC02GMUHP-GMU"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "41c5dbfe2a2c08cbfa4165b20b774ac4113bcc2b7e97e4ac8fb6084284a12733": {
+    "file_time_utc": "2026-12-08T00:32:12.033849+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796255490,
+      "min_ts": 1796255430,
+      "ticker": "KXNCAAMBGAME-26DEC02TOLOHIO-OHIO"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "422bffe44b77271c35dee32eb106e2a4f935c51fe9b9f593fb1e5b61c9d370a2": {
+    "file_time_utc": "2026-12-08T00:32:14.714694+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796503868,
+      "min_ts": 1796503808,
+      "ticker": "KXNCAAMBGAME-26DEC05DENSIUE-DEN"
+    },
+    "path": "/markets/trades",
+    "sha256": "5515efa31a49ef4d06ce78be5821462224e0dce628d935b24e0f4b3850809c1b",
+    "source": "public"
+  },
+  "42dad92412ae9de034ded6169677c2cc08852280ded22f4e2362271bea318510": {
+    "file_time_utc": "2026-12-08T00:31:54.376689+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795978283,
+      "min_ts": 1795978223,
+      "ticker": "KXNCAAMBGAME-26NOV29UNHHC-HC"
+    },
+    "path": "/markets/trades",
+    "sha256": "c96f2a4441b54b2fb209093918ec8b6e7e29a59fcd5d5157a1640ae7ab39bbb9",
+    "source": "public"
+  },
+  "43356b5d96c2857d71649a9bf4b5510b60c00578ffb95cc5be1d8470ba317764": {
+    "file_time_utc": "2026-12-08T00:31:20.133339+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795564292,
+      "min_ts": 1795564232,
+      "ticker": "KXNCAAMBGAME-26NOV24GASOBELL-BELL"
+    },
+    "path": "/markets/trades",
+    "sha256": "b717752cc2b7515ac263725d9348a5c262a54dd5d42ed8e2e333c7102b3cb6c4",
+    "source": "public"
+  },
+  "437a880fd2cefd3a1b1501c3fdcc4d4b1114ad5b192087ad42d4e68851b83bd9": {
+    "file_time_utc": "2026-12-08T00:32:10.129008+00:00",
+    "params": {
+      "end_ts": 1796253660,
+      "period_interval": 1,
+      "start_ts": 1796253600
+    },
+    "path": "/series/KXNCAAMBGAME/markets/KXNCAAMBGAME-26DEC02RMUIUIN-IUIN/candlesticks",
+    "sha256": "4f10c65f83cac4e8944422156f724f94b4154145aa31d3f638c6ee606574442b",
+    "source": "public"
+  },
+  "439765f94de5b52cad5d9447b4ab8b763ad32a6e4090195bf70f1ec321f53329": {
+    "file_time_utc": "2026-12-08T00:31:20.293970+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795564295,
+      "min_ts": 1795564235,
+      "ticker": "KXNCAAMBGAME-26NOV24MSMMORG-MORG"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "460a64c686e9a76d7df4aee17fe7838294c24360a216107fe199177b0b909b23": {
+    "file_time_utc": "2026-12-08T00:32:13.834183+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796255482,
+      "min_ts": 1796255422,
+      "ticker": "KXNCAAMBGAME-26DEC02VALPUIC-UIC"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "461263fb9ccad7efa21c75d14de697b2cd009bd5250656d770b12d422c9e557f": {
+    "file_time_utc": "2026-12-08T00:31:22.753330+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795567888,
+      "min_ts": 1795567828,
+      "ticker": "KXNCAAMBGAME-26NOV24AAMUUNA-AAMU"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "482645f3d040c24ce7704b5c7ca793b3cb57ec529a7320d95fd7086c53ec0871": {
+    "file_time_utc": "2026-12-08T00:32:18.890708+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796583073,
+      "min_ts": 1796583013,
+      "ticker": "KXNCAAMBGAME-26DEC06DAVCOFC-DAV"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "4a9e394401685241f58ed92b1d6a6fca52eac45d4a2229b204bfc69728e14637": {
+    "file_time_utc": "2026-12-08T00:31:41.897223+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795804217,
+      "min_ts": 1795804157,
+      "ticker": "KXNCAAMBGAME-26NOV27MEMWAKE-MEM"
+    },
+    "path": "/markets/trades",
+    "sha256": "3522c2115f89617208ef1822d615b26bed9eb99eca1911753f4c88a47a6cf7fe",
+    "source": "public"
+  },
+  "4b6f6f02855d9007b145d21f0ca59cb6db42ca95c6a5c9feef0e2bb88cf0bc9c": {
+    "file_time_utc": "2026-12-08T00:31:35.480587+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795728071,
+      "min_ts": 1795728011,
+      "ticker": "KXNCAAMBGAME-26NOV26USUUSC-USC"
+    },
+    "path": "/markets/trades",
+    "sha256": "33eb2f5329516b39de970fc7164d9464839f66403d7574fe8cefffbcc48a7969",
+    "source": "public"
+  },
+  "4c50a4cf82e3fb7297677f5bcab3aace0204babf889d14493152499f5b172367": {
+    "file_time_utc": "2026-12-08T00:30:54.773142+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795287068,
+      "min_ts": 1795287008,
+      "ticker": "KXNCAAMBGAME-26NOV21UALRUNF-UALR"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "4cc07670e9ede414a8fa4d1cd83ad42cee8398d7db3bb0b612067654110e0fc2": {
+    "file_time_utc": "2026-12-08T00:31:44.079189+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795753277,
+      "min_ts": 1795753217,
+      "ticker": "KXNCAAMBGAME-26NOV26BAYGONZ-GONZ"
+    },
+    "path": "/markets/trades",
+    "sha256": "d4650ca8409f22e4cc340ffecfc21725c8bea2faef9bd0231c133a39ae4d4e4b",
+    "source": "public"
+  },
+  "4ef8a4e25d45eaa0926077959e99f8aa8d3e739c93eb4663f3c68584a604fa18": {
+    "file_time_utc": "2026-12-08T00:30:55.901651+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795296086,
+      "min_ts": 1795296026,
+      "ticker": "KXNCAAMBGAME-26NOV21USDUCI-UCI"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "4ffebd33476c9a05f5615c8bbf6250599a9e5d1a016f2bd8ec0dabe119b2a04b": {
+    "file_time_utc": "2026-12-08T00:31:35.387312+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795724473,
+      "min_ts": 1795724413,
+      "ticker": "KXNCAAMBGAME-26NOV26MIAMICH-MIA"
+    },
+    "path": "/markets/trades",
+    "sha256": "a7e9af75e6e51461b356bc69477870424569c8fcd4c89e6b346582863ca61688",
+    "source": "public"
+  },
+  "521434848c2bddb3769c87c111db65294414ffd1df4e4552da12aea7f75fbd2e": {
+    "file_time_utc": "2026-12-08T00:31:50.015050+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795895472,
+      "min_ts": 1795895412,
+      "ticker": "KXNCAAMBGAME-26NOV28DENNMSU-DEN"
+    },
+    "path": "/markets/trades",
+    "sha256": "fde20b03c7ee49270355f07f0a3ef09fe69481562a7390ad855348bc257bc893",
+    "source": "public"
+  },
+  "52228155d77446c3a73ff530b5d9cc4e42522baa52d3ed0d3e2c450c79a2bf21": {
+    "file_time_utc": "2026-12-08T00:31:31.821071+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795656074,
+      "min_ts": 1795656014,
+      "ticker": "KXNCAAMBGAME-26NOV25EMUUTEP-EMU"
+    },
+    "path": "/markets/trades",
+    "sha256": "5c96809606057b6f3fb89f60da9145fed71114229360c66469549cdbd3175a26",
+    "source": "public"
+  },
+  "5226ca978df59d28cff8c8fd39f6117ff51692a6cd83e75ffa810b9ad84f5c4f": {
+    "file_time_utc": "2026-12-08T00:31:11.280995+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795495876,
+      "min_ts": 1795495816,
+      "ticker": "KXNCAAMBGAME-26NOV24UCSDSJSU-SJSU"
+    },
+    "path": "/markets/trades",
+    "sha256": "9aa4f190cad3e5cf2e59954fc525b4f28a959e929afa198bf239c0cfff98ba00",
+    "source": "public"
+  },
+  "5250a38fddb4b8ad713cc32c6d6a5d0329de43b4e1a5a1465f9203b04bbd669a": {
+    "file_time_utc": "2026-12-08T00:31:15.467115+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795555286,
+      "min_ts": 1795555226,
+      "ticker": "KXNCAAMBGAME-26NOV24ILSTTLSA-ILST"
+    },
+    "path": "/markets/trades",
+    "sha256": "fb14eb142d2428a552c190407f577c472744de2edbcf6260859c039b79ac47e2",
+    "source": "public"
+  },
+  "52f9c3041e9fdffdc07a0346f156c155aed5719c97571fc11a572c8691428696": {
+    "file_time_utc": "2026-12-08T00:31:00.214536+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795373470,
+      "min_ts": 1795373410,
+      "ticker": "KXNCAAMBGAME-26NOV22WKUGW-GW"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "53a3540e4e41f08915868a4c94e76133944d2478bb6fe264b284a56046120c33": {
+    "file_time_utc": "2026-12-08T00:31:45.822771+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795827092,
+      "min_ts": 1795827032,
+      "ticker": "KXNCAAMBGAME-26NOV27MOSUORU-MOSU"
+    },
+    "path": "/markets/trades",
+    "sha256": "c8cffe678bb0705d9f789b32b2605b0e882768233f0e78c791fd3396e1587f3b",
+    "source": "public"
+  },
+  "557e5a76ac10060818224a726840e3be70fb07a2674929879ed2c47bc963c06a": {
+    "file_time_utc": "2026-12-08T00:30:55.807417+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795294273,
+      "min_ts": 1795294213,
+      "ticker": "KXNCAAMBGAME-26NOV21USFGMU-GMU"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "5650e8d773e1e227a5e7d52dc776c4adbdfbf655fd2777c7507c7e6f9f1cff3f": {
+    "file_time_utc": "2026-12-08T00:31:28.731888+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795639874,
+      "min_ts": 1795639814,
+      "ticker": "KXNCAAMBGAME-26NOV25GRAMUNO-GRAM"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "5655a80da5db3d83feb5107b6da817bb44f3de2aef3acfdab9121ada45fde53a": {
+    "file_time_utc": "2026-12-08T00:30:54.682083+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795283469,
+      "min_ts": 1795283409,
+      "ticker": "KXNCAAMBGAME-26NOV21UNHNHC-NHC"
+    },
+    "path": "/markets/trades",
+    "sha256": "990cdc2c95136d54c55af1bc620ee05b466b5ac47fc288d0ab8b42a6ee565f57",
+    "source": "public"
+  },
+  "57ce3a138db4bc84b60f7d55a0e56d2c2244279fb1c38de1774c507f519afada": {
+    "file_time_utc": "2026-12-08T00:31:33.031250+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795663271,
+      "min_ts": 1795663211,
+      "ticker": "KXNCAAMBGAME-26NOV25JVSTPAC-JVST"
+    },
+    "path": "/markets/trades",
+    "sha256": "7ef4282a2f5e144a5d5d1be4a4b8bf85c823a5e8b31c11297d920789dda520c1",
+    "source": "public"
+  },
+  "57eb63206c7a63652cadf5893f79c6f8035b1490302e2481974b67dc591c3039": {
+    "file_time_utc": "2026-12-08T00:31:36.909729+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795737077,
+      "min_ts": 1795737017,
+      "ticker": "KXNCAAMBGAME-26NOV26PITTDEP-DEP"
+    },
+    "path": "/markets/trades",
+    "sha256": "9622e6587a19b51d6a70663054aac35c9da8bf8c09a221c536d68c800e4bce8c",
+    "source": "public"
+  },
+  "58f04c26524ae6e9cace74e246749df1c77921f9956fcff1367eedae28e292c6": {
+    "file_time_utc": "2026-12-08T00:31:48.768279+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795891883,
+      "min_ts": 1795891823,
+      "ticker": "KXNCAAMBGAME-26NOV28NAVYCCSU-CCSU"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "5937d6af90c479f95934e702f0b0235367265c2ee1ff4e40061aff5f132acc01": {
+    "file_time_utc": "2026-12-08T00:32:02.886094+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796170879,
+      "min_ts": 1796170819,
+      "ticker": "KXNCAAMBGAME-26DEC01TNTCMTU-TNTC"
+    },
+    "path": "/markets/trades",
+    "sha256": "df626f3566bbe2666dfbd4fb4acfe9c214f15dfbf5de6fe7dcd336313b14be11",
+    "source": "public"
+  },
+  "5949e0541f51d5999ec750d0c5864a1a41a44a7669cab4a48d7d54ac192dc8b5": {
+    "file_time_utc": "2026-12-08T00:30:58.802257+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795369872,
+      "min_ts": 1795369812,
+      "ticker": "KXNCAAMBGAME-26NOV22FAIRLIU-FAIR"
+    },
+    "path": "/markets/trades",
+    "sha256": "f92fc25f50bc1d2a1448bdad89a902cc13e65fc75d2195b1d3a968e4f295118e",
+    "source": "public"
+  },
+  "5aa3d65c7fbd0e83c5f6ac6a4b1fc25e78799491dd3e5ddb8648fc28ca62cc44": {
+    "file_time_utc": "2026-12-08T00:31:08.601386+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795409423,
+      "min_ts": 1795409363,
+      "ticker": "KXNCAAMBGAME-26NOV23SJSULCHI-LCHI"
+    },
+    "path": "/markets/trades",
+    "sha256": "4041df597daf48b365243dd3e3acbfc1c86879251bcbb03080dfcf39caed797e",
+    "source": "public"
+  },
+  "5bad70231eebf23fee5727eb29369f72835845ed55b1dfa2c30925d7b1d1f5b1": {
+    "file_time_utc": "2026-12-08T00:31:18.033581+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795564289,
+      "min_ts": 1795564229,
+      "ticker": "KXNCAAMBGAME-26NOV24RIDLMD-LMD"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "5c386cc58d22c2bd14477c77976e464fd258e8ac9ce8865b95c24a3a2c1ade99": {
+    "file_time_utc": "2026-12-08T00:31:31.144397+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795650690,
+      "min_ts": 1795650630,
+      "ticker": "KXNCAAMBGAME-26NOV25SMUUSU-SMU"
+    },
+    "path": "/markets/trades",
+    "sha256": "a22903edd867a4b46f4dc722721eef502185dd8c67eded123d279cbff03b1b6d",
+    "source": "public"
+  },
+  "5cf97ee3abb7bbb89eb3d78d1d08206e06578f140d0df0e5cba5867a519c0f97": {
+    "file_time_utc": "2026-12-08T00:31:36.392502+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795670467,
+      "min_ts": 1795670407,
+      "ticker": "KXNCAAMBGAME-26NOV26CLEMCSU-CLEM"
+    },
+    "path": "/markets/trades",
+    "sha256": "77c1736e18409c1e8a4f23188fa68b2fd6ddbe2870fb02ff73e47b8eccc2eade",
+    "source": "public"
+  },
+  "5f8c06d4be2d9e7c2ce87b4ad3e3aab5f4ebea96282279540dfb63196c13d905": {
+    "file_time_utc": "2026-12-08T00:32:10.463252+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796255481,
+      "min_ts": 1796255421,
+      "ticker": "KXNCAAMBGAME-26DEC02UTMEKY-EKY"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "5fd0c982bdff4fafd8835686751df9941f6510f6f159b5e7589365c12a4b875d": {
+    "file_time_utc": "2026-12-08T00:30:54.586140+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795283469,
+      "min_ts": 1795283409,
+      "ticker": "KXNCAAMBGAME-26NOV21KENTCLEV-CLEV"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "5fd11e29b28f4b7e66990308dc97809d3be72fb7756dc5d6d414c51b5127c483": {
+    "file_time_utc": "2026-12-08T00:31:51.065219+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795895474,
+      "min_ts": 1795895414,
+      "ticker": "KXNCAAMBGAME-26NOV28SEMOUMKC-SEMO"
+    },
+    "path": "/markets/trades",
+    "sha256": "f8cffcc33b4dc19cef5cb56f6ebc2b4f58f1837eeabba8b509a2e21909c3e020",
+    "source": "public"
+  },
+  "62f0e18e34ad136f44246eed275cb599d0c74da775cf60c6aef27c9fd8a33534": {
+    "file_time_utc": "2026-12-08T00:31:52.208570+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795909868,
+      "min_ts": 1795909808,
+      "ticker": "KXNCAAMBGAME-26NOV28CHSOMORE-CHSO"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "635831f15dcb3ef97d014f351acb10ebed13685cb0fda3f6cfaf50e262f4a8da": {
+    "file_time_utc": "2026-12-08T00:30:55.007788+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795287069,
+      "min_ts": 1795287009,
+      "ticker": "KXNCAAMBGAME-26NOV21NAVYRID-NAVY"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "63e52bc23b5d3d39e8f30ace6a5fad90b60e29ce1e53f7a653ace6a5d7f2c5d2": {
+    "file_time_utc": "2026-12-08T00:31:50.701901+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795897281,
+      "min_ts": 1795897221,
+      "ticker": "KXNCAAMBGAME-26NOV28MRMKHOF-HOF"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "6409942842701f4ba61a68e37686ccf11b465554c4264b0d1f9d58c11081eff8": {
+    "file_time_utc": "2026-12-08T00:30:55.057731+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795287071,
+      "min_ts": 1795287011,
+      "ticker": "KXNCAAMBGAME-26NOV21UNMWICH-UNM"
+    },
+    "path": "/markets/trades",
+    "sha256": "3832ff5b962ef0fcb705dcedf1676c843751f8717f7081feaea1d46b937885f3",
+    "source": "public"
+  },
+  "69a8f0e6d72505604a414c8541e486b0e32de75a80ca46bae7aa4f2d8dd03f31": {
+    "file_time_utc": "2026-12-08T00:32:05.363176+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796176284,
+      "min_ts": 1796176224,
+      "ticker": "KXNCAAMBGAME-26DEC01PORTUCD-UCD"
+    },
+    "path": "/markets/trades",
+    "sha256": "e92743768d9f378e508f2220b3e78338f058775e54fdb018d938aa8b6c80cfb8",
+    "source": "public"
+  },
+  "69f18356240e11dccec3e4163b7cd658c9b5936caf9059f29cffd3c19662b563": {
+    "file_time_utc": "2026-12-08T00:32:09.760939+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796176286,
+      "min_ts": 1796176226,
+      "ticker": "KXNCAAMBGAME-26DEC01MISSVT-MISS"
+    },
+    "path": "/markets/trades",
+    "sha256": "6b640221c9ca49d991dce76276bee2f9b6f0f58f0996b043622ee87990e1accc",
+    "source": "public"
+  },
+  "69f2d2f5fc6f40ff4a7c4011a8a1a99a1e5491042256afbe3df892cfbbc65f1e": {
+    "file_time_utc": "2026-12-08T00:30:54.442643+00:00",
+    "params": {
+      "limit": 1000
+    },
+    "path": "/events/fee_changes",
+    "sha256": "4d755a11d76cd85bec7a4758a2d226815fd2a935a5563dbafae35ee9d373da45",
+    "source": "public"
+  },
+  "6b5fc6d8506d152536f5b2d13020228872af2492129975721e2395da447bbf54": {
+    "file_time_utc": "2026-12-08T00:31:48.442067+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795891881,
+      "min_ts": 1795891821,
+      "ticker": "KXNCAAMBGAME-26NOV28MANMORG-MORG"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "6c93a8ba80bf09946ac70a03bc9bcb2397f39c38f03e4600499cc5d118819ee1": {
+    "file_time_utc": "2026-12-08T00:32:14.993777+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796503869,
+      "min_ts": 1796503809,
+      "ticker": "KXNCAAMBGAME-26DEC05AMCCNICH-AMCC"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "70cecc5dae3a8be4c239df1d7f17fb91876fdd3b51d69a465ed7dc1701d39419": {
+    "file_time_utc": "2026-12-08T00:32:18.984756+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796583073,
+      "min_ts": 1796583013,
+      "ticker": "KXNCAAMBGAME-26DEC06SHUSPC-SHU"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "72d5102204380f6a114e01322d4bb27b2c63eb6900b20283c312d09ad92635e0": {
+    "file_time_utc": "2026-12-08T00:31:23.278557+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795569683,
+      "min_ts": 1795569623,
+      "ticker": "KXNCAAMBGAME-26NOV24UTEPCOFC-COFC"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "73b17dbfd2f6b4a83496c473c548767f132e3f55a0a963fed233d45190e20d8c": {
+    "file_time_utc": "2026-12-08T00:32:12.929694+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796255487,
+      "min_ts": 1796255427,
+      "ticker": "KXNCAAMBGAME-26DEC02SPCMAN-MAN"
+    },
+    "path": "/markets/trades",
+    "sha256": "b3f8a2e496fa349d9d93423f8212d448847fb3f6408ccb1102bf39ee876118bc",
+    "source": "public"
+  },
+  "750ac17ad02084f5ea318d8c2e1753c4cf1f067f62f58d2c7233985371f720c2": {
+    "file_time_utc": "2026-12-08T00:31:48.303634+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795891880,
+      "min_ts": 1795891820,
+      "ticker": "KXNCAAMBGAME-26NOV28FORHARV-FOR"
+    },
+    "path": "/markets/trades",
+    "sha256": "ad65c952cbf59afbb7bc680e9aad845c99589e71ecf0d5c5828bc2e48f800103",
+    "source": "public"
+  },
+  "752bacffb83991337ece456eb17345c71a8ac19a9d939a41c81bb8037fc02b16": {
+    "file_time_utc": "2026-12-08T00:31:04.766787+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795382474,
+      "min_ts": 1795382414,
+      "ticker": "KXNCAAMBGAME-26NOV22LIBRICH-LIB"
+    },
+    "path": "/markets/trades",
+    "sha256": "8a9c38a2de8a03de0269b0742e1d68e7c5456893115a0a6ecc8f78aed9feea97",
+    "source": "public"
+  },
+  "76d642a0c18ad8019367d455566d49faaa72318e69c7087628a48fae8708ea28": {
+    "file_time_utc": "2026-12-08T00:31:49.792578+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795895473,
+      "min_ts": 1795895413,
+      "ticker": "KXNCAAMBGAME-26NOV28TOLVALP-TOL"
+    },
+    "path": "/markets/trades",
+    "sha256": "d0f4e687157f1c0b2142f1c28ddf3b592c23a173bef4e39a5ed0c5e35fdbc724",
+    "source": "public"
+  },
+  "7781ff650353310eb77902480818e2793ed830e823129021f28613c174924853": {
+    "file_time_utc": "2026-12-08T00:31:27.261286+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795636275,
+      "min_ts": 1795636215,
+      "ticker": "KXNCAAMBGAME-26NOV25SELAUND-SELA"
+    },
+    "path": "/markets/trades",
+    "sha256": "facd239307bf18d29f4e4ef809a04aa8156be477ce99b14d38994732f043438c",
+    "source": "public"
+  },
+  "78556934940718a151bb195284694ddf6ff1cba8b33eb49a48c83a84947c53d1": {
+    "file_time_utc": "2026-12-08T00:31:08.184926+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795378873,
+      "min_ts": 1795378813,
+      "ticker": "KXNCAAMBGAME-26NOV22VTOKST-OKST"
+    },
+    "path": "/markets/trades",
+    "sha256": "93d8114d52dcffba8d242e7da15526326274b714130c57f9d82bd0bc4a543117",
+    "source": "public"
+  },
+  "7afecc7dfcf4ad6df2d9f95033d5f78ab6b4b4c7bc810e11a12bd847220f522c": {
+    "file_time_utc": "2026-12-08T00:31:54.733975+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795974683,
+      "min_ts": 1795974623,
+      "ticker": "KXNCAAMBGAME-26NOV29RADMASSL-MASSL"
+    },
+    "path": "/markets/trades",
+    "sha256": "3c4e76d76a6c5ec328ef462dc32e9a2bafb6be2333fbacef81ee26fe2da30a39",
+    "source": "public"
+  },
+  "7c0553cf4c06ff2166227bbc6c5d5249538488b8efae2b476e8242910e0e29ed": {
+    "file_time_utc": "2026-12-08T00:32:11.622298+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796255485,
+      "min_ts": 1796255425,
+      "ticker": "KXNCAAMBGAME-26DEC02CAMPLONG-LONG"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "7c3953123feec8f296063580ddf969f67a0e872eb339c21bbea525b805df8c29": {
+    "file_time_utc": "2026-12-08T00:31:13.014771+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795548071,
+      "min_ts": 1795548011,
+      "ticker": "KXNCAAMBGAME-26NOV24MISSBYU-BYU"
+    },
+    "path": "/markets/trades",
+    "sha256": "e850e8dc4c9263311528654b53e3c38b10a1fc882692e3300f224ad7ffd54a6c",
+    "source": "public"
+  },
+  "7e9921fd8b02b1e8212956ecd3b4f15784d465c6996cf56ec3477107fc599985": {
+    "file_time_utc": "2026-12-08T00:31:21.399060+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795566077,
+      "min_ts": 1795566017,
+      "ticker": "KXNCAAMBGAME-26NOV24PFWSEMO-SEMO"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "7e9a634b4ab09866c9005a46bd7494da51f9df9c6d14cd638058430025611de6": {
+    "file_time_utc": "2026-12-08T00:31:21.586720+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795566080,
+      "min_ts": 1795566020,
+      "ticker": "KXNCAAMBGAME-26NOV24HCUULM-HCU"
+    },
+    "path": "/markets/trades",
+    "sha256": "f919e288123d4eda97324f6661198a1164e8fba034a9a821031bde2458fb0c7b",
+    "source": "public"
+  },
+  "7eed38f9d3aff1b22417e7bca2bf75f3df2fb665e7ba62f16cc4825b2f3585fb": {
+    "file_time_utc": "2026-12-08T00:31:53.665355+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795974682,
+      "min_ts": 1795974622,
+      "ticker": "KXNCAAMBGAME-26NOV29LCHIMASS-LCHI"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "8369e5270dfc3e1f37e127a757e6983a9c12e102af30a6260e9b6ec7f948e0f0": {
+    "file_time_utc": "2026-12-08T00:31:08.850065+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795467079,
+      "min_ts": 1795467019,
+      "ticker": "KXNCAAMBGAME-26NOV23YALEBEL-BEL"
+    },
+    "path": "/markets/trades",
+    "sha256": "e1ab718823718b14ca4361a21b1f80d40b378b256afc2bb0e8c3019804650eb7",
+    "source": "public"
+  },
+  "843ee8a48821965be82254e7959271acad5a27170f573c7416e92ca3a31b0d94": {
+    "file_time_utc": "2026-12-08T00:30:57.403067+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795305082,
+      "min_ts": 1795305022,
+      "ticker": "KXNCAAMBGAME-26NOV21MICHVILL-MICH"
+    },
+    "path": "/markets/trades",
+    "sha256": "a2f30acf4bed7177301545af06cbe74254687350f66b410c0dc57da660e71f2b",
+    "source": "public"
+  },
+  "847c38b18f57fef04844f4af186a0b12ac5c80ee65627c567d8fc44b7606ef06": {
+    "file_time_utc": "2026-12-08T00:31:55.589110+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795985478,
+      "min_ts": 1795985418,
+      "ticker": "KXNCAAMBGAME-26NOV29UTSASIUE-SIUE"
+    },
+    "path": "/markets/trades",
+    "sha256": "af397eb0e2ae45bfbf47414c89228ed431ccf22ea24a03591ad6bc34bbc70523",
+    "source": "public"
+  },
+  "84825c9ad506e14cc5c6a4746349babefe4bc28a4671ff412886d77bf743148f": {
+    "file_time_utc": "2026-12-08T00:31:07.027706+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795386091,
+      "min_ts": 1795386031,
+      "ticker": "KXNCAAMBGAME-26NOV22TEMSFA-SFA"
+    },
+    "path": "/markets/trades",
+    "sha256": "b5d83b929aff5e824db6dfd3c9e0e81c929e99d8d9e1c74ae3b5960b6bf27175",
+    "source": "public"
+  },
+  "84e7e2108bfe6f5db8f29ae4cad4493b6dc3ffca02517ef1d0774231c00c9f44": {
+    "file_time_utc": "2026-12-08T00:30:57.681954+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795369871,
+      "min_ts": 1795369811,
+      "ticker": "KXNCAAMBGAME-26NOV22DAYNW-DAY"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "855c7bfaccf9e9e0e2cdaa3a8f2f33a6ca5c9cc79003c04eb7339709f7e9235e": {
+    "file_time_utc": "2026-12-08T00:31:48.489837+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795805480,
+      "min_ts": 1795805420,
+      "ticker": "KXNCAAMBGAME-26NOV27FRESUSA-USA"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "85abce9a89af8b86cc3c000aea0ad3a7bc63758251552d0d81e812d9bfb8e7bb": {
+    "file_time_utc": "2026-12-08T00:31:45.580157+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795830668,
+      "min_ts": 1795830608,
+      "ticker": "KXNCAAMBGAME-26NOV27TENNLOU-LOU"
+    },
+    "path": "/markets/trades",
+    "sha256": "32820456afd57f2817fce0ac7d193ccad75fcb8c25ed4f71e26c2812adf4c396",
+    "source": "public"
+  },
+  "87d867c0fc4e3f2ffccbf4026b83780fa0297e0469d0a1896085aa2690f9ec3c": {
+    "file_time_utc": "2026-12-08T00:31:49.702311+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795891882,
+      "min_ts": 1795891822,
+      "ticker": "KXNCAAMBGAME-26NOV28SACPRE-PRE"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "899de2400af89eb6401da2d79b82553989e53d667a59b94e12a015dc686a203e": {
+    "file_time_utc": "2026-12-08T00:30:55.244297+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795290683,
+      "min_ts": 1795290623,
+      "ticker": "KXNCAAMBGAME-26NOV21DRKEMOSU-DRKE"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "89db187e739025db0579a9f764e236099f634bd6ef112c943dbbabae14130c52": {
+    "file_time_utc": "2026-12-08T00:31:21.211505+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795564291,
+      "min_ts": 1795564231,
+      "ticker": "KXNCAAMBGAME-26NOV24BRYMRST-BRY"
+    },
+    "path": "/markets/trades",
+    "sha256": "ec6b9eea4925aaa81a4f0921898b7a02ab0c439383cd715f3bc0c07a0932a3fc",
+    "source": "public"
+  },
+  "8bcded9bdd5635ea4b182f63a651afb4c83e112cee6081289f86ccbd9d3f55cc": {
+    "file_time_utc": "2026-12-08T00:30:57.305726+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795310482,
+      "min_ts": 1795310422,
+      "ticker": "KXNCAAMBGAME-26NOV21UNOTXSO-TXSO"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "8cd4ccb176fa870cbe57f8ba60b026d927b97be3ad4641e60292d3a92651ff36": {
+    "file_time_utc": "2026-12-08T00:30:55.719478+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795294272,
+      "min_ts": 1795294212,
+      "ticker": "KXNCAAMBGAME-26NOV21ALBYCAN-CAN"
+    },
+    "path": "/markets/trades",
+    "sha256": "85b3b208a9a3107a9b4e7c66dda7196f66ccb5f2ceff65bbe06bc1d8de6b4687",
+    "source": "public"
+  },
+  "8d5fabb63c9aafc4eba088291b359e773a6659b86ee291d5a0986cd3296e8334": {
+    "file_time_utc": "2026-12-08T00:31:48.205906+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795891873,
+      "min_ts": 1795891813,
+      "ticker": "KXNCAAMBGAME-26NOV28LMCNIAG-LMC"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "8d933f0ba3d0b1aed681d56c9969cf3cbd14a998879f1d84931df86af9a0e6dd": {
+    "file_time_utc": "2026-12-08T00:31:30.822903+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795650687,
+      "min_ts": 1795650627,
+      "ticker": "KXNCAAMBGAME-26NOV25NIUSIUE-SIUE"
+    },
+    "path": "/markets/trades",
+    "sha256": "d1f9ae41703b9dcba3ae3eb0f638e7998dbe4a4c61b53d10d279e4f503bfd3d5",
+    "source": "public"
+  },
+  "8dd1cfa307b065229776d4c13610f63be139207267b10db3251742414674cf37": {
+    "file_time_utc": "2026-12-08T00:31:47.083455+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795888275,
+      "min_ts": 1795888215,
+      "ticker": "KXNCAAMBGAME-26NOV28RADHAMP-HAMP"
+    },
+    "path": "/markets/trades",
+    "sha256": "9507dfc29c6c72e9ea59253b22da15b42d4ddd60f5f756ffd037225668b3bfe8",
+    "source": "public"
+  },
+  "8e06fdf14a10167641383d12098ce3aedee066bf072107149f82514c42b9246b": {
+    "file_time_utc": "2026-12-08T00:32:11.526067+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796255482,
+      "min_ts": 1796255422,
+      "ticker": "KXNCAAMBGAME-26DEC02WINSCST-WIN"
+    },
+    "path": "/markets/trades",
+    "sha256": "f95ab301b14c1bdb61657756287c643dc936f758c7e1e9745108ec0976eb562d",
+    "source": "public"
+  },
+  "8ffeeebf8894f2ba1c3eb0e314aefc202ff0251b05598b8ca0811136c9f820c7": {
+    "file_time_utc": "2026-12-08T00:31:29.569508+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795647071,
+      "min_ts": 1795647011,
+      "ticker": "KXNCAAMBGAME-26NOV25UWFLNWST-NWST"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "91cd7ae014f1c21dbd52aace420854ee63c51782477847eb2cc802d511e2ece4": {
+    "file_time_utc": "2026-12-08T00:31:28.520640+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795639873,
+      "min_ts": 1795639813,
+      "ticker": "KXNCAAMBGAME-26NOV25FGCUGAST-FGCU"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "91d0e96dff74bab969e9cb096c72a3a90d66be6de5551ae0b726d464f0c95285": {
+    "file_time_utc": "2026-12-08T00:32:02.214071+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796169077,
+      "min_ts": 1796169017,
+      "ticker": "KXNCAAMBGAME-26DEC01RICHECU-RICH"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "926a8818fa0eb920de54248f955ae33f8b89496d85174641219661970d778d76": {
+    "file_time_utc": "2026-12-08T00:31:18.906909+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795564288,
+      "min_ts": 1795564228,
+      "ticker": "KXNCAAMBGAME-26NOV24UVMSIE-SIE"
+    },
+    "path": "/markets/trades",
+    "sha256": "101b19a1c354ead883d69113cf9e923972076ce36717eac3c8428793d513bce3",
+    "source": "public"
+  },
+  "9441dc9ba04f5778eb30d34883c106fcae0b2ef92ae2d09b0c7e5a10685dbb9e": {
+    "file_time_utc": "2026-12-08T00:30:56.189206+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795305081,
+      "min_ts": 1795305021,
+      "ticker": "KXNCAAMBGAME-26NOV21BRWNUVM-UVM"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "964d8e4408b548ee21de490f58fd391ce3a8355454745abbf36b0226e5056e55": {
+    "file_time_utc": "2026-12-08T00:31:24.469108+00:00",
+    "params": {
+      "end_ts": 1795575060,
+      "period_interval": 1,
+      "start_ts": 1795575000
+    },
+    "path": "/series/KXNCAAMBGAME/markets/KXNCAAMBGAME-26NOV24BAYALA-ALA/candlesticks",
+    "sha256": "34ed8981c80b63b4af906a9be1d9cb0f527738df257bd939b8377e66e7157cc5",
+    "source": "public"
+  },
+  "96746849d3283fae39b0a8233c75b7aa0d38161e1036161979ba44dc5c435ce6": {
+    "file_time_utc": "2026-12-08T00:32:09.571025+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796170878,
+      "min_ts": 1796170818,
+      "ticker": "KXNCAAMBGAME-26DEC01NHCDSU-NHC"
+    },
+    "path": "/markets/trades",
+    "sha256": "453d6b1fc7a9393c8853ac67219febbeb821dc0ce77e2e3dabd49b2f5b198e58",
+    "source": "public"
+  },
+  "96c373995ce3edbc50ac7130ef2ee7bbab2da46a773b1bb57b15c03a3c146482": {
+    "file_time_utc": "2026-12-08T00:32:06.473124+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796176285,
+      "min_ts": 1796176225,
+      "ticker": "KXNCAAMBGAME-26DEC01DENAFA-AFA"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "97d278b210f4f89e8a264c3d94a517c76714ef0e929c8321a3bf3643e52f808b": {
+    "file_time_utc": "2026-12-08T00:31:01.519560+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795378872,
+      "min_ts": 1795378812,
+      "ticker": "KXNCAAMBGAME-26NOV22MCNSTXST-MCNS"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "982195d26d6bc25280b857a33c68e456aeeed46ed4077fbee146e6072e4128f0": {
+    "file_time_utc": "2026-12-08T00:31:35.337912+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795717276,
+      "min_ts": 1795717216,
+      "ticker": "KXNCAAMBGAME-26NOV26BCUCF-BC"
+    },
+    "path": "/markets/trades",
+    "sha256": "d9513a9804788a8836de3bccd5faddbac62f940eca366180defb23ab387f680b",
+    "source": "public"
+  },
+  "989a5e1cfe150d278083c25143ae74d25c387845a8d8d36f8f18297e45f17213": {
+    "file_time_utc": "2026-12-08T00:31:28.113186+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795629078,
+      "min_ts": 1795629018,
+      "ticker": "KXNCAAMBGAME-26NOV25SUULBSU-LBSU"
+    },
+    "path": "/markets/trades",
+    "sha256": "8f426cb0a83d0c1bf1293d83b5feb426552b9b50f36d08b46a41e46048f44195",
+    "source": "public"
+  },
+  "98e1564d4747d2f11e65c07a0af0b7752edbd1066eee5c6a08eb274e5c9d5cba": {
+    "file_time_utc": "2026-12-08T00:31:09.688889+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795458077,
+      "min_ts": 1795458017,
+      "ticker": "KXNCAAMBGAME-26NOV23AKRWRST-WRST"
+    },
+    "path": "/markets/trades",
+    "sha256": "0e88a2eceebed339d07f5608f97bece06a55f9c9d7ee1ddae129d7ea3ff33e16",
+    "source": "public"
+  },
+  "99c614572d20a31fbab15876425de8b64f53e5c4b4df39f1391b298296b8e221": {
+    "file_time_utc": "2026-12-08T00:30:59.161051+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795373469,
+      "min_ts": 1795373409,
+      "ticker": "KXNCAAMBGAME-26NOV22WMYSU-WM"
+    },
+    "path": "/markets/trades",
+    "sha256": "e6ad2ae364885b642c98bd7963404871d2a050f6af13631be9f5fd59023ba84f",
+    "source": "public"
+  },
+  "9c2173ce69c265f442a3dad77475181098b3efe569f87968ee6e44df8338e615": {
+    "file_time_utc": "2026-12-08T00:31:57.997749+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796165473,
+      "min_ts": 1796165413,
+      "ticker": "KXNCAAMBGAME-26DEC01UNCGVMI-VMI"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "9de0d9b3e1a5c2c46de55d5e966fcad61b0320bea9f6f128b11943b96ae692e2": {
+    "file_time_utc": "2026-12-08T00:32:11.516240+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796255484,
+      "min_ts": 1796255424,
+      "ticker": "KXNCAAMBGAME-26DEC02YSUCLEV-CLEV"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "9de85adfa53c78ba1af5d10e2a2d367d6fe005738ab1fae4f97f28429ea9923b": {
+    "file_time_utc": "2026-12-08T00:32:13.117776+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796255496,
+      "min_ts": 1796255436,
+      "ticker": "KXNCAAMBGAME-26DEC02UNCWMRSH-MRSH"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "9e6f6a11702d948325942757695e1e55a51d5d8dbfbc40e2f746588c02c12333": {
+    "file_time_utc": "2026-12-08T00:31:09.870976+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795463481,
+      "min_ts": 1795463421,
+      "ticker": "KXNCAAMBGAME-26NOV23MTUSIU-MTU"
+    },
+    "path": "/markets/trades",
+    "sha256": "a36de513b9b16481f30fd3ef71f7ea6eb4e846e84e5678d527345d89a3af767a",
+    "source": "public"
+  },
+  "a1293f488b4eee50097ee8038c420389b7edde389fef79f9c7607797d3b1bff9": {
+    "file_time_utc": "2026-12-08T00:32:11.339596+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796255480,
+      "min_ts": 1796255420,
+      "ticker": "KXNCAAMBGAME-26DEC02FAUFIU-FAU"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "a21880cd8f67a66840da8024a64ffa9711dc4b6463e474b28d5838790ecda4c1": {
+    "file_time_utc": "2026-12-08T00:31:41.106312+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795801873,
+      "min_ts": 1795801813,
+      "ticker": "KXNCAAMBGAME-26NOV27MASSLHAMP-HAMP"
+    },
+    "path": "/markets/trades",
+    "sha256": "83dede378d70c890552c3721eb226eaac478f4998ab7fb288f9ddc5c5989e747",
+    "source": "public"
+  },
+  "a2837e2d33e2c1c8d702801389c74a0bda31f7377e9d091502a289ab2d656f22": {
+    "file_time_utc": "2026-12-08T00:31:29.420722+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795647069,
+      "min_ts": 1795647009,
+      "ticker": "KXNCAAMBGAME-26NOV25KENNCOFC-COFC"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "a2a1d077bd9183ddfeee1194eb2d15abeabbd8b7d361a1e467f0136a165e813d": {
+    "file_time_utc": "2026-12-08T00:30:57.117859+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795299684,
+      "min_ts": 1795299624,
+      "ticker": "KXNCAAMBGAME-26NOV21SIUECU-ECU"
+    },
+    "path": "/markets/trades",
+    "sha256": "1886a720b19d5491b60ffd902e743a57986067abe68943d56eba3bff04b04248",
+    "source": "public"
+  },
+  "a55cc03d51de23d14fcf783c9bcf2175eae75f226e5a2e90be25c5f460ebb843": {
+    "file_time_utc": "2026-12-08T00:31:30.921587+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795650692,
+      "min_ts": 1795650632,
+      "ticker": "KXNCAAMBGAME-26NOV25CONNDUKE-CONN"
+    },
+    "path": "/markets/trades",
+    "sha256": "769d1b549a378377dc21caab8a01459b989df9cb2f284bac99a7452767b0ff70",
+    "source": "public"
+  },
+  "a65d724d3e0817f0e9e51f18dc33a6a8966b38a4452004f6a79710dae6c9571a": {
+    "file_time_utc": "2026-12-08T00:32:14.431972+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796262679,
+      "min_ts": 1796262619,
+      "ticker": "KXNCAAMBGAME-26DEC02CALUTAH-CAL"
+    },
+    "path": "/markets/trades",
+    "sha256": "5c637296554b054fffae894c8e1d1ee79fa4286daf7067558d1c609aaab69ae6",
+    "source": "public"
+  },
+  "a71b89bcf8462b919e20fbac8e79bcc528c5eeca62f5bcb3ccdf295fc27d4194": {
+    "file_time_utc": "2026-12-08T00:31:08.278582+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795400483,
+      "min_ts": 1795400423,
+      "ticker": "KXNCAAMBGAME-26NOV22SEAUCSD-SEA"
+    },
+    "path": "/markets/trades",
+    "sha256": "d762bb47bd89b0952e0d3a952841f176fec80e7a2cf672c8d60d86906b3d8448",
+    "source": "public"
+  },
+  "aa8c146549cf7a79d2e7561bfa17fa58f6f4814d8a11f12980b93edf969e9cda": {
+    "file_time_utc": "2026-12-08T00:32:00.555320+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796140284,
+      "min_ts": 1796140224,
+      "ticker": "KXNCAAMBGAME-26DEC01USIUWGA-USI"
+    },
+    "path": "/markets/trades",
+    "sha256": "28550d169994f943f26a9ee4ca8a33e67a0c770d7584b57f9d3d9c9354e7fbd7",
+    "source": "public"
+  },
+  "ad49eba28a850f3f4cc22a62667eb043391e1f33b4a6cf38fd5dd72fb39cf75c": {
+    "file_time_utc": "2026-12-08T00:30:55.491403+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795292470,
+      "min_ts": 1795292410,
+      "ticker": "KXNCAAMBGAME-26NOV21ARMYBING-ARMY"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "af6299823fa29ae87e710d96f563d3341781f47fd58b74a7570da7def6028bea": {
+    "file_time_utc": "2026-12-08T00:30:54.945776+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795287068,
+      "min_ts": 1795287008,
+      "ticker": "KXNCAAMBGAME-26NOV21FORPORT-FOR"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "afbbe2ac9433875b493207ee37e3bb417b5b7b56e2ab366f5ce3a70bcbd9c29b": {
+    "file_time_utc": "2026-12-08T00:31:37.816789+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795744274,
+      "min_ts": 1795744214,
+      "ticker": "KXNCAAMBGAME-26NOV26LOUSJU-LOU"
+    },
+    "path": "/markets/trades",
+    "sha256": "58722bd1ad3c16b2b53210f7ea699edf1f1bfa9119b5ea89bae2d5d8505c38e7",
+    "source": "public"
+  },
+  "b1a578da36fa018185eee4adef76617c0ef78bd896719bb6c95514bdbd515b5b": {
+    "file_time_utc": "2026-12-08T00:31:11.219990+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795486871,
+      "min_ts": 1795486811,
+      "ticker": "KXNCAAMBGAME-26NOV23SEALCHI-LCHI"
+    },
+    "path": "/markets/trades",
+    "sha256": "bf17754236e0d25c9b0c8838c75e33979b193240dd0ab0649633c31116373eb5",
+    "source": "public"
+  },
+  "b44cb512ade6ad282c8d4f90b95bb847e682cf36080b72ee77ff7c9379f4ee88": {
+    "file_time_utc": "2026-12-08T00:31:37.633997+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795801872,
+      "min_ts": 1795801812,
+      "ticker": "KXNCAAMBGAME-26NOV27ISUSJU-ISU"
+    },
+    "path": "/markets/trades",
+    "sha256": "39d3a12cdd258f26ad67f04e6d9d7108d8853e405119b05f146473200e94c064",
+    "source": "public"
+  },
+  "b8f8530c41bad7ee7dc94fd307d81689e292a2c8d834447c4382834dbb19dcf5": {
+    "file_time_utc": "2026-12-08T00:32:15.832297+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796509271,
+      "min_ts": 1796509211,
+      "ticker": "KXNCAAMBGAME-26DEC05KENNPEAY-KENN"
+    },
+    "path": "/markets/trades",
+    "sha256": "619fa691cf8d27ef51ad64fd211aa687b2ba8111d0ae02b75d95237a8cb25cf6",
+    "source": "public"
+  },
+  "bcda8b0332b2a2987ee2008ea92a4fd200c80b967dd0f2914e735895cfa8d317": {
+    "file_time_utc": "2026-12-08T00:32:14.654350+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796508386,
+      "min_ts": 1796508326,
+      "ticker": "KXNCAAMBGAME-26DEC05UABTROY-UAB"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "bcfd39be7b2239e4e09aed45f8b0d419cdf633293bae11cb20cf74e2dd11aa8b": {
+    "file_time_utc": "2026-12-08T00:31:34.359252+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795654286,
+      "min_ts": 1795654226,
+      "ticker": "KXNCAAMBGAME-26NOV25NEOMUCD-UCD"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "bd1fd3c94ab638f845d98f5db4949dfc916bcd52bef6da45a31ff60a116c07f1": {
+    "file_time_utc": "2026-12-08T00:31:27.077246+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795632681,
+      "min_ts": 1795632621,
+      "ticker": "KXNCAAMBGAME-26NOV25LSUASU-ASU"
+    },
+    "path": "/markets/trades",
+    "sha256": "5faf35f1fc202503ff09d431cfefd95f2bbd0dd04c65cbf3188c9435b8705fbc",
+    "source": "public"
+  },
+  "bd22772f97702ec98ad5e4faca9325cadddd1ec467fdddd3dd897bb4daf65912": {
+    "file_time_utc": "2026-12-08T00:31:36.692861+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795733479,
+      "min_ts": 1795733419,
+      "ticker": "KXNCAAMBGAME-26NOV26TCUCREI-CREI"
+    },
+    "path": "/markets/trades",
+    "sha256": "c67c502131f655859e66fedcc326fc4d637625da7e9c7422e743e279e074cf9e",
+    "source": "public"
+  },
+  "bd9913fd5988fac360ec3944e4a5cba74f6a4d72fae082ef319258869ce1d38c": {
+    "file_time_utc": "2026-12-08T00:31:21.303328+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795564298,
+      "min_ts": 1795564238,
+      "ticker": "KXNCAAMBGAME-26NOV24VANOSU-OSU"
+    },
+    "path": "/markets/trades",
+    "sha256": "1b4ea0846032246d4b0bf3774b362942cf2f5284d6aaa5d30821088bd2c6a584",
+    "source": "public"
+  },
+  "be58b46d1e8b89329ccbc0406543295f90c7aac7b44e0e624bca0c80f8b46cba": {
+    "file_time_utc": "2026-12-08T00:31:37.540957+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795798281,
+      "min_ts": 1795798221,
+      "ticker": "KXNCAAMBGAME-26NOV27USTLIB-LIB"
+    },
+    "path": "/markets/trades",
+    "sha256": "5b8664850591eb209c9036df2eb26911cfe06aa9d8a6c2b4d4931140d6e0e9e6",
+    "source": "public"
+  },
+  "c0aa32a0f8f91d766f8aa5ddccb6aadadd7ebe85a5dee4ea9133976426c99390": {
+    "file_time_utc": "2026-12-08T00:32:13.212992+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796255491,
+      "min_ts": 1796255431,
+      "ticker": "KXNCAAMBGAME-26DEC02BGSUKENT-BGSU"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "c149c8902a9a6edffe0689a3b3e4731104172b7a900f8eb85760ad725152e143": {
+    "file_time_utc": "2026-12-08T00:31:14.619604+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795549882,
+      "min_ts": 1795549822,
+      "ticker": "KXNCAAMBGAME-26NOV24TENNMD-MD"
+    },
+    "path": "/markets/trades",
+    "sha256": "5438605db907b1aafa3861aafef5d0119c1ccbf762da77a9b3311522d68d3209",
+    "source": "public"
+  },
+  "c262bd54d239dc4e373cb405be59cf9c8f791f87783ec3b549b6f731a6475cb7": {
+    "file_time_utc": "2026-12-08T00:31:07.275116+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795384285,
+      "min_ts": 1795384225,
+      "ticker": "KXNCAAMBGAME-26NOV22CSFPRST-CSF"
+    },
+    "path": "/markets/trades",
+    "sha256": "7a9d1e94c90abb3d151653b9979c90bb3a938953c6b909d2d45b97f901182ae4",
+    "source": "public"
+  },
+  "c26e99f6ac68ecc00a7d37f854c320e9fd255225dcfa6ed9459f4c05c24456fd": {
+    "file_time_utc": "2026-12-08T00:31:14.249374+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795551669,
+      "min_ts": 1795551609,
+      "ticker": "KXNCAAMBGAME-26NOV24LBSUARST-ARST"
+    },
+    "path": "/markets/trades",
+    "sha256": "b23f5b6c1b900c567d7afc5861465e33365de7675da7215e4036e69b684627c1",
+    "source": "public"
+  },
+  "c27e4b2dc5dcc0cee57f17c196d200b8255357a57e097a94a81fec428dd126ec": {
+    "file_time_utc": "2026-12-08T00:32:17.798863+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796579468,
+      "min_ts": 1796579408,
+      "ticker": "KXNCAAMBGAME-26DEC06MSMCAN-CAN"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "c376a7f0822f2a1bdf9f5368ed04fc2e1e74da766544b0a2dcf0bfd2c3345513": {
+    "file_time_utc": "2026-12-08T00:32:09.922254+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796226675,
+      "min_ts": 1796226615,
+      "ticker": "KXNCAAMBGAME-26DEC02UMBCARMY-ARMY"
+    },
+    "path": "/markets/trades",
+    "sha256": "334b2aa192b33676fbd6a308dac5fe5e92617d164908e382ece91e5ad65ac155",
+    "source": "public"
+  },
+  "c453ef96ae3497b03a41ef68be4a4bb0f33a8b76f957ee3e001bb503aa6f55c8": {
+    "file_time_utc": "2026-12-08T00:31:52.092585+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795906270,
+      "min_ts": 1795906210,
+      "ticker": "KXNCAAMBGAME-26NOV28NDSUDRKE-DRKE"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "c66912af6b40c5498b696392d49967c23c070237e03fe22e092df5b258bf85ce": {
+    "file_time_utc": "2026-12-08T00:31:43.297166+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795809075,
+      "min_ts": 1795809015,
+      "ticker": "KXNCAAMBGAME-26NOV27TCUBAY-BAY"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "c7b09a1d02a92165e5e7d063cc222c8a1f22f41a3c420e10e841807ceea5f9d4": {
+    "file_time_utc": "2026-12-08T00:31:45.487772+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795828878,
+      "min_ts": 1795828818,
+      "ticker": "KXNCAAMBGAME-26NOV27MIAALA-MIA"
+    },
+    "path": "/markets/trades",
+    "sha256": "428d3b355c61a48a3039d71003204d58ba54d58f046d1d873ee0f44867b52f26",
+    "source": "public"
+  },
+  "c90b3589f5e20546eb26a3197e06941399753cca970098a2bc065fbfeb9abc73": {
+    "file_time_utc": "2026-12-08T00:32:13.499689+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796266276,
+      "min_ts": 1796266216,
+      "ticker": "KXNCAAMBGAME-26DEC02UNLVSF-UNLV"
+    },
+    "path": "/markets/trades",
+    "sha256": "f379eb561afc38d21f336ca799247502477179d58bea27ea5875213311e65a76",
+    "source": "public"
+  },
+  "c90ef071abca42d2c1854ffee9bfec84472eeadcfc422ec14315b5813a35b273": {
+    "file_time_utc": "2026-12-08T00:31:17.793114+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795564286,
+      "min_ts": 1795564226,
+      "ticker": "KXNCAAMBGAME-26NOV24TARLWEB-TARL"
+    },
+    "path": "/markets/trades",
+    "sha256": "43f51a37b72d4911480ee70ce89a988d962f953256789ab82c1843acaa795e2f",
+    "source": "public"
+  },
+  "ca02016dd2fa867be8c1299d6bdcaf52ddbfde349626741f5cdf64ab0c854014": {
+    "file_time_utc": "2026-12-08T00:31:53.400756+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795920682,
+      "min_ts": 1795920622,
+      "ticker": "KXNCAAMBGAME-26NOV28LMUUCSD-UCSD"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "caf95f0fc35f1ecae8e968f8a043d1c56b7c654b36b2656a64e0f7c7dda3abf9": {
+    "file_time_utc": "2026-12-08T00:31:54.283538+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795978282,
+      "min_ts": 1795978222,
+      "ticker": "KXNCAAMBGAME-26NOV29UWGASCUS-SCUS"
+    },
+    "path": "/markets/trades",
+    "sha256": "0470d7559fab917650bda4f01c3c72049ab79f39605c09172bcedd9dfc39ea1e",
+    "source": "public"
+  },
+  "cbfde3b95117fb776808588ec24079132077083f6eceedf7f02ffed30f2201ba": {
+    "file_time_utc": "2026-12-08T00:31:32.936779+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795661482,
+      "min_ts": 1795661422,
+      "ticker": "KXNCAAMBGAME-26NOV25WASHVCU-VCU"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "d27d40aef4caf8e08a789239151b5fba6f3e33b7374eb11483743315fcafc808": {
+    "file_time_utc": "2026-12-08T00:31:29.610008+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795650687,
+      "min_ts": 1795650627,
+      "ticker": "KXNCAAMBGAME-26NOV25SCUSCIT-CIT"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "d323fddcea59ca71b2ec6c7e3cd7af7d327d430c58834580df2b8251cfe79d35": {
+    "file_time_utc": "2026-12-08T00:31:40.778789+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795801872,
+      "min_ts": 1795801812,
+      "ticker": "KXNCAAMBGAME-26NOV27MRMKUVM-MRMK"
+    },
+    "path": "/markets/trades",
+    "sha256": "7667c917da2b7ed34dcfcf8883c4d5868daaa5971e6e0f57f5fde41a2d541b18",
+    "source": "public"
+  },
+  "d34052bcbb3640aa3df2a91260e60f97698961b3624409c1290d4e7b0a741458": {
+    "file_time_utc": "2026-12-08T00:31:29.327694+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795643472,
+      "min_ts": 1795643412,
+      "ticker": "KXNCAAMBGAME-26NOV25MEMPSU-MEM"
+    },
+    "path": "/markets/trades",
+    "sha256": "70096cf1f9d0187d706915d121afd24fa572396a169bd743037d1a1fb75682bc",
+    "source": "public"
+  },
+  "d5842310526a813523cf9c455c99a37a0138d36ca92cba48fc34fb9a5723070a": {
+    "file_time_utc": "2026-12-08T00:31:08.375101+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795449072,
+      "min_ts": 1795449012,
+      "ticker": "KXNCAAMBGAME-26NOV23SBONAPP-APP"
+    },
+    "path": "/markets/trades",
+    "sha256": "bb9b0c9b96c797a25ff8003f69f55ed08fe2fa839d9b5a02ffe18c70ff5839a5",
+    "source": "public"
+  },
+  "d5a6baed7fe2b9a428c8be32172f342052f1eda2b722e560328281d4987e9344": {
+    "file_time_utc": "2026-12-08T00:32:10.039298+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796253672,
+      "min_ts": 1796253612,
+      "ticker": "KXNCAAMBGAME-26DEC02MASSEMU-EMU"
+    },
+    "path": "/markets/trades",
+    "sha256": "16a9535d544bbb424800381785e7a6aa555983feee488876a1ffd0d876f0275b",
+    "source": "public"
+  },
+  "d5e54ced0a97baf609049fa8b66fdd879ef41cfa87bac54bfefd605f11ed3bfe": {
+    "file_time_utc": "2026-12-08T00:31:17.698576+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795485082,
+      "min_ts": 1795485022,
+      "ticker": "KXNCAAMBGAME-26NOV23VCUPROV-PROV"
+    },
+    "path": "/markets/trades",
+    "sha256": "06714eaff357c4ee1493fb0842dbb60271c17bd0fdd912d8fc73b5c8ff920d03",
+    "source": "public"
+  },
+  "d6bd3dfb9b150372b6614c4579c3a5abdac775aadc2c088973792e0cf26538c2": {
+    "file_time_utc": "2026-12-08T00:31:14.226371+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795549880,
+      "min_ts": 1795549820,
+      "ticker": "KXNCAAMBGAME-26NOV24APPYALE-APP"
+    },
+    "path": "/markets/trades",
+    "sha256": "7655330c66d1f73abaff97d54fccbf2a7b33cb007ea10a175deb4eb221382cab",
+    "source": "public"
+  },
+  "d9e3280aadd652022a96dc4a78d911764fb13c1c11703a63d01baca9bae9354b": {
+    "file_time_utc": "2026-12-08T00:31:29.893131+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795645281,
+      "min_ts": 1795645221,
+      "ticker": "KXNCAAMBGAME-26NOV25BYUPROV-BYU"
+    },
+    "path": "/markets/trades",
+    "sha256": "8213d4e00ae4895d34e4ef91ffe3e58c325ee14bb9e16a87477b494d5e99bbe7",
+    "source": "public"
+  },
+  "d9e5792bb4d349e4b8659a072103a4f02b5829253c23fa8eec3f121e5b2f2ccc": {
+    "file_time_utc": "2026-12-08T00:32:01.025429+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795978280,
+      "min_ts": 1795978220,
+      "ticker": "KXNCAAMBGAME-26NOV29DAVFAU-DAV"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "d9e8de0a9db537197c299aa412b3e9f10b97f2bc60db408222f54bf04c353465": {
+    "file_time_utc": "2026-12-08T00:31:57.411679+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796082667,
+      "min_ts": 1796082607,
+      "ticker": "KXNCAAMBGAME-26NOV30BINGFDU-BING"
+    },
+    "path": "/markets/trades",
+    "sha256": "52905ee8e921a086bbb1e2ee26b0727a9f2421eeb6ccdaae4897fe4bd047e741",
+    "source": "public"
+  },
+  "d9f82f40092878013322743b39238f6712643339d8936ae884a0ad886a5c348d": {
+    "file_time_utc": "2026-12-08T00:31:56.015773+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795985477,
+      "min_ts": 1795985417,
+      "ticker": "KXNCAAMBGAME-26NOV29TARLTXSO-TARL"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "dad2177a353e63b0488de14be810db5a9fedce19b6ac1143271d5a70313b665b": {
+    "file_time_utc": "2026-12-08T00:32:18.513175+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796590281,
+      "min_ts": 1796590221,
+      "ticker": "KXNCAAMBGAME-26DEC06LTJVST-JVST"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "db16d6d5afec4cf8a44a0b89ba938c50efd728a9d5a09177c20ec6840d736893": {
+    "file_time_utc": "2026-12-08T00:31:54.208674+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795906269,
+      "min_ts": 1795906209,
+      "ticker": "KXNCAAMBGAME-26NOV28USASDST-SDST"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "db36f515e2de9fa3599d1b825ef7596e06a0c57d91aaa85cd93f89e8a69732b8": {
+    "file_time_utc": "2026-12-08T00:31:20.205263+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795564294,
+      "min_ts": 1795564234,
+      "ticker": "KXNCAAMBGAME-26NOV24NEVSCU-NEV"
+    },
+    "path": "/markets/trades",
+    "sha256": "68b06536b677ec18773527b7f21244f1a64c655248147040e9fc4d5b454a75d0",
+    "source": "public"
+  },
+  "dc0aa1cbda5feef5a11999becc4e9ab4e6810a04d941d9245ddd70da0f6c8142": {
+    "file_time_utc": "2026-12-08T00:32:17.630864+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796520068,
+      "min_ts": 1796520008,
+      "ticker": "KXNCAAMBGAME-26DEC05WEBSUU-SUU"
+    },
+    "path": "/markets/trades",
+    "sha256": "416ecf24aa53f2a21f5127c45983bb0ae668a4787456310229300cbc818dd613",
+    "source": "public"
+  },
+  "dff62b348fdea8c84e6ee0b0137ac1d2b9a2ef1113cd599ac11850fd24c2cf00": {
+    "file_time_utc": "2026-12-08T00:31:06.883996+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795373473,
+      "min_ts": 1795373413,
+      "ticker": "KXNCAAMBGAME-26NOV22FORUSD-FOR"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "e076e9093ee0e8ea3bc89cbf0b77df182b54b269f7b6c961c40b147bd8dc7bed": {
+    "file_time_utc": "2026-12-08T00:32:17.275825+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796514681,
+      "min_ts": 1796514621,
+      "ticker": "KXNCAAMBGAME-26DEC05ARMYALBY-ALBY"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "e165953d4f7f90a25be7d72afe5305411061a4bd9f48915ea571a27c264708f8": {
+    "file_time_utc": "2026-12-08T00:31:55.495107+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795978284,
+      "min_ts": 1795978224,
+      "ticker": "KXNCAAMBGAME-26NOV29USUUNM-UNM"
+    },
+    "path": "/markets/trades",
+    "sha256": "75ddd7031c75c837c0bc394ee97a40e6fdc3396c419c6bc1fb306a6df8b90bf0",
+    "source": "public"
+  },
+  "e31258e8df9cb374d9efb07c1ee099f826d81f8c1adde3e81084d12fee231dfa": {
+    "file_time_utc": "2026-12-08T00:31:06.047442+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795384284,
+      "min_ts": 1795384224,
+      "ticker": "KXNCAAMBGAME-26NOV22LAMRICE-LAM"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "e41422ae310e2b78043fa88c229872ad20fa2ceae2f0adb68f04681539d92152": {
+    "file_time_utc": "2026-12-08T00:33:51.289506+00:00",
+    "params": {},
+    "path": "/historical/cutoff",
+    "sha256": "ceb730547622f858c2f9211c81b30b560c544a96e9c4479018b42367506b845c",
+    "source": "public"
+  },
+  "e4882dbfdeee74e139ee56eb75f001d2f2c21921d3475976e95134a1296abab6": {
+    "file_time_utc": "2026-12-08T00:32:05.264844+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796169070,
+      "min_ts": 1796169010,
+      "ticker": "KXNCAAMBGAME-26DEC01FURTROY-FUR"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "e558ae69030c0a854a352e183d377293af84ef2320c4d4a72498e1ecd6b77273": {
+    "file_time_utc": "2026-12-08T00:30:54.203085+00:00",
+    "params": {},
+    "path": "/series/KXNCAAMBGAME",
+    "sha256": "80518e59d06b348d935088b52b9fc5ad8aaca3a9850cfd55e516a68e48c6d905",
+    "source": "public"
+  },
+  "e661c607af0bc80f2c120ac30c51ed3f8569df70ed83f1e04299c3b45430d4ef": {
+    "file_time_utc": "2026-12-08T00:30:55.150403+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795290683,
+      "min_ts": 1795290623,
+      "ticker": "KXNCAAMBGAME-26NOV21MTUINST-INST"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "e8da35d8faa06dc25dff828a0b73ef570483c735c2415af7b2dc8b932e401722": {
+    "file_time_utc": "2026-12-08T00:31:47.275132+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795891878,
+      "min_ts": 1795891818,
+      "ticker": "KXNCAAMBGAME-26NOV28BALLUSI-BALL"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "e904925e09a35694160b6ada3eac67ac9d3f67a73ecdb47c7f318a6e9a4c64d0": {
+    "file_time_utc": "2026-12-08T00:30:57.569335+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795366272,
+      "min_ts": 1795366212,
+      "ticker": "KXNCAAMBGAME-26NOV22MOHUIC-UIC"
+    },
+    "path": "/markets/trades",
+    "sha256": "b039032a62963ba549c46f6cbc6064f72f04dce66d4f49ec313d2ab87d79b9da",
+    "source": "public"
+  },
+  "e909c41da781a8a9191526baecb89ee7acdd10f84fec2d47f1fcf3519876e572": {
+    "file_time_utc": "2026-12-08T00:31:53.308084+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795971083,
+      "min_ts": 1795971023,
+      "ticker": "KXNCAAMBGAME-26NOV29COLGMRMK-COLG"
+    },
+    "path": "/markets/trades",
+    "sha256": "3a1b6c31b29015fe14280d89ea17e1bb771579fc1c4cb1c1474ce7e291bb9aeb",
+    "source": "public"
+  },
+  "eb0da9232b49ad51b51f5a4c0c24b4444bb06a049b7b23f507422c813f3398f3": {
+    "file_time_utc": "2026-12-08T00:31:10.386546+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795481483,
+      "min_ts": 1795481423,
+      "ticker": "KXNCAAMBGAME-26NOV23SFAUVU-SFA"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "eb28d389e2f9e508483b2f0b82bbb2894bbb9aa02bc096f6a232731120d6b2b5": {
+    "file_time_utc": "2026-12-08T00:31:57.356375+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795992684,
+      "min_ts": 1795992624,
+      "ticker": "KXNCAAMBGAME-26NOV29SDSTFRES-FRES"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "eb505abd04ed7edb42b9626cee9859ce33610357b617b5cccf236057b3def251": {
+    "file_time_utc": "2026-12-08T00:31:11.469406+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795531868,
+      "min_ts": 1795531808,
+      "ticker": "KXNCAAMBGAME-26NOV24WRSTSBON-SBON"
+    },
+    "path": "/markets/trades",
+    "sha256": "e428b0ed69aeff246b600c711677a9d79a14a17de8aae26d10dfe00dac34ab2c",
+    "source": "public"
+  },
+  "eb697bcb0fcb9e8be1384e33fb6ea7101d1311edc0e2d911f2e4f3a359800863": {
+    "file_time_utc": "2026-12-08T00:32:02.120530+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796169072,
+      "min_ts": 1796169012,
+      "ticker": "KXNCAAMBGAME-26DEC01UALRJVST-JVST"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "ed22c260ac94edeb1bd8d10741f456b2d7535c8141fa42569b19496fbf623b3d": {
+    "file_time_utc": "2026-12-08T00:31:46.699577+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795884680,
+      "min_ts": 1795884620,
+      "ticker": "KXNCAAMBGAME-26NOV28USTPRIN-UST"
+    },
+    "path": "/markets/trades",
+    "sha256": "afc767148e5aa14bc36683a2dadb52398e398adeafcbad4839cf939abb4e98d8",
+    "source": "public"
+  },
+  "ef41ce5a3db27d61da7747027563871dad9abb6c09cd4e2e5d02139c1eead461": {
+    "file_time_utc": "2026-12-08T00:31:05.976058+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795382475,
+      "min_ts": 1795382415,
+      "ticker": "KXNCAAMBGAME-26NOV22LMUUCI-UCI"
+    },
+    "path": "/markets/trades",
+    "sha256": "a069511522ea1173c42a8d30a984b77b67985b96a56ef04986fa3723ec2233b8",
+    "source": "public"
+  },
+  "ef7859a03c752281aefd7b460b446a94dbde54cd080d9b7b01f1c1752ec6f4e4": {
+    "file_time_utc": "2026-12-08T00:31:07.072230+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795391471,
+      "min_ts": 1795391411,
+      "ticker": "KXNCAAMBGAME-26NOV22UABURI-UAB"
+    },
+    "path": "/markets/trades",
+    "sha256": "dcff58b1d689dda01803bdc8a786368a87615e2181bdcfe43fb0b0ad35531168",
+    "source": "public"
+  },
+  "f0276d1f360618b8324a86558471c4466740cd5e6f302b4e6c2f52add5c8f363": {
+    "file_time_utc": "2026-12-08T00:31:24.971548+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795618282,
+      "min_ts": 1795618222,
+      "ticker": "KXNCAAMBGAME-26NOV25SBONBEL-BEL"
+    },
+    "path": "/markets/trades",
+    "sha256": "622894327b9ef18422409834c677f3333c43bc5b68dcf3112f1e648fbb4981cf",
+    "source": "public"
+  },
+  "f0bed752fc6d6fa08524511d96dac098cb587d7e3bfebcc4c9ffde2924c32da8": {
+    "file_time_utc": "2026-12-08T00:32:16.296369+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796518284,
+      "min_ts": 1796518224,
+      "ticker": "KXNCAAMBGAME-26DEC05XAVCIN-CIN"
+    },
+    "path": "/markets/trades",
+    "sha256": "a987a3c33919c9664079b4a405873ad985ef6350a41d93913d6f05e4a729a638",
+    "source": "public"
+  },
+  "f25ccf490cc0994315b379338077044396b469858d972d007c9b8ed619d070ec": {
+    "file_time_utc": "2026-12-08T00:31:12.904343+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795544473,
+      "min_ts": 1795544413,
+      "ticker": "KXNCAAMBGAME-26NOV24PITTOKLA-PITT"
+    },
+    "path": "/markets/trades",
+    "sha256": "2e50aeda6b46a801d71ac3a8c52ef6cd54522449af2c4780b414fd471869086a",
+    "source": "public"
+  },
+  "f265cdf96002ffa3b5d05fb8baec39a88546a2c41e3125fec27ed921c58a9ed3": {
+    "file_time_utc": "2026-12-08T00:31:09.966013+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795477884,
+      "min_ts": 1795477824,
+      "ticker": "KXNCAAMBGAME-26NOV23NCATSCST-NCAT"
+    },
+    "path": "/markets/trades",
+    "sha256": "e3ac9c720cd6904745c5236b65c7129d103e1173c9ff88a749111a00a49cb08a",
+    "source": "public"
+  },
+  "f34a298f953d51615ac3f73492dbd177394022e8dd4e3d4a59e3dd15acbbae69": {
+    "file_time_utc": "2026-12-08T00:31:53.495953+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795971084,
+      "min_ts": 1795971024,
+      "ticker": "KXNCAAMBGAME-26NOV29MENIAG-ME"
+    },
+    "path": "/markets/trades",
+    "sha256": "d2267e6bf86fdabfc41ea7c57179af5825768d0285f3e56b99391011c3c8a36b",
+    "source": "public"
+  },
+  "f532a05de646f3e90ffa3c22d537ea2f16c054c7f3ecb0c124924bcfeb3ba6aa": {
+    "file_time_utc": "2026-12-08T00:32:02.793148+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796169076,
+      "min_ts": 1796169016,
+      "ticker": "KXNCAAMBGAME-26DEC01CITCHSO-CHSO"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "f69462b888e53608d87fe5869b902f068bba3210789d570ba0ea4bbe87fe322c": {
+    "file_time_utc": "2026-12-08T00:31:14.363506+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795553477,
+      "min_ts": 1795553417,
+      "ticker": "KXNCAAMBGAME-26NOV24LINWNHC-LINW"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "f6970c695b7e5613a5638d71c1fc5165273b7778b8278bf58bba24d3be06cd08": {
+    "file_time_utc": "2026-12-08T00:30:55.335819+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795290684,
+      "min_ts": 1795290624,
+      "ticker": "KXNCAAMBGAME-26NOV21USTMILW-MILW"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "f707bb41269459f33db0268beb8b5382d430a6099d9e6f080e3cf662c3dae491": {
+    "file_time_utc": "2026-12-08T00:32:18.419086+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796511082,
+      "min_ts": 1796511022,
+      "ticker": "KXNCAAMBGAME-26DEC05KENTTOL-TOL"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "f7fc1a89a3afefc0934586ce5bd328c79f135989e5593e2d00af2ab242be99ca": {
+    "file_time_utc": "2026-12-08T00:32:13.082607+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796255492,
+      "min_ts": 1796255432,
+      "ticker": "KXNCAAMBGAME-26DEC02GASOSCUS-GASO"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  },
+  "f95e51b0bff5c322f9304f52a26bd6f5f441fa015c1538cd5760579e690430a6": {
+    "file_time_utc": "2026-12-08T00:30:54.490498+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795279870,
+      "min_ts": 1795279810,
+      "ticker": "KXNCAAMBGAME-26NOV21CLMBBU-BU"
+    },
+    "path": "/markets/trades",
+    "sha256": "54046047c11012d92edad3892a9f765890a352cd125be295b74503344c18a72b",
+    "source": "public"
+  },
+  "fabb0efaca5c78d11aae0ae716fa71c57a1c880239da72cebd85ebe7638810e2": {
+    "file_time_utc": "2026-12-08T00:32:11.715637+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796255486,
+      "min_ts": 1796255426,
+      "ticker": "KXNCAAMBGAME-26DEC02CORLIU-COR"
+    },
+    "path": "/markets/trades",
+    "sha256": "b1da1f4e529e385461e3948ef6227cd5ff633cf4a2ee7c7eb086e5cb21a772f8",
+    "source": "public"
+  },
+  "fb9861a1f58840b7c46910af249efee006467e672b6ff3fb9c2f7dcf82897954": {
+    "file_time_utc": "2026-12-08T00:32:02.307965+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796169077,
+      "min_ts": 1796169017,
+      "ticker": "KXNCAAMBGAME-26DEC01AUBCLEM-AUB"
+    },
+    "path": "/markets/trades",
+    "sha256": "998735e11ebe48d7a7b3edf2c45e8e620e351444b1ebc64ae7423e51281dbf17",
+    "source": "public"
+  },
+  "fc2cd693eba027124ff993148cd9a565df08c703b942250a85f041f8023f7dea": {
+    "file_time_utc": "2026-12-08T00:31:23.849893+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795573282,
+      "min_ts": 1795573222,
+      "ticker": "KXNCAAMBGAME-26NOV24SLUGC-GC"
+    },
+    "path": "/markets/trades",
+    "sha256": "e096047d7458fc1ff70af0d005e9165792f6da3dc9cd4c59c21ea36a9a17244f",
+    "source": "public"
+  },
+  "fd49b1636d9dcc904561c595e9980c768d1e8aabe433afa917d59e632a41aa8d": {
+    "file_time_utc": "2026-12-08T00:31:16.581448+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795562476,
+      "min_ts": 1795562416,
+      "ticker": "KXNCAAMBGAME-26NOV24LAMRMU-LAM"
+    },
+    "path": "/markets/trades",
+    "sha256": "ad2fe2d03b6a9cd4b8deff413215f0550d0bf1200a85d0d08c740a3b2319a941",
+    "source": "public"
+  },
+  "ffc29100af0448d6d375303d8a40db1b1a50d5f54a7763526143dc11d015f2c8": {
+    "file_time_utc": "2026-12-08T00:31:53.209768+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795895475,
+      "min_ts": 1795895415,
+      "ticker": "KXNCAAMBGAME-26NOV28BRWNAFA-AFA"
+    },
+    "path": "/markets/trades",
+    "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+    "source": "public"
+  }
+}

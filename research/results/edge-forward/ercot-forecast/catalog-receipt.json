@@ -1,0 +1,9 @@
+{
+  "url": "https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=12311",
+  "sent": "2026-12-08T19:56:41.400Z",
+  "received": "2026-12-08T19:56:41.557Z",
+  "http": 200,
+  "sha256": "6425f615e51dcd97725f81d4b8533a2fb0ab39429b72a688101068c2cb9517be",
+  "server_date": "Tue, 08 Dec 2026 19:56:40 GMT",
+  "content_length": 169667
+}

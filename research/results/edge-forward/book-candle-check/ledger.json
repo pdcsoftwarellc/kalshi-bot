@@ -1,0 +1,3448 @@
+[
+  {
+    "ask_cents": "77.0000",
+    "ask_size": "2537.00",
+    "bid_cents": "76.0000",
+    "bid_size": "1098.00",
+    "containing": {
+      "ask_cents": "77.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "76.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "ask_cents": "77.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "76.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-ATLAWIGGINS2-10"
+  },
+  {
+    "ask_cents": "49.0000",
+    "ask_size": "10274.75",
+    "bid_cents": "48.0000",
+    "bid_size": "613.88",
+    "containing": {
+      "ask_cents": "49.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "48.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-ATLAWIGGINS2-15"
+  },
+  {
+    "ask_cents": "22.0000",
+    "ask_size": "199.90",
+    "bid_cents": "21.0000",
+    "bid_size": "9.00",
+    "containing": {
+      "ask_cents": "22.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "21.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-ATLAWIGGINS2-20"
+  },
+  {
+    "ask_cents": "9.0000",
+    "ask_size": "5429.00",
+    "bid_cents": "7.0000",
+    "bid_size": "451.00",
+    "containing": {
+      "ask_cents": "8.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "-1.0000",
+      "bid_cents": "6.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "-1.0000",
+      "both_prices_exact": false,
+      "candle_present": true,
+      "candle_spread_cents": "2.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "2.0000",
+    "group": "NBA startup",
+    "previous": {
+      "ask_cents": "9.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "7.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "2.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-ATLAWIGGINS2-25"
+  },
+  {
+    "ask_cents": "42.0000",
+    "ask_size": "67.00",
+    "bid_cents": "41.0000",
+    "bid_size": "5.00",
+    "containing": {
+      "ask_cents": "42.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "41.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-ATLCKISPERT24-10"
+  },
+  {
+    "ask_cents": "17.0000",
+    "ask_size": "123.00",
+    "bid_cents": "16.0000",
+    "bid_size": "5.00",
+    "containing": {
+      "ask_cents": "17.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "16.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-ATLCKISPERT24-15"
+  },
+  {
+    "ask_cents": "5.0000",
+    "ask_size": "11.00",
+    "bid_cents": "4.0000",
+    "bid_size": "30.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-ATLCKISPERT24-20"
+  },
+  {
+    "ask_cents": "78.0000",
+    "ask_size": "56.00",
+    "bid_cents": "77.0000",
+    "bid_size": "68.00",
+    "containing": {
+      "ask_cents": "78.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "77.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-ATLCKISPERT24-5"
+  },
+  {
+    "ask_cents": "51.0000",
+    "ask_size": "6038.00",
+    "bid_cents": "50.0000",
+    "bid_size": "392.00",
+    "containing": {
+      "ask_cents": "51.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "50.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-ATLDDANIELS5-10"
+  },
+  {
+    "ask_cents": "17.0000",
+    "ask_size": "75.00",
+    "bid_cents": "16.0000",
+    "bid_size": "58.00",
+    "containing": {
+      "ask_cents": "18.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "1.0000",
+      "bid_cents": "17.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "1.0000",
+      "both_prices_exact": false,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-ATLDDANIELS5-15"
+  },
+  {
+    "ask_cents": "4.0000",
+    "ask_size": "11.00",
+    "bid_cents": "3.0000",
+    "bid_size": "10.00",
+    "containing": {
+      "ask_cents": "4.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "3.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-ATLDDANIELS5-20"
+  },
+  {
+    "ask_cents": "85.0000",
+    "ask_size": "179.00",
+    "bid_cents": "84.0000",
+    "bid_size": "10.00",
+    "containing": {
+      "ask_cents": "85.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "84.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-ATLDDANIELS5-5"
+  },
+  {
+    "ask_cents": "95.0000",
+    "ask_size": "153.00",
+    "bid_cents": "94.0000",
+    "bid_size": "402.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-ATLJJOHNSON1-10"
+  },
+  {
+    "ask_cents": "82.0000",
+    "ask_size": "251.83",
+    "bid_cents": "81.0000",
+    "bid_size": "1.00",
+    "containing": {
+      "ask_cents": "82.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "81.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-ATLJJOHNSON1-15"
+  },
+  {
+    "ask_cents": "60.0000",
+    "ask_size": "6505.77",
+    "bid_cents": "59.0000",
+    "bid_size": "3.00",
+    "containing": {
+      "ask_cents": "60.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "59.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "ask_cents": "60.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "59.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-ATLJJOHNSON1-20"
+  },
+  {
+    "ask_cents": "33.0000",
+    "ask_size": "1.00",
+    "bid_cents": "32.0000",
+    "bid_size": "5.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-ATLJJOHNSON1-25"
+  },
+  {
+    "ask_cents": "15.0000",
+    "ask_size": "46.00",
+    "bid_cents": "14.0000",
+    "bid_size": "6.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-ATLJJOHNSON1-30"
+  },
+  {
+    "ask_cents": "39.0000",
+    "ask_size": "245.00",
+    "bid_cents": "38.0000",
+    "bid_size": "24.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-ATLKFLEMINGS4-10"
+  },
+  {
+    "ask_cents": "14.0000",
+    "ask_size": "326.95",
+    "bid_cents": "13.0000",
+    "bid_size": "58.00",
+    "containing": {
+      "ask_cents": "14.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "13.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-ATLKFLEMINGS4-15"
+  },
+  {
+    "ask_cents": "76.0000",
+    "ask_size": "50.00",
+    "bid_cents": "75.0000",
+    "bid_size": "38.00",
+    "containing": {
+      "ask_cents": "76.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "75.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-ATLKFLEMINGS4-5"
+  },
+  {
+    "ask_cents": "92.0000",
+    "ask_size": "48.00",
+    "bid_cents": "91.0000",
+    "bid_size": "865.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-ATLNALEXANDERWALKER7-10"
+  },
+  {
+    "ask_cents": "76.0000",
+    "ask_size": "14.00",
+    "bid_cents": "75.0000",
+    "bid_size": "10.00",
+    "containing": {
+      "ask_cents": "76.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "75.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "ask_cents": "76.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "75.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-ATLNALEXANDERWALKER7-15"
+  },
+  {
+    "ask_cents": "51.0000",
+    "ask_size": "291.53",
+    "bid_cents": "50.0000",
+    "bid_size": "179.78",
+    "containing": {
+      "ask_cents": "51.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "50.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-ATLNALEXANDERWALKER7-20"
+  },
+  {
+    "ask_cents": "28.0000",
+    "ask_size": "54.00",
+    "bid_cents": "27.0000",
+    "bid_size": "1.00",
+    "containing": {
+      "ask_cents": "28.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "27.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-ATLNALEXANDERWALKER7-25"
+  },
+  {
+    "ask_cents": "13.0000",
+    "ask_size": "189.57",
+    "bid_cents": "11.0000",
+    "bid_size": "45.00",
+    "containing": {
+      "ask_cents": "13.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "11.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "2.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "2.0000",
+    "group": "NBA startup",
+    "previous": {
+      "ask_cents": "13.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "11.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "2.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-ATLNALEXANDERWALKER7-30"
+  },
+  {
+    "ask_cents": "71.0000",
+    "ask_size": "20.00",
+    "bid_cents": "70.0000",
+    "bid_size": "1.00",
+    "containing": {
+      "ask_cents": "71.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "70.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "ask_cents": "72.0000",
+      "ask_inside_ohlc": false,
+      "ask_minus_direct_cents": "1.0000",
+      "bid_cents": "70.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": false,
+      "candle_present": true,
+      "candle_spread_cents": "2.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-ATLOOKONGWU17-10"
+  },
+  {
+    "ask_cents": "39.0000",
+    "ask_size": "76.00",
+    "bid_cents": "38.0000",
+    "bid_size": "110.00",
+    "containing": {
+      "ask_cents": "39.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "37.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "-1.0000",
+      "both_prices_exact": false,
+      "candle_present": true,
+      "candle_spread_cents": "2.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-ATLOOKONGWU17-15"
+  },
+  {
+    "ask_cents": "16.0000",
+    "ask_size": "289.00",
+    "bid_cents": "14.0000",
+    "bid_size": "850.49",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "2.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-ATLOOKONGWU17-20"
+  },
+  {
+    "ask_cents": "19.0000",
+    "ask_size": "3296.20",
+    "bid_cents": "17.0000",
+    "bid_size": "2.00",
+    "containing": {
+      "ask_cents": "19.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "17.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "2.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "2.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-ATLZEJIOFOR20-10"
+  },
+  {
+    "ask_cents": "5.0000",
+    "ask_size": "30.00",
+    "bid_cents": "3.0000",
+    "bid_size": "5.00",
+    "containing": {
+      "ask_cents": "5.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "3.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "2.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "2.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-ATLZEJIOFOR20-15"
+  },
+  {
+    "ask_cents": "53.0000",
+    "ask_size": "6225.00",
+    "bid_cents": "52.0000",
+    "bid_size": "30.96",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-ATLZEJIOFOR20-5"
+  },
+  {
+    "ask_cents": "16.0000",
+    "ask_size": "5.00",
+    "bid_cents": "15.0000",
+    "bid_size": "49.00",
+    "containing": {
+      "ask_cents": "16.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "15.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-BOSBSCHEIERMAN55-10"
+  },
+  {
+    "ask_cents": "4.0000",
+    "ask_size": "1.00",
+    "bid_cents": "3.0000",
+    "bid_size": "5.00",
+    "containing": {
+      "ask_cents": "4.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "3.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-BOSBSCHEIERMAN55-15"
+  },
+  {
+    "ask_cents": "53.0000",
+    "ask_size": "319.00",
+    "bid_cents": "52.0000",
+    "bid_size": "207.76",
+    "containing": {
+      "ask_cents": "53.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "52.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-BOSBSCHEIERMAN55-5"
+  },
+  {
+    "ask_cents": "70.0000",
+    "ask_size": "1.95",
+    "bid_cents": "69.0000",
+    "bid_size": "74.00",
+    "containing": {
+      "ask_cents": "70.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "69.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "ask_cents": "70.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "69.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-BOSDWHITE9-10"
+  },
+  {
+    "ask_cents": "37.0000",
+    "ask_size": "159.00",
+    "bid_cents": "36.0000",
+    "bid_size": "7.00",
+    "containing": {
+      "ask_cents": "37.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "36.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "ask_cents": "37.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "36.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-BOSDWHITE9-15"
+  },
+  {
+    "ask_cents": "14.0000",
+    "ask_size": "43.32",
+    "bid_cents": "13.0000",
+    "bid_size": "55.00",
+    "containing": {
+      "ask_cents": "14.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "13.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "ask_cents": "14.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "13.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-BOSDWHITE9-20"
+  },
+  {
+    "ask_cents": "81.0000",
+    "ask_size": "263.00",
+    "bid_cents": "80.0000",
+    "bid_size": "221.00",
+    "containing": {
+      "ask_cents": "81.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "80.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "ask_cents": "81.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "80.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-BOSJTATUM0-20"
+  },
+  {
+    "ask_cents": "59.0000",
+    "ask_size": "52.85",
+    "bid_cents": "58.0000",
+    "bid_size": "1.00",
+    "containing": {
+      "ask_cents": "59.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "58.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "32.95"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "ask_cents": "59.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "58.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-BOSJTATUM0-25"
+  },
+  {
+    "ask_cents": "35.0000",
+    "ask_size": "361.00",
+    "bid_cents": "34.0000",
+    "bid_size": "10.00",
+    "containing": {
+      "ask_cents": "35.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "34.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-BOSJTATUM0-30"
+  },
+  {
+    "ask_cents": "17.0000",
+    "ask_size": "154.06",
+    "bid_cents": "15.0000",
+    "bid_size": "2.00",
+    "containing": {
+      "ask_cents": "17.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "15.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "2.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "2.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-BOSJTATUM0-35"
+  },
+  {
+    "ask_cents": "17.0000",
+    "ask_size": "98.00",
+    "bid_cents": "15.0000",
+    "bid_size": "37.00",
+    "containing": {
+      "ask_cents": "17.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "15.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "2.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "2.0000",
+    "group": "NBA startup",
+    "previous": {
+      "ask_cents": "17.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "15.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "2.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-BOSMROBINSON4-10"
+  },
+  {
+    "ask_cents": "4.0000",
+    "ask_size": "461.00",
+    "bid_cents": "2.0000",
+    "bid_size": "15.00",
+    "containing": {
+      "ask_cents": "4.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "2.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "2.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "2.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-BOSMROBINSON4-15"
+  },
+  {
+    "ask_cents": "52.0000",
+    "ask_size": "1204.18",
+    "bid_cents": "51.0000",
+    "bid_size": "417.12",
+    "containing": {
+      "ask_cents": "52.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "51.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "ask_cents": "52.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "51.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-BOSMROBINSON4-5"
+  },
+  {
+    "ask_cents": "55.0000",
+    "ask_size": "4849.94",
+    "bid_cents": "53.0000",
+    "bid_size": "916.06",
+    "containing": {
+      "ask_cents": "55.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "53.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "2.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "2.0000",
+    "group": "NBA startup",
+    "previous": {
+      "ask_cents": "55.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "53.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "2.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-BOSNQUETA88-10"
+  },
+  {
+    "ask_cents": "21.0000",
+    "ask_size": "45.88",
+    "bid_cents": "20.0000",
+    "bid_size": "631.10",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-BOSNQUETA88-15"
+  },
+  {
+    "ask_cents": "6.0000",
+    "ask_size": "192.00",
+    "bid_cents": "4.0000",
+    "bid_size": "5.00",
+    "containing": {
+      "ask_cents": "6.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "4.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "2.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "2.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-BOSNQUETA88-20"
+  },
+  {
+    "ask_cents": "86.0000",
+    "ask_size": "5332.00",
+    "bid_cents": "84.0000",
+    "bid_size": "5.00",
+    "containing": {
+      "ask_cents": "86.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "84.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "2.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "2.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-BOSNQUETA88-5"
+  },
+  {
+    "ask_cents": "90.0000",
+    "ask_size": "49.00",
+    "bid_cents": "89.0000",
+    "bid_size": "158.00",
+    "containing": {
+      "ask_cents": "90.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "89.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-BOSPGEORGE13-10"
+  },
+  {
+    "ask_cents": "74.0000",
+    "ask_size": "5080.00",
+    "bid_cents": "73.0000",
+    "bid_size": "1.00",
+    "containing": {
+      "ask_cents": "74.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "73.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "ask_cents": "74.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "73.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-BOSPGEORGE13-15"
+  },
+  {
+    "ask_cents": "43.0000",
+    "ask_size": "62.00",
+    "bid_cents": "42.0000",
+    "bid_size": "22.00",
+    "containing": {
+      "ask_cents": "43.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "42.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-BOSPGEORGE13-20"
+  },
+  {
+    "ask_cents": "21.0000",
+    "ask_size": "105.87",
+    "bid_cents": "20.0000",
+    "bid_size": "5.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-BOSPGEORGE13-25"
+  },
+  {
+    "ask_cents": "75.0000",
+    "ask_size": "618.00",
+    "bid_cents": "74.0000",
+    "bid_size": "5.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-BOSPPRITCHARD11-10"
+  },
+  {
+    "ask_cents": "46.0000",
+    "ask_size": "3544.48",
+    "bid_cents": "45.0000",
+    "bid_size": "1.00",
+    "containing": {
+      "ask_cents": "46.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "45.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-BOSPPRITCHARD11-15"
+  },
+  {
+    "ask_cents": "21.0000",
+    "ask_size": "6103.00",
+    "bid_cents": "20.0000",
+    "bid_size": "1.00",
+    "containing": {
+      "ask_cents": "21.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "20.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "ask_cents": "21.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "20.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-BOSPPRITCHARD11-20"
+  },
+  {
+    "ask_cents": "7.0000",
+    "ask_size": "15.00",
+    "bid_cents": "6.0000",
+    "bid_size": "1.00",
+    "containing": {
+      "ask_cents": "7.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "6.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "ask_cents": "7.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "6.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-BOSPPRITCHARD11-25"
+  },
+  {
+    "ask_cents": "21.0000",
+    "ask_size": "5.00",
+    "bid_cents": "20.0000",
+    "bid_size": "113.00",
+    "containing": {
+      "ask_cents": "22.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "1.0000",
+      "bid_cents": "21.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "1.0000",
+      "both_prices_exact": false,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-BOSSHAUSER30-10"
+  },
+  {
+    "ask_cents": "7.0000",
+    "ask_size": "1.00",
+    "bid_cents": "6.0000",
+    "bid_size": "5.00",
+    "containing": {
+      "ask_cents": "7.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "6.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "0.00"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-BOSSHAUSER30-15"
+  },
+  {
+    "ask_cents": "63.0000",
+    "ask_size": "6570.23",
+    "bid_cents": "61.0000",
+    "bid_size": "10.00",
+    "containing": {
+      "ask_cents": "63.0000",
+      "ask_inside_ohlc": true,
+      "ask_minus_direct_cents": "0.0000",
+      "bid_cents": "61.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": true,
+      "candle_present": true,
+      "candle_spread_cents": "2.0000",
+      "valid_two_sided": true,
+      "valid_yes_ask": true,
+      "volume": "15.71"
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "2.0000",
+    "group": "NBA startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "NBA startup 6",
+    "received_utc": "2026-12-08T18:59:46.082463+00:00",
+    "seconds_after_previous_close": 46.082,
+    "ticker": "KXNBAPTS-26DEC08BOSATL-BOSSHAUSER30-5"
+  },
+  {
+    "ask_cents": null,
+    "ask_size": "0",
+    "bid_cents": "99.0000",
+    "bid_size": "5000.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": false,
+    "direct_parsable": true,
+    "direct_spread_cents": null,
+    "group": "Dec 8 ERCOT startup",
+    "previous": {
+      "ask_cents": "100.0000",
+      "ask_inside_ohlc": null,
+      "ask_minus_direct_cents": null,
+      "bid_cents": "99.0000",
+      "bid_inside_ohlc": true,
+      "bid_minus_direct_cents": "0.0000",
+      "both_prices_exact": null,
+      "candle_present": true,
+      "candle_spread_cents": "1.0000",
+      "valid_two_sided": false,
+      "valid_yes_ask": false,
+      "volume": "0.00"
+    },
+    "receipt": "Dec 8 ERCOT startup 10",
+    "received_utc": "2026-12-08T19:40:20.416468+00:00",
+    "seconds_after_previous_close": 20.416,
+    "ticker": "KXTXERCOTPEAKD-26DEC09-T58000"
+  },
+  {
+    "ask_cents": null,
+    "ask_size": "0",
+    "bid_cents": "99.0000",
+    "bid_size": "5000.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": false,
+    "direct_parsable": true,
+    "direct_spread_cents": null,
+    "group": "Dec 8 ERCOT startup",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Dec 8 ERCOT startup 11",
+    "received_utc": "2026-12-08T19:41:20.587836+00:00",
+    "seconds_after_previous_close": 20.588,
+    "ticker": "KXTXERCOTPEAKD-26DEC09-T58000"
+  },
+  {
+    "ask_cents": "72.0000",
+    "ask_size": "159.66",
+    "bid_cents": "71.0000",
+    "bid_size": "206.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "Mentions initial check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions initial check",
+    "received_utc": "2026-12-08T19:40:16.156555+00:00",
+    "seconds_after_previous_close": 16.157,
+    "ticker": "KXEARNINGSMENTIONCHWY-26DEC09-AUTO"
+  },
+  {
+    "ask_cents": "70.0000",
+    "ask_size": "10.00",
+    "bid_cents": "69.0000",
+    "bid_size": "507.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "Mentions initial check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions initial check",
+    "received_utc": "2026-12-08T19:40:16.156555+00:00",
+    "seconds_after_previous_close": 16.157,
+    "ticker": "KXEARNINGSMENTIONCHWY-26DEC09-HEAD"
+  },
+  {
+    "ask_cents": "69.0000",
+    "ask_size": "176.00",
+    "bid_cents": "68.0000",
+    "bid_size": "67.87",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "Mentions initial check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions initial check",
+    "received_utc": "2026-12-08T19:40:16.156555+00:00",
+    "seconds_after_previous_close": 16.157,
+    "ticker": "KXEARNINGSMENTIONMTN-26DEC09-ACQU"
+  },
+  {
+    "ask_cents": "39.0000",
+    "ask_size": "1.00",
+    "bid_cents": "36.0000",
+    "bid_size": "100.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "3.0000",
+    "group": "Mentions initial check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions initial check",
+    "received_utc": "2026-12-08T19:40:16.156555+00:00",
+    "seconds_after_previous_close": 16.157,
+    "ticker": "KXEARNINGSMENTIONMTN-26DEC09-CANA"
+  },
+  {
+    "ask_cents": "65.0000",
+    "ask_size": "165.00",
+    "bid_cents": "64.0000",
+    "bid_size": "74.80",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "Mentions initial check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions initial check",
+    "received_utc": "2026-12-08T19:40:16.156555+00:00",
+    "seconds_after_previous_close": 16.157,
+    "ticker": "KXEARNINGSMENTIONMTN-26DEC09-CONV"
+  },
+  {
+    "ask_cents": "80.0000",
+    "ask_size": "116.00",
+    "bid_cents": "79.0000",
+    "bid_size": "83.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "Mentions initial check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions initial check",
+    "received_utc": "2026-12-08T19:40:16.156555+00:00",
+    "seconds_after_previous_close": 16.157,
+    "ticker": "KXEARNINGSMENTIONMTN-26DEC09-DINI"
+  },
+  {
+    "ask_cents": "58.0000",
+    "ask_size": "7.00",
+    "bid_cents": "57.0000",
+    "bid_size": "70.85",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "Mentions initial check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions initial check",
+    "received_utc": "2026-12-08T19:40:16.156555+00:00",
+    "seconds_after_previous_close": 16.157,
+    "ticker": "KXEARNINGSMENTIONMTN-26DEC09-EPICAS"
+  },
+  {
+    "ask_cents": "24.0000",
+    "ask_size": "2.00",
+    "bid_cents": "20.0000",
+    "bid_size": "21.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "4.0000",
+    "group": "Mentions initial check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions initial check",
+    "received_utc": "2026-12-08T19:40:16.156555+00:00",
+    "seconds_after_previous_close": 16.157,
+    "ticker": "KXEARNINGSMENTIONMTN-26DEC09-GEN"
+  },
+  {
+    "ask_cents": "74.0000",
+    "ask_size": "1.00",
+    "bid_cents": "73.0000",
+    "bid_size": "4.68",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "Mentions initial check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions initial check",
+    "received_utc": "2026-12-08T19:40:16.156555+00:00",
+    "seconds_after_previous_close": 16.157,
+    "ticker": "KXEARNINGSMENTIONMTN-26DEC09-PERS"
+  },
+  {
+    "ask_cents": "63.0000",
+    "ask_size": "1.99",
+    "bid_cents": "59.0000",
+    "bid_size": "21.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "4.0000",
+    "group": "Mentions initial check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions initial check",
+    "received_utc": "2026-12-08T19:40:16.156555+00:00",
+    "seconds_after_previous_close": 16.157,
+    "ticker": "KXEARNINGSMENTIONMTN-26DEC09-RENE"
+  },
+  {
+    "ask_cents": "77.0000",
+    "ask_size": "9.00",
+    "bid_cents": "76.0000",
+    "bid_size": "99.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "Mentions initial check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions initial check",
+    "received_utc": "2026-12-08T19:40:16.156555+00:00",
+    "seconds_after_previous_close": 16.157,
+    "ticker": "KXEARNINGSMENTIONMTN-26DEC09-RENT"
+  },
+  {
+    "ask_cents": "71.0000",
+    "ask_size": "3.24",
+    "bid_cents": "70.0000",
+    "bid_size": "83.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "Mentions initial check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions initial check",
+    "received_utc": "2026-12-08T19:40:16.156555+00:00",
+    "seconds_after_previous_close": 16.157,
+    "ticker": "KXEARNINGSMENTIONMTN-26DEC09-SNOWM"
+  },
+  {
+    "ask_cents": "66.0000",
+    "ask_size": "13.00",
+    "bid_cents": "59.0000",
+    "bid_size": "100.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "7.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONADBE-26DEC09-3D"
+  },
+  {
+    "ask_cents": "38.0000",
+    "ask_size": "0.08",
+    "bid_cents": "37.0000",
+    "bid_size": "98.82",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": false,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONADBE-26DEC09-ANTH"
+  },
+  {
+    "ask_cents": "80.0000",
+    "ask_size": "12.00",
+    "bid_cents": "76.0000",
+    "bid_size": "2.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "4.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONADBE-26DEC09-DISN"
+  },
+  {
+    "ask_cents": "43.0000",
+    "ask_size": "1.00",
+    "bid_cents": "36.0000",
+    "bid_size": "100.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "7.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONADBE-26DEC09-GENE"
+  },
+  {
+    "ask_cents": "54.0000",
+    "ask_size": "125.99",
+    "bid_cents": "50.0000",
+    "bid_size": "75.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "4.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONADBE-26DEC09-LLM"
+  },
+  {
+    "ask_cents": "34.0000",
+    "ask_size": "4.00",
+    "bid_cents": "28.0000",
+    "bid_size": "5.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "6.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONADBE-26DEC09-NHL"
+  },
+  {
+    "ask_cents": "39.0000",
+    "ask_size": "1.00",
+    "bid_cents": "33.0000",
+    "bid_size": "20.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "6.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONADBE-26DEC09-NVID"
+  },
+  {
+    "ask_cents": "49.0000",
+    "ask_size": "1.00",
+    "bid_cents": "41.0000",
+    "bid_size": "100.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "8.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONADBE-26DEC09-OPENA"
+  },
+  {
+    "ask_cents": "62.0000",
+    "ask_size": "116.00",
+    "bid_cents": "61.0000",
+    "bid_size": "44.65",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONADBE-26DEC09-TAIL"
+  },
+  {
+    "ask_cents": "63.0000",
+    "ask_size": "9.00",
+    "bid_cents": "62.0000",
+    "bid_size": "98.26",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONADBE-26DEC09-TOPA"
+  },
+  {
+    "ask_cents": "41.0000",
+    "ask_size": "1.00",
+    "bid_cents": "37.0000",
+    "bid_size": "59.20",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "4.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONAVAV-26DEC08-AV"
+  },
+  {
+    "ask_cents": "30.0000",
+    "ask_size": "60.35",
+    "bid_cents": "29.0000",
+    "bid_size": "12.50",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONAVAV-26DEC08-BLUE"
+  },
+  {
+    "ask_cents": "67.0000",
+    "ask_size": "15.05",
+    "bid_cents": "64.0000",
+    "bid_size": "0.23",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "3.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONAVAV-26DEC08-GOLD"
+  },
+  {
+    "ask_cents": "24.0000",
+    "ask_size": "1.00",
+    "bid_cents": "20.0000",
+    "bid_size": "104.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "4.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONAVAV-26DEC08-HEAD"
+  },
+  {
+    "ask_cents": "32.0000",
+    "ask_size": "1.00",
+    "bid_cents": "26.0000",
+    "bid_size": "125.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "6.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONAVAV-26DEC08-ORBI"
+  },
+  {
+    "ask_cents": "38.0000",
+    "ask_size": "149.50",
+    "bid_cents": "34.0000",
+    "bid_size": "184.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "4.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONAVAV-26DEC08-REDD"
+  },
+  {
+    "ask_cents": "30.0000",
+    "ask_size": "3.00",
+    "bid_cents": "27.0000",
+    "bid_size": "98.71",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "3.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONAVAV-26DEC08-ROBO"
+  },
+  {
+    "ask_cents": "44.0000",
+    "ask_size": "3.00",
+    "bid_cents": "43.0000",
+    "bid_size": "29.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONAVAV-26DEC08-SPAC"
+  },
+  {
+    "ask_cents": "73.0000",
+    "ask_size": "197.47",
+    "bid_cents": "69.0000",
+    "bid_size": "0.50",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "4.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONAVAV-26DEC08-SUPP"
+  },
+  {
+    "ask_cents": "58.0000",
+    "ask_size": "158.89",
+    "bid_cents": "57.0000",
+    "bid_size": "230.74",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONAVAV-26DEC08-TAIL"
+  },
+  {
+    "ask_cents": "60.0000",
+    "ask_size": "1.00",
+    "bid_cents": "57.0000",
+    "bid_size": "100.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "3.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONAVAV-26DEC08-TAIW"
+  },
+  {
+    "ask_cents": "24.0000",
+    "ask_size": "1.00",
+    "bid_cents": "23.0000",
+    "bid_size": "37.48",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONAVGO-26DEC09-JERI"
+  },
+  {
+    "ask_cents": "79.0000",
+    "ask_size": "4.00",
+    "bid_cents": "76.0000",
+    "bid_size": "0.52",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "3.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONAVGO-26DEC09-VCF"
+  },
+  {
+    "ask_cents": null,
+    "ask_size": "0",
+    "bid_cents": null,
+    "bid_size": "0",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": false,
+    "direct_parsable": true,
+    "direct_spread_cents": null,
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONAZO-26DEC08-FX"
+  },
+  {
+    "ask_cents": null,
+    "ask_size": "0",
+    "bid_cents": null,
+    "bid_size": "0",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": false,
+    "direct_parsable": true,
+    "direct_spread_cents": null,
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONAZO-26DEC08-HEAD"
+  },
+  {
+    "ask_cents": null,
+    "ask_size": "0",
+    "bid_cents": null,
+    "bid_size": "0",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": false,
+    "direct_parsable": true,
+    "direct_spread_cents": null,
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONAZO-26DEC08-IEEP"
+  },
+  {
+    "ask_cents": null,
+    "ask_size": "0",
+    "bid_cents": null,
+    "bid_size": "0",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": false,
+    "direct_parsable": true,
+    "direct_spread_cents": null,
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONAZO-26DEC08-PRIC"
+  },
+  {
+    "ask_cents": null,
+    "ask_size": "0",
+    "bid_cents": null,
+    "bid_size": "0",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": false,
+    "direct_parsable": true,
+    "direct_spread_cents": null,
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONAZO-26DEC08-TAXR"
+  },
+  {
+    "ask_cents": null,
+    "ask_size": "0",
+    "bid_cents": null,
+    "bid_size": "0",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": false,
+    "direct_parsable": true,
+    "direct_spread_cents": null,
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONAZO-26DEC08-USED"
+  },
+  {
+    "ask_cents": "72.0000",
+    "ask_size": "159.66",
+    "bid_cents": "71.0000",
+    "bid_size": "206.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONCHWY-26DEC09-AUTO"
+  },
+  {
+    "ask_cents": "70.0000",
+    "ask_size": "10.00",
+    "bid_cents": "69.0000",
+    "bid_size": "507.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONCHWY-26DEC09-HEAD"
+  },
+  {
+    "ask_cents": "59.0000",
+    "ask_size": "55.30",
+    "bid_cents": "58.0000",
+    "bid_size": "49.99",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONCHWY-26DEC09-LOYA"
+  },
+  {
+    "ask_cents": "41.0000",
+    "ask_size": "1.00",
+    "bid_cents": "36.0000",
+    "bid_size": "54.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "5.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONCHWY-26DEC09-MEMB"
+  },
+  {
+    "ask_cents": "58.0000",
+    "ask_size": "4.33",
+    "bid_cents": "53.0000",
+    "bid_size": "0.50",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "5.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONCHWY-26DEC09-PETH"
+  },
+  {
+    "ask_cents": "75.0000",
+    "ask_size": "39.00",
+    "bid_cents": "74.0000",
+    "bid_size": "766.23",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONCHWY-26DEC09-SMAR"
+  },
+  {
+    "ask_cents": "61.0000",
+    "ask_size": "116.25",
+    "bid_cents": "60.0000",
+    "bid_size": "130.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONCHWY-26DEC09-TAIL"
+  },
+  {
+    "ask_cents": "69.0000",
+    "ask_size": "176.00",
+    "bid_cents": "68.0000",
+    "bid_size": "67.87",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONMTN-26DEC09-ACQU"
+  },
+  {
+    "ask_cents": "39.0000",
+    "ask_size": "1.00",
+    "bid_cents": "36.0000",
+    "bid_size": "100.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "3.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONMTN-26DEC09-CANA"
+  },
+  {
+    "ask_cents": "65.0000",
+    "ask_size": "165.00",
+    "bid_cents": "64.0000",
+    "bid_size": "74.80",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONMTN-26DEC09-CONV"
+  },
+  {
+    "ask_cents": "80.0000",
+    "ask_size": "116.00",
+    "bid_cents": "79.0000",
+    "bid_size": "83.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONMTN-26DEC09-DINI"
+  },
+  {
+    "ask_cents": "58.0000",
+    "ask_size": "7.00",
+    "bid_cents": "57.0000",
+    "bid_size": "70.85",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONMTN-26DEC09-EPICAS"
+  },
+  {
+    "ask_cents": "24.0000",
+    "ask_size": "2.00",
+    "bid_cents": "20.0000",
+    "bid_size": "21.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "4.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONMTN-26DEC09-GEN"
+  },
+  {
+    "ask_cents": "74.0000",
+    "ask_size": "1.00",
+    "bid_cents": "73.0000",
+    "bid_size": "4.68",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONMTN-26DEC09-PERS"
+  },
+  {
+    "ask_cents": "63.0000",
+    "ask_size": "1.99",
+    "bid_cents": "59.0000",
+    "bid_size": "21.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "4.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONMTN-26DEC09-RENE"
+  },
+  {
+    "ask_cents": "77.0000",
+    "ask_size": "9.00",
+    "bid_cents": "76.0000",
+    "bid_size": "99.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONMTN-26DEC09-RENT"
+  },
+  {
+    "ask_cents": "71.0000",
+    "ask_size": "3.24",
+    "bid_cents": "70.0000",
+    "bid_size": "83.00",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": true,
+    "direct_parsable": true,
+    "direct_spread_cents": "1.0000",
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONMTN-26DEC09-SNOWM"
+  },
+  {
+    "ask_cents": null,
+    "ask_size": "0",
+    "bid_cents": null,
+    "bid_size": "0",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": false,
+    "direct_parsable": true,
+    "direct_spread_cents": null,
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONTOL-26DEC08-APAR"
+  },
+  {
+    "ask_cents": null,
+    "ask_size": "0",
+    "bid_cents": null,
+    "bid_size": "0",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": false,
+    "direct_parsable": true,
+    "direct_spread_cents": null,
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONTOL-26DEC08-BUFF"
+  },
+  {
+    "ask_cents": null,
+    "ask_size": "0",
+    "bid_cents": null,
+    "bid_size": "0",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": false,
+    "direct_parsable": true,
+    "direct_spread_cents": null,
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONTOL-26DEC08-BUYB"
+  },
+  {
+    "ask_cents": null,
+    "ask_size": "0",
+    "bid_cents": null,
+    "bid_size": "0",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": false,
+    "direct_parsable": true,
+    "direct_spread_cents": null,
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONTOL-26DEC08-BUYD"
+  },
+  {
+    "ask_cents": null,
+    "ask_size": "0",
+    "bid_cents": null,
+    "bid_size": "0",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": false,
+    "direct_parsable": true,
+    "direct_spread_cents": null,
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONTOL-26DEC08-CALI"
+  },
+  {
+    "ask_cents": null,
+    "ask_size": "0",
+    "bid_cents": null,
+    "bid_size": "0",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": false,
+    "direct_parsable": true,
+    "direct_spread_cents": null,
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONTOL-26DEC08-CUST"
+  },
+  {
+    "ask_cents": null,
+    "ask_size": "0",
+    "bid_cents": null,
+    "bid_size": "0",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": false,
+    "direct_parsable": true,
+    "direct_spread_cents": null,
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONTOL-26DEC08-FLOR"
+  },
+  {
+    "ask_cents": null,
+    "ask_size": "0",
+    "bid_cents": null,
+    "bid_size": "0",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": false,
+    "direct_parsable": true,
+    "direct_spread_cents": null,
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONTOL-26DEC08-LAND"
+  },
+  {
+    "ask_cents": null,
+    "ask_size": "0",
+    "bid_cents": null,
+    "bid_size": "0",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": false,
+    "direct_parsable": true,
+    "direct_spread_cents": null,
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONTOL-26DEC08-LUMB"
+  },
+  {
+    "ask_cents": null,
+    "ask_size": "0",
+    "bid_cents": null,
+    "bid_size": "0",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": false,
+    "direct_parsable": true,
+    "direct_spread_cents": null,
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXEARNINGSMENTIONTOL-26DEC08-TARI"
+  },
+  {
+    "ask_cents": null,
+    "ask_size": "0",
+    "bid_cents": null,
+    "bid_size": "0",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": false,
+    "direct_parsable": true,
+    "direct_spread_cents": null,
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXJENSENMENTION-26DEC03-BLAC"
+  },
+  {
+    "ask_cents": null,
+    "ask_size": "0",
+    "bid_cents": null,
+    "bid_size": "0",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": false,
+    "direct_parsable": true,
+    "direct_spread_cents": null,
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXJENSENMENTION-26DEC03-CUDA"
+  },
+  {
+    "ask_cents": null,
+    "ask_size": "0",
+    "bid_cents": null,
+    "bid_size": "0",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": false,
+    "direct_parsable": true,
+    "direct_spread_cents": null,
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXJENSENMENTION-26DEC03-DATA"
+  },
+  {
+    "ask_cents": null,
+    "ask_size": "0",
+    "bid_cents": null,
+    "bid_size": "0",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": false,
+    "direct_parsable": true,
+    "direct_spread_cents": null,
+    "group": "Mentions second check",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Mentions second check",
+    "received_utc": "2026-12-08T19:44:15.117968+00:00",
+    "seconds_after_previous_close": 15.118,
+    "ticker": "KXJENSENMENTION-26DEC03-DEEP"
+  },
+  {
+    "ask_cents": null,
+    "ask_size": "0",
+    "bid_cents": "99.0000",
+    "bid_size": "4999.99",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": false,
+    "direct_parsable": true,
+    "direct_spread_cents": null,
+    "group": "Dec 7 ERCOT",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Dec 7 ERCOT 1",
+    "received_utc": "2026-12-08T01:53:16.111768+00:00",
+    "seconds_after_previous_close": 16.112,
+    "ticker": "KXTXERCOTPEAKD-26DEC08-T54000"
+  },
+  {
+    "ask_cents": null,
+    "ask_size": "0",
+    "bid_cents": "99.0000",
+    "bid_size": "4999.99",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": false,
+    "direct_parsable": true,
+    "direct_spread_cents": null,
+    "group": "Dec 7 ERCOT",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Dec 7 ERCOT 2",
+    "received_utc": "2026-12-08T01:54:18.397833+00:00",
+    "seconds_after_previous_close": 18.398,
+    "ticker": "KXTXERCOTPEAKD-26DEC08-T54000"
+  },
+  {
+    "ask_cents": null,
+    "ask_size": "0",
+    "bid_cents": "99.0000",
+    "bid_size": "4999.99",
+    "containing": {
+      "candle_present": false
+    },
+    "direct_one_lot": false,
+    "direct_parsable": true,
+    "direct_spread_cents": null,
+    "group": "Dec 7 ERCOT",
+    "previous": {
+      "candle_present": false
+    },
+    "receipt": "Dec 7 ERCOT 3",
+    "received_utc": "2026-12-08T02:20:05.514665+00:00",
+    "seconds_after_previous_close": 5.515,
+    "ticker": "KXTXERCOTPEAKD-26DEC08-T54000"
+  }
+]

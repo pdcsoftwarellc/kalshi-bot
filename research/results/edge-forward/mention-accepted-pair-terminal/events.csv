@@ -1,0 +1,3 @@
+event,accepted,actual_no_qty,actual_no_cost,actual_no_fee,actual_no_payout,actual_no_net,previous_yes,yes_fill,yes_cost,yes_fee,yes_payout,yes_net,total_cost,total_payout,pair_net,pair_1c_worse,true_yes_low,true_yes_high,received_prints,unique_prints,repeated_ids,prefix_ids,prefix_corrections,at_close,in_window,no_strict_fill
+KXEARNINGSMENTIONAZO-26DEC08,5,5.0,237.00,0.0,200.00000,-37.00000,3,4,179,0,200.0000,21.0000,416.00,400.00000,-16.00000,-25.00000,-102.00000,81.00000,637,637,0,153,0,0,633,5
+KXEARNINGSMENTIONTOL-26DEC08,5,5.0,198.00,0.0,400.00000,202.00000,1,4,212,0,0.0000,-212.0000,410.00,400.00000,-10.00000,-19.00000,-10.00000,236.00000,293,293,0,108,0,0,290,5

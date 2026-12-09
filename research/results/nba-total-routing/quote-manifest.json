@@ -1,0 +1,15 @@
+{
+  "sha256": {
+    "research/next_edges/nba_routing_quotes.py": "04a139456fae4d53375ed30ffe14306501b11bf679b8efaf116cecbc1055863f",
+    "research/next_edges/test_nba_routing_quotes.py": "f84535f13ae42883fa5e5e6dcfd446b92a2c0c044f2b307a76ae11759abeae1e",
+    "research/results/nba-total-routing/fees.json": "bd460f6f1ddb4599a322a77919865ac9587048d79b989cc2687f08b805386f71",
+    "research/results/nba-total-routing/market-manifest.json": "58161c71654fe87cdc56f022695463f970fa666f851aa04a0ee142f67c3185f7",
+    "research/results/nba-total-routing/quote-acquisition.json": "e28c1bf24e5bf9b0f7e135fd390b53005dd044d16a543e1cd934720db08b8543",
+    "research/results/nba-total-routing/quote-fee-schema.json": "fec7b3f702a2053f0fdc923d0c6ca2884823010b3754d42a4ed4b9163186d898",
+    "research/results/nba-total-routing/quote-inputs.json.gz": "cd04edf5fd0a8190e0cf82e32ac6f924c3cc560c4a6ec656e824d66d63c0735b",
+    "research/results/nba-total-routing/quote-requests.json.gz": "0f0739f9b55baeecbbbef8c737549125b874b9c0b3bd396d62b6ab6e792c4902",
+    "research/results/nba-total-routing/quote-sources.md": "04888d000ac87cd6ac3bade2f94eb80173c14f68638ac505b8057ff2e746986a",
+    "research/results/nba-total-routing/registration.json": "5cf06a154a3972826610eb203d64cf532c685407db3cf0a3e668ba1e931bf7c4",
+    "research/results/nba-total-routing/selection.json": "2b363f24f3aaa5d8b2a8cd9a1e3f1cba0aa72360fb0513c25e6d9f06a2da118d"
+  }
+}

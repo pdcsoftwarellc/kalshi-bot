@@ -1,0 +1,7 @@
+# Descriptive markout of the frozen ETH signals
+
+Specified at 02:01 UTC on December 8 after C2's retrospective results were known. Retain all eight development and three holdout triggers, including above-cap arrivals. Also enumerate every frozen unfiltered control direction. Use the pinned decision and +60-second ETH interior bid/ask only; side and eligibility are taken from the frozen selection. Do not use subsequent prints, settlement or tuning.
+
+For each direction, let the quote refer to the selected YES or NO side. Report decision and arrival bid, ask and midpoint, both directional quote changes, and the change in midpoint. An immediate hypothetical buyer pays the decision ask plus the applicable fee. At 60 seconds, marking to midpoint removes the entry half-spread and entry fee from that midpoint change. A hypothetical taker closing at the arrival bid also crosses the exit half-spread and pays the exit fee. Report both estimates and the fixed-cap comparison. Archived candles do not prove displayed size. Group complete observations by development/holdout and signal/all-control/nontrigger. Retain absent decision/arrival observations separately.
+
+Use the six directional October controls, subject to timestamp and one-contract depth checks, to compare both ends of the same 60-second interval against the independently received ETH book. The existing October sample had zero frozen candidates.

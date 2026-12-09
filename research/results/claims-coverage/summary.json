@@ -1,0 +1,83 @@
+{
+  "agree": {
+    "arrival_two_sided": 2,
+    "both_minutes": 2,
+    "both_with_activity": 2,
+    "decision_two_sided": 3,
+    "events": 17,
+    "selected": 17
+  },
+  "all": {
+    "arrival_two_sided": 16,
+    "both_minutes": 10,
+    "both_with_activity": 7,
+    "decision_two_sided": 16,
+    "events": 67,
+    "selected": 67
+  },
+  "coverage_status": {
+    "absent minute / absent minute": 45,
+    "absent minute / active two-sided": 4,
+    "absent minute / two-sided without observed activity": 2,
+    "active two-sided / absent minute": 4,
+    "both two-sided minutes with observed activity": 7,
+    "both two-sided, some activity unverified": 3,
+    "two-sided without observed activity / absent minute": 2
+  },
+  "disagree": {
+    "arrival_two_sided": 14,
+    "both_minutes": 8,
+    "both_with_activity": 5,
+    "decision_two_sided": 13,
+    "events": 50,
+    "selected": 50
+  },
+  "disagree_priceable_events": [
+    "KXJOBLESSCLAIMS-25SEP18",
+    "KXJOBLESSCLAIMS-26JAN15",
+    "KXJOBLESSCLAIMS-26MAR12",
+    "KXJOBLESSCLAIMS-26JUN04",
+    "KXJOBLESSCLAIMS-26JUN25",
+    "KXJOBLESSCLAIMS-26AUG20",
+    "KXJOBLESSCLAIMS-26OCT29",
+    "KXJOBLESSCLAIMS-26NOV12"
+  ],
+  "other_releases": {
+    "arrival_two_sided": 15,
+    "both_minutes": 9,
+    "both_with_activity": 6,
+    "decision_two_sided": 15,
+    "events": 63,
+    "selected": 63
+  },
+  "previous_four": {
+    "arrival_two_sided": 1,
+    "both_minutes": 1,
+    "both_with_activity": 1,
+    "decision_two_sided": 1,
+    "events": 4,
+    "selected": 4
+  },
+  "request_errors": 0,
+  "route_counts": {
+    "historical": 59,
+    "owned recent batch": 4,
+    "recent": 4
+  },
+  "selection_status": {
+    "selected": 67
+  },
+  "source_pairs": 67,
+  "two_minute_events": [
+    "KXJOBLESSCLAIMS-25SEP18",
+    "KXJOBLESSCLAIMS-26JAN15",
+    "KXJOBLESSCLAIMS-26FEB05",
+    "KXJOBLESSCLAIMS-26MAR12",
+    "KXJOBLESSCLAIMS-26JUN04",
+    "KXJOBLESSCLAIMS-26JUN25",
+    "KXJOBLESSCLAIMS-26AUG20",
+    "KXJOBLESSCLAIMS-26OCT22",
+    "KXJOBLESSCLAIMS-26OCT29",
+    "KXJOBLESSCLAIMS-26NOV12"
+  ]
+}

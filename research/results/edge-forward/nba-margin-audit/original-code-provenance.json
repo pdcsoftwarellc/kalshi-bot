@@ -1,0 +1,37 @@
+{
+  "descriptor": {
+    "function_sha256": "85ee6395f9a06dfc2b4ea0c446de4c48d17cc323ab34b1876174b0a627c51a57",
+    "original": "research/edge_discovery/rules.py",
+    "source_file_sha256": "ca6875cc2d4f5bc16193ebb2ce1860f8fabf4145ee53574fe7709f3c99f52555"
+  },
+  "dt": {
+    "function_sha256": "660683e154e2dea4e3b5b67f50bbe279da1040f973c72efdf2ad0ba8306cb2d9",
+    "original": "research/edge_discovery/inventory.py",
+    "source_file_sha256": "56aa83b1e2252310f135199e158d6220b0c135869ab44129c38139b2735d8a7a"
+  },
+  "fee": {
+    "function_sha256": "7be3c5d59d5448b8870260685707051dcdf8a1979cb060db405059451c1c3d7e",
+    "original": "research/edge_discovery/rules.py",
+    "source_file_sha256": "ca6875cc2d4f5bc16193ebb2ce1860f8fabf4145ee53574fe7709f3c99f52555"
+  },
+  "neighbor_estimate": {
+    "function_sha256": "f8cb28f65bf7958616210a7533b2bc314799511117612ddd9c455a966009e2d4",
+    "original": "research/fuel_offer_discovery.py",
+    "source_file_sha256": "825ce7cd200976d68eeb81df1d6454b69bd8fa47863073e15e3ff86cd26a544d"
+  },
+  "on_side": {
+    "function_sha256": "4076efc5c416e3ae93ebded85c64169dbe94fd58d49560e9b997823fad9506a5",
+    "original": "research/november_rule_trials.py",
+    "source_file_sha256": "bdb6b68ba00e50d753e0b21f94ec343527bc58139850bef758ae611d8d6d7370"
+  },
+  "quote": {
+    "function_sha256": "2af1592ed51de98ae106a2b8aee714ef8722cc883e12496b9ab361d34c1cb057",
+    "original": "research/edge_discovery/rules.py",
+    "source_file_sha256": "ca6875cc2d4f5bc16193ebb2ce1860f8fabf4145ee53574fe7709f3c99f52555"
+  },
+  "selection": {
+    "function_sha256": "45e6f89a6ad03f441467b798a18c66e1eb04493b69ccb2d9618ec28190f3348a",
+    "original": "research/edge_discovery/rules.py",
+    "source_file_sha256": "ca6875cc2d4f5bc16193ebb2ce1860f8fabf4145ee53574fe7709f3c99f52555"
+  }
+}

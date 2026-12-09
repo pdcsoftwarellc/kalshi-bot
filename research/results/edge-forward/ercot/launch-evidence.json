@@ -1,0 +1,93 @@
+{
+  "captured_utc": "2026-12-08T19:43:04.630226+00:00",
+  "counts": {
+    "completed_days": 0,
+    "executable_days": 0,
+    "last_heartbeat_utc": "2026-12-08T19:42:50.542Z",
+    "next_collection_utc": "2026-12-08T20:20:00.000Z",
+    "public_requests": 11,
+    "recent_incidents": [],
+    "selected_days": 0,
+    "target_days": 30
+  },
+  "dated_amendments_sha256": "9cf12f5f5d27c1499c3c2a8ecabbf9acadfcfb8aea2d637be2e89177b8d0eaf0",
+  "dec7_portable_archive_sha256": "11ab2375de617632df77bb3fb860c863954890aab4867dcdc6bb9af8248acee8",
+  "diagnostic": {
+    "actual_delay_seconds": 60.17136788368225,
+    "arrival": {
+      "ask_cents": null,
+      "bid_cents": "99.0000",
+      "bid_size": "5000.00",
+      "received": 1796758880.5878358,
+      "request": 11,
+      "sent": 1796758880.514591,
+      "size": "0",
+      "state": "no YES offer"
+    },
+    "book": {
+      "ask_cents": null,
+      "bid_cents": "99.0000",
+      "bid_size": "5000.00",
+      "received": 1796758820.416468,
+      "request": 10,
+      "sent": 1796758820.343265,
+      "size": "0",
+      "state": "no YES offer"
+    },
+    "counts_in_pilot": false,
+    "day": "2026-12-08",
+    "day_eligibility": "left-truncated Dec 8 diagnostic",
+    "hours": {
+      "0100": "49725.74",
+      "0200": "49213.70",
+      "0300": "49150.36",
+      "0400": "49509.27",
+      "0500": "50741.38",
+      "0600": "53337.62",
+      "0700": "56969.39",
+      "0800": "58545.29",
+      "0900": "57635.35",
+      "1000": "56348.22",
+      "1100": "54926.87",
+      "1200": "53702.86",
+      "1300": "52769.78"
+    },
+    "listed": 19,
+    "listing_requests": [
+      8
+    ],
+    "market": {
+      "close_time": "2026-12-09T05:55:00Z",
+      "event_ticker": "KXTXERCOTPEAKD-26DEC09",
+      "fee_waiver_expiration_time": null,
+      "floor_strike": 58000,
+      "open_time": "2026-12-08T05:55:00Z",
+      "status": "active",
+      "ticker": "KXTXERCOTPEAKD-26DEC09-T58000"
+    },
+    "peak_mw": "58545.29",
+    "received_utc": "2026-12-08T19:40:20.038Z",
+    "source_id": 9,
+    "source_receipt_age_seconds": 1220.0389380455017,
+    "source_utc": "2026-12-08T19:20:00.000Z",
+    "within_frozen_edition_window": false
+  },
+  "duplicate_depth_body_expected": true,
+  "launch_state": [
+    "state = running",
+    "pid = 37462"
+  ],
+  "original_protocol_sha256": "b2ab950111b81629864c943ce431a60e931048eb1e34ce2dead43264b47af166",
+  "runtime": "/Users/hyperionpett/Library/Application Support/kalshi-bot/edge-forward-ercot/runtime/e9396f0472c7d0b782ff",
+  "service": "com.kalshibot.edge-forward-ercot",
+  "target_tests_passed": 9,
+  "verification": {
+    "direct_books_rebuilt": 2,
+    "editions_reproduced": 0,
+    "exchange_payouts_rebuilt": 0,
+    "first_complete_csvs_rebuilt": 0,
+    "frozen_selections_rebuilt": 1,
+    "raw_hashes_verified": 10,
+    "sqlite_integrity": "ok"
+  }
+}

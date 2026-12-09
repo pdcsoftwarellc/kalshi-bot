@@ -1,0 +1,78 @@
+{
+  "accepted_terms": 10,
+  "adverse_after_best_per_event": "-25.00000",
+  "after_best_per_event": "-16.00000",
+  "best_event_removed": "KXEARNINGSMENTIONTOL-26DEC08",
+  "cutoff": {
+    "market_positions_last_updated_ts": "2026-10-09T00:00:00Z",
+    "market_settled_ts": "2026-10-09T00:00:00Z",
+    "orders_updated_ts": "2026-11-24T00:00:00Z",
+    "trades_created_ts": "2026-10-09T00:00:00Z"
+  },
+  "dated_fees": [
+    {
+      "changes": [],
+      "event": "KXEARNINGSMENTIONAZO-26DEC08",
+      "fee_multiplier": 1,
+      "fee_type": "quadratic",
+      "overrides": [],
+      "source_keys": {
+        "current": "3b049468909da8f7a48bc29d5c44a3cc7cd45a98ba676a96f4670ceb13b2d7f6",
+        "history": "fc36bc2ccd7c5f5d3fecc9139213ff2229f53768fc354d2993aed33025afd805",
+        "overrides": [
+          "69f2d2f5fc6f40ff4a7c4011a8a1a99a1e5491042256afbe3df892cfbbc65f1e"
+        ]
+      }
+    },
+    {
+      "changes": [],
+      "event": "KXEARNINGSMENTIONTOL-26DEC08",
+      "fee_multiplier": 1,
+      "fee_type": "quadratic",
+      "overrides": [],
+      "source_keys": {
+        "current": "5b278e96b32572e4480d881a5bceb66fe2523c98bfb87e225f17c0be179787d8",
+        "history": "87a43f3ebfccb76c236dffeaeb617491419082fd7893929a211322f61073d29a",
+        "overrides": [
+          "69f2d2f5fc6f40ff4a7c4011a8a1a99a1e5491042256afbe3df892cfbbc65f1e"
+        ]
+      }
+    }
+  ],
+  "eligible_events": 2,
+  "net_per_event": "-13.00000",
+  "net_per_event_1c": "-22.00000",
+  "received_from": "2026-12-08T20:04:16.369279+00:00",
+  "received_through": "2026-12-08T20:04:34.074351+00:00",
+  "requests": 26,
+  "return_pct": "-3.147699757869249394673123487",
+  "settlement_dates": 1,
+  "terminal_market_receipts": 10,
+  "totals": {
+    "actual_no_cost": "435.00",
+    "actual_no_fee": "0.0",
+    "actual_no_net": "165.00000",
+    "actual_no_payout": "600.00000",
+    "actual_no_qty": "10.0",
+    "at_close": "0",
+    "in_window": "923",
+    "no_strict_fill": "10",
+    "pair_1c_worse": "-44.00000",
+    "pair_net": "-26.00000",
+    "prefix_corrections": "0",
+    "prefix_ids": "261",
+    "previous_yes": "4",
+    "received_prints": "930",
+    "repeated_ids": "0",
+    "total_cost": "826.00",
+    "total_payout": "800.00000",
+    "true_yes_high": "317.00000",
+    "true_yes_low": "-112.00000",
+    "unique_prints": "930",
+    "yes_cost": "391",
+    "yes_fee": "0",
+    "yes_fill": "8",
+    "yes_net": "-191.0000",
+    "yes_payout": "200.0000"
+  }
+}

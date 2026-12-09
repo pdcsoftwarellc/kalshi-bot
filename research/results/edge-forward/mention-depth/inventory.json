@@ -1,0 +1,32 @@
+{
+  "boundary": "2026-12-08T19:33:05+00:00",
+  "captured_current_source_sha256": "2c7a63d03486103958493725e2096779200ea641d5a4eb2cbecc9ae7b0bd370d",
+  "cost_files": 23141,
+  "cost_responses_with_direct_book_fields": 0,
+  "current_boundary": {
+    "both_entry_bid_sizes": 0,
+    "distinct_tickers": 450,
+    "events": 36,
+    "regular_records": 900
+  },
+  "historical_missing": "No timestamped two-sided direct book with both best bid quantities within 10 seconds before the original placements was identified.",
+  "historical_scored_events": 0,
+  "other_public_minute_candles": "quote/volume without two best-bid displayed quantities or independent pre-placement receipt",
+  "public_third_party_archive": "Previously checked commercial catalog lacks downloadable authenticated snapshots under this public-only study. A coverage date or trade-size field cannot supply a placement-time bid size.",
+  "regular_recorder_quote_log": {
+    "quote_lines_at_inventory": 468,
+    "quote_lines_with_displayed_size_fields": 0
+  },
+  "snapshot": {
+    "both_entry_bid_sizes": 0,
+    "distinct_tickers": 405,
+    "events": 32,
+    "regular_records": 810
+  },
+  "source_snapshot": "169e1c8d",
+  "vocabulary_receipts": {
+    "calls_in_current_file": 145,
+    "exact_timing_matches": 0,
+    "posting_book_receipts": 0
+  }
+}

@@ -1,0 +1,639 @@
+kind,series,date,eligibility,count
+B1,KXHIGHAUS,2026-10-09,eligible,1
+B1,KXHIGHAUS,2026-10-10,eligible,1
+B1,KXHIGHAUS,2026-10-11,eligible,1
+B1,KXHIGHAUS,2026-10-12,eligible,1
+B1,KXHIGHAUS,2026-10-13,eligible,1
+B1,KXHIGHAUS,2026-10-14,eligible,1
+B1,KXHIGHAUS,2026-10-15,eligible,1
+B1,KXHIGHAUS,2026-10-16,eligible,1
+B1,KXHIGHAUS,2026-10-17,eligible,1
+B1,KXHIGHAUS,2026-10-18,eligible,1
+B1,KXHIGHAUS,2026-10-19,eligible,1
+B1,KXHIGHAUS,2026-10-20,eligible,1
+B1,KXHIGHAUS,2026-10-21,eligible,1
+B1,KXHIGHAUS,2026-10-22,eligible,1
+B1,KXHIGHAUS,2026-10-23,eligible,1
+B1,KXHIGHAUS,2026-10-24,eligible,1
+B1,KXHIGHAUS,2026-10-25,eligible,1
+B1,KXHIGHAUS,2026-10-26,no qualifying listed temperature band,1
+B1,KXHIGHAUS,2026-10-27,eligible,1
+B1,KXHIGHAUS,2026-10-28,missing issued weather observation,1
+B1,KXHIGHAUS,2026-10-29,no qualifying listed temperature band,1
+B1,KXHIGHAUS,2026-10-30,no qualifying listed temperature band,1
+B1,KXHIGHAUS,2026-10-31,eligible,1
+B1,KXHIGHAUS,2026-11-01,eligible,1
+B1,KXHIGHAUS,2026-11-02,eligible,1
+B1,KXHIGHAUS,2026-11-03,eligible,1
+B1,KXHIGHAUS,2026-11-04,eligible,1
+B1,KXHIGHAUS,2026-11-05,eligible,1
+B1,KXHIGHAUS,2026-11-06,eligible,1
+B1,KXHIGHAUS,2026-11-07,no qualifying listed temperature band,1
+B1,KXHIGHAUS,2026-11-08,no qualifying listed temperature band,1
+B1,KXHIGHAUS,2026-11-09,no qualifying listed temperature band,1
+B1,KXHIGHAUS,2026-11-10,no qualifying listed temperature band,1
+B1,KXHIGHAUS,2026-11-11,no qualifying listed temperature band,1
+B1,KXHIGHAUS,2026-11-12,eligible,1
+B1,KXHIGHAUS,2026-11-13,eligible,1
+B1,KXHIGHAUS,2026-11-14,eligible,1
+B1,KXHIGHAUS,2026-11-15,no qualifying listed temperature band,1
+B1,KXHIGHAUS,2026-11-16,eligible,1
+B1,KXHIGHAUS,2026-11-17,eligible,1
+B1,KXHIGHAUS,2026-11-18,eligible,1
+B1,KXHIGHAUS,2026-11-19,eligible,1
+B1,KXHIGHAUS,2026-11-20,eligible,1
+B1,KXHIGHAUS,2026-11-21,no qualifying listed temperature band,1
+B1,KXHIGHAUS,2026-11-22,no qualifying listed temperature band,1
+B1,KXHIGHAUS,2026-11-23,no qualifying listed temperature band,1
+B1,KXHIGHAUS,2026-11-24,eligible,1
+B1,KXHIGHAUS,2026-11-25,eligible,1
+B1,KXHIGHAUS,2026-11-26,eligible,1
+B1,KXHIGHAUS,2026-11-27,eligible,1
+B1,KXHIGHAUS,2026-11-28,eligible,1
+B1,KXHIGHAUS,2026-11-29,eligible,1
+B1,KXHIGHAUS,2026-11-30,eligible,1
+B1,KXHIGHAUS,2026-12-01,eligible,1
+B1,KXHIGHAUS,2026-12-02,eligible,1
+B1,KXHIGHAUS,2026-12-03,eligible,1
+B1,KXHIGHAUS,2026-12-04,eligible,1
+B1,KXHIGHAUS,2026-12-05,eligible,1
+B1,KXHIGHCHI,2026-10-09,eligible,1
+B1,KXHIGHCHI,2026-10-10,eligible,1
+B1,KXHIGHCHI,2026-10-11,eligible,1
+B1,KXHIGHCHI,2026-10-12,eligible,1
+B1,KXHIGHCHI,2026-10-13,no qualifying listed temperature band,1
+B1,KXHIGHCHI,2026-10-14,eligible,1
+B1,KXHIGHCHI,2026-10-15,eligible,1
+B1,KXHIGHCHI,2026-10-16,no qualifying listed temperature band,1
+B1,KXHIGHCHI,2026-10-17,eligible,1
+B1,KXHIGHCHI,2026-10-18,eligible,1
+B1,KXHIGHCHI,2026-10-19,eligible,1
+B1,KXHIGHCHI,2026-10-20,eligible,1
+B1,KXHIGHCHI,2026-10-21,eligible,1
+B1,KXHIGHCHI,2026-10-22,eligible,1
+B1,KXHIGHCHI,2026-10-23,eligible,1
+B1,KXHIGHCHI,2026-10-24,eligible,1
+B1,KXHIGHCHI,2026-10-25,eligible,1
+B1,KXHIGHCHI,2026-10-26,eligible,1
+B1,KXHIGHCHI,2026-10-27,eligible,1
+B1,KXHIGHCHI,2026-10-28,eligible,1
+B1,KXHIGHCHI,2026-10-29,eligible,1
+B1,KXHIGHCHI,2026-10-30,no qualifying listed temperature band,1
+B1,KXHIGHCHI,2026-10-31,eligible,1
+B1,KXHIGHCHI,2026-11-01,no qualifying listed temperature band,1
+B1,KXHIGHCHI,2026-11-02,no qualifying listed temperature band,1
+B1,KXHIGHCHI,2026-11-03,eligible,1
+B1,KXHIGHCHI,2026-11-04,eligible,1
+B1,KXHIGHCHI,2026-11-05,no qualifying listed temperature band,1
+B1,KXHIGHCHI,2026-11-06,no qualifying listed temperature band,1
+B1,KXHIGHCHI,2026-11-07,eligible,1
+B1,KXHIGHCHI,2026-11-08,eligible,1
+B1,KXHIGHCHI,2026-11-09,eligible,1
+B1,KXHIGHCHI,2026-11-10,eligible,1
+B1,KXHIGHCHI,2026-11-11,eligible,1
+B1,KXHIGHCHI,2026-11-12,eligible,1
+B1,KXHIGHCHI,2026-11-13,eligible,1
+B1,KXHIGHCHI,2026-11-14,eligible,1
+B1,KXHIGHCHI,2026-11-15,eligible,1
+B1,KXHIGHCHI,2026-11-16,eligible,1
+B1,KXHIGHCHI,2026-11-17,eligible,1
+B1,KXHIGHCHI,2026-11-18,eligible,1
+B1,KXHIGHCHI,2026-11-19,eligible,1
+B1,KXHIGHCHI,2026-11-20,eligible,1
+B1,KXHIGHCHI,2026-11-21,eligible,1
+B1,KXHIGHCHI,2026-11-22,eligible,1
+B1,KXHIGHCHI,2026-11-23,eligible,1
+B1,KXHIGHCHI,2026-11-24,eligible,1
+B1,KXHIGHCHI,2026-11-25,eligible,1
+B1,KXHIGHCHI,2026-11-26,eligible,1
+B1,KXHIGHCHI,2026-11-27,eligible,1
+B1,KXHIGHCHI,2026-11-28,eligible,1
+B1,KXHIGHCHI,2026-11-29,eligible,1
+B1,KXHIGHCHI,2026-11-30,eligible,1
+B1,KXHIGHCHI,2026-12-01,eligible,1
+B1,KXHIGHCHI,2026-12-02,eligible,1
+B1,KXHIGHCHI,2026-12-03,eligible,1
+B1,KXHIGHCHI,2026-12-04,no qualifying listed temperature band,1
+B1,KXHIGHCHI,2026-12-05,eligible,1
+B1,KXHIGHDEN,2026-10-09,eligible,1
+B1,KXHIGHDEN,2026-10-10,eligible,1
+B1,KXHIGHDEN,2026-10-11,eligible,1
+B1,KXHIGHDEN,2026-10-12,eligible,1
+B1,KXHIGHDEN,2026-10-13,eligible,1
+B1,KXHIGHDEN,2026-10-14,no qualifying listed temperature band,1
+B1,KXHIGHDEN,2026-10-15,eligible,1
+B1,KXHIGHDEN,2026-10-16,eligible,1
+B1,KXHIGHDEN,2026-10-17,eligible,1
+B1,KXHIGHDEN,2026-10-18,eligible,1
+B1,KXHIGHDEN,2026-10-19,eligible,1
+B1,KXHIGHDEN,2026-10-20,eligible,1
+B1,KXHIGHDEN,2026-10-21,eligible,1
+B1,KXHIGHDEN,2026-10-22,eligible,1
+B1,KXHIGHDEN,2026-10-23,eligible,1
+B1,KXHIGHDEN,2026-10-24,eligible,1
+B1,KXHIGHDEN,2026-10-25,eligible,1
+B1,KXHIGHDEN,2026-10-26,no qualifying listed temperature band,1
+B1,KXHIGHDEN,2026-10-27,no qualifying listed temperature band,1
+B1,KXHIGHDEN,2026-10-28,eligible,1
+B1,KXHIGHDEN,2026-10-29,eligible,1
+B1,KXHIGHDEN,2026-10-30,eligible,1
+B1,KXHIGHDEN,2026-10-31,no qualifying listed temperature band,1
+B1,KXHIGHDEN,2026-11-01,eligible,1
+B1,KXHIGHDEN,2026-11-02,eligible,1
+B1,KXHIGHDEN,2026-11-03,eligible,1
+B1,KXHIGHDEN,2026-11-04,eligible,1
+B1,KXHIGHDEN,2026-11-05,eligible,1
+B1,KXHIGHDEN,2026-11-06,eligible,1
+B1,KXHIGHDEN,2026-11-07,eligible,1
+B1,KXHIGHDEN,2026-11-08,eligible,1
+B1,KXHIGHDEN,2026-11-09,eligible,1
+B1,KXHIGHDEN,2026-11-10,eligible,1
+B1,KXHIGHDEN,2026-11-11,eligible,1
+B1,KXHIGHDEN,2026-11-12,eligible,1
+B1,KXHIGHDEN,2026-11-13,eligible,1
+B1,KXHIGHDEN,2026-11-14,eligible,1
+B1,KXHIGHDEN,2026-11-15,eligible,1
+B1,KXHIGHDEN,2026-11-16,eligible,1
+B1,KXHIGHDEN,2026-11-17,no qualifying listed temperature band,1
+B1,KXHIGHDEN,2026-11-18,eligible,1
+B1,KXHIGHDEN,2026-11-19,eligible,1
+B1,KXHIGHDEN,2026-11-20,eligible,1
+B1,KXHIGHDEN,2026-11-21,eligible,1
+B1,KXHIGHDEN,2026-11-22,eligible,1
+B1,KXHIGHDEN,2026-11-23,no qualifying listed temperature band,1
+B1,KXHIGHDEN,2026-11-24,eligible,1
+B1,KXHIGHDEN,2026-11-25,no qualifying listed temperature band,1
+B1,KXHIGHDEN,2026-11-26,eligible,1
+B1,KXHIGHDEN,2026-11-27,eligible,1
+B1,KXHIGHDEN,2026-11-28,eligible,1
+B1,KXHIGHDEN,2026-11-29,eligible,1
+B1,KXHIGHDEN,2026-11-30,eligible,1
+B1,KXHIGHDEN,2026-12-01,eligible,1
+B1,KXHIGHDEN,2026-12-02,eligible,1
+B1,KXHIGHDEN,2026-12-03,eligible,1
+B1,KXHIGHDEN,2026-12-04,eligible,1
+B1,KXHIGHDEN,2026-12-05,no qualifying listed temperature band,1
+B1,KXHIGHLAX,2026-10-09,no qualifying listed temperature band,1
+B1,KXHIGHLAX,2026-10-10,eligible,1
+B1,KXHIGHLAX,2026-10-11,eligible,1
+B1,KXHIGHLAX,2026-10-12,eligible,1
+B1,KXHIGHLAX,2026-10-13,eligible,1
+B1,KXHIGHLAX,2026-10-14,eligible,1
+B1,KXHIGHLAX,2026-10-15,eligible,1
+B1,KXHIGHLAX,2026-10-16,eligible,1
+B1,KXHIGHLAX,2026-10-17,eligible,1
+B1,KXHIGHLAX,2026-10-18,eligible,1
+B1,KXHIGHLAX,2026-10-19,eligible,1
+B1,KXHIGHLAX,2026-10-20,eligible,1
+B1,KXHIGHLAX,2026-10-21,eligible,1
+B1,KXHIGHLAX,2026-10-22,eligible,1
+B1,KXHIGHLAX,2026-10-23,eligible,1
+B1,KXHIGHLAX,2026-10-24,eligible,1
+B1,KXHIGHLAX,2026-10-25,eligible,1
+B1,KXHIGHLAX,2026-10-26,eligible,1
+B1,KXHIGHLAX,2026-10-27,eligible,1
+B1,KXHIGHLAX,2026-10-28,eligible,1
+B1,KXHIGHLAX,2026-10-29,eligible,1
+B1,KXHIGHLAX,2026-10-30,eligible,1
+B1,KXHIGHLAX,2026-10-31,eligible,1
+B1,KXHIGHLAX,2026-11-01,eligible,1
+B1,KXHIGHLAX,2026-11-02,eligible,1
+B1,KXHIGHLAX,2026-11-03,eligible,1
+B1,KXHIGHLAX,2026-11-04,eligible,1
+B1,KXHIGHLAX,2026-11-05,eligible,1
+B1,KXHIGHLAX,2026-11-06,eligible,1
+B1,KXHIGHLAX,2026-11-07,eligible,1
+B1,KXHIGHLAX,2026-11-08,eligible,1
+B1,KXHIGHLAX,2026-11-09,eligible,1
+B1,KXHIGHLAX,2026-11-10,missing issued weather observation,1
+B1,KXHIGHLAX,2026-11-11,no qualifying listed temperature band,1
+B1,KXHIGHLAX,2026-11-12,no qualifying listed temperature band,1
+B1,KXHIGHLAX,2026-11-13,eligible,1
+B1,KXHIGHLAX,2026-11-14,eligible,1
+B1,KXHIGHLAX,2026-11-15,eligible,1
+B1,KXHIGHLAX,2026-11-16,eligible,1
+B1,KXHIGHLAX,2026-11-17,eligible,1
+B1,KXHIGHLAX,2026-11-18,eligible,1
+B1,KXHIGHLAX,2026-11-19,eligible,1
+B1,KXHIGHLAX,2026-11-20,eligible,1
+B1,KXHIGHLAX,2026-11-21,eligible,1
+B1,KXHIGHLAX,2026-11-22,eligible,1
+B1,KXHIGHLAX,2026-11-23,eligible,1
+B1,KXHIGHLAX,2026-11-24,eligible,1
+B1,KXHIGHLAX,2026-11-25,eligible,1
+B1,KXHIGHLAX,2026-11-26,eligible,1
+B1,KXHIGHLAX,2026-11-27,eligible,1
+B1,KXHIGHLAX,2026-11-28,eligible,1
+B1,KXHIGHLAX,2026-11-29,eligible,1
+B1,KXHIGHLAX,2026-11-30,eligible,1
+B1,KXHIGHLAX,2026-12-01,eligible,1
+B1,KXHIGHLAX,2026-12-02,eligible,1
+B1,KXHIGHLAX,2026-12-03,eligible,1
+B1,KXHIGHLAX,2026-12-04,eligible,1
+B1,KXHIGHLAX,2026-12-05,eligible,1
+B1,KXHIGHMIA,2026-10-09,eligible,1
+B1,KXHIGHMIA,2026-10-10,eligible,1
+B1,KXHIGHMIA,2026-10-11,eligible,1
+B1,KXHIGHMIA,2026-10-12,eligible,1
+B1,KXHIGHMIA,2026-10-13,eligible,1
+B1,KXHIGHMIA,2026-10-14,eligible,1
+B1,KXHIGHMIA,2026-10-15,eligible,1
+B1,KXHIGHMIA,2026-10-16,eligible,1
+B1,KXHIGHMIA,2026-10-17,eligible,1
+B1,KXHIGHMIA,2026-10-18,eligible,1
+B1,KXHIGHMIA,2026-10-19,eligible,1
+B1,KXHIGHMIA,2026-10-20,eligible,1
+B1,KXHIGHMIA,2026-10-21,eligible,1
+B1,KXHIGHMIA,2026-10-22,no qualifying listed temperature band,1
+B1,KXHIGHMIA,2026-10-23,eligible,1
+B1,KXHIGHMIA,2026-10-24,eligible,1
+B1,KXHIGHMIA,2026-10-25,eligible,1
+B1,KXHIGHMIA,2026-10-26,eligible,1
+B1,KXHIGHMIA,2026-10-27,eligible,1
+B1,KXHIGHMIA,2026-10-28,eligible,1
+B1,KXHIGHMIA,2026-10-29,eligible,1
+B1,KXHIGHMIA,2026-10-30,eligible,1
+B1,KXHIGHMIA,2026-10-31,eligible,1
+B1,KXHIGHMIA,2026-11-01,eligible,1
+B1,KXHIGHMIA,2026-11-02,eligible,1
+B1,KXHIGHMIA,2026-11-03,eligible,1
+B1,KXHIGHMIA,2026-11-04,eligible,1
+B1,KXHIGHMIA,2026-11-05,eligible,1
+B1,KXHIGHMIA,2026-11-06,eligible,1
+B1,KXHIGHMIA,2026-11-07,eligible,1
+B1,KXHIGHMIA,2026-11-08,eligible,1
+B1,KXHIGHMIA,2026-11-09,eligible,1
+B1,KXHIGHMIA,2026-11-10,eligible,1
+B1,KXHIGHMIA,2026-11-11,eligible,1
+B1,KXHIGHMIA,2026-11-12,eligible,1
+B1,KXHIGHMIA,2026-11-13,eligible,1
+B1,KXHIGHMIA,2026-11-14,eligible,1
+B1,KXHIGHMIA,2026-11-15,eligible,1
+B1,KXHIGHMIA,2026-11-16,eligible,1
+B1,KXHIGHMIA,2026-11-17,eligible,1
+B1,KXHIGHMIA,2026-11-18,no qualifying listed temperature band,1
+B1,KXHIGHMIA,2026-11-19,eligible,1
+B1,KXHIGHMIA,2026-11-20,eligible,1
+B1,KXHIGHMIA,2026-11-21,eligible,1
+B1,KXHIGHMIA,2026-11-22,eligible,1
+B1,KXHIGHMIA,2026-11-23,no qualifying listed temperature band,1
+B1,KXHIGHMIA,2026-11-24,eligible,1
+B1,KXHIGHMIA,2026-11-25,no qualifying listed temperature band,1
+B1,KXHIGHMIA,2026-11-26,eligible,1
+B1,KXHIGHMIA,2026-11-27,eligible,1
+B1,KXHIGHMIA,2026-11-28,eligible,1
+B1,KXHIGHMIA,2026-11-29,eligible,1
+B1,KXHIGHMIA,2026-11-30,eligible,1
+B1,KXHIGHMIA,2026-12-01,eligible,1
+B1,KXHIGHMIA,2026-12-02,eligible,1
+B1,KXHIGHMIA,2026-12-03,eligible,1
+B1,KXHIGHMIA,2026-12-04,eligible,1
+B1,KXHIGHMIA,2026-12-05,eligible,1
+B1,KXHIGHPHIL,2026-10-09,eligible,1
+B1,KXHIGHPHIL,2026-10-10,eligible,1
+B1,KXHIGHPHIL,2026-10-11,eligible,1
+B1,KXHIGHPHIL,2026-10-12,eligible,1
+B1,KXHIGHPHIL,2026-10-13,eligible,1
+B1,KXHIGHPHIL,2026-10-14,no qualifying listed temperature band,1
+B1,KXHIGHPHIL,2026-10-15,eligible,1
+B1,KXHIGHPHIL,2026-10-16,no qualifying listed temperature band,1
+B1,KXHIGHPHIL,2026-10-17,eligible,1
+B1,KXHIGHPHIL,2026-10-18,eligible,1
+B1,KXHIGHPHIL,2026-10-19,eligible,1
+B1,KXHIGHPHIL,2026-10-20,eligible,1
+B1,KXHIGHPHIL,2026-10-21,eligible,1
+B1,KXHIGHPHIL,2026-10-22,eligible,1
+B1,KXHIGHPHIL,2026-10-23,eligible,1
+B1,KXHIGHPHIL,2026-10-24,eligible,1
+B1,KXHIGHPHIL,2026-10-25,eligible,1
+B1,KXHIGHPHIL,2026-10-26,eligible,1
+B1,KXHIGHPHIL,2026-10-27,missing issued weather observation,1
+B1,KXHIGHPHIL,2026-10-28,eligible,1
+B1,KXHIGHPHIL,2026-10-29,eligible,1
+B1,KXHIGHPHIL,2026-10-30,eligible,1
+B1,KXHIGHPHIL,2026-10-31,no qualifying listed temperature band,1
+B1,KXHIGHPHIL,2026-11-01,no qualifying listed temperature band,1
+B1,KXHIGHPHIL,2026-11-02,eligible,1
+B1,KXHIGHPHIL,2026-11-03,eligible,1
+B1,KXHIGHPHIL,2026-11-04,eligible,1
+B1,KXHIGHPHIL,2026-11-05,eligible,1
+B1,KXHIGHPHIL,2026-11-06,eligible,1
+B1,KXHIGHPHIL,2026-11-07,eligible,1
+B1,KXHIGHPHIL,2026-11-08,eligible,1
+B1,KXHIGHPHIL,2026-11-09,eligible,1
+B1,KXHIGHPHIL,2026-11-10,eligible,1
+B1,KXHIGHPHIL,2026-11-11,eligible,1
+B1,KXHIGHPHIL,2026-11-12,eligible,1
+B1,KXHIGHPHIL,2026-11-13,eligible,1
+B1,KXHIGHPHIL,2026-11-14,eligible,1
+B1,KXHIGHPHIL,2026-11-15,eligible,1
+B1,KXHIGHPHIL,2026-11-16,eligible,1
+B1,KXHIGHPHIL,2026-11-17,eligible,1
+B1,KXHIGHPHIL,2026-11-18,eligible,1
+B1,KXHIGHPHIL,2026-11-19,eligible,1
+B1,KXHIGHPHIL,2026-11-20,eligible,1
+B1,KXHIGHPHIL,2026-11-21,eligible,1
+B1,KXHIGHPHIL,2026-11-22,eligible,1
+B1,KXHIGHPHIL,2026-11-23,eligible,1
+B1,KXHIGHPHIL,2026-11-24,eligible,1
+B1,KXHIGHPHIL,2026-11-25,no qualifying listed temperature band,1
+B1,KXHIGHPHIL,2026-11-26,no qualifying listed temperature band,1
+B1,KXHIGHPHIL,2026-11-27,eligible,1
+B1,KXHIGHPHIL,2026-11-28,eligible,1
+B1,KXHIGHPHIL,2026-11-29,eligible,1
+B1,KXHIGHPHIL,2026-11-30,eligible,1
+B1,KXHIGHPHIL,2026-12-01,eligible,1
+B1,KXHIGHPHIL,2026-12-02,eligible,1
+B1,KXHIGHPHIL,2026-12-03,eligible,1
+B1,KXHIGHPHIL,2026-12-04,eligible,1
+B1,KXHIGHPHIL,2026-12-05,no qualifying listed temperature band,1
+B1,KXHIGHTBOS,2026-10-09,eligible,1
+B1,KXHIGHTBOS,2026-10-10,eligible,1
+B1,KXHIGHTBOS,2026-10-11,no qualifying listed temperature band,1
+B1,KXHIGHTBOS,2026-10-12,eligible,1
+B1,KXHIGHTBOS,2026-10-13,missing issued weather observation,1
+B1,KXHIGHTBOS,2026-10-14,eligible,1
+B1,KXHIGHTBOS,2026-10-15,eligible,1
+B1,KXHIGHTBOS,2026-10-16,eligible,1
+B1,KXHIGHTBOS,2026-10-17,eligible,1
+B1,KXHIGHTBOS,2026-10-18,eligible,1
+B1,KXHIGHTBOS,2026-10-19,eligible,1
+B1,KXHIGHTBOS,2026-10-20,eligible,1
+B1,KXHIGHTBOS,2026-10-21,eligible,1
+B1,KXHIGHTBOS,2026-10-22,eligible,1
+B1,KXHIGHTBOS,2026-10-23,eligible,1
+B1,KXHIGHTBOS,2026-10-24,no qualifying listed temperature band,1
+B1,KXHIGHTBOS,2026-10-25,eligible,1
+B1,KXHIGHTBOS,2026-10-26,eligible,1
+B1,KXHIGHTBOS,2026-10-27,missing issued weather observation,1
+B1,KXHIGHTBOS,2026-10-28,no qualifying listed temperature band,1
+B1,KXHIGHTBOS,2026-10-29,eligible,1
+B1,KXHIGHTBOS,2026-10-30,eligible,1
+B1,KXHIGHTBOS,2026-10-31,eligible,1
+B1,KXHIGHTBOS,2026-11-01,eligible,1
+B1,KXHIGHTBOS,2026-11-02,eligible,1
+B1,KXHIGHTBOS,2026-11-03,eligible,1
+B1,KXHIGHTBOS,2026-11-04,eligible,1
+B1,KXHIGHTBOS,2026-11-05,eligible,1
+B1,KXHIGHTBOS,2026-11-06,no qualifying listed temperature band,1
+B1,KXHIGHTBOS,2026-11-07,eligible,1
+B1,KXHIGHTBOS,2026-11-08,eligible,1
+B1,KXHIGHTBOS,2026-11-09,eligible,1
+B1,KXHIGHTBOS,2026-11-10,eligible,1
+B1,KXHIGHTBOS,2026-11-11,eligible,1
+B1,KXHIGHTBOS,2026-11-12,eligible,1
+B1,KXHIGHTBOS,2026-11-13,eligible,1
+B1,KXHIGHTBOS,2026-11-14,missing issued weather observation,1
+B1,KXHIGHTBOS,2026-11-15,eligible,1
+B1,KXHIGHTBOS,2026-11-16,eligible,1
+B1,KXHIGHTBOS,2026-11-17,eligible,1
+B1,KXHIGHTBOS,2026-11-18,eligible,1
+B1,KXHIGHTBOS,2026-11-19,no qualifying listed temperature band,1
+B1,KXHIGHTBOS,2026-11-20,eligible,1
+B1,KXHIGHTBOS,2026-11-21,eligible,1
+B1,KXHIGHTBOS,2026-11-22,no qualifying listed temperature band,1
+B1,KXHIGHTBOS,2026-11-23,eligible,1
+B1,KXHIGHTBOS,2026-11-24,eligible,1
+B1,KXHIGHTBOS,2026-11-25,eligible,1
+B1,KXHIGHTBOS,2026-11-26,no qualifying listed temperature band,1
+B1,KXHIGHTBOS,2026-11-27,eligible,1
+B1,KXHIGHTBOS,2026-11-28,no qualifying listed temperature band,1
+B1,KXHIGHTBOS,2026-11-29,eligible,1
+B1,KXHIGHTBOS,2026-11-30,eligible,1
+B1,KXHIGHTBOS,2026-12-01,eligible,1
+B1,KXHIGHTBOS,2026-12-02,eligible,1
+B1,KXHIGHTBOS,2026-12-03,eligible,1
+B1,KXHIGHTBOS,2026-12-04,eligible,1
+B1,KXHIGHTBOS,2026-12-05,eligible,1
+B2,KXLOWTATL,2026-10-09,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-10-10,eligible,1
+B2,KXLOWTATL,2026-10-11,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-10-12,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-10-13,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-10-14,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-10-15,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-10-16,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-10-17,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-10-18,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-10-19,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-10-20,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-10-21,eligible,1
+B2,KXLOWTATL,2026-10-22,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-10-23,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-10-24,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-10-25,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-10-26,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-10-27,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-10-28,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-10-29,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-10-30,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-10-31,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-11-01,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-11-02,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-11-03,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-11-04,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-11-05,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-11-06,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-11-07,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-11-08,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-11-09,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-11-10,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-11-11,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-11-12,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-11-13,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-11-14,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-11-15,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-11-16,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-11-17,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-11-18,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-11-19,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-11-20,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-11-21,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-11-22,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-11-23,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-11-24,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-11-25,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-11-26,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-11-27,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-11-28,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-11-29,eligible,1
+B2,KXLOWTATL,2026-11-30,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-12-01,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-12-02,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-12-03,no qualifying listed temperature band,1
+B2,KXLOWTATL,2026-12-04,missing issued weather observation,1
+B2,KXLOWTATL,2026-12-05,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-10-09,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-10-10,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-10-11,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-10-12,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-10-13,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-10-14,eligible,1
+B2,KXLOWTBOS,2026-10-15,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-10-16,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-10-17,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-10-18,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-10-19,eligible,1
+B2,KXLOWTBOS,2026-10-20,eligible,1
+B2,KXLOWTBOS,2026-10-21,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-10-22,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-10-23,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-10-24,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-10-25,eligible,1
+B2,KXLOWTBOS,2026-10-26,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-10-27,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-10-28,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-10-29,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-10-30,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-10-31,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-11-01,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-11-02,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-11-03,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-11-04,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-11-05,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-11-06,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-11-07,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-11-08,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-11-09,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-11-10,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-11-11,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-11-12,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-11-13,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-11-14,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-11-15,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-11-16,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-11-17,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-11-18,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-11-19,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-11-20,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-11-21,eligible,1
+B2,KXLOWTBOS,2026-11-22,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-11-23,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-11-24,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-11-25,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-11-26,eligible,1
+B2,KXLOWTBOS,2026-11-27,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-11-28,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-11-29,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-11-30,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-12-01,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-12-02,no qualifying listed temperature band,1
+B2,KXLOWTBOS,2026-12-03,eligible,1
+B2,KXLOWTBOS,2026-12-04,eligible,1
+B2,KXLOWTBOS,2026-12-05,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-10-09,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-10-10,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-10-11,eligible,1
+B2,KXLOWTMIA,2026-10-12,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-10-13,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-10-14,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-10-15,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-10-16,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-10-17,missing issued weather observation,1
+B2,KXLOWTMIA,2026-10-18,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-10-19,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-10-20,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-10-21,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-10-22,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-10-23,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-10-24,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-10-25,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-10-26,eligible,1
+B2,KXLOWTMIA,2026-10-27,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-10-28,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-10-29,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-10-30,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-10-31,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-11-01,missing issued weather observation,1
+B2,KXLOWTMIA,2026-11-02,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-11-03,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-11-04,eligible,1
+B2,KXLOWTMIA,2026-11-05,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-11-06,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-11-07,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-11-08,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-11-09,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-11-10,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-11-11,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-11-12,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-11-13,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-11-14,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-11-15,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-11-16,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-11-17,eligible,1
+B2,KXLOWTMIA,2026-11-18,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-11-19,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-11-20,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-11-21,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-11-22,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-11-23,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-11-24,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-11-25,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-11-26,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-11-27,eligible,1
+B2,KXLOWTMIA,2026-11-28,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-11-29,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-11-30,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-12-01,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-12-02,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-12-03,eligible,1
+B2,KXLOWTMIA,2026-12-04,no qualifying listed temperature band,1
+B2,KXLOWTMIA,2026-12-05,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-10-09,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-10-10,eligible,1
+B2,KXLOWTPHIL,2026-10-11,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-10-12,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-10-13,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-10-14,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-10-15,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-10-16,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-10-17,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-10-18,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-10-19,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-10-20,eligible,1
+B2,KXLOWTPHIL,2026-10-21,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-10-22,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-10-23,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-10-24,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-10-25,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-10-26,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-10-27,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-10-28,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-10-29,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-10-30,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-10-31,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-11-01,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-11-02,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-11-03,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-11-04,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-11-05,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-11-06,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-11-07,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-11-08,eligible,1
+B2,KXLOWTPHIL,2026-11-09,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-11-10,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-11-11,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-11-12,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-11-13,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-11-14,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-11-15,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-11-16,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-11-17,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-11-18,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-11-19,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-11-20,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-11-21,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-11-22,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-11-23,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-11-24,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-11-25,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-11-26,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-11-27,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-11-28,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-11-29,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-11-30,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-12-01,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-12-02,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-12-03,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-12-04,no qualifying listed temperature band,1
+B2,KXLOWTPHIL,2026-12-05,no qualifying listed temperature band,1

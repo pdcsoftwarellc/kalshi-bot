@@ -1,0 +1,114 @@
+{
+  "captured_utc": "2026-12-08T19:02:15.103393+00:00",
+  "first_heartbeat_utc": "2026-12-08 18:59:43",
+  "frozen_registration_sha256": "7f1c2838b070774b2e76b1c3b2d34de8241334eafab792bc872f6a94b3f762eb",
+  "installed_release": "/Users/hyperionpett/Library/Application Support/kalshi-bot/edge-forward-nba/runtime/55781363b205781b6c4a",
+  "plist_sha256": "efe22a379c0749bb111b36c243d3d72df5d1253079151d4605de07553d4420af",
+  "restart_check": {
+    "after_kickstart_pid": 35126,
+    "cohort_reinitialized": false,
+    "first_pid": 35083,
+    "same_game_rows": 20,
+    "same_raw_counts": 6,
+    "started_utc": "2026-12-08T18:59:43.528Z"
+  },
+  "service_label": "com.kalshibot.edge-forward-nba",
+  "service_state": [
+    "state = running",
+    "runs = 1",
+    "pid = 35354",
+    "last exit code = (never exited)"
+  ],
+  "source_files": {
+    "nba_protocol.md": "c20707bcdf612047a6c5531ec832ad4d2db81d28d334d82ea6a08fc0ccd2f240",
+    "nba_recorder.py": "d456f60a459c4a7e1c8f6666a17666ffaa1b6f2902050d120c8867c8b3e24405",
+    "nba_review.py": "d9aea442c6773883646484c7e348fcb00c8ace7572512da3c5e15a27b829257a",
+    "nba_rules.py": "5ea71c5ec3fd8580e8998b7f2ec167e774534c424c5612f67063bfa8740743a8",
+    "nba_service.py": "f7cb359fe5b6abe1f357f6b94cc8252d22dab4adfd4754f86f9ad3d02c430519",
+    "nba_store.py": "41828c7ea3a9894424c1f4f5a20d9ff1be523336909613b85d233e8461f7562c",
+    "nba_test.py": "993dd26b69fcee89971b2f51d1fef9c06d9ca4edbfffecbda250499aaf7f3a68"
+  },
+  "startup_probe_sha256": "e7cc976105edb704acc10ab9fc8bcdbef3fada3003b3b569f4c8368064a2f76e",
+  "status": {
+    "candidate_direct_ask_observations": 0,
+    "checkpoint_reached": false,
+    "checkpoint_utc": null,
+    "collection_complete": false,
+    "decisions_observed": 0,
+    "direct_book_priceable_games": 0,
+    "fixture_dates": 0,
+    "last_heartbeat_utc": "2026-12-08T19:02:13.900Z",
+    "last_schedule_utc": "2026-12-08T18:59:43.725Z",
+    "matched_control_games": 0,
+    "next_decision_events": [
+      "KXNBAPTS-26DEC08BOSATL"
+    ],
+    "next_decision_utc": "2026-12-08T23:30:00.000Z",
+    "pending_arrivals": 0,
+    "pending_settlements": 0,
+    "priceable_fixture_dates": [],
+    "priceable_games": 0,
+    "public_requests": 6,
+    "read_only": true,
+    "reasons": {},
+    "recent_incidents": [],
+    "scheduled_games": 20,
+    "selected_games": 0,
+    "started_utc": "2026-12-08T18:59:43.528Z",
+    "study": "NBA points ladder forward v1",
+    "target_dates": 10,
+    "target_games": 30,
+    "unscored_startup_probe": {
+      "complete": true,
+      "counted": false,
+      "event": "KXNBAPTS-26DEC08BOSATL",
+      "listed": 59,
+      "one_lot_at_best": 59,
+      "received_books": 59,
+      "requests": [
+        5,
+        6
+      ],
+      "sample_utc": "2026-12-08T18:59:46.082Z",
+      "scheduled_decision_utc": "2026-12-08T23:30:00.000Z",
+      "two_sided": 59
+    },
+    "updated_utc": "2026-12-08T19:02:13.902Z"
+  },
+  "upcoming": [
+    [
+      "KXNBAPTS-26DEC08BOSATL",
+      "2026-12-08T23:30:00+00:00"
+    ],
+    [
+      "KXNBAPTS-26DEC08SASMEM",
+      "2026-12-09T02:00:00+00:00"
+    ],
+    [
+      "KXNBAPTS-26DEC10CHIORL",
+      "2026-12-10T23:30:00+00:00"
+    ],
+    [
+      "KXNBAPTS-26DEC10DETPHI",
+      "2026-12-10T23:30:00+00:00"
+    ],
+    [
+      "KXNBAPTS-26DEC10INDWAS",
+      "2026-12-10T23:30:00+00:00"
+    ],
+    [
+      "KXNBAPTS-26DEC10NYKCHA",
+      "2026-12-10T23:30:00+00:00"
+    ]
+  ],
+  "verification": {
+    "arrival_books_rebuilt_from_raw": 0,
+    "boards_rebuilt_from_raw": 1,
+    "decision_fee_versions_checked": 0,
+    "decisions_reproduced": 0,
+    "event_rows": 20,
+    "payouts_checked_against_raw": 0,
+    "raw_hashes_verified": 6,
+    "sqlite_integrity": "ok"
+  }
+}

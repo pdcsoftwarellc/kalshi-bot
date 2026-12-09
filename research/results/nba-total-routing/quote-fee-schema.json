@@ -1,0 +1,12 @@
+{
+  "field_definitions": "        last_updated_ts:\n          type: string\n          format: date-time\n          description: Timestamp of when this event's metadata was last updated.\n        fee_type_override:\n          type: string\n          nullable: true\n          x-omitempty: true\n          description: Fee type override for this event. When present, takes precedence over the series-level fee for this event's markets.\n        fee_multiplier_override:\n          type: number\n          format: double\n          nullable: true\n          x-omitempty: true\n          description: Fee multiplier override for this event. Paired with fee_type_override.\n",
+  "original_archive": "data/raw/claims-coverage-v1/entry-docs/openapi.gz",
+  "pending_only": true,
+  "schema_receipt": {
+    "file": "openapi.gz",
+    "http_date": "Tue, 08 Dec 2026 21:42:26 GMT",
+    "received_utc": "2026-12-08T21:42:26.911876+00:00",
+    "sha256": "1f83cfa01983f333c7a39d4b29aaec1b011f0b9826699c1e001f78f18c5dd33c",
+    "url": "https://docs.kalshi.com/openapi.yaml"
+  }
+}

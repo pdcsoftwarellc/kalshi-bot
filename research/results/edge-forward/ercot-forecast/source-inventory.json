@@ -1,0 +1,24 @@
+{
+  "anonymous_catalog": {
+    "content_length": 169667,
+    "http": 200,
+    "received": "2026-12-08T19:56:41.557Z",
+    "sent": "2026-12-08T19:56:41.400Z",
+    "server_date": "Tue, 08 Dec 2026 19:56:40 GMT",
+    "sha256": "6425f615e51dcd97725f81d4b8533a2fb0ab39429b72a688101068c2cb9517be",
+    "url": "https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=12311"
+  },
+  "bounded_acquisition": {
+    "official_catalogs": 1,
+    "secondary_vintage_or_private_archives": 0,
+    "selected_doc_zip_files": 6
+  },
+  "cached_csv_zip_header_counts": {
+    "OperDay,HourEnding,NORTH,SOUTH,WEST,HOUSTON,TOTAL,DSTFlag": 32
+  },
+  "existing_inputs_scanned": "/Users/hyperionpett/.codex/worktrees/ab32/kalshi-bot/data/raw/edge-search-120-c/ercot_feasibility",
+  "existing_np3_560_forecast_files": 0,
+  "issuer_archive_auth_documentation": "https://developer.ercot.com/applications/pubapi/user-guide/using-api/",
+  "other_cache_inventory": "Source code and filesystem names searched for ERCOT seven-day load, NP3-560, LFCCONGEST and report 12311. Prior grid sources contained actual load, not archived forecast vintages.",
+  "product_metadata": "https://www.ercot.com/mp/data-products/data-product-details?id=NP3-560-CD"
+}

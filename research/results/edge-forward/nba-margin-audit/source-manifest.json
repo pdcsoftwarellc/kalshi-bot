@@ -1,0 +1,294 @@
+{
+  "extension_statuses": {
+    "no discount": 2,
+    "no fresh comparable triple": 1
+  },
+  "fee": {
+    "changes": [],
+    "fee_multiplier": 1,
+    "fee_type": "quadratic"
+  },
+  "original_statuses": {
+    "decision after snapshot": 1,
+    "no discount": 31,
+    "no fresh comparable triple": 71
+  },
+  "overrides": [],
+  "pinned_source_files": {
+    "research/results/edge-discovery-2026-12-07/events.csv": "901ade99cc5868d2f14d4e295691b94c1435869112b6aba29f08560995b5c41a",
+    "research/results/edge-discovery-2026-12-07/inventory.json": "a0664bcf70f43eb688411ea996d84c2839a63f4deb762bde2242a45462fe97e8",
+    "research/results/edge-discovery-2026-12-07/public-inputs.json.gz": "9795443f89223534695a78393061286801f1d251ddb6f03daa75bce54d69541f",
+    "research/results/edge-discovery-2026-12-07/requests.json": "8e084b9bae426522a93cb9f428c815a616b37660b8f21ba053572c3c2258f16b",
+    "research/results/edge-search-120/original_extension/new_decisions.json": "e82517cd3599593e3396d9ccd087a1bd2fbfff4182a826e3092521b5ab2f8a6a",
+    "research/results/edge-search-120/original_extension/public_inputs.json.gz": "0def1c0f17c1207240edbe8ca323ef35904ba65b18d62eb0111f75fde5307105",
+    "research/results/edge-search-120/original_extension/schedule_extract.json": "217f31fcf20242302da4d2c9aa295aec47d25eca4678b2005dd2fe1d33683216"
+  },
+  "raw_request_manifest": {
+    "048bde98e50ca031ef206507b1a8f6f223673f80862feed5ca160b3e12b79b09": {
+      "end": 1795991400,
+      "event": "KXNBAPTS-26NOV29ATLNYK",
+      "file": "data/raw/edge-public-2026-12-07/048bde98e50ca031ef206507b1a8f6f223673f80862feed5ca160b3e12b79b09.json",
+      "sha256": "9e3c0468f49afa5aa934d109a0d885574f10963ae8350390cbee2b9e5fbe640f",
+      "start": 1795991340,
+      "tickers": 50
+    },
+    "0da8a89ec4912ecda8b98c14a1e19c1a88844e8906cc616ca4dd0c72620330d3": {
+      "end": 1795991400,
+      "event": "KXNBAPTS-26NOV29NOPPOR",
+      "file": "data/raw/edge-public-2026-12-07/0da8a89ec4912ecda8b98c14a1e19c1a88844e8906cc616ca4dd0c72620330d3.json",
+      "sha256": "f7412001fc5e1be7e6803ba9dad22a00b57ac16782a333a5f5c381a8d811612a",
+      "start": 1795991340,
+      "tickers": 52
+    },
+    "20de6da581d8634fcd18956fea09ba6ccedde552b44e42b829ff366113bef9f6": {
+      "end": 1795912200,
+      "event": "KXNBAPTS-26NOV28INDCHI",
+      "file": "data/raw/edge-public-2026-12-07/20de6da581d8634fcd18956fea09ba6ccedde552b44e42b829ff366113bef9f6.json",
+      "sha256": "7dff40b56f4487a6fd67b318293d3856d5e55c80646751a1d2960712732db583",
+      "start": 1795912140,
+      "tickers": 57
+    },
+    "24c61eed28b33601ea644309d6fd3e7b315b045b251569150b8091b8c0aa63f8": {
+      "end": 1796173200,
+      "event": "KXNBAPTS-26DEC01TORHOU",
+      "file": "data/raw/edge-public-2026-12-07/24c61eed28b33601ea644309d6fd3e7b315b045b251569150b8091b8c0aa63f8.json",
+      "sha256": "7a41079011bdd11f2cb5aad7949dfd02b46a5eb1ecf4fc74c650e5f0e62e3aca",
+      "start": 1796173140,
+      "tickers": 53
+    },
+    "2d8b5950c3cfc2410cb1bad19b745cef65da03c23272a370c572276c6a83386a": {
+      "end": 1795901400,
+      "event": "KXNBAPTS-26NOV28ORLWAS",
+      "file": "data/raw/edge-public-2026-12-07/2d8b5950c3cfc2410cb1bad19b745cef65da03c23272a370c572276c6a83386a.json",
+      "sha256": "5442f7c50dc5d078e5c85060ed3526fc6462cabe3a3e251ae1b367d5f068607e",
+      "start": 1795901340,
+      "tickers": 57
+    },
+    "333b53c3213ec9d77a4b6f4930f7b5874c77fb7c3d936d3f6ecc3c754bdedb5d": {
+      "end": 1795476600,
+      "event": "KXNBAPTS-26NOV23PORPHI",
+      "file": "data/raw/edge-public-2026-12-07/333b53c3213ec9d77a4b6f4930f7b5874c77fb7c3d936d3f6ecc3c754bdedb5d.json",
+      "sha256": "06dbf5bc8dcd926d8c40758448a3af091d5ab1951f1c510a2bef7d45f11a1350",
+      "start": 1795476540,
+      "tickers": 59
+    },
+    "58274748677171beb5f92df39f47dde3f92a5b1485297b91951db14b2bca9d6e": {
+      "end": 1795386600,
+      "event": "KXNBAPTS-26NOV22OKCMIA",
+      "file": "data/raw/edge-public-2026-12-07/58274748677171beb5f92df39f47dde3f92a5b1485297b91951db14b2bca9d6e.json",
+      "sha256": "4c946bc120279eac8222dbf3d868676caa7ec50735f150a468dc81b849cddc60",
+      "start": 1795386540,
+      "tickers": 57
+    },
+    "62b3a20ed076fe1664dc38154a03cbfc45f0dd11aaff54f4afc7164ffa261820": {
+      "end": 1795395600,
+      "event": "KXNBAPTS-26NOV22BOSGSW",
+      "file": "data/raw/edge-public-2026-12-07/62b3a20ed076fe1664dc38154a03cbfc45f0dd11aaff54f4afc7164ffa261820.json",
+      "sha256": "670eee993575c8a29c137b73ea6a14dff8d683ee935f738de25eecc878e0ea3e",
+      "start": 1795395540,
+      "tickers": 58
+    },
+    "725546e77ba61860a37a816646a49c01c3d9642818c7b4030d40e7f96bd1e477": {
+      "end": 1795822200,
+      "event": "KXNBAPTS-26NOV27MIANYK",
+      "file": "data/raw/edge-public-2026-12-07/725546e77ba61860a37a816646a49c01c3d9642818c7b4030d40e7f96bd1e477.json",
+      "sha256": "df7628b5a4b9f4e26f00a2de4ad5bcb8fb19bf29674090c914661979a48615c1",
+      "start": 1795822140,
+      "tickers": 51
+    },
+    "75ec39769cdcba071fc073418796d8d16a81a2b4c18c691e0455f0e9c1d7a9c6": {
+      "end": 1795824000,
+      "event": "KXNBAPTS-26NOV27PHIIND",
+      "file": "data/raw/edge-public-2026-12-07/75ec39769cdcba071fc073418796d8d16a81a2b4c18c691e0455f0e9c1d7a9c6.json",
+      "sha256": "612327372779e1edf1f4b3cdb923a5de2d718d66ce512ad9c006cdc36c16fb0a",
+      "start": 1795823940,
+      "tickers": 52
+    },
+    "792bda7183219503a49f1d4d2400df2b847195431d57e6b674b0b36e27bb68a9": {
+      "end": 1796427000,
+      "event": "KXNBAPTS-26DEC04PHIATL",
+      "file": "data/raw/edge-public-2026-12-07/792bda7183219503a49f1d4d2400df2b847195431d57e6b674b0b36e27bb68a9.json",
+      "sha256": "5c8a6ef9c64271bf7225d4d843b1fac4154cb14769a995ad0c8da65c3c0d9522",
+      "start": 1796426940,
+      "tickers": 54
+    },
+    "8177d0fb01336e5cb0d453a77e007aa5194c11a182ea36099af80fd1d2668651": {
+      "end": 1795653000,
+      "event": "KXNBAPTS-26NOV25LACMEM",
+      "file": "data/raw/edge-public-2026-12-07/8177d0fb01336e5cb0d453a77e007aa5194c11a182ea36099af80fd1d2668651.json",
+      "sha256": "7b9e6447fc1d70aeb34656dc5ae0ddb895b3dd1ccb2a83f1a320170efff5975e",
+      "start": 1795652940,
+      "tickers": 62
+    },
+    "89db82cd70d0b68f47cdf3ed4a63e5fc68bd54ae50f6acec48b0044854f473d2": {
+      "end": 1796515200,
+      "event": "KXNBAPTS-26DEC05BOSDET",
+      "file": "data/raw/edge-public-2026-12-07/89db82cd70d0b68f47cdf3ed4a63e5fc68bd54ae50f6acec48b0044854f473d2.json",
+      "sha256": "87a5c5fa708d58e240da9513ac990d7a9892f3650596bd48a08501c52970e991",
+      "start": 1796515140,
+      "tickers": 57
+    },
+    "9a0ae438aeeefd7cc2e0c2f4a8c2d845ebe7fba36cb3a8b32b856973e5e4c09a": {
+      "end": 1796083200,
+      "event": "KXNBAPTS-26NOV30LALHOU",
+      "file": "data/raw/edge-public-2026-12-07/9a0ae438aeeefd7cc2e0c2f4a8c2d845ebe7fba36cb3a8b32b856973e5e4c09a.json",
+      "sha256": "d0a292543eb73a0ab34ec5dc54e8738ce6eb43698467d8bc82ce12d3f320c758",
+      "start": 1796083140,
+      "tickers": 55
+    },
+    "a8c51e05beb6a7252b135a1c3698b02abb8dddeef70877dc953708adfe98db5e": {
+      "end": 1795480200,
+      "event": "KXNBAPTS-26NOV23CLECHI",
+      "file": "data/raw/edge-public-2026-12-07/a8c51e05beb6a7252b135a1c3698b02abb8dddeef70877dc953708adfe98db5e.json",
+      "sha256": "538e3b8960f109ae5f509c2a54b10fb65f9565ccdbfa0c56cb5f16dec17c7970",
+      "start": 1795480140,
+      "tickers": 56
+    },
+    "ba45bf76bcf00064e587b009ea20b1dcfe1362a7d4f161aefb446b6afe4d0009": {
+      "end": 1796596200,
+      "event": "KXNBAPTS-26DEC06ORLCLE",
+      "file": "data/raw/edge-public-2026-12-07/ba45bf76bcf00064e587b009ea20b1dcfe1362a7d4f161aefb446b6afe4d0009.json",
+      "sha256": "dfca44d57664826ef58d2b868d71c7e8dbe7813d3955dea3ed540e0fa234a443",
+      "start": 1796596140,
+      "tickers": 44
+    },
+    "c1d1f0272e2ff45969e53a77dc7c1751c3e5dacbfb9519957816eaca53227b42": {
+      "end": 1795660200,
+      "event": "KXNBAPTS-26NOV25SACGSW",
+      "file": "data/raw/edge-public-2026-12-07/c1d1f0272e2ff45969e53a77dc7c1751c3e5dacbfb9519957816eaca53227b42.json",
+      "sha256": "b9103af3e4090f0772c6b3f7b0b5a4754faaf819a0a023de71654d3354e90a37",
+      "start": 1795660140,
+      "tickers": 40
+    },
+    "c41761ec37646f4f50362335d3f0eae9f083afd7b2a3d8c00d310bff83cc42a5": {
+      "end": 1796689800,
+      "event": "KXNBAPTS-26DEC07GSWNOP",
+      "file": "data/raw/edge-search-120-nba-extension/c41761ec37646f4f50362335d3f0eae9f083afd7b2a3d8c00d310bff83cc42a5.json.gz",
+      "sha256": "066cca2d382a714c0b3491599c0146fd8aeca9c2fddfa55033fa3caa98fa3bcd",
+      "start": 1796689740,
+      "tickers": 59
+    },
+    "c459fc06a8dbfea80270811e7c0efc80163751c197527b606f2187b87b4ffce5": {
+      "end": 1795393800,
+      "event": "KXNBAPTS-26NOV22INDNYK",
+      "file": "data/raw/edge-public-2026-12-07/c459fc06a8dbfea80270811e7c0efc80163751c197527b606f2187b87b4ffce5.json",
+      "sha256": "6b3e7ee3fe40de9b25e6f0ba291db398a9ebab1bd04db7d3497e9281a33676a8",
+      "start": 1795393740,
+      "tickers": 40
+    },
+    "c4a623726e6c772ba9858e2885e46eabdd644a1fae0f9b1d3cecc4e8f12b521b": {
+      "end": 1795642200,
+      "event": "KXNBAPTS-26NOV25MIAPHI",
+      "file": "data/raw/edge-public-2026-12-07/c4a623726e6c772ba9858e2885e46eabdd644a1fae0f9b1d3cecc4e8f12b521b.json",
+      "sha256": "42811233aefd9b7ade5ac6b4dd190b2e0d50ca2a8f16e70eab687285310b3424",
+      "start": 1795642140,
+      "tickers": 54
+    },
+    "c722e5db28b55fddc454edca6638c0d67641d526a3e7a2314cc0758ec822a2a6": {
+      "end": 1796167800,
+      "event": "KXNBAPTS-26DEC01INDCLE",
+      "file": "data/raw/edge-public-2026-12-07/c722e5db28b55fddc454edca6638c0d67641d526a3e7a2314cc0758ec822a2a6.json",
+      "sha256": "6371453d35063fd3708e1e33424de7a40309a67b4a46d65cacf39512473610ac",
+      "start": 1796167740,
+      "tickers": 56
+    },
+    "d1c83ba6f60e1f6ee13261abd69ccf971e107b60d04d3c2941bc13899a2ebb11": {
+      "end": 1796257800,
+      "event": "KXNBAPTS-26DEC02INDATL",
+      "file": "data/raw/edge-public-2026-12-07/d1c83ba6f60e1f6ee13261abd69ccf971e107b60d04d3c2941bc13899a2ebb11.json",
+      "sha256": "1ec1139ec517422503a701dc44f7c1895d144456d53fb3de681b25603b9c0e7d",
+      "start": 1796257740,
+      "tickers": 51
+    },
+    "d1fb5b8180788ef2e3fc7a14951e6b7aabe3118e6e983a695f795818642fdb45": {
+      "end": 1795831200,
+      "event": "KXNBAPTS-26NOV27LALSAS",
+      "file": "data/raw/edge-public-2026-12-07/d1fb5b8180788ef2e3fc7a14951e6b7aabe3118e6e983a695f795818642fdb45.json",
+      "sha256": "dd96d2ebc6ee746ab2b796932935e8d04f626309d8ea74eb224a84d582d90f42",
+      "start": 1795831140,
+      "tickers": 54
+    },
+    "d2f8733692f94bdd508f1d41688b573fcc9bea36ef655e7c7956dc77eb05b370": {
+      "end": 1796688000,
+      "event": "KXNBAPTS-26DEC07CHATOR",
+      "file": "data/raw/edge-search-120-nba-extension/d2f8733692f94bdd508f1d41688b573fcc9bea36ef655e7c7956dc77eb05b370.json.gz",
+      "sha256": "72ed045e2f4b9ab20d87eaa9e1cc53855570637043a8e955f5ff3cfbc2f39f50",
+      "start": 1796687940,
+      "tickers": 51
+    },
+    "e067a9bfb6117c6dc784e4bd17634f57d90b3d4ae4a9c0ba8710f776d32e169e": {
+      "end": 1795651200,
+      "event": "KXNBAPTS-26NOV25CLENYK",
+      "file": "data/raw/edge-public-2026-12-07/e067a9bfb6117c6dc784e4bd17634f57d90b3d4ae4a9c0ba8710f776d32e169e.json",
+      "sha256": "64fb38c9defcae22d76293f8963aefe6d22cffac86e19bbb8ba0025cbe735bca",
+      "start": 1795651140,
+      "tickers": 46
+    },
+    "e123bddd65b5807b6a4d9d16afa29d4b8513f85a9ba7419e2b8de8f938472110": {
+      "end": 1795282200,
+      "event": "KXNBAPTS-26NOV21MILPHI",
+      "file": "data/raw/edge-public-2026-12-07/e123bddd65b5807b6a4d9d16afa29d4b8513f85a9ba7419e2b8de8f938472110.json",
+      "sha256": "70d55dff1dc710935273a3af7be63ee68f809d90cb39915f4c62a82a2aaec85f",
+      "start": 1795282140,
+      "tickers": 51
+    },
+    "e40a02ce428ed2a2592d2a02e482e64da65642b9ab166b3c1ab40abbaedab5cc": {
+      "end": 1795478400,
+      "event": "KXNBAPTS-26NOV23OKCIND",
+      "file": "data/raw/edge-public-2026-12-07/e40a02ce428ed2a2592d2a02e482e64da65642b9ab166b3c1ab40abbaedab5cc.json",
+      "sha256": "8130ef60279aa224932761d5657189f1fb89eccef46f8b92deed75aa821e5a43",
+      "start": 1795478340,
+      "tickers": 50
+    },
+    "e6657ce58b9fdef15d57d7d69ca57227f6ae50f0c527f176d656c5d1186860aa": {
+      "end": 1795984200,
+      "event": "KXNBAPTS-26NOV29LALMEM",
+      "file": "data/raw/edge-public-2026-12-07/e6657ce58b9fdef15d57d7d69ca57227f6ae50f0c527f176d656c5d1186860aa.json",
+      "sha256": "23f8f65321dad8e72c419217a2b114848f130fca0787ba6cd6485e7ef4aa705b",
+      "start": 1795984140,
+      "tickers": 48
+    },
+    "e9cb02d545c6c58966fb084e4647cab91d310b496703dd38ee4dcb52a28265a9": {
+      "end": 1796607000,
+      "event": "KXNBAPTS-26DEC06SACDEN",
+      "file": "data/raw/edge-public-2026-12-07/e9cb02d545c6c58966fb084e4647cab91d310b496703dd38ee4dcb52a28265a9.json",
+      "sha256": "f38c3437f53b1f2f3cbf6f60416c127f3d661145caaa5a2fc10d8073c8033cd5",
+      "start": 1796606940,
+      "tickers": 46
+    },
+    "ef2c8a10dd261bb968111406e8d792214951b415d936443930a418b3f84b3ddb": {
+      "end": 1795649400,
+      "event": "KXNBAPTS-26NOV25CHICHA",
+      "file": "data/raw/edge-public-2026-12-07/ef2c8a10dd261bb968111406e8d792214951b415d936443930a418b3f84b3ddb.json",
+      "sha256": "82e349dea9cbcec8eebee56382a8a1db4a45d8daa301f1eacfaf9043c3149613",
+      "start": 1795649340,
+      "tickers": 55
+    },
+    "f68e4c31d00a4d5516a3d047518f42c904879c35f0ec7ebb37d62ddf693c9837": {
+      "end": 1795478400,
+      "event": "KXNBAPTS-26NOV23BKNMIN",
+      "file": "data/raw/edge-public-2026-12-07/f68e4c31d00a4d5516a3d047518f42c904879c35f0ec7ebb37d62ddf693c9837.json",
+      "sha256": "a8ed5ab0453c6655182c3da3ec7dfaa425168de6e05780b8c8d9c102a9c2b560",
+      "start": 1795478340,
+      "tickers": 59
+    },
+    "f8ea9904fe8662a2f85ab0b07fe4477a43b42015a43af6fca976542e881ae5a8": {
+      "end": 1795573800,
+      "event": "KXNBAPTS-26NOV24DALDEN",
+      "file": "data/raw/edge-public-2026-12-07/f8ea9904fe8662a2f85ab0b07fe4477a43b42015a43af6fca976542e881ae5a8.json",
+      "sha256": "cf6ee19d135f4500be78330aadd123051beaf109e1f3467df1bf21f4cc1e8236",
+      "start": 1795573740,
+      "tickers": 49
+    },
+    "ff5f1481846d039bdee91afe4dd7291194ba38c71ec3e0affb32736b55e96934": {
+      "end": 1796587200,
+      "event": "KXNBAPTS-26DEC06PHXHOU",
+      "file": "data/raw/edge-public-2026-12-07/ff5f1481846d039bdee91afe4dd7291194ba38c71ec3e0affb32736b55e96934.json",
+      "sha256": "ae914d5c8e1d388ab231f262aebc592b401ef4dc5f12dee391396d7c733aadf6",
+      "start": 1796587140,
+      "tickers": 43
+    }
+  },
+  "source_selection": "Original 31 and previously published two priceable December 7 extension decisions. No outcomes or arrival data.",
+  "unique_listed_events": 105
+}

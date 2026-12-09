@@ -1,0 +1,309 @@
+{
+  "prior_files": {
+    "account-log.json.gz": "b274ed980e69938799a06244c75ac81bb0520dda8a7d57f65bea1388459d3bcb",
+    "events.csv": "331fe262655467065911d00f29508b88a155f5195d7fd308f2b10a22e3b5442e",
+    "followthrough.json.gz": "29d011595b81aa1cd6842f0e767298730fabb79f1821a3679e49f6c7736cb26c",
+    "inputs.json.gz": "3e122653837dba2bed780edf352807a3e48e4efc0dbcb1a6c37ba4e403ca6c28",
+    "public-inventory.json": "406e6d1cd33463d8fa877ccdc0b3b0314230374e19f147eb490d40c42b3a3964",
+    "report.md": "1bf90d42ea2f1802b1ca18e1f25938c7c5402a90d761bbfaf90222d0957c803e",
+    "source-manifest.json": "5b572b879133e48312de36cc57cb8b7cc4596d5b482c20abdbf98a86b65ca2ec",
+    "summary.json": "21da2569004868c8f20edf2a886674e2e0c71ce35ff48d65d8ce70be51728b6a",
+    "terms.csv": "d597873a07a50549b133f58df45400777c45022351080c40dba093399f3b348e"
+  },
+  "protocol_sha256": "737208879bcdd58aeb6b78298d766aacb664bcbf197f7bef05a7283d5e1a268c",
+  "receipt_sha256": "5adecaf838b663a56735eb779246ef8021c271061c15e0538cfdaf3a0aee0126",
+  "requests": [
+    {
+      "body_sha256": "07d17899947c3246ba06d5047074650b71d4049de3f5b3d54f04511cbe01b9f0",
+      "cache_key": "0eecc5c4525d16da72855229f733f5d5317dc997e2ddeaeb232540280d8cc616",
+      "http_date": "Tue, 08 Dec 2026 20:04:29 GMT",
+      "http_status": 200,
+      "params": {
+        "limit": 1000,
+        "max_ts": 1796744692,
+        "min_ts": 1796599686,
+        "ticker": "KXEARNINGSMENTIONTOL-26DEC08-FLOR"
+      },
+      "received": "2026-12-08T20:04:29.851291+00:00",
+      "route": "/markets/trades"
+    },
+    {
+      "body_sha256": "cec94a248bb1d189861788ec779b9f43a7e3c4fc06bcbbc7e0ef51714c5e205e",
+      "cache_key": "1a6932ecfc0fe867da955ddc5c7bc175257746a1461e284597670d9a8d3d82de",
+      "http_date": "Tue, 08 Dec 2026 20:04:31 GMT",
+      "http_status": 200,
+      "params": {
+        "limit": 1000,
+        "max_ts": 1796744696,
+        "min_ts": 1796599678,
+        "ticker": "KXEARNINGSMENTIONTOL-26DEC08-LAND"
+      },
+      "received": "2026-12-08T20:04:31.181252+00:00",
+      "route": "/markets/trades"
+    },
+    {
+      "body_sha256": "59d89ded55da8e28b6bb0e5fcebcef13c6cfbbc29101ea6691762607c3b6b88f",
+      "cache_key": "1f121fc6bf5ed21a7b476e513266fbc2df1d8769bba7298c7c45e3ca36c5808a",
+      "http_date": "Tue, 08 Dec 2026 20:04:24 GMT",
+      "http_status": 200,
+      "params": {},
+      "received": "2026-12-08T20:04:24.849141+00:00",
+      "route": "/markets/KXEARNINGSMENTIONAZO-26DEC08-TAXR"
+    },
+    {
+      "body_sha256": "18b525d6b25a75c30ee77127b2d4ed6505b5a9dbaecaceb53310039675793de2",
+      "cache_key": "30164262ca0d2381ee5e30fcadb35c49b2faa26d88ee0d378ab66905c62fb041",
+      "http_date": "Tue, 08 Dec 2026 20:04:26 GMT",
+      "http_status": 200,
+      "params": {
+        "limit": 1000,
+        "max_ts": 1796750415,
+        "min_ts": 1796598633,
+        "ticker": "KXEARNINGSMENTIONAZO-26DEC08-USED"
+      },
+      "received": "2026-12-08T20:04:26.958808+00:00",
+      "route": "/markets/trades"
+    },
+    {
+      "body_sha256": "cfb3e9a02c734f1a612b48f32bd340822335b1fbd1d8cb91e210833eb59a2fe2",
+      "cache_key": "37ed6116c1d6ed0f9bc95d128dc3cbbec7d5331baba3c3c2682582fb948eb1b4",
+      "http_date": "Tue, 08 Dec 2026 20:04:29 GMT",
+      "http_status": 200,
+      "params": {},
+      "received": "2026-12-08T20:04:29.071590+00:00",
+      "route": "/markets/KXEARNINGSMENTIONTOL-26DEC08-FLOR"
+    },
+    {
+      "body_sha256": "26102a8950d9a10c7ec1baf7b6680e362028b0e245bc52c8201c1a202481ce5e",
+      "cache_key": "3ae00bd38339b9c36ae5b04949f2e5e66e3103c95eb4ab3350848271603284e9",
+      "http_date": "Tue, 08 Dec 2026 20:04:26 GMT",
+      "http_status": 200,
+      "params": {},
+      "received": "2026-12-08T20:04:26.255959+00:00",
+      "route": "/markets/KXEARNINGSMENTIONAZO-26DEC08-USED"
+    },
+    {
+      "body_sha256": "e6f6cd4472e41cc5595218dbf498429a206e7f875eb7b701fb024ee28a804036",
+      "cache_key": "3b049468909da8f7a48bc29d5c44a3cc7cd45a98ba676a96f4670ceb13b2d7f6",
+      "http_date": "Tue, 08 Dec 2026 20:04:17 GMT",
+      "http_status": 200,
+      "params": {},
+      "received": "2026-12-08T20:04:17.807340+00:00",
+      "route": "/series/KXEARNINGSMENTIONAZO"
+    },
+    {
+      "body_sha256": "5d855502d44e761991482bca0537f7075f12cce99837e37897c4ff6a97748fc8",
+      "cache_key": "4cb80f4460714d1412640866966deb837391d3de8c87b23893541d849567a4b5",
+      "http_date": "Tue, 08 Dec 2026 20:04:22 GMT",
+      "http_status": 200,
+      "params": {
+        "limit": 1000,
+        "max_ts": 1796750396,
+        "min_ts": 1796598666,
+        "ticker": "KXEARNINGSMENTIONAZO-26DEC08-HEAD"
+      },
+      "received": "2026-12-08T20:04:22.736032+00:00",
+      "route": "/markets/trades"
+    },
+    {
+      "body_sha256": "ac79e1c7f2f5c071f79a9d00549bb5bef325c63cc0eaec36aec91d18804399c3",
+      "cache_key": "5b278e96b32572e4480d881a5bceb66fe2523c98bfb87e225f17c0be179787d8",
+      "http_date": "Tue, 08 Dec 2026 20:04:19 GMT",
+      "http_status": 200,
+      "params": {},
+      "received": "2026-12-08T20:04:19.210431+00:00",
+      "route": "/series/KXEARNINGSMENTIONTOL"
+    },
+    {
+      "body_sha256": "df5bb18025e613f6e1cf7251bb7c0f47c0f0f14d7d327a3135a8c5b5f3052191",
+      "cache_key": "63777e22415cb6a84730e65392449aa68fed402ab02c3c303eca2a5d770ccf4e",
+      "http_date": "Tue, 08 Dec 2026 20:04:31 GMT",
+      "http_status": 200,
+      "params": {},
+      "received": "2026-12-08T20:04:31.964279+00:00",
+      "route": "/markets/KXEARNINGSMENTIONTOL-26DEC08-LUMB"
+    },
+    {
+      "body_sha256": "172b36789ba3f204e3d1f78ba32f2e69f0a705ee4a9866548dd1307f7f0aabdd",
+      "cache_key": "69f2d2f5fc6f40ff4a7c4011a8a1a99a1e5491042256afbe3df892cfbbc65f1e",
+      "http_date": "Tue, 08 Dec 2026 20:04:17 GMT",
+      "http_status": 200,
+      "params": {
+        "limit": 1000
+      },
+      "received": "2026-12-08T20:04:17.097288+00:00",
+      "route": "/events/fee_changes"
+    },
+    {
+      "body_sha256": "7a9fc7753829e6dd7cc6e2d4c0399b954e1ec7319cff437752d89e4eb6323124",
+      "cache_key": "76b6557a615760fa0e7ac0afaa556af720d7fbc18f7061fb6808c135047c402c",
+      "http_date": "Tue, 08 Dec 2026 20:04:30 GMT",
+      "http_status": 200,
+      "params": {},
+      "received": "2026-12-08T20:04:30.477269+00:00",
+      "route": "/markets/KXEARNINGSMENTIONTOL-26DEC08-LAND"
+    },
+    {
+      "body_sha256": "89d7c35970ba069efbaa8aca8cabf6d66e7c0e01ecd2b8465c354381119bcf98",
+      "cache_key": "867e96e438a9bae72b8a62432b6dcabc51c5d5f029d1bed8e2e93949a0238f8b",
+      "http_date": "Tue, 08 Dec 2026 20:04:34 GMT",
+      "http_status": 200,
+      "params": {
+        "limit": 1000,
+        "max_ts": 1796744708,
+        "min_ts": 1796599657,
+        "ticker": "KXEARNINGSMENTIONTOL-26DEC08-TARI"
+      },
+      "received": "2026-12-08T20:04:34.070041+00:00",
+      "route": "/markets/trades"
+    },
+    {
+      "body_sha256": "f7a3276fdca2b7a874b394d973c57d51097cf6f78d512518e09841d0985c2de7",
+      "cache_key": "87a43f3ebfccb76c236dffeaeb617491419082fd7893929a211322f61073d29a",
+      "http_date": "Tue, 08 Dec 2026 20:04:19 GMT",
+      "http_status": 200,
+      "params": {
+        "series_ticker": "KXEARNINGSMENTIONTOL",
+        "show_historical": "true"
+      },
+      "received": "2026-12-08T20:04:19.914708+00:00",
+      "route": "/series/fee_changes"
+    },
+    {
+      "body_sha256": "49c65e8e829ad2bf6508dd6bee63fd7f0cd75a62c589273b15217d3cc6905988",
+      "cache_key": "96225bdbab64cfb00b6a663fa46dfc4c2aca1849e08c1892ba2c26adc71ec192",
+      "http_date": "Tue, 08 Dec 2026 20:04:23 GMT",
+      "http_status": 200,
+      "params": {},
+      "received": "2026-12-08T20:04:23.437235+00:00",
+      "route": "/markets/KXEARNINGSMENTIONAZO-26DEC08-IEEP"
+    },
+    {
+      "body_sha256": "c60e085a2b21f98f331a404dfb1524a6ac692ae9d846158b41bde0929f9def04",
+      "cache_key": "ac1b1ee8ec32e1bf0dfda0a7e1b70688b406cb45fba7c10aa9bbb0f2b180949d",
+      "http_date": "Tue, 08 Dec 2026 20:04:27 GMT",
+      "http_status": 200,
+      "params": {},
+      "received": "2026-12-08T20:04:27.660308+00:00",
+      "route": "/markets/KXEARNINGSMENTIONTOL-26DEC08-CUST"
+    },
+    {
+      "body_sha256": "7f6853a5c2aa350bb89021dce3ed2347a55f144205d94ec68231acae696d3ea0",
+      "cache_key": "b167ddcd545c998db115ccab69c818688beb838abad0971d7a183d9d3fd98e12",
+      "http_date": "Tue, 08 Dec 2026 20:04:32 GMT",
+      "http_status": 200,
+      "params": {
+        "limit": 1000,
+        "max_ts": 1796744699,
+        "min_ts": 1796599674,
+        "ticker": "KXEARNINGSMENTIONTOL-26DEC08-LUMB"
+      },
+      "received": "2026-12-08T20:04:32.590127+00:00",
+      "route": "/markets/trades"
+    },
+    {
+      "body_sha256": "3ac7ec2e8c5bd1c7ae499bc46fe9bf203be4b5c0923b02ca728b2dc169aa51e4",
+      "cache_key": "b41936b765cf4b250a687718e642cd3979280ca1b2a0ab2b40a757abab244bd8",
+      "http_date": "Tue, 08 Dec 2026 20:04:21 GMT",
+      "http_status": 200,
+      "params": {
+        "limit": 1000,
+        "max_ts": 1796750394,
+        "min_ts": 1796598670,
+        "ticker": "KXEARNINGSMENTIONAZO-26DEC08-FX"
+      },
+      "received": "2026-12-08T20:04:21.331325+00:00",
+      "route": "/markets/trades"
+    },
+    {
+      "body_sha256": "a8487c97613f75cde8089190b03898221b26b12b0564175f48b844ebf93106d1",
+      "cache_key": "c2c92cd07db831fc5e3265da34e13c65265083dadd9b0e4077bdd3407639ff7f",
+      "http_date": "Tue, 08 Dec 2026 20:04:25 GMT",
+      "http_status": 200,
+      "params": {
+        "limit": 1000,
+        "max_ts": 1796750412,
+        "min_ts": 1796598637,
+        "ticker": "KXEARNINGSMENTIONAZO-26DEC08-TAXR"
+      },
+      "received": "2026-12-08T20:04:25.551306+00:00",
+      "route": "/markets/trades"
+    },
+    {
+      "body_sha256": "6299964197157329860e79ee493c6d9e0f7849e1adb5bf72ab68a9fd26b3ca35",
+      "cache_key": "dbebbe41a8f4251172ea8a83ee2d16e1125649dec4256752889a67af7db305d6",
+      "http_date": "Tue, 08 Dec 2026 20:04:24 GMT",
+      "http_status": 200,
+      "params": {
+        "limit": 1000,
+        "max_ts": 1796750398,
+        "min_ts": 1796598662,
+        "ticker": "KXEARNINGSMENTIONAZO-26DEC08-IEEP"
+      },
+      "received": "2026-12-08T20:04:24.148663+00:00",
+      "route": "/markets/trades"
+    },
+    {
+      "body_sha256": "08bad76db0ee726bb42f03c2d1c2d8e1656b1b3ba3b208f6d95edb5b2420a468",
+      "cache_key": "ddbd6dce9c276026d42043a493a9b404ea2a7e6c7f7316be0f43c3d4cf8a7fd3",
+      "http_date": "Tue, 08 Dec 2026 20:04:22 GMT",
+      "http_status": 200,
+      "params": {},
+      "received": "2026-12-08T20:04:22.028201+00:00",
+      "route": "/markets/KXEARNINGSMENTIONAZO-26DEC08-HEAD"
+    },
+    {
+      "body_sha256": "892f96f9b41c7f127475e23d034d920f135c196b4c3cfc66c54718d20b6e1310",
+      "cache_key": "e3ff710ca4387c6db042f0cb2f6bce58e893bc1153eb029bdf329e896790b79a",
+      "http_date": "Tue, 08 Dec 2026 20:04:33 GMT",
+      "http_status": 200,
+      "params": {},
+      "received": "2026-12-08T20:04:33.293406+00:00",
+      "route": "/markets/KXEARNINGSMENTIONTOL-26DEC08-TARI"
+    },
+    {
+      "body_sha256": "3585db48a213183fb3c9a636d1b3b2c4b6be42cdb968f1ed6715d05edc4f2b4d",
+      "cache_key": "e41422ae310e2b78043fa88c229872ad20fa2ceae2f0adb68f04681539d92152",
+      "http_date": "Tue, 08 Dec 2026 20:04:16 GMT",
+      "http_status": 200,
+      "params": {},
+      "received": "2026-12-08T20:04:16.435837+00:00",
+      "route": "/historical/cutoff"
+    },
+    {
+      "body_sha256": "727ce2374c9972525ed821f509d6b58988b5d98066b2092f99975975b1527e0b",
+      "cache_key": "e52d73cdc9a231698701335ee4d1b96f49556f9019c27e43c193e30faaf98d9a",
+      "http_date": "Tue, 08 Dec 2026 20:04:20 GMT",
+      "http_status": 200,
+      "params": {},
+      "received": "2026-12-08T20:04:20.621390+00:00",
+      "route": "/markets/KXEARNINGSMENTIONAZO-26DEC08-FX"
+    },
+    {
+      "body_sha256": "2f6c8a60a6e655c85130fbba6996e1e94f55da0de7d4f508ff04deb5fd2ff95e",
+      "cache_key": "f7b81bf799cb325b73b1bd3cc9f6ba42b27a1371e862247a315c4d4f372e8332",
+      "http_date": "Tue, 08 Dec 2026 20:04:28 GMT",
+      "http_status": 200,
+      "params": {
+        "limit": 1000,
+        "max_ts": 1796744689,
+        "min_ts": 1796599691,
+        "ticker": "KXEARNINGSMENTIONTOL-26DEC08-CUST"
+      },
+      "received": "2026-12-08T20:04:28.368796+00:00",
+      "route": "/markets/trades"
+    },
+    {
+      "body_sha256": "f7a3276fdca2b7a874b394d973c57d51097cf6f78d512518e09841d0985c2de7",
+      "cache_key": "fc36bc2ccd7c5f5d3fecc9139213ff2229f53768fc354d2993aed33025afd805",
+      "http_date": "Tue, 08 Dec 2026 20:04:18 GMT",
+      "http_status": 200,
+      "params": {
+        "series_ticker": "KXEARNINGSMENTIONAZO",
+        "show_historical": "true"
+      },
+      "received": "2026-12-08T20:04:18.504166+00:00",
+      "route": "/series/fee_changes"
+    }
+  ]
+}

@@ -1,0 +1,507 @@
+{
+  "asof_utc": "2026-12-07T23:46:17Z",
+  "cutoff": {
+    "market_positions_last_updated_ts": "2026-10-08T00:00:00Z",
+    "market_settled_ts": "2026-10-08T00:00:00Z",
+    "orders_updated_ts": "2026-11-23T00:00:00Z",
+    "trades_created_ts": "2026-10-08T00:00:00Z"
+  },
+  "event_coverage": "events.csv",
+  "heartbeat_gaps_over_90s": 26,
+  "inventory_sha256": "a0664bcf70f43eb688411ea996d84c2839a63f4deb762bde2242a45462fe97e8",
+  "public_bundle_sha256": "9795443f89223534695a78393061286801f1d251ddb6f03daa75bce54d69541f",
+  "series_date": [
+    {
+      "complete_prior_tapes": 5,
+      "date": "2026-11-19",
+      "events": 1,
+      "missing_settlements": 0,
+      "paired_outcomes": 1,
+      "series": "KXBARRMENTION",
+      "terms": 5,
+      "unique_trade_rows": 573
+    },
+    {
+      "complete_prior_tapes": 5,
+      "date": "2026-11-24",
+      "events": 1,
+      "missing_settlements": 0,
+      "paired_outcomes": 1,
+      "series": "KXEARNINGSMENTIONADI",
+      "terms": 5,
+      "unique_trade_rows": 261
+    },
+    {
+      "complete_prior_tapes": 2,
+      "date": "2026-11-24",
+      "events": 1,
+      "missing_settlements": 0,
+      "paired_outcomes": 1,
+      "series": "KXEARNINGSMENTIONANF",
+      "terms": 2,
+      "unique_trade_rows": 137
+    },
+    {
+      "complete_prior_tapes": 5,
+      "date": "2026-12-08",
+      "events": 1,
+      "missing_settlements": 5,
+      "paired_outcomes": 0,
+      "series": "KXEARNINGSMENTIONAVAV",
+      "terms": 5,
+      "unique_trade_rows": 27
+    },
+    {
+      "complete_prior_tapes": 5,
+      "date": "2026-12-08",
+      "events": 1,
+      "missing_settlements": 5,
+      "paired_outcomes": 0,
+      "series": "KXEARNINGSMENTIONAZO",
+      "terms": 5,
+      "unique_trade_rows": 137
+    },
+    {
+      "complete_prior_tapes": 4,
+      "date": "2026-11-20",
+      "events": 1,
+      "missing_settlements": 0,
+      "paired_outcomes": 1,
+      "series": "KXEARNINGSMENTIONBJ",
+      "terms": 4,
+      "unique_trade_rows": 445
+    },
+    {
+      "complete_prior_tapes": 5,
+      "date": "2026-11-19",
+      "events": 1,
+      "missing_settlements": 0,
+      "paired_outcomes": 1,
+      "series": "KXEARNINGSMENTIONBULL",
+      "terms": 5,
+      "unique_trade_rows": 261
+    },
+    {
+      "complete_prior_tapes": 5,
+      "date": "2026-12-02",
+      "events": 1,
+      "missing_settlements": 0,
+      "paired_outcomes": 1,
+      "series": "KXEARNINGSMENTIONCRM",
+      "terms": 5,
+      "unique_trade_rows": 605
+    },
+    {
+      "complete_prior_tapes": 5,
+      "date": "2026-11-25",
+      "events": 1,
+      "missing_settlements": 0,
+      "paired_outcomes": 1,
+      "series": "KXEARNINGSMENTIONDE",
+      "terms": 5,
+      "unique_trade_rows": 688
+    },
+    {
+      "complete_prior_tapes": 5,
+      "date": "2026-11-24",
+      "events": 1,
+      "missing_settlements": 0,
+      "paired_outcomes": 1,
+      "series": "KXEARNINGSMENTIONDELL",
+      "terms": 5,
+      "unique_trade_rows": 992
+    },
+    {
+      "complete_prior_tapes": 2,
+      "date": "2026-11-24",
+      "events": 1,
+      "missing_settlements": 0,
+      "paired_outcomes": 1,
+      "series": "KXEARNINGSMENTIONDKS",
+      "terms": 2,
+      "unique_trade_rows": 429
+    },
+    {
+      "complete_prior_tapes": 5,
+      "date": "2026-12-03",
+      "events": 1,
+      "missing_settlements": 0,
+      "paired_outcomes": 1,
+      "series": "KXEARNINGSMENTIONDOCUSIGN",
+      "terms": 5,
+      "unique_trade_rows": 351
+    },
+    {
+      "complete_prior_tapes": 3,
+      "date": "2026-12-03",
+      "events": 1,
+      "missing_settlements": 0,
+      "paired_outcomes": 1,
+      "series": "KXEARNINGSMENTIONDOLLARGENERAL",
+      "terms": 3,
+      "unique_trade_rows": 479
+    },
+    {
+      "complete_prior_tapes": 5,
+      "date": "2026-11-23",
+      "events": 1,
+      "missing_settlements": 0,
+      "paired_outcomes": 1,
+      "series": "KXEARNINGSMENTIONHPE",
+      "terms": 5,
+      "unique_trade_rows": 588
+    },
+    {
+      "complete_prior_tapes": 5,
+      "date": "2026-11-19",
+      "events": 1,
+      "missing_settlements": 0,
+      "paired_outcomes": 1,
+      "series": "KXEARNINGSMENTIONINTU",
+      "terms": 5,
+      "unique_trade_rows": 802
+    },
+    {
+      "complete_prior_tapes": 4,
+      "date": "2026-12-03",
+      "events": 1,
+      "missing_settlements": 0,
+      "paired_outcomes": 1,
+      "series": "KXEARNINGSMENTIONKR",
+      "terms": 4,
+      "unique_trade_rows": 471
+    },
+    {
+      "complete_prior_tapes": 5,
+      "date": "2026-12-02",
+      "events": 1,
+      "missing_settlements": 0,
+      "paired_outcomes": 1,
+      "series": "KXEARNINGSMENTIONM",
+      "terms": 5,
+      "unique_trade_rows": 865
+    },
+    {
+      "complete_prior_tapes": 5,
+      "date": "2026-12-01",
+      "events": 1,
+      "missing_settlements": 0,
+      "paired_outcomes": 1,
+      "series": "KXEARNINGSMENTIONMRVL",
+      "terms": 5,
+      "unique_trade_rows": 314
+    },
+    {
+      "complete_prior_tapes": 5,
+      "date": "2026-12-03",
+      "events": 1,
+      "missing_settlements": 0,
+      "paired_outcomes": 1,
+      "series": "KXEARNINGSMENTIONPATH",
+      "terms": 5,
+      "unique_trade_rows": 291
+    },
+    {
+      "complete_prior_tapes": 5,
+      "date": "2026-11-19",
+      "events": 1,
+      "missing_settlements": 0,
+      "paired_outcomes": 1,
+      "series": "KXEARNINGSMENTIONROST",
+      "terms": 5,
+      "unique_trade_rows": 450
+    },
+    {
+      "complete_prior_tapes": 5,
+      "date": "2026-12-03",
+      "events": 1,
+      "missing_settlements": 0,
+      "paired_outcomes": 1,
+      "series": "KXEARNINGSMENTIONRY",
+      "terms": 5,
+      "unique_trade_rows": 165
+    },
+    {
+      "complete_prior_tapes": 5,
+      "date": "2026-11-24",
+      "events": 1,
+      "missing_settlements": 0,
+      "paired_outcomes": 1,
+      "series": "KXEARNINGSMENTIONSJM",
+      "terms": 5,
+      "unique_trade_rows": 227
+    },
+    {
+      "complete_prior_tapes": 5,
+      "date": "2026-12-02",
+      "events": 1,
+      "missing_settlements": 0,
+      "paired_outcomes": 1,
+      "series": "KXEARNINGSMENTIONSNOW",
+      "terms": 5,
+      "unique_trade_rows": 548
+    },
+    {
+      "complete_prior_tapes": 5,
+      "date": "2026-12-08",
+      "events": 1,
+      "missing_settlements": 5,
+      "paired_outcomes": 0,
+      "series": "KXEARNINGSMENTIONTOL",
+      "terms": 5,
+      "unique_trade_rows": 98
+    },
+    {
+      "complete_prior_tapes": 5,
+      "date": "2026-12-03",
+      "events": 1,
+      "missing_settlements": 0,
+      "paired_outcomes": 1,
+      "series": "KXEARNINGSMENTIONULTA",
+      "terms": 5,
+      "unique_trade_rows": 303
+    },
+    {
+      "complete_prior_tapes": 5,
+      "date": "2026-11-24",
+      "events": 1,
+      "missing_settlements": 0,
+      "paired_outcomes": 1,
+      "series": "KXEARNINGSMENTIONURBN",
+      "terms": 5,
+      "unique_trade_rows": 549
+    },
+    {
+      "complete_prior_tapes": 5,
+      "date": "2026-12-03",
+      "events": 1,
+      "missing_settlements": 0,
+      "paired_outcomes": 1,
+      "series": "KXEARNINGSMENTIONVSCO",
+      "terms": 5,
+      "unique_trade_rows": 481
+    },
+    {
+      "complete_prior_tapes": 4,
+      "date": "2026-11-19",
+      "events": 1,
+      "missing_settlements": 0,
+      "paired_outcomes": 1,
+      "series": "KXEARNINGSMENTIONWMT",
+      "terms": 4,
+      "unique_trade_rows": 1055
+    },
+    {
+      "complete_prior_tapes": 3,
+      "date": "2026-11-23",
+      "events": 1,
+      "missing_settlements": 0,
+      "paired_outcomes": 1,
+      "series": "KXEARNINGSMENTIONZM",
+      "terms": 3,
+      "unique_trade_rows": 721
+    },
+    {
+      "complete_prior_tapes": 5,
+      "date": "2026-11-24",
+      "events": 1,
+      "missing_settlements": 5,
+      "paired_outcomes": 0,
+      "series": "KXEARNINGSMENTIONZS",
+      "terms": 5,
+      "unique_trade_rows": 281
+    },
+    {
+      "complete_prior_tapes": 5,
+      "date": "2026-12-03",
+      "events": 1,
+      "missing_settlements": 0,
+      "paired_outcomes": 1,
+      "series": "KXJENSENMENTION",
+      "terms": 5,
+      "unique_trade_rows": 1067
+    },
+    {
+      "comparable_triples": 2,
+      "date": "2026-11-21",
+      "decision_bars": 112,
+      "events": 6,
+      "fresh_two_sided": 57,
+      "listed_strikes": 325,
+      "paired_outcomes": 1,
+      "series": "KXNBAPTS",
+      "three_fresh_books": 2
+    },
+    {
+      "comparable_triples": 13,
+      "date": "2026-11-22",
+      "decision_bars": 163,
+      "events": 7,
+      "fresh_two_sided": 85,
+      "listed_strikes": 357,
+      "paired_outcomes": 3,
+      "series": "KXNBAPTS",
+      "three_fresh_books": 13
+    },
+    {
+      "comparable_triples": 4,
+      "date": "2026-11-23",
+      "decision_bars": 274,
+      "events": 10,
+      "fresh_two_sided": 107,
+      "listed_strikes": 544,
+      "paired_outcomes": 4,
+      "series": "KXNBAPTS",
+      "three_fresh_books": 6
+    },
+    {
+      "comparable_triples": 2,
+      "date": "2026-11-24",
+      "decision_bars": 68,
+      "events": 3,
+      "fresh_two_sided": 38,
+      "listed_strikes": 154,
+      "paired_outcomes": 1,
+      "series": "KXNBAPTS",
+      "three_fresh_books": 2
+    },
+    {
+      "comparable_triples": 9,
+      "date": "2026-11-25",
+      "decision_bars": 248,
+      "events": 9,
+      "fresh_two_sided": 111,
+      "listed_strikes": 466,
+      "paired_outcomes": 5,
+      "series": "KXNBAPTS",
+      "three_fresh_books": 9
+    },
+    {
+      "comparable_triples": 5,
+      "date": "2026-11-27",
+      "decision_bars": 257,
+      "events": 11,
+      "fresh_two_sided": 103,
+      "listed_strikes": 581,
+      "paired_outcomes": 3,
+      "series": "KXNBAPTS",
+      "three_fresh_books": 5
+    },
+    {
+      "comparable_triples": 2,
+      "date": "2026-11-28",
+      "decision_bars": 108,
+      "events": 5,
+      "fresh_two_sided": 43,
+      "listed_strikes": 263,
+      "paired_outcomes": 2,
+      "series": "KXNBAPTS",
+      "three_fresh_books": 2
+    },
+    {
+      "comparable_triples": 4,
+      "date": "2026-11-29",
+      "decision_bars": 225,
+      "events": 10,
+      "fresh_two_sided": 87,
+      "listed_strikes": 516,
+      "paired_outcomes": 3,
+      "series": "KXNBAPTS",
+      "three_fresh_books": 5
+    },
+    {
+      "comparable_triples": 1,
+      "date": "2026-11-30",
+      "decision_bars": 121,
+      "events": 7,
+      "fresh_two_sided": 35,
+      "listed_strikes": 386,
+      "paired_outcomes": 1,
+      "series": "KXNBAPTS",
+      "three_fresh_books": 1
+    },
+    {
+      "comparable_triples": 3,
+      "date": "2026-12-01",
+      "decision_bars": 143,
+      "events": 8,
+      "fresh_two_sided": 51,
+      "listed_strikes": 427,
+      "paired_outcomes": 2,
+      "series": "KXNBAPTS",
+      "three_fresh_books": 3
+    },
+    {
+      "comparable_triples": 1,
+      "date": "2026-12-02",
+      "decision_bars": 182,
+      "events": 11,
+      "fresh_two_sided": 81,
+      "listed_strikes": 572,
+      "paired_outcomes": 1,
+      "series": "KXNBAPTS",
+      "three_fresh_books": 1
+    },
+    {
+      "comparable_triples": 0,
+      "date": "2026-12-03",
+      "decision_bars": 81,
+      "events": 3,
+      "fresh_two_sided": 30,
+      "listed_strikes": 161,
+      "paired_outcomes": 0,
+      "series": "KXNBAPTS",
+      "three_fresh_books": 0
+    },
+    {
+      "comparable_triples": 1,
+      "date": "2026-12-04",
+      "decision_bars": 45,
+      "events": 2,
+      "fresh_two_sided": 13,
+      "listed_strikes": 107,
+      "paired_outcomes": 1,
+      "series": "KXNBAPTS",
+      "three_fresh_books": 1
+    },
+    {
+      "comparable_triples": 1,
+      "date": "2026-12-05",
+      "decision_bars": 48,
+      "events": 2,
+      "fresh_two_sided": 12,
+      "listed_strikes": 114,
+      "paired_outcomes": 1,
+      "series": "KXNBAPTS",
+      "three_fresh_books": 1
+    },
+    {
+      "comparable_triples": 3,
+      "date": "2026-12-06",
+      "decision_bars": 142,
+      "events": 7,
+      "fresh_two_sided": 39,
+      "listed_strikes": 342,
+      "paired_outcomes": 3,
+      "series": "KXNBAPTS",
+      "three_fresh_books": 3
+    },
+    {
+      "comparable_triples": 0,
+      "date": "2026-12-07",
+      "decision_bars": 32,
+      "events": 2,
+      "fresh_two_sided": 14,
+      "listed_strikes": 48,
+      "paired_outcomes": 0,
+      "series": "KXNBAPTS",
+      "three_fresh_books": 0
+    }
+  ],
+  "snapshot": "169e1c8db167fb7114aba203e3b16e5b1bebaedd8d513d512298265482c65ab0",
+  "source_file_hashes_and_pre_backfill_inventory": "inventory.json",
+  "source_requests": {
+    "owned": 1,
+    "public": 442
+  }
+}

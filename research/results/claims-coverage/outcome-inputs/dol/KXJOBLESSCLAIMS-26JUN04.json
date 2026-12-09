@@ -1,0 +1,17 @@
+{
+  "advance_claims": 225000,
+  "embargo_et": "2026-06-04T08:30:00-04:00",
+  "extraction_version": "pypdf 7.1.1",
+  "http_date": "Tue, 08 Dec 2026 21:40:12 GMT",
+  "http_status": 200,
+  "matched": true,
+  "measure": "advance figure for seasonally adjusted initial claims",
+  "observation_date": "2026-05-30",
+  "page": 1,
+  "raw_file": "data/raw/claims-first-prints-20261208/dol/KXJOBLESSCLAIMS-26JUN04.gz",
+  "received": 1796766012.667504,
+  "release_date": "2026-06-04",
+  "sent": 1796766012.4159842,
+  "sha256": "4ad4d19dada839519168aa5420e3a578baa7f1bce6c0252c98b53de675f75e87",
+  "url": "https://oui.doleta.gov/press/2026/060426.pdf"
+}

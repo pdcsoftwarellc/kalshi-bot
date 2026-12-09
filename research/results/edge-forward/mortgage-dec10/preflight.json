@@ -1,0 +1,243 @@
+{
+  "eligible_for_study": false,
+  "first": {
+    "book_status": "two_sided",
+    "error": null,
+    "http_age": null,
+    "http_date": "Tue, 08 Dec 2026 21:12:24 GMT",
+    "label": "preflight_decision",
+    "no_ask": "40",
+    "no_ask_size": "1",
+    "no_bid": "14",
+    "no_bid_size": "50",
+    "received": 1796764344.662126,
+    "refs": [
+      {
+        "body_file": "bodies/92851867d12b4f714e5fcb66ce9027540bcc9a5007ebd6c18625a7996c6ed19e.gz",
+        "body_sha256": "92851867d12b4f714e5fcb66ce9027540bcc9a5007ebd6c18625a7996c6ed19e",
+        "elapsed_seconds": 0.1591654170770198,
+        "error": null,
+        "http_age": null,
+        "http_date": "Tue, 08 Dec 2026 21:12:24 GMT",
+        "http_status": 200,
+        "method": "GET",
+        "params": {
+          "tickers": "KX30YMORTW-26DEC10-T7.21"
+        },
+        "path": "/markets/orderbooks",
+        "quality": "ok",
+        "receipt_file": "requests/preflight_decision/1796764344502961-7c59a5f1dc18a5901888f7647295caf4d938b0894fd19d8b3493a9cbfed311ab.json",
+        "receipt_sha256": "7c59a5f1dc18a5901888f7647295caf4d938b0894fd19d8b3493a9cbfed311ab",
+        "received": 1796764344.662126,
+        "sent": 1796764344.502961,
+        "stage": "preflight_decision",
+        "url": "https://external-api.kalshi.com/trade-api/v2/markets/orderbooks?tickers=KX30YMORTW-26DEC10-T7.21"
+      }
+    ],
+    "sent": 1796764344.502961,
+    "stage_file": "stages/preflight_decision/4c4b14971fdfd7a164ed2783f828b7aeb73ef05d8110915032d0af51aa5fa10b.json",
+    "ticker": "KX30YMORTW-26DEC10-T7.21",
+    "valid": true,
+    "yes_ask": "86",
+    "yes_ask_size": "50",
+    "yes_bid": "60",
+    "yes_bid_size": "1"
+  },
+  "second": {
+    "book_status": "two_sided",
+    "error": null,
+    "http_age": null,
+    "http_date": "Tue, 08 Dec 2026 21:13:24 GMT",
+    "label": "preflight_arrival",
+    "no_ask": "40",
+    "no_ask_size": "1",
+    "no_bid": "14",
+    "no_bid_size": "50",
+    "received": 1796764404.752675,
+    "refs": [
+      {
+        "body_file": "bodies/3cdea43f2b70738327896eb68fcb8ffed5fd99c99b94c5106145b5cf44b353e6.gz",
+        "body_sha256": "3cdea43f2b70738327896eb68fcb8ffed5fd99c99b94c5106145b5cf44b353e6",
+        "elapsed_seconds": 0.08013229118660092,
+        "error": null,
+        "http_age": null,
+        "http_date": "Tue, 08 Dec 2026 21:13:24 GMT",
+        "http_status": 200,
+        "method": "GET",
+        "params": {
+          "tickers": "KX30YMORTW-26DEC10-T7.21"
+        },
+        "path": "/markets/orderbooks",
+        "quality": "ok",
+        "receipt_file": "requests/preflight_arrival/1796764404672541-9ed9da3eeefca4f9a0193b19c49860296822018cb8c04d523f9327f923b48a47.json",
+        "receipt_sha256": "9ed9da3eeefca4f9a0193b19c49860296822018cb8c04d523f9327f923b48a47",
+        "received": 1796764404.752675,
+        "sent": 1796764404.6725419,
+        "stage": "preflight_arrival",
+        "url": "https://external-api.kalshi.com/trade-api/v2/markets/orderbooks?tickers=KX30YMORTW-26DEC10-T7.21"
+      }
+    ],
+    "sent": 1796764404.6725419,
+    "stage_file": "stages/preflight_arrival/51cc48f09674e230e268b895614cc4783ceed479811dd0cba6666a3e18fc2412.json",
+    "ticker": "KX30YMORTW-26DEC10-T7.21",
+    "valid": true,
+    "yes_ask": "86",
+    "yes_ask_size": "50",
+    "yes_bid": "60",
+    "yes_bid_size": "1"
+  },
+  "seconds_between_receipts": 60.09054899215698,
+  "selection": {
+    "at": 1796764344.193563,
+    "board_size": 20,
+    "fee_info": {
+      "KX30YMORTW": {
+        "changes": [],
+        "fee_multiplier": 1,
+        "fee_type": "quadratic"
+      },
+      "overrides": []
+    },
+    "market": {
+      "can_close_early": true,
+      "close_time": "2026-12-10T16:59:00Z",
+      "created_time": "2026-12-04T15:14:52.690879Z",
+      "early_close_condition": "This market will close and expire early if the economic data is released.",
+      "event_ticker": "KX30YMORTW-26DEC10",
+      "exchange_index": 0,
+      "expected_expiration_time": "2026-12-17T17:00:00Z",
+      "expiration_value": "",
+      "floor_strike": 7.21,
+      "last_price_dollars": "0.8000",
+      "latest_expiration_time": "2027-03-10T15:00:00Z",
+      "market_type": "binary",
+      "no_ask_dollars": "0.4000",
+      "no_bid_dollars": "0.1400",
+      "no_sub_title": "Above 7.21%",
+      "notional_value_dollars": "1.0000",
+      "occurrence_datetime": "2026-12-10T17:00:00Z",
+      "open_interest_fp": "164.36",
+      "open_time": "2026-12-04T15:30:00Z",
+      "previous_price_dollars": "0.6500",
+      "previous_yes_ask_dollars": "0.5800",
+      "previous_yes_bid_dollars": "0.4800",
+      "price_level_structure": "linear_cent",
+      "price_ranges": [
+        {
+          "end": "1.0000",
+          "start": "0.0000",
+          "step": "0.0100"
+        }
+      ],
+      "result": "",
+      "rules_primary": "If the average U.S. 30-year fixed-rate mortgage rate for Dec 10, 2026 is above 7.21%, then the market resolves to Yes.",
+      "rules_secondary": "The Underlying is the 30-Year Fixed-Rate Mortgage national average published by Freddie Mac in its Primary Mortgage Market Survey (PMMS) for Dec 10, 2026.\n\nFor a standard Thursday publication, the weekly measurement period runs from 12:00 a.m. ET on the preceding Thursday through 11:59 p.m. ET on Wednesday. The resulting national average is published Thursday at 12:00 p.m. ET. This market will use Freddie Mac's first published PMMS value for the specified week. Subsequent corrections or revisions made after expiration will not affect resolution.",
+      "settlement_bounds_type": "default",
+      "settlement_timer_seconds": 1800,
+      "status": "active",
+      "strike_type": "greater",
+      "ticker": "KX30YMORTW-26DEC10-T7.21",
+      "title": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 10, 2026 be above 7.21%?",
+      "updated_time": "2026-12-04T15:30:01.284744Z",
+      "volume_24h_fp": "40.10",
+      "volume_fp": "284.70",
+      "yes_ask_dollars": "0.8600",
+      "yes_ask_size_fp": "50.00",
+      "yes_bid_dollars": "0.6000",
+      "yes_bid_size_fp": "1.00",
+      "yes_sub_title": "Above 7.21%"
+    },
+    "prior_rate": "7.21",
+    "received": 1796764344.4994402,
+    "refs": [
+      {
+        "body_file": "bodies/a25c7c0ebcbd5af05d5e567062978f687e7518a0d8dfbe936ea49f2d072bd605.gz",
+        "body_sha256": "a25c7c0ebcbd5af05d5e567062978f687e7518a0d8dfbe936ea49f2d072bd605",
+        "elapsed_seconds": 0.08490783302113414,
+        "error": null,
+        "http_age": null,
+        "http_date": "Tue, 08 Dec 2026 21:12:24 GMT",
+        "http_status": 200,
+        "method": "GET",
+        "params": {
+          "event_ticker": "KX30YMORTW-26DEC10",
+          "limit": 1000
+        },
+        "path": "/markets",
+        "quality": "ok",
+        "receipt_file": "requests/selection/1796764344193615-60c4a7b30c9c80d9104b1c13979febac7a2540176ae596c3fc7efc12bfb74aa9.json",
+        "receipt_sha256": "60c4a7b30c9c80d9104b1c13979febac7a2540176ae596c3fc7efc12bfb74aa9",
+        "received": 1796764344.278523,
+        "sent": 1796764344.1936152,
+        "stage": "selection",
+        "url": "https://external-api.kalshi.com/trade-api/v2/markets?event_ticker=KX30YMORTW-26DEC10&limit=1000"
+      },
+      {
+        "body_file": "bodies/02c07d08fc24cd33383e250c3dff03625480b1fc91ae65ea778b9dcfa08fa02a.gz",
+        "body_sha256": "02c07d08fc24cd33383e250c3dff03625480b1fc91ae65ea778b9dcfa08fa02a",
+        "elapsed_seconds": 0.06842887494713068,
+        "error": null,
+        "http_age": null,
+        "http_date": "Tue, 08 Dec 2026 21:12:24 GMT",
+        "http_status": 200,
+        "method": "GET",
+        "params": {},
+        "path": "/series/KX30YMORTW",
+        "quality": "ok",
+        "receipt_file": "requests/selection/1796764344281306-8e870695864bdaef1b9d37887c70c160a7a28ee042bbef71442cc2b69f2840a1.json",
+        "receipt_sha256": "8e870695864bdaef1b9d37887c70c160a7a28ee042bbef71442cc2b69f2840a1",
+        "received": 1796764344.349735,
+        "sent": 1796764344.281306,
+        "stage": "selection",
+        "url": "https://external-api.kalshi.com/trade-api/v2/series/KX30YMORTW"
+      },
+      {
+        "body_file": "bodies/6780c8eb7edbb5e1ca3b15166f17cef054befacb2cc8f4bc479c54074a9a2c18.gz",
+        "body_sha256": "6780c8eb7edbb5e1ca3b15166f17cef054befacb2cc8f4bc479c54074a9a2c18",
+        "elapsed_seconds": 0.07400641590356827,
+        "error": null,
+        "http_age": null,
+        "http_date": "Tue, 08 Dec 2026 21:12:24 GMT",
+        "http_status": 200,
+        "method": "GET",
+        "params": {
+          "series_ticker": "KX30YMORTW",
+          "show_historical": "true"
+        },
+        "path": "/series/fee_changes",
+        "quality": "ok",
+        "receipt_file": "requests/selection/1796764344350987-c403259e63ea9f0ea4e9a01762025ad871d783bc9d1fa3e26523ee92d7d15283.json",
+        "receipt_sha256": "c403259e63ea9f0ea4e9a01762025ad871d783bc9d1fa3e26523ee92d7d15283",
+        "received": 1796764344.424993,
+        "sent": 1796764344.350987,
+        "stage": "selection",
+        "url": "https://external-api.kalshi.com/trade-api/v2/series/fee_changes?series_ticker=KX30YMORTW&show_historical=true"
+      },
+      {
+        "body_file": "bodies/4d755a11d76cd85bec7a4758a2d226815fd2a935a5563dbafae35ee9d373da45.gz",
+        "body_sha256": "4d755a11d76cd85bec7a4758a2d226815fd2a935a5563dbafae35ee9d373da45",
+        "elapsed_seconds": 0.07285858294926584,
+        "error": null,
+        "http_age": null,
+        "http_date": "Tue, 08 Dec 2026 21:12:24 GMT",
+        "http_status": 200,
+        "method": "GET",
+        "params": {
+          "event_ticker": "KX30YMORTW-26DEC10",
+          "limit": 1000
+        },
+        "path": "/events/fee_changes",
+        "quality": "ok",
+        "receipt_file": "requests/selection/1796764344426581-88b9e25efd5aaa7b4930a9f88d34f8643ba573dbb6b6812ed0925862884f8883.json",
+        "receipt_sha256": "88b9e25efd5aaa7b4930a9f88d34f8643ba573dbb6b6812ed0925862884f8883",
+        "received": 1796764344.4994402,
+        "sent": 1796764344.426581,
+        "stage": "selection",
+        "url": "https://external-api.kalshi.com/trade-api/v2/events/fee_changes?event_ticker=KX30YMORTW-26DEC10&limit=1000"
+      }
+    ],
+    "sent": 1796764344.1936152,
+    "stage_file": "stages/selection/393b6e5d07acf6d5e1189256a88cacd467ee71a505f66e90468dd228f4349c53.json",
+    "strike": "7.21"
+  }
+}

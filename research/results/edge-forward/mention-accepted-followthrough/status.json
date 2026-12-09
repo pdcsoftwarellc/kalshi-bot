@@ -1,9 +1,9 @@
 {
   "account_states": {
-    "executed": 11,
-    "resting": 11
+    "executed": 13,
+    "resting": 9
   },
-  "as_of": "2026-12-08T20:18:37.024128+00:00",
+  "as_of": "2026-12-09T00:16:56.212782+00:00",
   "completed_events": 0,
   "completed_postable_terms": 0,
   "completed_terms": 0,
@@ -20,7 +20,7 @@
   },
   "physically_postable_pair_net_cents": null,
   "postable_target_terms": 20,
-  "real_NO_quantity_observed": "11.0",
+  "real_NO_quantity_observed": "13.0",
   "registered_sha256": "8892cc15a658de4a7ef04b4917588e998a5330e7485e98bdf517c88edc219288",
   "rejected_or_cancelled": 0,
   "report_path": "/Users/hyperionpett/code/kalshi-bot/research/results/edge-forward/mention-accepted-followthrough/report.md",

@@ -64,13 +64,13 @@
   },
   "executable_days": 0,
   "first_operating_day": "2026-12-09",
-  "last_heartbeat_utc": "2026-12-08T19:42:50.542Z",
+  "last_heartbeat_utc": "2026-12-09T00:39:53.281Z",
   "last_operating_day": "2027-01-07",
   "missing_days": 0,
   "missing_settlement_days": 0,
   "next_collection_kind": "official hourly edition",
-  "next_collection_utc": "2026-12-08T20:20:00.000Z",
-  "public_requests": 11,
+  "next_collection_utc": "2026-12-09T07:20:00.000Z",
+  "public_requests": 60,
   "read_only": true,
   "recent_incidents": [],
   "selected_days": 0,
@@ -80,5 +80,5 @@
     "pending": 30
   },
   "target_days": 30,
-  "updated_utc": "2026-12-08T19:42:50.544Z"
+  "updated_utc": "2026-12-09T00:39:53.287Z"
 }

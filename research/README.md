@@ -1,5 +1,18 @@
 # Trading research
 
+## December 7–8 edge studies
+
+The [original comparison](results/edge-discovery-2026-12-07/report.md) covers the NBA points ladder and non-sports mentions. The [eight-rule ranking](results/edge-search-120/report.md) and [forward tracker](results/edge-forward/progress.md) record the subsequent studies. The [rule inventory](../outputs/01a252f2-5235-7bc3-8f2b-4cdeebf81167/kalshi-rules-2026-12-08.xlsx) gives the December 8 live settings and fee-inclusive P&L percentages.
+
+From the repository root, replay the eight-rule study offline using its archived code and data. Its source manifest pins the versions of `paper/earnings.py` and `paper/mentions.py` in use when the study closed.
+
+```sh
+study_dir=$(mktemp -d)
+study_python="$PWD/.venv/bin/python"
+tar -xzf research/results/kalshi-edge-study-2026-12-08.tar.gz -C "$study_dir"
+(cd "$study_dir/kalshi-edge-study" && "$study_python" -m research.edge_search_120.replay --verify)
+```
+
 The [December 5 paper enrollment and audit](2026-12-05-paper-and-rules.md) records the NBA injury and Central Park paper workers. The three active college trials had 11, 252 and zero settled live fills for the women's 15¢ dip, men's 35–50¢ underdog and men's 60¢ dip, respectively.
 
 The experiment reports are versioned alongside the code. Raw recordings, API response caches, fitted models, and generated ledgers are local files. Replay examples with dated capture IDs require those local inputs.

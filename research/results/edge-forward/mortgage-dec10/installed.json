@@ -1,0 +1,19 @@
+{
+  "interpreter": "/Users/hyperionpett/code/kalshi-bot/.venv/bin/python",
+  "label": "com.kalshibot.research-mortgage-dec10",
+  "plist": "/Users/hyperionpett/Library/LaunchAgents/com.kalshibot.research-mortgage-dec10.plist",
+  "runtime": "/Users/hyperionpett/code/kalshi-bot/data/raw/mortgage-forward-dec10/runtime/212c42f28f98342e4a4d",
+  "source_sha256": {
+    "research/edge_forward/nba_review.py": "0a4babf6798d7371d60ea0397412928e3fde93c2b4d4010cde6ac4baea882743",
+    "research/edge_forward/nba_rules.py": "5ea71c5ec3fd8580e8998b7f2ec167e774534c424c5612f67063bfa8740743a8",
+    "research/edge_forward/nba_store.py": "41828c7ea3a9894424c1f4f5a20d9ff1be523336909613b85d233e8461f7562c",
+    "research/next_edges/mortgage_survey_history.py": "f3009aaf72974a3301a5f1c7c65372c1df71dc1dbe18e91db19d662a462abfc3",
+    "research/next_edges/mortgage_week.py": "23d8e13b49db789a21946991f51e46c3a45dbff124e85361d29691f0474aa8fb",
+    "research/next_edges/mortgage_week_exchange.py": "7caca63a0fe1866d559f70a97d5a413dc6f8a567929eac7e6c89693fc0f4aa88",
+    "research/next_edges/mortgage_week_protocol.md": "ed01af91fdc16a8fac73605bfc789eda3e7b8f6b15f59644daefcc24c0867368",
+    "research/next_edges/mortgage_week_review.py": "8267bd664c156af24598cdd964b9c9391368665e6528c142c3518d0df67d1acd",
+    "research/next_edges/mortgage_week_sources.py": "f4883ec613fbb16c41f88914e479fe6893bf57a7dd37d2a78a8a6275cb4f0e4a",
+    "research/results/mortgage-survey-history/freddie-first-releases.json": "076e3c596f4dadc27bfa63e6a1457a3c6a6e07ef7f7709d4fdbf126b780a7866",
+    "research/results/mortgage-survey-history/manifest.json": "e41026110079348fb915cd5218046e855eb90605ceb33d17593f7d6e73b2e5bc"
+  }
+}

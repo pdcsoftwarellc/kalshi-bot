@@ -1,5 +1,5 @@
 operating_day,diagnostic,event,state,complete,eligible_edition_count,missing_edition_or_listing_count,selection_hour,first_crossing_identified,ticker,threshold_mw,edition_clock_utc,source_receipt_utc,preliminary_peak_mw,decision_status,decision_receipt_utc,decision_ask_cents,decision_size,arrival_status,arrival_receipt_utc,arrival_ask_cents,arrival_size,official_publication,official_received_utc,official_peak_mw,official_minus_prelim_peak_mw,paired_hours,revised_hours,largest_downward_revision_mw,exchange_settled_utc,exchange_payout_cents,official_implied_yes_payout_cents,actual_fractional_settlement,fee_cents,cost_cents,candidate_net_cents,cash_net_cents,paired_improvement_cents
-2026-12-08,True,KXTXERCOTPEAKD-26DEC09,pending,False,0,13,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,
+2026-12-08,True,KXTXERCOTPEAKD-26DEC09,unknown first crossing,False,1,15,16,False,KXTXERCOTPEAKD-26DEC09-T58000,58000,2026-12-08T22:20:00.000Z,2026-12-08T22:20:01.783Z,58545.29,no YES offer,2026-12-08T22:20:01.862Z,,0,no YES offer,2026-12-08T22:21:02.093Z,,0,,,,,,,,,,,,,,,0,
 2026-12-09,False,KXTXERCOTPEAKD-26DEC10,pending,False,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,
 2026-12-10,False,KXTXERCOTPEAKD-26DEC11,pending,False,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,
 2026-12-11,False,KXTXERCOTPEAKD-26DEC12,pending,False,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,

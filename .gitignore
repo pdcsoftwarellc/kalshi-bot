@@ -21,6 +21,8 @@ secrets/
 data/*.db
 data/*.db-*
 data/*.sqlite*
+*.sqlite-shm
+*.sqlite-wal
 data/trade_log.json
 *.log
 .mplconfig/

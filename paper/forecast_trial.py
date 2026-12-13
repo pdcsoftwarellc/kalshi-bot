@@ -253,7 +253,12 @@ class Forecast:
                     return  # Retry a candle that is still being published inside the decision window.
                 q = book_batch(self.api, [ticker], "no").get(ticker)
                 b, a = (cents(exact[0], k) if exact else None for k in ("yes_bid", "yes_ask"))
-                r.update(yes_bid=b, yes_ask=a, book=q)
+                quote_source = "candle"
+                if not usable({"bid": b, "ask": a}) and usable(q):
+                    b = round(100 - q["ask"], 4)
+                    a = round(100 - q["bid"], 4)
+                    quote_source = "book"
+                r.update(yes_bid=b, yes_ask=a, book=q, quote_source=quote_source)
                 if not usable({"bid": b, "ask": a}):
                     miss(r, "missing decision-minute spread")
                 else:

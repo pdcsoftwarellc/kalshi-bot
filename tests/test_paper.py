@@ -3,7 +3,7 @@ from datetime import datetime, timezone
 import pytest
 
 from paper import rules
-from paper.trader import Trader, summary
+from paper.trader import LIVE_RULES, Trader, summary
 
 T0 = 1_800_000_000.0
 
@@ -314,6 +314,11 @@ def test_small_nba_leads_are_simulated_only_until_the_lead_grows(tmp_path):
 
 @pytest.mark.parametrize(("enabled", "trial_budget", "expected"), [
     (("cbb_dip",), 20, [(80, 10)]),
+    (("cbb_dip_deep",), .65, [(65, 1)]),
+    (("cbb_dip_deep",), .64, []),
+    (("cbb_dip_60", "cbb_dip_deep"), 20, [(65, 1)]),
+    (("cbb_dip_60", "cbb_dip_deep"), .60, [(60, 1)]),
+    (("cbb_dip", "cbb_dip_deep", "cbb_dip_60"), 20, [(80, 10)]),
     (("cbb_dip_60",), .60, [(60, 1)]),
     (("cbb_dip_60",), .59, []),
     (("cbb_dip", "cbb_dip_60"), 20, [(80, 10)]),
@@ -335,10 +340,23 @@ def test_college_basketball_routes_live_bids(tmp_path, enabled, trial_budget, ex
         [("cbb_dip", "validated", 80), ("cbb_dip_rel", "validated", 83), ("cbb_dip_deep", "validated", 65),
          ("cbb_dip_75", "validated", 75), ("cbb_dip_70", "validated", 70), ("cbb_dip_60", "validated", 60)]
     assert broker.sent == [(ticker, "yes", price, count, True) for price, count in expected]
-    assert trader.exposure("trial") == (.60 if (60, 1) in expected else 0)
+    trial_cost = sum(price * count / 100 for price, count in expected if price in (60, 65))
+    assert trader.exposure("trial") == pytest.approx(trial_cost)
     resumed = Trader(api, tmp_path, broker)
     resumed.step(T0+280)
     assert len(broker.sent) == len(expected)
+
+
+def test_cbb_dip_deep_allows_explicit_size_override_while_defaulting_to_one():
+    from paper.trader import live_size
+    broker = FakeBroker()
+    broker.contracts = 10
+    broker.sizes = {}
+    assert live_size(broker, "cbb_dip_deep") == 1
+    assert live_size(broker, "cbb_dip_60") == 1
+    broker.sizes = {"cbb_dip_deep": 4}
+    assert live_size(broker, "cbb_dip_deep") == 4
+    assert live_size(broker, "cbb_dip_60") == 1
 
 
 def test_dip_bid_rests_on_the_underdogs_market(tmp_path):
@@ -481,6 +499,7 @@ def test_womens_college_basketball_sends_the_80c_bid_and_volleyball_stays_simula
 def test_mild_college_basketball_underdog_is_bought_on_paper_before_the_start(tmp_path):
     event, ticker = "KXNCAAMBGAME-26NOV18DUKEUNC", "KXNCAAMBGAME-26NOV18DUKEUNC-DUKE"
     api, broker = FakeApi(), FakeBroker()
+    broker.rules = LIVE_RULES
     api.listing[ticker] = market(ticker, 56, 58)                 # the other team is the underdog: NO at about 43c
     api.books[ticker] = book(56, 58, 200)
     api.states[event] = dict(status="scheduled")

@@ -135,3 +135,41 @@ def test_weather_quotes_no_from_yes_bid_and_skips_stale_preparation(tmp_path, mo
     )
     w.step(s, at + 86400 + 1)
     assert s["events"]["2026-12-07"]["reason"] == "preparation missed"
+
+
+def test_weather_falls_back_to_direct_book_when_decision_candle_missing(tmp_path, monkeypatch):
+    at = ts("13:00")
+
+    class EmptyCandleAPI:
+        def get(self, path, **kwargs):
+            return {"candlesticks": []}
+
+    w = forecast_trial.Forecast(EmptyCandleAPI(), None, tmp_path)
+    w.prepared = {
+        "day": "2026-12-06",
+        "eligible": True,
+        "control": False,
+        "side": "no",
+        "ticker": "KXHIGHNY-26DEC06-B51.5",
+        "status": "done",
+        "outside": 61,
+        "errors": 100,
+        "close": at + 3600,
+    }
+    monkeypatch.setattr(
+        forecast_trial,
+        "book_batch",
+        lambda *a: {"KXHIGHNY-26DEC06-B51.5": {"received": at + 3.5, "bid": 32.0, "ask": 33.0, "ask_size": 39.04}},
+    )
+    monkeypatch.setattr(forecast_trial.time, "time", lambda: at + 3.5)
+    s = {"events": {}}
+    w.step(s, at + 3.5)
+    r = s["events"]["2026-12-06"]
+    assert (r["status"], r["quote_source"], r["yes_bid"], r["yes_ask"], r["cap"], r["candidate"]) == (
+        "depth",
+        "book",
+        67.0,
+        68.0,
+        33.0,
+        True,
+    )

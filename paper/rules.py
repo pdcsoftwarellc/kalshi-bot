@@ -133,3 +133,25 @@ def taker_fee(price):
 def net(price, payout, taker):
     """Profit per contract in cents; a resting fill is costed with no fee."""
     return 100*payout-price-(taker_fee(price) if taker else 0)
+
+
+def game_clock(clock):
+    if not isinstance(clock, str) or not re.fullmatch(r"(?:(?:\d{1,2}):)?\d{1,2}(?:\.\d+)?", clock):
+        return None
+    mins, _, secs = clock.rpartition(":")
+    return int(mins or 0)*60 + float(secs) if float(secs) < 60 else None
+
+
+def nba_close_leader(state, received):
+    """Return the Q4 leader and arm on a fresh, explicitly tagged play in a one-possession game."""
+    clock = game_clock(state.get("period_remaining_time"))
+    source = state.get("last_event_created_ts")
+    timeout = state.get("last_event_is_timeout")
+    h, a = state.get("home_points"), state.get("away_points")
+    if (state.get("status") != "inprogress" or state.get("live_data_delayed") is True
+            or state.get("period_type") != "quarter" or state.get("period") != 4
+            or type(timeout) is not bool or not isinstance(source, (float, int))
+            or not 0 <= received - source <= 30 or clock is None or not 0 < clock <= 720
+            or type(h) != int or type(a) != int or min(h, a) < 0 or not 1 <= abs(h-a) <= 3):
+        return None
+    return ("timeout" if timeout else "ordinary", "home" if h > a else "away", clock)

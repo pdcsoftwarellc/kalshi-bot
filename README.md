@@ -102,13 +102,17 @@ place an order.
 | Tennis dip, 80–90¢ | First-round qualifying favourite at 80–90¢ before play: bids 10¢ and 20¢ below the pre-match price | Yes, trial budget |
 | Women's college dip, 80–90¢ | Women's college favourite at 80–90¢ before play: a bid 15¢ below the pre-match price | Yes, trial budget |
 | Tennis pre-match | Buy a qualifying-round favourite at 90¢+ at the ask before play | No |
+| Tennis set-two favorite | At 0–0 in set two, buy the market favorite when the first-set loser had more break-point opportunities than the winner. The control buys the favorite when the loser had equal or fewer. | Paper only, one match-winner YES per match |
 | NBA late favourite | With a fourth-quarter or overtime lead of 6+ and an ask of 97–99¢, buy at the ask or rest a paper bid 1¢ below for three minutes | Only the taker order can go live with `nba_take` |
-| College basketball dip | The three tennis dip bids on men's college games | The 80¢ bid. The 60¢ ladder trial is opt-in. |
+| NBA timeout leader | Buy the team ahead by 1–3 points at the first qualifying fourth-quarter timeout. The control buys the leader at the first qualifying ordinary play. | Paper only, one YES contract per rule per game |
+| NHL two-goal comeback | After a team erases a two-goal deficit to tie in regulation, buy its YES contract at the first subsequent sized ask within 30 seconds | One immediate-or-cancel contract per game with `nhl_two_goal_comeback`, under the shared trial cap. [Recording and comparison](research/edge_forward/nhl_equalizers.md) |
+| NFL and college football trailing team | In the fourth quarter, buy the team down 1–8 points once it has zero timeouts and the leader has 1–3 | Paper only, one YES contract per game |
+| College basketball dip | The three tennis dip bids on men's college games | The 80¢ bid and the opt-in 65¢ and 60¢ trials. |
 | Women's college basketball dip | The same three bids on women's college games | The 80¢ bid only |
 | NBA and college volleyball dips | The same three bids on NBA pre-game favourites and women's college volleyball | No |
-| College basketball underdog | In the ten minutes before tip, buy the 35–50¢ underdog at the cheaper available ask across the two team books | Yes, its own trial budget |
+| Men's college basketball underdog | In the ten minutes before tip, buy the 35–50¢ underdog at the cheaper available ask across the two team books | Paper only in the running trader. Live entry requires explicit selection of `cbb_underdog`. |
 | Men's college road underdog | Ten minutes before tip on a non-neutral court, check both team books for a 25–34¢ road underdog and confirm one minute later | Paper only, one contract |
-| Ladder and just-in-time rows | For every dip family: bids at 75¢, 70¢ and 60¢, and the 80¢ bid placed only once the ask falls to 88¢. `report` also shows the 80¢ bid's return at 300 contracts with fills limited to the first 20 minutes | Men's college `cbb_dip_60` can be selected with `--live-rules` for one contract per game under the shared trial cap. Just-in-time bids are eligible in men's college basketball and first-round qualifying tennis. |
+| Ladder and just-in-time rows | For every dip family: bids at 75¢, 70¢ and 60¢, and the 80¢ bid placed only once the ask falls to 88¢. `report` also shows the 80¢ bid's return at 300 contracts with fills limited to the first 20 minutes | Men's college `cbb_dip_deep` (65¢) and `cbb_dip_60` share the trial cap. With both selected, the trader tries 65¢ first. A game can fill one of these bids. Just-in-time bids are eligible in men's college basketball and first-round qualifying tennis. |
 | Nightly basket | Buy every 90¢+ basketball favourite at the ask within ten minutes of the start | No |
 
 Main-draw matches, ATP main tour, WTA Challenger and NBA leads under 6 are simulated and
@@ -173,15 +177,34 @@ already on the exchange stay there until the match ends or they are cancelled by
   and credits a paper fill only when a subsequent one-contract buyer on that route supports the price.
   The report compares realized paper P&L after fees with buying every confirmed displayed ask.
   Read it with `.venv/bin/python -m paper.road_underdog report` or the main trader report.
+- The tennis set-two paper trial enrolls newly starting matches. At the first recorded set transition it
+  uses the next quote within 30 seconds and takes the higher midpoint of two usable player books.
+  Its primary fill estimate requires one contract of public YES buys at the ask or cheaper in the next
+  15 seconds. It holds to settlement, deducts the dated taker fee, and reports the two groups separately.
+  Start or resume with `.venv/bin/python -m paper.tennis_set_two run` and inspect forward results with
+  `.venv/bin/python -m paper.tennis_set_two report`. [Backtest](research/results/2026-12-09-tennis-fact-backtest/report.md)
+- The NBA timeout worker enrolls newly starting games. Both arms use the first subsequent quote within
+  30 seconds. A paper fill requires a sized ask and at least one contract of public YES buys at that
+  price or cheaper in the next 15 seconds. Each arm holds to official settlement and deducts the
+  applicable taker fee. Start or resume with `.venv/bin/python -m paper.nba_timeout run` and inspect
+  signals, misses, fills and paired results with `.venv/bin/python -m paper.nba_timeout report`.
+  [Backtest and ordinary-play comparison](research/results/2026-12-09-three-signal-backtest/report.md)
+- The trailing-football paper worker enrolls games scheduled to start after activation. It records the
+  first qualifying score and timeout count, then checks the first quote received after that signal.
+  A simulated entry requires a quote within 30 seconds, a positive bid below the ask, an ask below
+  $1 and displayed size for one contract. The worker records misses and tracks the leader's YES
+  contract independently for a same-game comparison. It holds entries to exchange settlement and
+  deducts an estimated standard taker fee. Start or resume with `.venv/bin/python -m paper.trailing_football run`
+  and read the forward ledger with `.venv/bin/python -m paper.trailing_football report`.
 - Trial rules are unproven rules trading real money at the smallest size. They have their own
-  cap (`--max-trial-exposure 20`), so they cannot use the cash of the proven rules. The underdog
-  rule fires on many games a night, so it has a cap of its own (`--max-underdog-exposure 20`).
+  cap (`--max-trial-exposure 20`), so they cannot use the cash of the proven rules. If the men's
+  college underdog is explicitly selected for live trading, its separate cap is `--max-underdog-exposure`.
 - The first real fill, including a partial fill, takes the game's entire slot across sports rules.
   A higher-priority bid can replace an unfilled order once the exchange confirms it closed empty.
   An unconfirmed submission reserves its stake while the trader looks it up. The optional
   `--max-game-exposure DOLLARS` caps entry principal before fees and rounds the size down to whole contracts.
 - `--contracts` sets the base live order size. `--size cbb=30 --size wcbb=10 --size tennis=60`
-  sets the size for each proven family. Trial rules use the base size, capped at one contract for `cbb_dip_60`.
+  sets the size for each proven family. The men's college 65¢ and 60¢ dips and the NHL comeback are each capped at one contract per game.
   An exact rule override such as `--size wcbb_low_rel15=4` applies to that rule alone.
 - `report` also shows the weekly pre-game gap of every 90¢+ favourite the trader priced (the
   mispricing the dip rules depend on) and how many contracts sat ahead of each real bid.

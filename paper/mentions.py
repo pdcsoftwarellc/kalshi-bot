@@ -136,8 +136,8 @@ def event_day(event):
 
 
 class Mentions:
-    def __init__(self, api, out=OUT, broker=None):
-        self.api, self.file, self.broker = api, Path(out)/"mentions.json", broker
+    def __init__(self, api, out=OUT, broker=None, include_wide=True):
+        self.api, self.file, self.broker, self.include_wide = api, Path(out)/"mentions.json", broker, include_wide
         self.file.parent.mkdir(parents=True, exist_ok=True)
         self.state = (json.loads(self.file.read_text()) if self.file.exists()
                       else dict(series=[], listed=0, next=0, queue={}, done=[], orders=[]))
@@ -226,12 +226,15 @@ class Mentions:
         """List the open markets of the next mention series and queue the ones whose event is today or tomorrow."""
         if "non_sports_series" not in self.state or not self.state["series"] or now-self.state["listed"] > SERIES_REFRESH:
             rows = self.api.get("/series", category="Mentions").get("series", [])
-            more = [s for s in self.api.get("/series", category="Entertainment").get("series", []) if extra(s["ticker"])]
+            more = ([s for s in self.api.get("/series", category="Entertainment").get("series", []) if extra(s["ticker"])]
+                    if self.include_wide else [])
             self.state.update(series=sorted({s["ticker"] for s in rows+more}), listed=now, next=0,
                               non_sports_series=sorted(s["ticker"] for s in rows if regular_non_sports(s)))
             return
         series = self.state["series"][self.state["next"] % len(self.state["series"])]
         self.state["next"] += 1
+        if not self.include_wide and extra(series):
+            return
         today = datetime.fromtimestamp(now, timezone.utc).date()
         markets = self.api.get("/markets", status="open", series_ticker=series, limit=1000).get("markets", [])
         is_earnings = series.startswith("KXEARNINGSMENTION")
@@ -241,7 +244,8 @@ class Mentions:
             if m["ticker"] in self.done or m["ticker"] in self.state["queue"]:
                 continue
             if extra(m["ticker"]):
-                self.state["queue"][m["ticker"]] = dict(event=m["event_ticker"], day=str(day or ""), looks=0, look_at=0)
+                if self.include_wide:
+                    self.state["queue"][m["ticker"]] = dict(event=m["event_ticker"], day=str(day or ""), looks=0, look_at=0)
             elif day is not None and today <= day <= today+timedelta(days=1):
                 item = dict(event=m["event_ticker"], day=str(day), looks=0, look_at=0)
                 if m.get("close_time"):
@@ -546,6 +550,7 @@ def main():
     parser.add_argument("--contracts", type=int, default=3, help="contracts per real order")
     parser.add_argument("--max-exposure", type=float, default=25, help="dollars in unsettled real orders")
     parser.add_argument("--max-loss", type=float, default=15, help="settled real loss in dollars that stops new orders")
+    parser.add_argument("--no-wide", action="store_true", help="skip polling/quoting Netflix & reality TV (wide_no/wide_mirror) series")
     args = parser.parse_args()
     if args.command == "report":
         report(args.dir)
@@ -560,7 +565,7 @@ def run(args):
         broker = Broker(args.contracts, args.max_exposure, args.max_loss, args.live_rules)
         print(f"LIVE ({', '.join(broker.rules)}): real NO bids on the production account, balance ${broker.balance():.2f}; {args.contracts} contracts an order, "
               f"at most ${args.max_exposure:.0f} unsettled, stop after ${args.max_loss:.0f} lost", flush=True)
-    book, stop = Mentions(Api(per_second=1/args.every), args.dir, broker), time.time()+args.hours*3600
+    book, stop = Mentions(Api(per_second=1/args.every), args.dir, broker, include_wide=not args.no_wide), time.time()+args.hours*3600
     while time.time() < stop:
         try:
             book.step()

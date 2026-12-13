@@ -343,3 +343,29 @@ def test_conflicting_aggressor_cannot_support_a_lot():
     for disagree in ({"taker_side": "no"}, {"taker_book_side": "ask"}):
         with pytest.raises(ValueError, match="conflicting aggressor"):
             supported_lot([print_ | disagree], "no", 20, T0, T0+4)
+
+
+def test_no_wide_skips_entertainment_discovery_and_wide_series(tmp_path):
+    calls = []
+
+    class RecordingApi(FakeApi):
+        def get(self, path, **params):
+            calls.append((path, params))
+            if path == "/series" and params.get("category") == "Entertainment":
+                return {"series": [{"ticker": "KXNETFLIXRANKTV"}]}
+            return super().get(path, **params)
+
+    api = RecordingApi()
+    sim = Mentions(api, tmp_path, include_wide=False)
+    sim.sweep(T0)
+    assert not any(p == "/series" and pr.get("category") == "Entertainment" for p, pr in calls)
+    assert "KXNETFLIXRANKTV" not in sim.state["series"]
+
+    # Even if a legacy wide series was already stored in state, sweep skips polling it when include_wide=False.
+    sim.state["series"] = ["KXNETFLIXRANKTV", "KXEARNINGSMENTIONKR"]
+    sim.state["next"] = 0
+    calls.clear()
+    sim.sweep(T0 + 10)
+    assert calls == []
+    sim.sweep(T0 + 20)
+    assert any(p == "/markets" and pr.get("series_ticker") == "KXEARNINGSMENTIONKR" for p, pr in calls)

@@ -1,0 +1,1864 @@
+{
+  "01b54c3ef47a79621f4a4e6f8d57ea619a72e326e92a0bff42aeae3805083c0b": {
+    "file_time_utc": "2026-12-09T18:56:29.178296+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796176517,
+      "min_ts": 1796176499,
+      "ticker": "KXNBAGAME-26DEC01INDCLE-IND"
+    },
+    "path": "/markets/trades",
+    "sha256": "010a9584340a99e156424115338d99f8ba8054f526c18f8e9b92558ef57681b8",
+    "source": "public"
+  },
+  "0386cfd2d8bbe36661df66faaf5f19469d39c94de722fdbbc6423061bb51bb08": {
+    "file_time_utc": "2026-12-09T18:56:32.834825+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26DEC02BKNOKC"
+    },
+    "path": "/milestones",
+    "sha256": "c7f68c417579b0823d9e007fa64f347b06c305d302345cd739ed9de797272bf6",
+    "source": "public"
+  },
+  "04f15af18122345e12af46bc607ae88856d5f16190767349e9bf63f5a41b5e3f": {
+    "file_time_utc": "2026-12-09T18:56:35.494050+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26DEC04SASDAL"
+    },
+    "path": "/milestones",
+    "sha256": "98dba2fb0b7902bb15aa863e03ee50cc9559d22a34a42c3063bfe67b4d8e40f8",
+    "source": "public"
+  },
+  "053aa00c863528e2bc089eeb95d05f099efe7bfb5ed3ccfbb85bab806d8fd784": {
+    "file_time_utc": "2026-12-09T18:56:19.321206+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV25CLENYK"
+    },
+    "path": "/milestones",
+    "sha256": "4d6b521016839abf4f1e6ddeb6f52705e5f3a82f40f579da4f1af0a122d0e19d",
+    "source": "public"
+  },
+  "061241ef1ed25b29bb4fb79cd2c19780bf2a4dc3b81e1b10a43197dcc29f31f8": {
+    "file_time_utc": "2026-12-09T18:56:18.756245+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV23OKCIND"
+    },
+    "path": "/milestones",
+    "sha256": "8ff2c0ee1460270f5931230f17826442de2ba23aca3b820c25f64706b682be89",
+    "source": "public"
+  },
+  "062c83cca0463e434a454e79f74c7ba328387ace7164ce696a60d359e5dae422": {
+    "file_time_utc": "2026-12-09T18:54:15.410189+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV21PORNYK",
+    "sha256": "8a11ed8a2982ebe9106631c0750dc827bbdb74c6c43370745ae645a3930286e4",
+    "source": "public"
+  },
+  "0745c2037871ff4c78d39355a847882db90e59e3ecbc9f39e9a027893f9fec98": {
+    "file_time_utc": "2026-12-09T18:56:17.914640+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795386434,
+      "min_ts": 1795386416,
+      "ticker": "KXNBAGAME-26NOV22DETATL-DET"
+    },
+    "path": "/markets/trades",
+    "sha256": "7bc16e74a4dc4c71b3b49ed22267c8ca0138b526d542bd7a19894b5e7dfe7276",
+    "source": "public"
+  },
+  "08fd663d7e2cbc512667c795dee083e5e0ff06267a76e4bc67b194dcb66e5f21": {
+    "file_time_utc": "2026-12-09T18:56:19.417629+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV23UTALAL",
+    "sha256": "3daf6b16db96bab9e152f312adac7005e1b7ed94f870e9c2aa8ae7b8437cabfd",
+    "source": "public"
+  },
+  "0fc8d8efbd178f4f7cd87dac9eaf710d6359be8057206276fa354c29e63da094": {
+    "file_time_utc": "2026-12-09T18:56:19.225318+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV25CHICHA"
+    },
+    "path": "/milestones",
+    "sha256": "7866d602bf427c289c441e8e162853eee992a6ca5d369b2145ed98d66a2a63e3",
+    "source": "public"
+  },
+  "10f6827af391cf8c451c6063740f8c2fe4a2a81965d969d082ed25471cc4c170": {
+    "file_time_utc": "2026-12-09T18:56:32.273912+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26DEC02NYKMIL",
+    "sha256": "ae6ccbcb950b8d1b179dc255130210a0ad76bbb56276eec08531b76ef6ffaa24",
+    "source": "public"
+  },
+  "11931edebd05bce4748956085cbd8de73ccd95647b7725e02521516ee43aa0ac": {
+    "file_time_utc": "2026-12-09T18:54:14.407323+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV21MILPHI",
+    "sha256": "4a665b9f9fa58c665dc923c72c19ecf48aa57cc7805ff8b7d950e9ece5c74422",
+    "source": "public"
+  },
+  "1278178b83dc97668ecdc614a2d44dbd873dfe6ee1ff242cb7f5adfb67b12bfc": {
+    "file_time_utc": "2026-12-09T18:56:24.906265+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV29MIACLE"
+    },
+    "path": "/milestones",
+    "sha256": "4959920520d1aa4588a2fd4dd1ca838ad8b8b1e88bc088de39ae8b444afb6479",
+    "source": "public"
+  },
+  "1353d863af1178f6bc78dadeb4faf0163b29ce5c1d5e3d3c27615060242fc6af": {
+    "file_time_utc": "2026-12-09T18:56:25.683543+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795921071,
+      "min_ts": 1795921053,
+      "ticker": "KXNBAGAME-26NOV28INDCHI-IND"
+    },
+    "path": "/markets/trades",
+    "sha256": "3442ac9e25002d3555170b15b0f980afec18c308170981ed0714bb7fafc24c15",
+    "source": "public"
+  },
+  "14048486a4f893e2eae671cca451a6518fbed4139d358d2dc6bc9b7e58850855": {
+    "file_time_utc": "2026-12-09T18:54:25.427574+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV27LALSAS",
+    "sha256": "73c690786eeceb4995176418a7ea271cc7501e81c4f2028b9d0b0a6038caca7d",
+    "source": "public"
+  },
+  "150275d33631aadac33fb5ab1c66018b2f00fd7f0e5564400e6b7ea6dd12d863": {
+    "file_time_utc": "2026-12-09T18:56:17.339445+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV21LACDAL"
+    },
+    "path": "/milestones",
+    "sha256": "3a7e57c1cd6ec6e76c8f448a71ab18eeec4cf08e3d9e0e6208be02e641568d77",
+    "source": "public"
+  },
+  "1508ffb2f6db0d693989a8feda83f1203bfb77b91de25975128b249c3384a0a7": {
+    "file_time_utc": "2026-12-09T18:56:18.945312+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV23PHXNOP"
+    },
+    "path": "/milestones",
+    "sha256": "f7fc70218773088257b5c13d94c44043a5ca22115d7bbc512aad68a25a5f057d",
+    "source": "public"
+  },
+  "157e02cddabb1a28fd6b651d68e546d44de4bb42002a5bf430b7eab346d9d6c4": {
+    "file_time_utc": "2026-12-09T18:56:28.057943+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796091787,
+      "min_ts": 1796091769,
+      "ticker": "KXNBAGAME-26NOV30OKCBKN-OKC"
+    },
+    "path": "/markets/trades",
+    "sha256": "79cee871c511de7de426b26ee17b5aeaab6220e351ae466157756c43d9bbeafd",
+    "source": "public"
+  },
+  "16544305a52c13f8df4c249c3df62c431566ab13d4707cb7b58a277f0fea66d7": {
+    "file_time_utc": "2026-12-09T18:56:33.888083+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26DEC02MINLAC"
+    },
+    "path": "/milestones",
+    "sha256": "4ff2bae5d005c88487c341a9537fc93c462ac6f246f8c85dc6ef40ae96f788aa",
+    "source": "public"
+  },
+  "1835e5c2a091819143afd6a8538e30f5575918548375429ccf8835a05e3d4ac0": {
+    "file_time_utc": "2026-12-09T18:54:33.234577+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV29PHXUTA",
+    "sha256": "426a47e7af6170c4b1cf294082a8ebd53e79d93205d3d2ef37c89d600fe28e4a",
+    "source": "public"
+  },
+  "18f25bead59ee49541148dc9da3c4b6f95ab0828dcb56e391aa9ecaeafb200c3": {
+    "file_time_utc": "2026-12-09T18:56:37.799492+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796697231,
+      "min_ts": 1796697213,
+      "ticker": "KXNBAGAME-26DEC07CHATOR-TOR"
+    },
+    "path": "/markets/trades",
+    "sha256": "9598441d8b937339dd869ed55d9900acf4c2a901d7e2150cfe9305f225f67f1f",
+    "source": "public"
+  },
+  "1df93a1599126032a5242974c2a82f5d96d556da6fe82846d57ed0419e461a99": {
+    "file_time_utc": "2026-12-09T18:56:18.472974+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV22DALUTA",
+    "sha256": "0ae95caf6c6f225fd12a93da62efe04f4dc12f903c55e93507e53c7fb4545fa1",
+    "source": "public"
+  },
+  "1e8d800d43947f41a477a07cc3c9052b20a65dc9c8ca6a142c7d4bc824be27bd": {
+    "file_time_utc": "2026-12-09T18:56:18.381791+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795399192,
+      "min_ts": 1795399174,
+      "ticker": "KXNBAGAME-26NOV22DENCHI-DEN"
+    },
+    "path": "/markets/trades",
+    "sha256": "a17357938886d4a0996ba9a5eaa948da02b6b2c4674b69ad4a3829cd09381115",
+    "source": "public"
+  },
+  "209b4cb4ab3ae6a76cb8ec1de928652386661cfd7fc8ddf2818b8081b83cfb42": {
+    "file_time_utc": "2026-12-09T18:56:37.606276+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26DEC07CHATOR"
+    },
+    "path": "/milestones",
+    "sha256": "9f62a853a3e4129a8e4ad5481a0a74269ce3c67b7c21999198e82bf85219a074",
+    "source": "public"
+  },
+  "215a30b784fbc0d35291c7cab4d3d425b429be8d2447ac207421a024f2a34588": {
+    "file_time_utc": "2026-12-09T18:54:34.281295+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV29DENTOR",
+    "sha256": "791ad1cc7b713648095b1c9ceb1af3eb034ab1e957278275745c40c5bcaa7f0b",
+    "source": "public"
+  },
+  "2168447920e23ec81135e543ea35bd356b884c6882730dbb91ebdc998a5e0740": {
+    "file_time_utc": "2026-12-09T18:56:28.158433+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV30NOPSAC"
+    },
+    "path": "/milestones",
+    "sha256": "d046443db3e7e642df137d2c08f847e6de1a1588c8e27976ea5a4486b8091160",
+    "source": "public"
+  },
+  "2321a3b0040ea5a5b12e0056c76578701aa9a4f24f34cf97fc35317957a32247": {
+    "file_time_utc": "2026-12-09T18:54:38.716529+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26DEC01TORHOU",
+    "sha256": "b60fd6a1a80d8a7dbd518bfc759130ddc1722d70c8600e8b8d4d78aa247a3835",
+    "source": "public"
+  },
+  "26f0ba1910b2d0fb37cd244daf329c13465c20a29451d826866b96c0cce5d892": {
+    "file_time_utc": "2026-12-09T18:56:18.674103+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795487256,
+      "min_ts": 1795487238,
+      "ticker": "KXNBAGAME-26NOV23MILTOR-MIL"
+    },
+    "path": "/markets/trades",
+    "sha256": "2bf84a656545ad8c403991329b03a0082665cd78bf2ab967834f17bba7dc69b8",
+    "source": "public"
+  },
+  "27931162d0f7c92021a706a40b3332bca1cd1f2c0ffd29786b36900e6cfe4fa0": {
+    "file_time_utc": "2026-12-09T18:56:34.371337+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796266634,
+      "min_ts": 1796266616,
+      "ticker": "KXNBAGAME-26DEC02BKNOKC-OKC"
+    },
+    "path": "/markets/trades",
+    "sha256": "aee4176d84089a51659ef6dd6bd08a0021fdf28cf3c4e7217a5055ebebe077fa",
+    "source": "public"
+  },
+  "285f8d50cdb97d7425efa36662395af9aeb39a95e3de340c83fefe04892de33b": {
+    "file_time_utc": "2026-12-09T18:56:17.628012+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795315334,
+      "min_ts": 1795315316,
+      "ticker": "KXNBAGAME-26NOV21PORNYK-NYK"
+    },
+    "path": "/markets/trades",
+    "sha256": "d35ccd72cbd5fa03f1323fcfd3c811a24ac91995f1ec7afb33860c089cebda58",
+    "source": "public"
+  },
+  "28d1c74c31c294878dae4355f2b6a6cfe02c5ec86e0362c8f4ccdab897e0ad73": {
+    "file_time_utc": "2026-12-09T18:56:33.412781+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796266891,
+      "min_ts": 1796266873,
+      "ticker": "KXNBAGAME-26DEC02TORSAS-SAS"
+    },
+    "path": "/markets/trades",
+    "sha256": "339c61ab8baa903c84a52e9667e06770290d08200f3f4e3d30c09b935cbbe566",
+    "source": "public"
+  },
+  "2c7376f2a612f6345ffc35d374bf3bee630efcf06d5b1ee846149dc01c2333d1": {
+    "file_time_utc": "2026-12-09T18:56:26.057903+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV29PHXUTA"
+    },
+    "path": "/milestones",
+    "sha256": "5b824acc0da4e8d8200c1925dfe0e5892c3c47db99bce8496f0094bb90742ed4",
+    "source": "public"
+  },
+  "2d2409394f6e2c13475dc9a22c40973544310d5e7aa0118b094e23824f2f6b4e": {
+    "file_time_utc": "2026-12-09T18:56:30.190409+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26DEC01TORHOU"
+    },
+    "path": "/milestones",
+    "sha256": "0689e8fbb3d7025b8aa752d439e50192d3dffa6afba4a56fa6861b1af0329035",
+    "source": "public"
+  },
+  "2d3165da68aa9a1ab9c7b77a70e756b35346cbfd7a960547afdb532549494c6b": {
+    "file_time_utc": "2026-12-09T18:56:35.684363+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26DEC04SASDAL",
+    "sha256": "8158f3880f0a1579e3df077f7195cdb2fa5e4301214e612a75f855b46608f70b",
+    "source": "public"
+  },
+  "2df7ada0fc576241d5be3b58004442d631304072c3e84a305008f36ba485560c": {
+    "file_time_utc": "2026-12-09T18:56:19.671899+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV25CHICHA",
+    "sha256": "0198a1f977e25927a416a15963ecd5a797a8f9f44e7e2926cc985e4d26ecad2e",
+    "source": "public"
+  },
+  "30a7a4568fe0ef984b40b3d1aea731e9db7ccd2fffef3c73a4591d3585deb4cb": {
+    "file_time_utc": "2026-12-09T18:56:35.778577+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26DEC06WASNYK"
+    },
+    "path": "/milestones",
+    "sha256": "18912d94b2d3518bdd5fbdfb42bd7eeb2153dfb247e9f18d089382942c840e47",
+    "source": "public"
+  },
+  "30b4261b4f0cdd7754ab17f7cbd1ffabf7f0ba3102b610d83f0ea7be3e954bb1": {
+    "file_time_utc": "2026-12-09T18:56:20.270167+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV25PHXHOU"
+    },
+    "path": "/milestones",
+    "sha256": "3993bc90ece817d36bb237c2f79337ac803e3621a30d66322f92037ad91f4e81",
+    "source": "public"
+  },
+  "339f3ec86983ebc75404f248457b5561ebf256f2d4e9ddbf776ee3def90d7310": {
+    "file_time_utc": "2026-12-09T18:54:34.595966+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV29ORLDET",
+    "sha256": "f7b595c6eb2092fef3274c766b510710858b5fbca48b6c3814615a03f9a61679",
+    "source": "public"
+  },
+  "33a82aad0a5e49c3495e5deb1a195f96ff6d331317e9aa2fe3668cf7f9301c43": {
+    "file_time_utc": "2026-12-09T18:56:37.323536+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26DEC06LACMIN"
+    },
+    "path": "/milestones",
+    "sha256": "b9f733de3eb2e5f3ed4042395c0226fdce34379558331c9d289ad54a754b7f3c",
+    "source": "public"
+  },
+  "341eff25318f53db0bfeb2b9f52c5c8d977ed52f0bfd1fb74272606eeb48c16b": {
+    "file_time_utc": "2026-12-09T18:56:30.955511+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26DEC01UTAGSW"
+    },
+    "path": "/milestones",
+    "sha256": "d613abfb3f4d3b3a16ab5fbaf7567af13009f72f93f9ab7466314732c5887ae4",
+    "source": "public"
+  },
+  "346405ae769d37cdb0b595cd5a6d95fc3a1eafc05b9c7e42357f33aaf5a94113": {
+    "file_time_utc": "2026-12-09T18:56:31.514539+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26DEC02MEMDET"
+    },
+    "path": "/milestones",
+    "sha256": "f54eaa64d58e9f02022a2486117a0d6bc916c3e806137833b2e98c890de0bad9",
+    "source": "public"
+  },
+  "375988a5c86e849725deebfe16202d12987b8409aca43c1c196bef04a7ec36fa": {
+    "file_time_utc": "2026-12-09T18:56:38.726757+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796608579,
+      "min_ts": 1796608561,
+      "ticker": "KXNBAGAME-26DEC06LACMIN-MIN"
+    },
+    "path": "/markets/trades",
+    "sha256": "ac8cc7f141a7e927b90fdec524927ebe464dbc6467aaf231d2d9b2c091311227",
+    "source": "public"
+  },
+  "3873279d1bd6365e1be946a5eb1ef08f1cb0db74b409dbe78c4f50cbe796d23f": {
+    "file_time_utc": "2026-12-09T18:56:33.297055+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26DEC02TORSAS"
+    },
+    "path": "/milestones",
+    "sha256": "6704c7982a80bbb0a39d1d1c999b87885d0111296fe3ea82c727f55b77f5f9a0",
+    "source": "public"
+  },
+  "3dffe6ad3ce9772715d7bce2a6120d1beb1bc3184635e693b4eeec17e99a88c6": {
+    "file_time_utc": "2026-12-09T18:54:38.473673+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26DEC01ATLMIA",
+    "sha256": "9721f900a97c1a620691a7c7c00c6113547837f76670183fddf9ddb29f4d81eb",
+    "source": "public"
+  },
+  "3f5e8f472a2b8ed66afa867433932bf78fe65c60b1d8507d273fb3de09ba06e9": {
+    "file_time_utc": "2026-12-09T18:56:29.630010+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796101181,
+      "min_ts": 1796101163,
+      "ticker": "KXNBAGAME-26NOV30NOPSAC-NOP"
+    },
+    "path": "/markets/trades",
+    "sha256": "6acd3ed2698d873c46bed516fbdc5650035bb53e4e00f98ae9e2c2afe0df6500",
+    "source": "public"
+  },
+  "3fb6fa9cba3e8a4062f6ab541c6baf54c1be07d29afdcace0861e8373ec86ccd": {
+    "file_time_utc": "2026-12-09T18:54:20.272635+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV22DENCHI",
+    "sha256": "e1e25f4c4351f10b5f11eaa89e2bc2d289359a2c0fc95fedef2c58c6cebcb51c",
+    "source": "public"
+  },
+  "4161ce00c36664c42e51cd8d8a016387537eb3a4902cb2fe37f4e3efd4201c57": {
+    "file_time_utc": "2026-12-09T18:54:40.118612+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26DEC02MINLAC",
+    "sha256": "a7ba674173ef9a441867ab4d7ce6c22e031b7c44ce3bc93e8237dbc74900f567",
+    "source": "public"
+  },
+  "436d84ffe8671cd12b15d248b8d39d79ffa7f029c4380af9ee8d0541b46d068a": {
+    "file_time_utc": "2026-12-09T18:56:19.891095+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV25MINOKC"
+    },
+    "path": "/milestones",
+    "sha256": "ec76e7517441622eea8999e148d4cc015e2f09b37c991b6302816914ad70e7cb",
+    "source": "public"
+  },
+  "4942f116f95454b750ff4776f34aed3b31bc9db4952e3ee5e86a3903c8bb846c": {
+    "file_time_utc": "2026-12-09T18:56:32.552531+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26DEC02LALNOP",
+    "sha256": "0dc11b0f6ee9124cfe12a6776f8488ce6c9c4726cd507a3a0d9dcd36fd825153",
+    "source": "public"
+  },
+  "4a8ed24f93f919fd710a15b198f867b519468c694473a10d962b45072e01c883": {
+    "file_time_utc": "2026-12-09T18:56:18.075685+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV22DENCHI"
+    },
+    "path": "/milestones",
+    "sha256": "5c947d548429f878d5419752e105652dfa01b3031ca67a00adf8cb93eccbecd5",
+    "source": "public"
+  },
+  "4ccbece111ff30999b3cfb65d5295eed9abf77ae5b1bca1d95bbafaaaea75107": {
+    "file_time_utc": "2026-12-09T18:56:30.379252+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26DEC01LACPHX"
+    },
+    "path": "/milestones",
+    "sha256": "512f16219103c470789195534ceeaa1eb76eb74d5c8f081087d508994eee4ad2",
+    "source": "public"
+  },
+  "4e13f9d9f36c02dc8d60f7e88896bd3205e4bc5b7695f0c3de3e14afc2e2e663": {
+    "file_time_utc": "2026-12-09T18:56:24.198410+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795916095,
+      "min_ts": 1795916077,
+      "ticker": "KXNBAGAME-26NOV28BKNCHA-BKN"
+    },
+    "path": "/markets/trades",
+    "sha256": "8ddafa14be3c63f1101636853e3486e2f1532a43bfaf0d280ad61d063082aaa8",
+    "source": "public"
+  },
+  "4f18feccc0dab7971d8fe3636f34addb063f9be88c79e7e155e15fd7948dd6f8": {
+    "file_time_utc": "2026-12-09T18:56:24.427285+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV28OKCMIL"
+    },
+    "path": "/milestones",
+    "sha256": "f41dbc880399930d2ee9306fcd17691486c9701e57e20831bee5abe15445a108",
+    "source": "public"
+  },
+  "4f4f0a4222b124e8c81ff837f760551adb39dd0ce733328b61bacd189d190222": {
+    "file_time_utc": "2026-12-09T18:56:21.418550+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795834084,
+      "min_ts": 1795834066,
+      "ticker": "KXNBAGAME-26NOV27ATLBOS-ATL"
+    },
+    "path": "/markets/trades",
+    "sha256": "4798248b14bc5fa6d4516ea76c8ccf5d7654da716c8f66c6a7ede474e32a7637",
+    "source": "public"
+  },
+  "4fe53439a7226fb27e46b3592bbbe451e529791cd15d5e39716e2dc70d23d8cc": {
+    "file_time_utc": "2026-12-09T18:56:24.005366+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795669365,
+      "min_ts": 1795669347,
+      "ticker": "KXNBAGAME-26NOV25SASPOR-SAS"
+    },
+    "path": "/markets/trades",
+    "sha256": "03bc5420f320cf4ac115c8c0df7f00091f70ae76d45b5c2b6b3f31cb262bf117",
+    "source": "public"
+  },
+  "50cc462ff4f75e8f78b73689159ecc7894d076e8299e4c5e47f46a51a1808065": {
+    "file_time_utc": "2026-12-09T18:56:37.040125+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26DEC06LALOKC"
+    },
+    "path": "/milestones",
+    "sha256": "e38cfb53de9db7d2ad5671194b72d92bed0b168f73bc5ac61c65871b7ad30b7c",
+    "source": "public"
+  },
+  "522ed6833ea9e8e483fe66bf1a1918d6b749d505e7a4812f3dd6fda18a57a26d": {
+    "file_time_utc": "2026-12-09T18:56:29.106917+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26DEC01INDCLE",
+    "sha256": "160856e3de559aadb460fe9ec68da8695f289941fbe5430db98a9f9186308ce5",
+    "source": "public"
+  },
+  "555e0eeff322ffc27424b016e8c3e7828e78962d9aa3f09e9ea635494bad84d4": {
+    "file_time_utc": "2026-12-09T18:56:23.191256+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV27NOPLAC"
+    },
+    "path": "/milestones",
+    "sha256": "9a2d6e9c37c16ae1a385460c4cda079d8e974ff551e7af0a19e4c18250e569db",
+    "source": "public"
+  },
+  "55af910c290f2bb3ec74357337af461efcd754ef9917d91e2498c9d66da2ba10": {
+    "file_time_utc": "2026-12-09T18:56:28.898879+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796176441,
+      "min_ts": 1796176423,
+      "ticker": "KXNBAGAME-26DEC01MEMPHI-MEM"
+    },
+    "path": "/markets/trades",
+    "sha256": "10d5c2f2d6d9374f47245290332ef587a0208d6f4cb03f4d62d40e1d57e03d05",
+    "source": "public"
+  },
+  "57f9ef2bee9e8e7f62cca03999bca2c7e7c631fccb7aaa0604743aab8c3bbeaa": {
+    "file_time_utc": "2026-12-09T18:56:31.727168+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26DEC02MEMDET",
+    "sha256": "58d7dbd6896545073e9f67068e8078855f58ea1b43fdcc3349a3ad404823a350",
+    "source": "public"
+  },
+  "58b1c6084a7aa32fc4ec59fbe60a995b16f253667522b5993408c756cd1c3e42": {
+    "file_time_utc": "2026-12-09T18:56:26.151153+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV29DENTOR"
+    },
+    "path": "/milestones",
+    "sha256": "168fab806075332f54129e09f959c540bf21a6d992ddd4d477e8ed31c1bd35a5",
+    "source": "public"
+  },
+  "58ce8328fc996aea7fb5154faaefc2f3fb2208d6e6445ac7ff48ab2ee7530f38": {
+    "file_time_utc": "2026-12-09T18:56:21.593150+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV27MEMMIN",
+    "sha256": "58ae8bc583d1b9cd887d1c370f85c807829ef57c7561d22bbe0e220714f6e485",
+    "source": "public"
+  },
+  "5af729160581ec8ae4874f333f893826bde91d3455c346a2e3c5e256419b54a4": {
+    "file_time_utc": "2026-12-09T18:56:18.628829+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795404137,
+      "min_ts": 1795404119,
+      "ticker": "KXNBAGAME-26NOV22BOSGSW-BOS"
+    },
+    "path": "/markets/trades",
+    "sha256": "dc79c6898978e329ae29b97c931f517ece002ae1793e12ceb74868525c782ff4",
+    "source": "public"
+  },
+  "5b6e9423ba85f99e3137d4e5f3e53e2b5afb195eb63c407c31083f9834d4b119": {
+    "file_time_utc": "2026-12-09T18:56:32.457948+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26DEC02LALNOP"
+    },
+    "path": "/milestones",
+    "sha256": "9e6fb08feebe306ffaadbf985ef43ed97510db31fc3160e33eb6192815bbd217",
+    "source": "public"
+  },
+  "5be2df6602c4e1369d2cc413bbe77211f06f08f26e41a40df973b7517fd2eb41": {
+    "file_time_utc": "2026-12-09T18:56:26.866323+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV29NOPPOR"
+    },
+    "path": "/milestones",
+    "sha256": "f67bd4016700f4bd37090ea295608618d489206ddd56dff6227cfdf4eb276c3b",
+    "source": "public"
+  },
+  "5bf9080e5e808ea1e4204392497694e7d0e4a71587e21e4b00691250071730ea": {
+    "file_time_utc": "2026-12-09T18:56:27.399616+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795660150,
+      "min_ts": 1795660132,
+      "ticker": "KXNBAGAME-26NOV25CLENYK-CLE"
+    },
+    "path": "/markets/trades",
+    "sha256": "562fb236f620892fcc587acea5ce1e04a17459b65f7b379eaeb08520801a676d",
+    "source": "public"
+  },
+  "5bffcd90d41bc6fc44dc661a12e2efb297b14dbb7c3de859bd7f1f2fc43bde58": {
+    "file_time_utc": "2026-12-09T18:56:20.002870+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795657820,
+      "min_ts": 1795657802,
+      "ticker": "KXNBAGAME-26NOV25CHICHA-CHI"
+    },
+    "path": "/markets/trades",
+    "sha256": "3d93e99aa2326ab9bd8ebf1465d6bbaf272da2996528c1c14b80cc3b011cb3bc",
+    "source": "public"
+  },
+  "5d3480e99f86494370d2058847d73a94be3a0ac252ddd3c5fcb62bdaeb241ae4": {
+    "file_time_utc": "2026-12-09T18:56:33.990890+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796275480,
+      "min_ts": 1796275462,
+      "ticker": "KXNBAGAME-26DEC02MINLAC-LAC"
+    },
+    "path": "/markets/trades",
+    "sha256": "1b2fd15f3262418e0e8ff89d06eb9a6539cbd9f5aecc3eb5abeaca4d55bb3a37",
+    "source": "public"
+  },
+  "5e4340801a8b891613e0dc3754800f1dc985f73110f75e1253a5ebe1e3139e45": {
+    "file_time_utc": "2026-12-09T18:56:34.402015+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26DEC03UTAPOR"
+    },
+    "path": "/milestones",
+    "sha256": "44ffaec29e2c4d9a9221dec21eadbb8c742a0e3c26ade6c2ce3ff5fe17fec69d",
+    "source": "public"
+  },
+  "61eb213830ddd62b86f9c4650f6575907293caff0b99d0d61f36721dff52a49d": {
+    "file_time_utc": "2026-12-09T18:54:30.169536+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV28INDCHI",
+    "sha256": "79bb8382aa8f2eb09dfad03bcc48effa72a00a32542fb49189586f8d525f3df4",
+    "source": "public"
+  },
+  "63318819e8fc13fcd44ae7d3635486e521e04b58b4a8b9d6ca1829f4a7c8e65c": {
+    "file_time_utc": "2026-12-09T18:56:17.433881+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV21BOSSAC"
+    },
+    "path": "/milestones",
+    "sha256": "2013b4fa78ffa7b06875561e1b2a11706b48ac6d8cdb8dfb507beec8eeb4eb99",
+    "source": "public"
+  },
+  "63951ac0a6fcc92e109a14d61485c172fb22f0e7787e1d495560cbeea4f4904f": {
+    "file_time_utc": "2026-12-09T18:56:24.089135+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV28BKNCHA"
+    },
+    "path": "/milestones",
+    "sha256": "fdf8150e01a579d72669222e32388acf3d2cd2eff9cbb3033d0fd2dabe213c82",
+    "source": "public"
+  },
+  "6551b0ed675659a03e6674883a5aabb68af4885ec46a0e9c6fb4295fa2b43ccf": {
+    "file_time_utc": "2026-12-09T18:56:31.323648+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26DEC01MINPOR",
+    "sha256": "3bb2de70aaaad512fb22a043d8cd469f0a3d2cfdfa3af5dabb1168271ae620d2",
+    "source": "public"
+  },
+  "67c5a71a5389b7fd9a16c33f4ee5a1cac809db2f11124418be47f8205f607062": {
+    "file_time_utc": "2026-12-09T18:56:28.987406+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26DEC01INDCLE"
+    },
+    "path": "/milestones",
+    "sha256": "a1e32c705139c3656d9a072e27d4afc1a2ba2b53e03506d2f638c1983bf9debe",
+    "source": "public"
+  },
+  "69c91d566a7ecca3712581f3dd7743798f78adf36fc522f7f4ed6162293296dd": {
+    "file_time_utc": "2026-12-09T18:56:21.500352+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV27MEMMIN"
+    },
+    "path": "/milestones",
+    "sha256": "21d626d9d780b7cf5aa2ba7dff8d5afc04a7fa81a44b75a2f320ebed08cd5f58",
+    "source": "public"
+  },
+  "6af06de5eabd0ef3f1f3053c3768b5f0f01f0131c31ab7f04dbb4031be0c24f6": {
+    "file_time_utc": "2026-12-09T18:56:18.283181+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV23MILTOR"
+    },
+    "path": "/milestones",
+    "sha256": "103c1b40d53b6008c8d578c489b4dff3d3cd0b2c869ed612c7f85242c83a2cbd",
+    "source": "public"
+  },
+  "6e228f86cbf5128c1049d14c1044e18327d3140ccb5ac55d698779bc6addeba7": {
+    "file_time_utc": "2026-12-09T18:54:23.366226+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV27ATLBOS",
+    "sha256": "93c64a781bd004476c208b95c9098b8dbf529a3fbedc956d046dccbde2251369",
+    "source": "public"
+  },
+  "6e3b065a2bafac777a4779482d1130e9601564769744f822cb433b32c922b20d": {
+    "file_time_utc": "2026-12-09T18:56:18.144266+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV22DALUTA"
+    },
+    "path": "/milestones",
+    "sha256": "ac260bda65ef6d64e493b957d1a4ce2fe894190645697875f8ca28df3615a993",
+    "source": "public"
+  },
+  "7071c8be06780f9fb66f7e24aa40d883120ae14a57ac5a56d16ddb1f84b70841": {
+    "file_time_utc": "2026-12-09T18:56:30.865395+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796180495,
+      "min_ts": 1796180477,
+      "ticker": "KXNBAGAME-26DEC01NYKCHI-NYK"
+    },
+    "path": "/markets/trades",
+    "sha256": "d731659509cb6b0dbbda345ed7bb48d704302a926e4c5fb8b892049219aadf02",
+    "source": "public"
+  },
+  "71364d104f774fb344c60992fa7ccbd7ac7c37c50320f5e38b1e895b71d3ef67": {
+    "file_time_utc": "2026-12-09T18:56:29.273304+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26DEC01ATLMIA"
+    },
+    "path": "/milestones",
+    "sha256": "30c316a93d7e50e7dd4f75b39a1392e784c8143c5b0f7e209f8ca94662a028bd",
+    "source": "public"
+  },
+  "7346c966774a071c7fdd69aa3459949346b8516954779f6506d596558aff3494": {
+    "file_time_utc": "2026-12-09T18:56:27.875455+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV30OKCBKN",
+    "sha256": "616a9779eaa660ef826a5472567c88e697806f24a16e0c916e9891cf10432968",
+    "source": "public"
+  },
+  "74aeee48f7a334258f8c14931aec1789280623df8a318b8f1438f83b835e27ed": {
+    "file_time_utc": "2026-12-09T18:56:29.748492+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26DEC01NYKCHI",
+    "sha256": "6dbd877a6363464d718d5566c139c7edcfd04df2f07c59a314acdaaa360a11ea",
+    "source": "public"
+  },
+  "74e1f0b994490cfee09b4c027f236c8dd6c310fb29c4b4b954725a495b7e8993": {
+    "file_time_utc": "2026-12-09T18:56:20.554023+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV25SASPOR"
+    },
+    "path": "/milestones",
+    "sha256": "df13e0131a569d38d151677c18520a008b7e6281db2f1a8adc4df2110ea4be9b",
+    "source": "public"
+  },
+  "770bb67534444a308fe49db435682e895f3127c0268a8279e4f96b5e9e063a57": {
+    "file_time_utc": "2026-12-09T18:56:35.197941+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796351155,
+      "min_ts": 1796351137,
+      "ticker": "KXNBAGAME-26DEC03WASMIA-WAS"
+    },
+    "path": "/markets/trades",
+    "sha256": "1830755974581e0c1d8adf8fdc5319849f24d993d3bb48034de934c17094d3ae",
+    "source": "public"
+  },
+  "78ca55a43ce0160ab6a50fb62aaecab4eb1e75c4acdcad97c0ff758b382f633a": {
+    "file_time_utc": "2026-12-09T18:56:33.319444+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26DEC02TORSAS",
+    "sha256": "59592dd8444d206f937403090022c72912e5d54f2a3b56a9587950b7ae851f78",
+    "source": "public"
+  },
+  "79e7ea8ab41716b32793e6f2b9b8203f083b61334e4373c9b80fbfa499d6daf6": {
+    "file_time_utc": "2026-12-09T18:56:18.185135+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV22BOSGSW"
+    },
+    "path": "/milestones",
+    "sha256": "da3d8e23dc57df9ebf352a3b0033620136d060fb529dcf6e0578d84bdefbe38a",
+    "source": "public"
+  },
+  "79fb9913fdf3a9d4d4aa5067ceb0a9a2088f17fe45d3b8d2b2ea0fc13ea349c8": {
+    "file_time_utc": "2026-12-09T18:56:33.598963+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26DEC02ORLDAL"
+    },
+    "path": "/milestones",
+    "sha256": "3ed0f9705201534ec4935fbb5e5d5707109c05f53d8e284312a438fd88b78fbc",
+    "source": "public"
+  },
+  "7a0a128ef26f10c3c76d61bea094c915c8d2976b52bc214abb52c01e5027a3d4": {
+    "file_time_utc": "2026-12-09T18:56:33.699339+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796267133,
+      "min_ts": 1796267115,
+      "ticker": "KXNBAGAME-26DEC02ORLDAL-ORL"
+    },
+    "path": "/markets/trades",
+    "sha256": "2efb7e105f8ed9065a0498ed44c1d4a4311573b9cdb83dee8aa6f448d5dd888b",
+    "source": "public"
+  },
+  "7b81280cf0471c42ab3166be06309b150d55535798ed27841e786937128a0c3e": {
+    "file_time_utc": "2026-12-09T18:56:19.143484+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV23OKCIND",
+    "sha256": "57e39460081b094c56cd7d968b1c2e5b3f179e91897bd25b4c7f9566d33c49ad",
+    "source": "public"
+  },
+  "7d2975a8a630ecd0822099b07f512c9c9010bebefee5a4f014b8dffa07fe2bd8": {
+    "file_time_utc": "2026-12-09T18:56:37.229800+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26DEC06LALOKC",
+    "sha256": "db0b63608945b3963a12228b3556f8d52c8396a54608752335e4df0ce72273fc",
+    "source": "public"
+  },
+  "7e71dc6fdf75bf97a0063ece1d0d11d652c403460338e10de3e2c9873ee8087e": {
+    "file_time_utc": "2026-12-09T18:54:21.775148+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV23MILTOR",
+    "sha256": "504b516ca4564cfc4b37ca6905606ca259829c4688a32dece92ad12de7dba4bc",
+    "source": "public"
+  },
+  "7f88b9fc2f0f8d8d90f55238a3bad227ac0b7fc828fe7cbb38f43133db50c526": {
+    "file_time_utc": "2026-12-09T18:56:21.029404+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795496485,
+      "min_ts": 1795496467,
+      "ticker": "KXNBAGAME-26NOV23UTALAL-LAL"
+    },
+    "path": "/markets/trades",
+    "sha256": "65647c07e617c2cef78acf7166f854bb19eb500952d132c4ffa8900a4496f288",
+    "source": "public"
+  },
+  "81173d4399a9b0843536487eed992256bd341afe7f5dac3c4d32c2db8daae7a4": {
+    "file_time_utc": "2026-12-09T18:56:35.376398+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26DEC04PHIATL"
+    },
+    "path": "/milestones",
+    "sha256": "1fab6eb398ad38ae51ce6fe0774274600099363c323a847fc961b322a022775d",
+    "source": "public"
+  },
+  "819e8f019ed948da8bdb405c72a307f819af1a066611871fa06a1c6a629020f4": {
+    "file_time_utc": "2026-12-09T18:56:17.818444+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795323784,
+      "min_ts": 1795323766,
+      "ticker": "KXNBAGAME-26NOV21BOSSAC-SAC"
+    },
+    "path": "/markets/trades",
+    "sha256": "a372f309fcef69ceecc1b207311ee3e00e316ae8bbc528790881946cc5becdc3",
+    "source": "public"
+  },
+  "82af7a8df42fb9727fb52140faf11014f470be93c476573f1cefc6bac626b885": {
+    "file_time_utc": "2026-12-09T18:54:17.875051+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV22DETATL",
+    "sha256": "3efc19d76750b54a573df930be764ad0d2eb8db5c67ee3cd1ce662e9a8e31aeb",
+    "source": "public"
+  },
+  "834b6cee68e9a4c60d266dd8b0bbfb307cd6c337ba6a2bcc9cb7d9c3982917ef": {
+    "file_time_utc": "2026-12-09T18:56:19.702028+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV25CLENYK",
+    "sha256": "5cfa489169cec81d1dbae365e4cc5e9889ae53f717455861eb15488690004dab",
+    "source": "public"
+  },
+  "85916fe42178e26c718ce41044b85336487e13d01ab61ab5d37d9b4e4cbf23df": {
+    "file_time_utc": "2026-12-09T18:56:24.573582+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795920677,
+      "min_ts": 1795920659,
+      "ticker": "KXNBAGAME-26NOV28OKCMIL-MIL"
+    },
+    "path": "/markets/trades",
+    "sha256": "036a02e5a47e6965809d77440be1f1c0f833fd160ccf0d2890698965679bf693",
+    "source": "public"
+  },
+  "87804aa3bd6cafe6a27d5dd6a7e71c4789915efa7ab0d80e2d23e1a256f329cb": {
+    "file_time_utc": "2026-12-09T18:56:28.271430+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV30NOPSAC",
+    "sha256": "9ac9b67803e5a3a0b38a176bf8dcb4f02625922856feaed20c5938cf0f03eb37",
+    "source": "public"
+  },
+  "882a1f2e3b53b80cfc665453da75cecf89ab8ea6aabc8d820f148923d04bc265": {
+    "file_time_utc": "2026-12-09T18:54:21.316107+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV22BOSGSW",
+    "sha256": "b08b2d2b76f7fe8079d8ead26af09a99dd0af8fa526759555afce5e385c632bc",
+    "source": "public"
+  },
+  "886e85927efd6b958da7867e24bdc26cd6b7db2dd95b369fbb7adb9dd9e454b6": {
+    "file_time_utc": "2026-12-09T18:56:35.593679+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796360247,
+      "min_ts": 1796360229,
+      "ticker": "KXNBAGAME-26DEC03UTAPOR-POR"
+    },
+    "path": "/markets/trades",
+    "sha256": "c95486c9c7f73b0351acfe8fb3664afe56b24d40daff36d057ba281f1fa30960",
+    "source": "public"
+  },
+  "88a878af077ae763d111dc9bde7ad079227c8f92e6cd6515c0de6e112f2645c4": {
+    "file_time_utc": "2026-12-09T18:56:21.763217+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795835914,
+      "min_ts": 1795835896,
+      "ticker": "KXNBAGAME-26NOV27MEMMIN-MEM"
+    },
+    "path": "/markets/trades",
+    "sha256": "7b23ba86ced24d724c7cb6e6988e5a74de749a34cd3fb9623c9194b9dd78c06c",
+    "source": "public"
+  },
+  "8a0d49af66140f115da499438c8d3094b20f338f16db45ec3c6d1883a65b7875": {
+    "file_time_utc": "2026-12-09T18:56:21.785482+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV27DALPHX"
+    },
+    "path": "/milestones",
+    "sha256": "7419c73661cb6c05919ed7410615f81076227e78d8ed10a42094f17e504d3efc",
+    "source": "public"
+  },
+  "8ab392fa2937264b56acdb070548c5e52422208d6e5c76c1eff7a5e639266183": {
+    "file_time_utc": "2026-12-09T18:56:31.046681+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26DEC01UTAGSW",
+    "sha256": "8fdeb70f777f347ddad83d5060f793389146967f1c602f90b69a227bd8a38c95",
+    "source": "public"
+  },
+  "8c65ea237dc015a8efb8b79dbdd7dca8e315a044d25aa378b7d856d9b81ae752": {
+    "file_time_utc": "2026-12-09T18:56:28.619407+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796008811,
+      "min_ts": 1796008793,
+      "ticker": "KXNBAGAME-26NOV29LACGSW-LAC"
+    },
+    "path": "/markets/trades",
+    "sha256": "2247a0a7be98e1938b753e4e410f365b574789dbfb85db1d05ad56fa5f02f88f",
+    "source": "public"
+  },
+  "913066ceee720e80b83028427dc644a57f2b4f52e05030392be2a28b25469666": {
+    "file_time_utc": "2026-12-09T18:54:22.252758+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV27MIANYK",
+    "sha256": "eef6090054ec48232a2476b8fbae608e3249d5cbfd84ab343af7190b41c77f87",
+    "source": "public"
+  },
+  "93beecf41741a11d1a5e46a299c1ddca9a0068afc465a5ae4ad7c0326cd1c390": {
+    "file_time_utc": "2026-12-09T18:56:17.570911+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV22DETATL"
+    },
+    "path": "/milestones",
+    "sha256": "82ec89318753f6342c69d4ac8cdb564c812bed14c8337ccbed84aac9a6d746c5",
+    "source": "public"
+  },
+  "98a8bff2c97677ad7d1de1952cf6d158b302e2e15cf606bea114b8f9d9801798": {
+    "file_time_utc": "2026-12-09T18:56:31.226766+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26DEC01MINPOR"
+    },
+    "path": "/milestones",
+    "sha256": "7f0632fb21dc37ce1f4ca265670f524e1596499857913f0da2aa2e34f0b11f47",
+    "source": "public"
+  },
+  "98f9c12d5d0fdaf84065e63dc9072ce36997c6bfc7ab4453ac6ce28c1506e562": {
+    "file_time_utc": "2026-12-09T18:54:26.419030+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV28BKNCHA",
+    "sha256": "30311ef415de971db7984347b1c4d58de0e7dcbb8196bad806253cacc7a2d6f7",
+    "source": "public"
+  },
+  "9a582122183e0fbf06111097ada3177969283d1a1bd3bb8f3c34f2ddbfb25cea": {
+    "file_time_utc": "2026-12-09T18:56:28.806223+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26DEC01MEMPHI",
+    "sha256": "d9816efe0f1383415d4d30fde76940f6055b573db58e2958410fc5a194e25869",
+    "source": "public"
+  },
+  "9b29075f0c5dd1b9e57b6814c803bd4406278b192df236af4e70fe4c5057ac9e": {
+    "file_time_utc": "2026-12-09T18:56:20.461890+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV25PHXHOU",
+    "sha256": "c12caab5c67c8bf54e214012a96d2884412dd3dcb8fa6366caab9e7071aa1990",
+    "source": "public"
+  },
+  "9de058c750801fa46cfabe6d2d6de6b146a13565795a32d66405e1ae6a63ade7": {
+    "file_time_utc": "2026-12-09T18:56:23.341054+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795839802,
+      "min_ts": 1795839784,
+      "ticker": "KXNBAGAME-26NOV27NOPLAC-NOP"
+    },
+    "path": "/markets/trades",
+    "sha256": "6c551adf43eb4e197e3e16ed4028d5c16499c7689201841e46255144250cdb0d",
+    "source": "public"
+  },
+  "a1bf39795b65dc564c6ab165cfbe325c25c7b8533b61957c4fc44924d8a32eec": {
+    "file_time_utc": "2026-12-09T18:56:26.794825+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795840105,
+      "min_ts": 1795840087,
+      "ticker": "KXNBAGAME-26NOV27LALSAS-SAS"
+    },
+    "path": "/markets/trades",
+    "sha256": "697e5fb1362ae4893e42ab24fd947c0441f666a549745569d1f362a56268ebf6",
+    "source": "public"
+  },
+  "a394cbbb18a360d449ac85d6f7aa1e519fe9c14c073a3943a2618257d9d68cca": {
+    "file_time_utc": "2026-12-09T18:56:37.490557+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796608201,
+      "min_ts": 1796608183,
+      "ticker": "KXNBAGAME-26DEC06LALOKC-OKC"
+    },
+    "path": "/markets/trades",
+    "sha256": "0b8f44f8ce03af7c3a93a72ce1c6b87cf74295bb1560f024666e8ccf8a9f6799",
+    "source": "public"
+  },
+  "a52f7d3c833d891c5ae98b15c9cb05ca279af8e8bdf80914be5d120b4515c5c6": {
+    "file_time_utc": "2026-12-09T18:56:37.559911+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26DEC06LACMIN",
+    "sha256": "eae18c081eb78dfaf11e2ac7898d4b7541fc510d7737f499e37a3b30b3d2c694",
+    "source": "public"
+  },
+  "a5331de0bbae324a044e40b80295f74c9b4d32c88dc70d23c77efb402b88bf14": {
+    "file_time_utc": "2026-12-09T18:56:35.400346+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26DEC04PHIATL",
+    "sha256": "ff0eb7731e389bb5fc1db66c21f04011838552d248aa635cea78ad43ced0cdda",
+    "source": "public"
+  },
+  "a5fe2d8cf34c0de450bdf51b8b78dc5db52e0e2a0f84a7a8f8bc85f58ade8187": {
+    "file_time_utc": "2026-12-09T18:56:22.912141+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795839575,
+      "min_ts": 1795839557,
+      "ticker": "KXNBAGAME-26NOV27DALPHX-PHX"
+    },
+    "path": "/markets/trades",
+    "sha256": "66c0aef6351cf6f28916f99c4667db93920f8c0a88a2b53c83c560f8b8be2a83",
+    "source": "public"
+  },
+  "a6af00d6b3561ef9e4abf49e0595a8fa132b5771d4261ff8f260805c41d19fdb": {
+    "file_time_utc": "2026-12-09T18:56:36.968007+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796446693,
+      "min_ts": 1796446675,
+      "ticker": "KXNBAGAME-26DEC04SASDAL-SAS"
+    },
+    "path": "/markets/trades",
+    "sha256": "652f0c46510df23ede92ecbfc0e4e3e4b0583d5219e5dd583efde9dcdba9b32e",
+    "source": "public"
+  },
+  "a8fd36b4f9e41553ffe5410822ffeeeb4a9c3f2e4eba6b975b12fa7a8e58d9c4": {
+    "file_time_utc": "2026-12-09T18:56:31.984157+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26DEC02CHABOS",
+    "sha256": "871c18559cfb6052e3b4961c051f6c8332e8f37c2670d22ae279abd69a0db0be",
+    "source": "public"
+  },
+  "a90121bf244be5f05e4c44216ea9b1851ad41026556b698a42fa316cea7fcb03": {
+    "file_time_utc": "2026-12-09T18:56:24.367690+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795832344,
+      "min_ts": 1795832326,
+      "ticker": "KXNBAGAME-26NOV27MIANYK-MIA"
+    },
+    "path": "/markets/trades",
+    "sha256": "20b7a5ded79ae5146db840ec57b9092fbe03f54a57a92a78fb3cf989d7488905",
+    "source": "public"
+  },
+  "a9c1a15dbf07c112e9d933ce766dfe70909a40442ae100a35f9169014612d91e": {
+    "file_time_utc": "2026-12-09T18:56:32.075969+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796264911,
+      "min_ts": 1796264893,
+      "ticker": "KXNBAGAME-26DEC02CHABOS-BOS"
+    },
+    "path": "/markets/trades",
+    "sha256": "902aea7c37884587b14ee1f48d5a578bb489e011259ef0a870bf5ca40b1b8187",
+    "source": "public"
+  },
+  "aa7adb4b21d8c16c57944b936f82142a72c2ee1b936744640020b39a4a08cc94": {
+    "file_time_utc": "2026-12-09T18:56:19.523882+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795487423,
+      "min_ts": 1795487405,
+      "ticker": "KXNBAGAME-26NOV23OKCIND-IND"
+    },
+    "path": "/markets/trades",
+    "sha256": "a5c23cee812c5cc941616272196ca1cd6fc6f95971bf3401f6b392b003eb0bbf",
+    "source": "public"
+  },
+  "ac6a6ff91bd3a45da6e18df367f8f285497d3348f5cb1767a4e100f9a4e8c5a9": {
+    "file_time_utc": "2026-12-09T18:56:24.470059+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV28INDCHI"
+    },
+    "path": "/milestones",
+    "sha256": "01cad21a730c0998d9f58859cd3efc5abea84e695aae8a8930879c0e6e468755",
+    "source": "public"
+  },
+  "afd4491cb83cc171986e26b10c1840155f447889eb10955e0861b6400460d126": {
+    "file_time_utc": "2026-12-09T18:54:24.027159+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV27DENUTA",
+    "sha256": "b5f2a3979e144598663124212546597048363d078d77238dad5c4e3be83c4b45",
+    "source": "public"
+  },
+  "b150c0e4e0071d2cfaf2f70c3e5e5c342c18fa9a895bb716c32968c05215ced5": {
+    "file_time_utc": "2026-12-09T18:54:39.525587+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26DEC02ORLDAL",
+    "sha256": "20b675684c5a5f21441c5ffa16731afbb558df1d266fdbe7f6149d2566ac4561",
+    "source": "public"
+  },
+  "b1d66fc5cf139b08533640bc20b09898e3511175a6d867fabbaf92fbffe77855": {
+    "file_time_utc": "2026-12-09T18:56:25.778725+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV29LALMEM"
+    },
+    "path": "/milestones",
+    "sha256": "06e69cf9e301566ee98f986809f3e5f92923b72a828d1a639ab4a064e18020a4",
+    "source": "public"
+  },
+  "b3767dd7f1fdd2c38f49e90cbf9b6c6139bc464e7207306d796245da67b77f6b": {
+    "file_time_utc": "2026-12-09T18:56:17.245955+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV21PORNYK"
+    },
+    "path": "/milestones",
+    "sha256": "2b1aa6a14877535d5af56481f87ad45fae3d0aabf2c849dc53e96c2316269542",
+    "source": "public"
+  },
+  "b383c7bd3b4629c863c0f08a3e79b9f0a7b6e517264328360e0bc536241b08de": {
+    "file_time_utc": "2026-12-09T18:56:32.246824+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26DEC02NYKMIL"
+    },
+    "path": "/milestones",
+    "sha256": "0315a06640e01ff2bf44768bf6a2581906481e1f64602ea7cea31e6a7d30126e",
+    "source": "public"
+  },
+  "b64a437d9ec0599e23d2515c4bde27cd9583c349bf713b46d478866e036b9832": {
+    "file_time_utc": "2026-12-09T18:56:32.374480+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796266316,
+      "min_ts": 1796266298,
+      "ticker": "KXNBAGAME-26DEC02NYKMIL-MIL"
+    },
+    "path": "/markets/trades",
+    "sha256": "a3b2c155bd6b96930c85ddf35a53521b93a894c57354d53f6d00a3b30c2ca855",
+    "source": "public"
+  },
+  "b65a642c69345f0354971152bedc45464cc3cece421c5905325119c6dac0d4b1": {
+    "file_time_utc": "2026-12-09T18:56:25.963286+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795993741,
+      "min_ts": 1795993723,
+      "ticker": "KXNBAGAME-26NOV29LALMEM-LAL"
+    },
+    "path": "/markets/trades",
+    "sha256": "d3b14087598c6160a8b742341e199f38dcbe9561cf06383ba4ce5405448ea082",
+    "source": "public"
+  },
+  "b88a660e35b0c6dee42a4a7f4cf2ac54695d8a555ddb2aae12a45d6b7057aa35": {
+    "file_time_utc": "2026-12-09T18:54:32.896934+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV29LALMEM",
+    "sha256": "3ec40edb75a3a91e89ed52b4ba786cf2029636df02e8ca0978aa0faa384636ea",
+    "source": "public"
+  },
+  "b8953875e26366d65f7e467bc9b48df813ea449c383987ad0a53a222be2cf3cb": {
+    "file_time_utc": "2026-12-09T18:56:21.238526+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV27ATLBOS"
+    },
+    "path": "/milestones",
+    "sha256": "bbae86d81212c8ad7df5f9e52d93896f681afc993a64eb1a4d35ea7ad1cf50f2",
+    "source": "public"
+  },
+  "b94af0c54d6c1d7935c9b252d13b4601e7d75f3a285b0c22c371db2f2749e20c": {
+    "file_time_utc": "2026-12-09T18:56:23.099277+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795839621,
+      "min_ts": 1795839603,
+      "ticker": "KXNBAGAME-26NOV27DENUTA-DEN"
+    },
+    "path": "/markets/trades",
+    "sha256": "bae7720f7a479085b98fcead02c6b748a6e35afcf55cd943334e6f2f87b07948",
+    "source": "public"
+  },
+  "b977dc22011e388ec70c6af955bbc6f23ac4f17821d140641fe68e8176365a75": {
+    "file_time_utc": "2026-12-09T18:54:44.111658+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26DEC07GSWNOP",
+    "sha256": "206e41992f91ca9bc3263b65062b89c9b13e28797cf20934ae89f825200d9f0b",
+    "source": "public"
+  },
+  "ba9ee2d5c67dfa0e9fae34622d75790bd833f39b96d5a183fd6e9f28e518154b": {
+    "file_time_utc": "2026-12-09T18:56:29.652420+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26DEC01NYKCHI"
+    },
+    "path": "/milestones",
+    "sha256": "2ec34b8109734912ac76a1e22d8f600aaab631c03484e47bbe895bc5a1b404b6",
+    "source": "public"
+  },
+  "badd4a88197f75785929d68b8af9e0592cfec97b2b3f2de24f828cae098492b2": {
+    "file_time_utc": "2026-12-09T18:54:36.566557+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV29NOPPOR",
+    "sha256": "a0d5cfe8ecd4ba7a1e121ed11b6b5c59685238d65a0ba20c59ed63b9b9925138",
+    "source": "public"
+  },
+  "bbae5a1856bb33e3aea4c8dc6f7e201e41d4fdd0dafbbc373ecdd6759d162a48": {
+    "file_time_utc": "2026-12-09T18:56:17.153356+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV21MILPHI"
+    },
+    "path": "/milestones",
+    "sha256": "f436fa23eebda83543a0d1b5e45cbdae94c7cd2f64fefe180e6d6190c5a55822",
+    "source": "public"
+  },
+  "c0662b43a9353b1603df8378af2a994ceededda920dc389c230d6334c16cfa89": {
+    "file_time_utc": "2026-12-09T18:56:33.043681+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796263051,
+      "min_ts": 1796263033,
+      "ticker": "KXNBAGAME-26DEC02MEMDET-MEM"
+    },
+    "path": "/markets/trades",
+    "sha256": "b00c2f8a9234245466ad6f713cea9a7f206489f7a5c66bab2305894bc1f31783",
+    "source": "public"
+  },
+  "c416d028ffff7e16e31b2849ebc3b53586c9c190d032bc7c5e9883d6ef419358": {
+    "file_time_utc": "2026-12-09T18:56:30.165218+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796002198,
+      "min_ts": 1796002180,
+      "ticker": "KXNBAGAME-26NOV29NOPPOR-NOP"
+    },
+    "path": "/markets/trades",
+    "sha256": "4ae0945664ce546e6bd2b1f8770f87583a326d7259ede776f364d0f9d0098e71",
+    "source": "public"
+  },
+  "c576b90fda149f70c81c8bd9be5d644f33eb0a175c0f53a2b439f9b1616a2014": {
+    "file_time_utc": "2026-12-09T18:56:31.606274+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796184599,
+      "min_ts": 1796184581,
+      "ticker": "KXNBAGAME-26DEC01LACPHX-LAC"
+    },
+    "path": "/markets/trades",
+    "sha256": "8b8ffc33da0d3abc037ee1fa50a52cdfd1910ed1cb2c9c5b5c445a4f6a7469dd",
+    "source": "public"
+  },
+  "c644388b445b39504461947b6c3bca2f0bdb941d59ef29a78cab73126be5c85a": {
+    "file_time_utc": "2026-12-09T18:56:37.890367+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26DEC07GSWNOP"
+    },
+    "path": "/milestones",
+    "sha256": "961ae0abbca1fae911fe6dd0f511a4bc312017d8c624d3cd16ce37744135888f",
+    "source": "public"
+  },
+  "c6869128ed675127428415de50adaa7687d92598bcdfdf57cb997b12e91d9f68": {
+    "file_time_utc": "2026-12-09T18:56:27.693588+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796001200,
+      "min_ts": 1796001182,
+      "ticker": "KXNBAGAME-26NOV29ORLDET-ORL"
+    },
+    "path": "/markets/trades",
+    "sha256": "ac050f4e15c83febf019c98cd288551c5f2a01c300fa398bf7aa62de33f9a87b",
+    "source": "public"
+  },
+  "c9b0be962ab81ff491ca97ded2d4a5286d547b0ad75d5e48eb6c89ccdd06b7ff": {
+    "file_time_utc": "2026-12-09T18:56:20.189250+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV25MINOKC",
+    "sha256": "90c1b589ee3d115a596dfc9b7e22246f07d9f41d7534d70db53b74e16ca5732f",
+    "source": "public"
+  },
+  "c9bc8ad7def90cacb91a85b5efc7a7b13999a578598511d0c7d66af8833c0f30": {
+    "file_time_utc": "2026-12-09T18:56:41.535438+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795996313,
+      "min_ts": 1795996295,
+      "ticker": "KXNBAGAME-26NOV29PHXUTA-UTA"
+    },
+    "path": "/markets/trades",
+    "sha256": "92216e781aab20f8e1b536208ff73f0cf422b340007e2865a6c6d121cc5666cd",
+    "source": "public"
+  },
+  "cc9e7656fd84420b25d470e7e44aaca4001d5fa74108266a375ce0f9060f458b": {
+    "file_time_utc": "2026-12-09T18:56:20.745269+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV25SASPOR",
+    "sha256": "ad42df06d8b25cdfb0f7e59b7d7728c471a9065010c75bdc10b5c0cc8fe40b27",
+    "source": "public"
+  },
+  "ccc84cbe0dd2be31892abbb3f4522590a9dc40e2edf6beb77c96e6eae48bb194": {
+    "file_time_utc": "2026-12-09T18:56:32.772327+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796178785,
+      "min_ts": 1796178767,
+      "ticker": "KXNBAGAME-26DEC01ATLMIA-MIA"
+    },
+    "path": "/markets/trades",
+    "sha256": "28e9b76988aa8b5ea5b795ed1ef3f1b4b8305f5b56e1a465d0f7d7e10ae07afd",
+    "source": "public"
+  },
+  "cf1e219e8d17e8ba050bf5ad2693c1aae5aae7837c1b2a2eb99f9fc675fcf0a5": {
+    "file_time_utc": "2026-12-09T18:56:20.837281+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV27MIANYK"
+    },
+    "path": "/milestones",
+    "sha256": "550b727073c9446ed011795c92faf8e2792e8185de521c41c753e54bc537b6e5",
+    "source": "public"
+  },
+  "d0a1dfcb2809f29c106222af7e40e7e1d0e459e0ccd33390bf8598337c24357c": {
+    "file_time_utc": "2026-12-09T18:56:27.528790+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV29LACGSW"
+    },
+    "path": "/milestones",
+    "sha256": "d9a89c719d20c757f848566e5fbab41530d1737ac35389a3bacec5c62409247d",
+    "source": "public"
+  },
+  "d12710ce6fce322250525eb3e4632d9b7fa5a4b3f1b6bd1812cc41293d405c82": {
+    "file_time_utc": "2026-12-09T18:56:20.718994+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795664975,
+      "min_ts": 1795664957,
+      "ticker": "KXNBAGAME-26NOV25PHXHOU-HOU"
+    },
+    "path": "/markets/trades",
+    "sha256": "60784b7f5f36368cacabfe1486664081e8ce99e21c7fadfb2bcac40b81f8f2b6",
+    "source": "public"
+  },
+  "d38d7c1a972887f2b1203e96d58ef9d718058fcef3c331f7e07af641bb64460e": {
+    "file_time_utc": "2026-12-09T18:54:42.712862+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26DEC06WASNYK",
+    "sha256": "02932d9c6945f017bf65f7671fefcfbfa63a6696ed95a22fa0a003f6ce85c915",
+    "source": "public"
+  },
+  "d49cd63a206b3c5d905dde6e87a2f6a3f2710d64b20dded33a5157077eadae65": {
+    "file_time_utc": "2026-12-09T18:56:25.968826+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795991623,
+      "min_ts": 1795991605,
+      "ticker": "KXNBAGAME-26NOV29MIACLE-MIA"
+    },
+    "path": "/markets/trades",
+    "sha256": "fdd1d240d0ddf2e536a4be01e728dc280dd8bdfe4a3aad2fc0b43a6d6fedbe94",
+    "source": "public"
+  },
+  "d4bd6d22682923368222e07be9f44fc19196b092c34c2a71ff2596e9c6d9194a": {
+    "file_time_utc": "2026-12-09T18:56:27.784142+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV30OKCBKN"
+    },
+    "path": "/milestones",
+    "sha256": "41719fe77643e3aa0a1ac011b887f5d4094ec09f2019bf305a7107358bc9ee88",
+    "source": "public"
+  },
+  "d5746887d8dd3a258eaaefff13f23a1f140cd634e6358b2533961688df449589": {
+    "file_time_utc": "2026-12-09T18:56:40.121345+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796266603,
+      "min_ts": 1796266585,
+      "ticker": "KXNBAGAME-26DEC02LALNOP-NOP"
+    },
+    "path": "/markets/trades",
+    "sha256": "d86c54e56e9e3dd1b2204c5ef515f312527564797f3062f19e8960e9f98cc4c0",
+    "source": "public"
+  },
+  "d6a6e059ea2320092aba5426534bd2033c19e964edb59342a430e2b45676df42": {
+    "file_time_utc": "2026-12-09T18:54:28.678152+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV28OKCMIL",
+    "sha256": "4c4c51cb33b280b987f9601155a2b8e1a87b4145a7f33e9649cc6003b74990c4",
+    "source": "public"
+  },
+  "d7fbf69d0181cdb03522985451e3e15b7df001781a74bd9537f5da3a8fa9a773": {
+    "file_time_utc": "2026-12-09T18:56:20.368632+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795660846,
+      "min_ts": 1795660828,
+      "ticker": "KXNBAGAME-26NOV25MINOKC-MIN"
+    },
+    "path": "/markets/trades",
+    "sha256": "fdcd859f8a5e535cba13bbecb84f967e447c3801b743371e1c7e695975a26170",
+    "source": "public"
+  },
+  "d8a7beab9a6cc2b286b14a582fe9609e05d09e04318cb34570d58d9eb497aeec": {
+    "file_time_utc": "2026-12-09T18:56:22.999418+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV27DENUTA"
+    },
+    "path": "/milestones",
+    "sha256": "adb91143012381a9be2a50d9517abb646ee33d6e4a90a8c893bb2a965921f75a",
+    "source": "public"
+  },
+  "dc3afffe2c506104d7d067a4acb46ff00e530d673b74b46a26080a9b5ef7554a": {
+    "file_time_utc": "2026-12-09T18:56:31.425130+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796191313,
+      "min_ts": 1796191295,
+      "ticker": "KXNBAGAME-26DEC01MINPOR-MIN"
+    },
+    "path": "/markets/trades",
+    "sha256": "233ed071cadbd4c54d3546038651ad7f7c03469c3b1badd6de60e71cb59b4544",
+    "source": "public"
+  },
+  "dd378c333917b687249da74f93a08a8b1fd199637ebb3e88864d24529fc26c61": {
+    "file_time_utc": "2026-12-09T18:56:26.480130+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV29ORLDET"
+    },
+    "path": "/milestones",
+    "sha256": "fb466b876b2bd682cea1de4e42d5a306b9f3cd1d80f43c1bed9c50a73bac9328",
+    "source": "public"
+  },
+  "df57cd00024385976a44bb61f3c8b913158996b74d4747acb7e3ff375f91c80a": {
+    "file_time_utc": "2026-12-09T18:56:28.712390+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26DEC01MEMPHI"
+    },
+    "path": "/milestones",
+    "sha256": "0acfbb09005994be2acce02506a24a0b5fbfbf03aea64f65eb3e6ea8b12d33fa",
+    "source": "public"
+  },
+  "e31401cfc2a9196d72174bc5d4fa1e3802f8c8c7ef63355829118e0b02b26328": {
+    "file_time_utc": "2026-12-09T18:54:21.870620+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV23PHXNOP",
+    "sha256": "9f696f96096df482b543d1016c5b8b727b6f0a560257350d8d6b3384f91363cb",
+    "source": "public"
+  },
+  "e3c5ceaea0a0ce5087a23ecc4f8a2034a86a9a3810baaffe189c63c9bb32e8ef": {
+    "file_time_utc": "2026-12-09T18:56:19.122653+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV23UTALAL"
+    },
+    "path": "/milestones",
+    "sha256": "d523fa93451561d26a5af7f1c85e362bba96752b285c8cb99e2645e8930f6268",
+    "source": "public"
+  },
+  "e41422ae310e2b78043fa88c229872ad20fa2ceae2f0adb68f04681539d92152": {
+    "file_time_utc": "2026-12-09T18:56:17.111809+00:00",
+    "params": {},
+    "path": "/historical/cutoff",
+    "sha256": "0f2ac5b0b6f8c31dcf06be7443d49ac86e281eda0a3cd76c1f06d915588741f2",
+    "source": "public"
+  },
+  "e921f86035e50990cd105061ad4b4441b455d6507c16e3d0daff05a0e520dbb6": {
+    "file_time_utc": "2026-12-09T18:54:32.294908+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV29MIACLE",
+    "sha256": "0a3c73071814ffc64ce8b1a94094d994d03d6c718dee6df9f9f082002507e2f4",
+    "source": "public"
+  },
+  "e9b5b5440a848483b288550fefc99361b9f059e4d5742348526026ec5a4a9c90": {
+    "file_time_utc": "2026-12-09T18:56:17.727623+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795316437,
+      "min_ts": 1795316419,
+      "ticker": "KXNBAGAME-26NOV21LACDAL-DAL"
+    },
+    "path": "/markets/trades",
+    "sha256": "7e6ec3361d47385e34ad3f25546030f6076f89276f41711b671e9aaa87605350",
+    "source": "public"
+  },
+  "eac446cf9bc142616a64a43b97e5ecbfc85bef491b68c058984c7f4b210d1ba2": {
+    "file_time_utc": "2026-12-09T18:56:34.072338+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26DEC03WASMIA"
+    },
+    "path": "/milestones",
+    "sha256": "801d2914517dfd50c9e8cf58b096a19791c2f9d8f5806c6c88847b22f5ff8404",
+    "source": "public"
+  },
+  "eac70f9039609f1195fbbaffba609518d3f4f3ae52f5dbd7295ea87ba9e8af85": {
+    "file_time_utc": "2026-12-09T18:56:18.860520+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1795400448,
+      "min_ts": 1795400430,
+      "ticker": "KXNBAGAME-26NOV22DALUTA-DAL"
+    },
+    "path": "/markets/trades",
+    "sha256": "617a7637329abff1f31d08c02e86268291fd54ea4ae7c157ac82ae1be5bec129",
+    "source": "public"
+  },
+  "eb5086532e6a170e15b5e673ce51d76095a632d430fffa05942a770ad50e2693": {
+    "file_time_utc": "2026-12-09T18:54:41.793756+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26DEC03UTAPOR",
+    "sha256": "dd8d710685ff0c8e61397621c127fcf7869ef23efd40d7b6b52957c3b30979af",
+    "source": "public"
+  },
+  "ed2aadc8c21b13eafe5155f95e9064beb07be8c2faf47364e2514a161a2835a4": {
+    "file_time_utc": "2026-12-09T18:54:43.177356+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26DEC07CHATOR",
+    "sha256": "6c0a61027589b9fe9491106c57e13bf45a1fa64223910b1a3ee679c6dc09d5ec",
+    "source": "public"
+  },
+  "ee27f9651937bb6952b1983f591f347f4dd6520bdebf14a9d75c8fa761609e25": {
+    "file_time_utc": "2026-12-09T18:56:37.133837+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796606235,
+      "min_ts": 1796606217,
+      "ticker": "KXNBAGAME-26DEC06WASNYK-WAS"
+    },
+    "path": "/markets/trades",
+    "sha256": "eceacacaa3044accd5a9a306133f8cfd5ad19970a01f976d2b2907809e746ce4",
+    "source": "public"
+  },
+  "ef31d1e34c7a1acce31f388b9cbd2bf0ab113acfc7f33e70628a8186ecf27884": {
+    "file_time_utc": "2026-12-09T18:54:15.955850+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV21LACDAL",
+    "sha256": "a3bc027f6af34fec05a30ad7a2fb9930324958c0a19ab3d1d979115c5aeaf5c3",
+    "source": "public"
+  },
+  "f02f7123af99b4035d9ee48ffdf8795c5379b730884f5424b6fd03894a13eb43": {
+    "file_time_utc": "2026-12-09T18:54:25.965458+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV27NOPLAC",
+    "sha256": "f305675a69bda1ac4973788f574387f72c75e4d74b11c0b238fa24169d41ecc6",
+    "source": "public"
+  },
+  "f092ed04e8ac1091d0e6c30c066d59ce1ea6c2cfad8b475638f4b880ed2e9e75": {
+    "file_time_utc": "2026-12-09T18:56:31.206181+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796187246,
+      "min_ts": 1796187228,
+      "ticker": "KXNBAGAME-26DEC01UTAGSW-UTA"
+    },
+    "path": "/markets/trades",
+    "sha256": "4275ce972e81ab033e334d4c8b8c7857ee54bf35bea6e1c50f7987b43fd02e7e",
+    "source": "public"
+  },
+  "f0eb898beb341ca9befbf8d907d5f227418b4e63c0e267c9bf38da2770e8276b": {
+    "file_time_utc": "2026-12-09T18:54:23.795930+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV27DALPHX",
+    "sha256": "b9da5684431c3cb5a839668afd69faae3988a28ea255a4be7849acd780250c75",
+    "source": "public"
+  },
+  "f26a26a5fbd76d3d31110c1a4af5125a4061227439c5c11911c9ca985e4844ae": {
+    "file_time_utc": "2026-12-09T18:54:16.791091+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV21BOSSAC",
+    "sha256": "898c7d699a2713a24758afb9b9c9b287cc4b50ff5e76e578f800786c19d76a9d",
+    "source": "public"
+  },
+  "f2e253a25f77646c2d61ac2899bd4b2af31512a1120a31ca915ef1cb5ba1bb98": {
+    "file_time_utc": "2026-12-09T18:54:41.431207+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26DEC03WASMIA",
+    "sha256": "ed11923052bf28b5e3c03a2a5475e7a9766a7936da5823999205aacdb290c235",
+    "source": "public"
+  },
+  "f320c14fb588436cd1def539632df873f3a48957e28a8c2f30cecd3137d5783d": {
+    "file_time_utc": "2026-12-09T18:54:39.191486+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26DEC01LACPHX",
+    "sha256": "c92f596895ba9581dfbae1d01e8680068a1d86a43fb206e17a375e327242de0b",
+    "source": "public"
+  },
+  "f3d61cde978e4efa0f1f34fe5276eedbaff21391d23127633d23bececeac7b1d": {
+    "file_time_utc": "2026-12-09T18:56:26.353936+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796000307,
+      "min_ts": 1796000289,
+      "ticker": "KXNBAGAME-26NOV29DENTOR-DEN"
+    },
+    "path": "/markets/trades",
+    "sha256": "2204852901d51885acc9b2da37394647c75cc99cc5112c68da5aa4170b9b6651",
+    "source": "public"
+  },
+  "f3e08224084bb3d208a74b1ceaafe961a5f6249b335cc1912580146807cf1bf1": {
+    "file_time_utc": "2026-12-09T18:56:31.792148+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26DEC02CHABOS"
+    },
+    "path": "/milestones",
+    "sha256": "6a6cc2e2940cc8e83f2b1fd886c997208fa338823cdb302e89207daa166c9f38",
+    "source": "public"
+  },
+  "f97b24ff961f1572022054f49aeeb9af59054b964f8b0fd994e0296dccb99d6d": {
+    "file_time_utc": "2026-12-09T18:56:23.473429+00:00",
+    "params": {
+      "limit": 100,
+      "related_event_ticker": "KXNBAGAME-26NOV27LALSAS"
+    },
+    "path": "/milestones",
+    "sha256": "cdfc3e0a93f1bc7cc5e5a40d67de88eeb04d1e2158a907e1d14648b8a88a5f21",
+    "source": "public"
+  },
+  "fb8acf7dd00fe4991778ce4c3f5934bc35518e4b190560ea425d3fe96fa5f4a9": {
+    "file_time_utc": "2026-12-09T18:56:30.283668+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796182083,
+      "min_ts": 1796182065,
+      "ticker": "KXNBAGAME-26DEC01TORHOU-HOU"
+    },
+    "path": "/markets/trades",
+    "sha256": "c84dc514864ccd7268455fe51dbed000d2c16ad299e89ee6b6b31b9157adfe12",
+    "source": "public"
+  },
+  "fbfe6af1437ad79c4dced4dfc1c030777fca5dc910e6588e63c7d5932d388aeb": {
+    "file_time_utc": "2026-12-09T18:56:32.930426+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26DEC02BKNOKC",
+    "sha256": "a6dc2ea394efa59bf02a69a23f786fa56608b5229c8c4cd77ecfaa5caad4ae24",
+    "source": "public"
+  },
+  "fd379c4c4beaeaf2a4a2c9237fb015d5e57e1e17fcac4fa1d30f5679fdb0dbc5": {
+    "file_time_utc": "2026-12-09T18:54:37.127167+00:00",
+    "params": {
+      "with_nested_markets": "true"
+    },
+    "path": "/events/KXNBAGAME-26NOV29LACGSW",
+    "sha256": "7ec37e50ac45ffb88beab388c2d0d6f2cb4d4444506c6d9a236334bceeb28daa",
+    "source": "public"
+  },
+  "fee4da6721030ea64390a394d475d5b30165f73d5ef5914548aa333b3ec2e16d": {
+    "file_time_utc": "2026-12-09T18:56:41.161063+00:00",
+    "params": {
+      "limit": 1000,
+      "max_ts": 1796699379,
+      "min_ts": 1796699361,
+      "ticker": "KXNBAGAME-26DEC07GSWNOP-GSW"
+    },
+    "path": "/markets/trades",
+    "sha256": "e841460b6de6802edd58ee6c7e589e01ba694d7c8dd635f5198c298cebc06331",
+    "source": "public"
+  }
+}

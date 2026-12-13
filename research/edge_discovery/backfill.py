@@ -28,11 +28,12 @@ BASE = "https://external-api.kalshi.com/trade-api/v2"
 
 
 class Public:
-    def __init__(self, cache_dir):
+    def __init__(self, cache_dir, min_interval=0.09):
         self.client = httpx.Client(base_url=BASE, timeout=35)
         self.requests = {}
         self.lock = threading.Lock()
         self.next = 0.0
+        self.min_interval = min_interval
         self.cache_dir = cache_dir
         self.cache_dir.mkdir(parents=True, exist_ok=True)
         self.cut = self.get("/historical/cutoff", refresh=True)
@@ -53,7 +54,7 @@ class Public:
             for i in range(6):
                 with self.lock:
                     time.sleep(max(0, self.next - time.monotonic()))
-                    self.next = time.monotonic() + 0.09
+                    self.next = time.monotonic() + self.min_interval
                 try:
                     r = self.client.get(path, params=params)
                     if r.status_code == 429 or r.status_code >= 500:

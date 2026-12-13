@@ -1,0 +1,374 @@
+{
+  "release": "BLS November 2026 all-items CPI-U, U.S. city average, before seasonal adjustment (1982–84=100)",
+  "scheduled_release_utc": "2026-12-10T13:30:00Z",
+  "selection": "Strict index and year-over-year strikes with identical first qualifying three-decimal index levels on ordinary publication.",
+  "sources": {
+    "publication_calendar": "https://www.bls.gov/schedule/news_release/cpi.htm",
+    "year_ago_index": "https://www.bls.gov/news.release/archives/cpi_12182025.htm",
+    "bls_percent_change_precision": "https://www.bls.gov/news.release/archives/cpi_02212007.pdf",
+    "fee_schedule": "https://kalshi.com/docs/kalshi-fee-schedule.pdf",
+    "fee_rounding": "https://docs.kalshi.com/getting_started/fee_rounding",
+    "order_book_method": "https://docs.kalshi.com/api-reference/market/get-market-orderbook"
+  },
+  "november_2025_index": "324.122",
+  "index_at_3_85_percent_growth": "336.6006970",
+  "lowest_published_index_for_annual_yes": "336.601",
+  "markets": {
+    "KXCPINDEX-26DEC10-T336.600": {
+      "rules_primary": "If the Consumer Price Index for All Urban Consumers: U.S. city average, All items, not seasonally adjusted, 1982–84=100 for November 2026 is above 336.600, then the market resolves to Yes.",
+      "rules_secondary": "The Underlying is the Bureau of Labor Statistics’ Consumer Price Index News Release Table 1 for November 2026. Specifically, the value used will be the “All items” value under the “Unadjusted indexes” column for November 2026. This market will resolve according to the first value published by the Bureau of Labor Statistics in the scheduled Consumer Price Index release for November 2026. Subsequent revisions will not affect the market.",
+      "close_time": "2026-12-10T13:29:00Z",
+      "status": "active",
+      "strike_type": "greater",
+      "floor_strike": 336.6,
+      "market_api": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCPINDEX-26DEC10-T336.600",
+      "contract_terms": "https://assets.kalshi.com/contract_terms/ECONSTAT.pdf",
+      "fee_type": "quadratic",
+      "fee_multiplier": 1,
+      "event_fee_history": {
+        "cursor": "",
+        "event_fee_changes": []
+      },
+      "series_fee_history": {
+        "series_fee_change_arr": []
+      }
+    },
+    "KXCPIYOY-26NOV-T3.8": {
+      "rules_primary": "If the Consumer Price Index (CPI) increases by more than 3.8% in the twelve months ending November 2026 (as represented by the one-decimal place value reported by the Bureau of Labor Statistics), then the market resolves to Yes.",
+      "rules_secondary": "In the case of a delay in data caused by a federal government shutdown impacting the reliability of the Source Agency, the market’s latest Expiration Date will be extended to the sooner of the release of the Underlying or six months after the end of the government shutdown",
+      "close_time": "2026-12-10T13:29:00Z",
+      "status": "active",
+      "strike_type": "greater",
+      "floor_strike": 3.8,
+      "market_api": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCPIYOY-26NOV-T3.8",
+      "contract_terms": "https://assets.kalshi.com/contract_terms/YOYCPI.pdf",
+      "fee_type": "quadratic_with_maker_fees",
+      "fee_multiplier": 1,
+      "event_fee_history": {
+        "cursor": "",
+        "event_fee_changes": []
+      },
+      "series_fee_history": {
+        "series_fee_change_arr": []
+      }
+    }
+  },
+  "batch_orderbook_request": "https://api.elections.kalshi.com/trade-api/v2/markets/orderbooks?tickers=KXCPINDEX-26DEC10-T336.600&tickers=KXCPIYOY-26NOV-T3.8&depth=5",
+  "snapshots": [
+    {
+      "exchange_http_date_utc": "2026-12-09T00:56:50+00:00",
+      "cache": "Miss from cloudfront",
+      "asks": {
+        "KXCPINDEX-26DEC10-T336.600": {
+          "yes": {
+            "ask_dollars": "0.0600",
+            "contracts_at_ask": "106.00"
+          },
+          "no": {
+            "ask_dollars": "0.9900",
+            "contracts_at_ask": "100.00"
+          }
+        },
+        "KXCPIYOY-26NOV-T3.8": {
+          "yes": {
+            "ask_dollars": "0.0200",
+            "contracts_at_ask": "1750.01"
+          },
+          "no": {
+            "ask_dollars": "0.9900",
+            "contracts_at_ask": "32146.94"
+          }
+        }
+      }
+    },
+    {
+      "exchange_http_date_utc": "2026-12-09T00:57:16+00:00",
+      "cache": "Miss from cloudfront",
+      "asks": {
+        "KXCPINDEX-26DEC10-T336.600": {
+          "yes": {
+            "ask_dollars": "0.0600",
+            "contracts_at_ask": "106.00"
+          },
+          "no": {
+            "ask_dollars": "0.9900",
+            "contracts_at_ask": "100.00"
+          }
+        },
+        "KXCPIYOY-26NOV-T3.8": {
+          "yes": {
+            "ask_dollars": "0.0200",
+            "contracts_at_ask": "1750.01"
+          },
+          "no": {
+            "ask_dollars": "0.9900",
+            "contracts_at_ask": "32146.94"
+          }
+        }
+      }
+    }
+  ],
+  "last_snapshot_exchange_payload": {
+    "orderbooks": [
+      {
+        "orderbook_fp": {
+          "no_dollars": [
+            [
+              "0.0100",
+              "30000.00"
+            ],
+            [
+              "0.0200",
+              "1.00"
+            ],
+            [
+              "0.0300",
+              "1000.00"
+            ],
+            [
+              "0.1200",
+              "250.00"
+            ],
+            [
+              "0.1300",
+              "100.00"
+            ],
+            [
+              "0.2000",
+              "10.00"
+            ],
+            [
+              "0.8600",
+              "50.00"
+            ],
+            [
+              "0.9400",
+              "106.00"
+            ]
+          ],
+          "yes_dollars": [
+            [
+              "0.0100",
+              "100.00"
+            ]
+          ]
+        },
+        "ticker": "KXCPINDEX-26DEC10-T336.600"
+      },
+      {
+        "orderbook_fp": {
+          "no_dollars": [
+            [
+              "0.0100",
+              "31107.12"
+            ],
+            [
+              "0.0200",
+              "7.00"
+            ],
+            [
+              "0.0300",
+              "1510.00"
+            ],
+            [
+              "0.0400",
+              "61.81"
+            ],
+            [
+              "0.0500",
+              "7.00"
+            ],
+            [
+              "0.0800",
+              "62.80"
+            ],
+            [
+              "0.0900",
+              "1.00"
+            ],
+            [
+              "0.1000",
+              "256.00"
+            ],
+            [
+              "0.1100",
+              "10.00"
+            ],
+            [
+              "0.1200",
+              "260.00"
+            ],
+            [
+              "0.1300",
+              "1484.00"
+            ],
+            [
+              "0.1600",
+              "700.00"
+            ],
+            [
+              "0.1700",
+              "3326.00"
+            ],
+            [
+              "0.1800",
+              "6.00"
+            ],
+            [
+              "0.2300",
+              "98.98"
+            ],
+            [
+              "0.2400",
+              "48.00"
+            ],
+            [
+              "0.2500",
+              "258.31"
+            ],
+            [
+              "0.2700",
+              "181.20"
+            ],
+            [
+              "0.2800",
+              "550.00"
+            ],
+            [
+              "0.3300",
+              "10.50"
+            ],
+            [
+              "0.3800",
+              "10.00"
+            ],
+            [
+              "0.3900",
+              "120.00"
+            ],
+            [
+              "0.4000",
+              "29.60"
+            ],
+            [
+              "0.4100",
+              "200.00"
+            ],
+            [
+              "0.4700",
+              "9.00"
+            ],
+            [
+              "0.4800",
+              "279.00"
+            ],
+            [
+              "0.5300",
+              "10.00"
+            ],
+            [
+              "0.5400",
+              "26.00"
+            ],
+            [
+              "0.5500",
+              "158.24"
+            ],
+            [
+              "0.5600",
+              "10.00"
+            ],
+            [
+              "0.5800",
+              "9.00"
+            ],
+            [
+              "0.6100",
+              "21.75"
+            ],
+            [
+              "0.6400",
+              "7.00"
+            ],
+            [
+              "0.7300",
+              "2.00"
+            ],
+            [
+              "0.7700",
+              "50.00"
+            ],
+            [
+              "0.9100",
+              "530.63"
+            ],
+            [
+              "0.9300",
+              "5.00"
+            ],
+            [
+              "0.9400",
+              "172.72"
+            ],
+            [
+              "0.9500",
+              "152.67"
+            ],
+            [
+              "0.9600",
+              "1418.26"
+            ],
+            [
+              "0.9700",
+              "547.64"
+            ],
+            [
+              "0.9800",
+              "1750.01"
+            ]
+          ],
+          "yes_dollars": [
+            [
+              "0.0100",
+              "32146.94"
+            ]
+          ]
+        },
+        "ticker": "KXCPIYOY-26NOV-T3.8"
+      }
+    ]
+  },
+  "economics": [
+    {
+      "sides_bought": {
+        "KXCPINDEX-26DEC10-T336.600": "no",
+        "KXCPIYOY-26NOV-T3.8": "yes"
+      },
+      "matched_pairs_at_top": "100.00",
+      "one_pair_cost_before_fees_dollars": "1.0100",
+      "one_lot_direct_member_fees_dollars": {
+        "KXCPINDEX-26DEC10-T336.600": "0.0007",
+        "KXCPIYOY-26NOV-T3.8": "0.0014"
+      },
+      "one_pair_cost_after_fees_dollars": "1.0121",
+      "one_pair_net_on_matching_settlement_dollars": "-0.0121"
+    },
+    {
+      "sides_bought": {
+        "KXCPINDEX-26DEC10-T336.600": "yes",
+        "KXCPIYOY-26NOV-T3.8": "no"
+      },
+      "matched_pairs_at_top": "106.00",
+      "one_pair_cost_before_fees_dollars": "1.0500",
+      "one_lot_direct_member_fees_dollars": {
+        "KXCPINDEX-26DEC10-T336.600": "0.0040",
+        "KXCPIYOY-26NOV-T3.8": "0.0007"
+      },
+      "one_pair_cost_after_fees_dollars": "1.0547",
+      "one_pair_net_on_matching_settlement_dollars": "-0.0547"
+    }
+  ],
+  "fee_basis": "One direct-member taker fill per leg, multiplier 1. Round the debit for each fill up to $0.0001.",
+  "settlement_basis": "Normal matching BLS publication pays $1 across opposite legs. The index market fixes the first print. The annual contract uses the published one-decimal change at expiration, and specifies a separate fallback for missing data.",
+  "decision": "Pass at both observed books. Both pairs cost more than their ordinary payout before fees. No orders submitted."
+}

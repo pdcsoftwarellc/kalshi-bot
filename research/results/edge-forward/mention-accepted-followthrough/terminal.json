@@ -1,0 +1,9 @@
+{
+  "at": "2026-12-10T04:18:09.408396+00:00",
+  "completed_terms": 22,
+  "missing_terms": 0,
+  "report": "report.md",
+  "report_sha256": "e798adf78b6b10e59747087bd475872d727ea7a167d9f9f3ed9a66d7d6c897db",
+  "state": "complete",
+  "terms_sha256": "391037a8d606671ea806355a13c43d6b2d4dc43421b6dc755d1e9a7df50ebf9d"
+}

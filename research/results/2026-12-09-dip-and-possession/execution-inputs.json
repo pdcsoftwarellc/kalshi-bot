@@ -1,0 +1,414 @@
+{
+  "retrieved_at": "2026-12-09T18:27:27.103335+00:00",
+  "football_tape": [
+    {
+      "event": "KXNCAAFGAME-26NOV21VANFLA",
+      "ticker": "KXNCAAFGAME-26NOV21VANFLA-VAN",
+      "from_ts": 1795292767.0823941,
+      "through_ts": 1795292782.0823941,
+      "n_trades": 22,
+      "volume": "10223.38",
+      "first": {
+        "id": "072600ee-f241-a152-6e72-d2a46605b838",
+        "ts": "2026-11-21T20:26:07.695459Z",
+        "size": "62.42",
+        "price": "0.0300"
+      }
+    },
+    {
+      "event": "KXNCAAFGAME-26NOV21MEMNAVY",
+      "ticker": "KXNCAAFGAME-26NOV21MEMNAVY-NAVY",
+      "from_ts": 1795292978.32689,
+      "through_ts": 1795292993.32689,
+      "n_trades": 0,
+      "volume": "0",
+      "first": null
+    },
+    {
+      "event": "KXNCAAFGAME-26NOV21OSUNEB",
+      "ticker": "KXNCAAFGAME-26NOV21OSUNEB-OSU",
+      "from_ts": 1795293416.379319,
+      "through_ts": 1795293431.379319,
+      "n_trades": 128,
+      "volume": "69926.89",
+      "first": {
+        "id": "0726009d-5789-babb-7422-e0268ec76242",
+        "ts": "2026-11-21T20:36:56.414831Z",
+        "size": "275.48",
+        "price": "0.0100"
+      }
+    },
+    {
+      "event": "KXNCAAFGAME-26NOV21UCLAMICH",
+      "ticker": "KXNCAAFGAME-26NOV21UCLAMICH-UCLA",
+      "from_ts": 1795304846.239439,
+      "through_ts": 1795304861.239439,
+      "n_trades": 0,
+      "volume": "0",
+      "first": null
+    },
+    {
+      "event": "KXNCAAFGAME-26NOV21CSUFRES",
+      "ticker": "KXNCAAFGAME-26NOV21CSUFRES-CSU",
+      "from_ts": 1795321196.339235,
+      "through_ts": 1795321211.339235,
+      "n_trades": 17,
+      "volume": "79234.39",
+      "first": {
+        "id": "072a0496-e9c1-a3e4-8b18-e0a1f5080611",
+        "ts": "2026-11-22T04:19:58.494873Z",
+        "size": "62.42",
+        "price": "0.0300"
+      }
+    },
+    {
+      "event": "KXNFLGAME-26NOV22NYJLAC",
+      "ticker": "KXNFLGAME-26NOV22NYJLAC-LAC",
+      "from_ts": 1795391029.086112,
+      "through_ts": 1795391044.086112,
+      "n_trades": 96,
+      "volume": "17090.71",
+      "first": {
+        "id": "072a1337-48f1-8f59-02f8-78a1b12f7b0d",
+        "ts": "2026-11-22T23:43:49.171336Z",
+        "size": "62.42",
+        "price": "0.0300"
+      }
+    },
+    {
+      "event": "KXNFLGAME-26NOV22JACNYG",
+      "ticker": "KXNFLGAME-26NOV22JACNYG-JAC",
+      "from_ts": 1795394941.4888551,
+      "through_ts": 1795394956.4888551,
+      "n_trades": 138,
+      "volume": "69319.28",
+      "first": {
+        "id": "072a1262-7169-8c7e-1c2a-52dcc71e1467",
+        "ts": "2026-11-23T00:49:01.507101Z",
+        "size": "233.95",
+        "price": "0.0100"
+      }
+    },
+    {
+      "event": "KXNFLGAME-26NOV23CINWAS",
+      "ticker": "KXNFLGAME-26NOV23CINWAS-WAS",
+      "from_ts": 1795493760.214328,
+      "through_ts": 1795493775.214328,
+      "n_trades": 602,
+      "volume": "63414.11",
+      "first": {
+        "id": "072a24d6-5109-91b9-eaee-5d8bacba001f",
+        "ts": "2026-11-24T04:16:00.216453Z",
+        "size": "229.95",
+        "price": "0.2900"
+      }
+    },
+    {
+      "event": "KXNCAAFGAME-26NOV24KENTEMU",
+      "ticker": "KXNCAAFGAME-26NOV24KENTEMU-KENT",
+      "from_ts": 1795575358.507073,
+      "through_ts": 1795575373.507073,
+      "n_trades": 18,
+      "volume": "2191.40",
+      "first": {
+        "id": "072a5227-fbd1-ae69-a578-4dbaf752e3e6",
+        "ts": "2026-11-25T02:55:59.684009Z",
+        "size": "72.50",
+        "price": "0.1300"
+      }
+    },
+    {
+      "event": "KXNCAAFGAME-26NOV24MOHWMU",
+      "ticker": "KXNCAAFGAME-26NOV24MOHWMU-WMU",
+      "from_ts": 1795577128.845817,
+      "through_ts": 1795577143.845817,
+      "n_trades": 391,
+      "volume": "24899.86",
+      "first": {
+        "id": "072a524e-01b9-b29c-cc43-ddaad5d7800c",
+        "ts": "2026-11-25T03:25:28.868937Z",
+        "size": "4.66",
+        "price": "0.0700"
+      }
+    },
+    {
+      "event": "KXNFLGAME-26NOV26PHIDAL",
+      "ticker": "KXNFLGAME-26NOV26PHIDAL-PHI",
+      "from_ts": 1795742454.4926028,
+      "through_ts": 1795742469.4926028,
+      "n_trades": 0,
+      "volume": "0",
+      "first": null
+    },
+    {
+      "event": "KXNCAAFGAME-26NOV27NDSUSJSU",
+      "ticker": "KXNCAAFGAME-26NOV27NDSUSJSU-SJSU",
+      "from_ts": 1795824684.105775,
+      "through_ts": 1795824699.105775,
+      "n_trades": 0,
+      "volume": "0",
+      "first": null
+    },
+    {
+      "event": "KXNCAAFGAME-26NOV28ULLGAST",
+      "ticker": "KXNCAAFGAME-26NOV28ULLGAST-GAST",
+      "from_ts": 1795904014.5252428,
+      "through_ts": 1795904029.5252428,
+      "n_trades": 0,
+      "volume": "0",
+      "first": null
+    },
+    {
+      "event": "KXNCAAFGAME-26NOV28SCARCLEM",
+      "ticker": "KXNCAAFGAME-26NOV28SCARCLEM-CLEM",
+      "from_ts": 1795909172.938299,
+      "through_ts": 1795909187.938299,
+      "n_trades": 149,
+      "volume": "25083.57",
+      "first": {
+        "id": "072ab69b-cb19-bd29-b781-3b677932560a",
+        "ts": "2026-11-28T23:39:33.213889Z",
+        "size": "30.94",
+        "price": "0.6300"
+      }
+    },
+    {
+      "event": "KXNCAAFGAME-26NOV28MASSBGSU",
+      "ticker": "KXNCAAFGAME-26NOV28MASSBGSU-BGSU",
+      "from_ts": 1795909278.842735,
+      "through_ts": 1795909293.842735,
+      "n_trades": 6,
+      "volume": "214.10",
+      "first": {
+        "id": "072ab6ab-0911-99c1-748a-55fde8bc5047",
+        "ts": "2026-11-28T23:41:27.69181Z",
+        "size": "31.33",
+        "price": "0.0900"
+      }
+    },
+    {
+      "event": "KXNCAAFGAME-26NOV28ILSTPEAY",
+      "ticker": "KXNCAAFGAME-26NOV28ILSTPEAY-ILST",
+      "from_ts": 1795911677.286714,
+      "through_ts": 1795911692.286714,
+      "n_trades": 8,
+      "volume": "935.25",
+      "first": {
+        "id": "072ab619-2e39-a9b2-2380-f27e2c5c7b21",
+        "ts": "2026-11-29T00:21:17.641305Z",
+        "size": "62.42",
+        "price": "0.0300"
+      }
+    },
+    {
+      "event": "KXNCAAFGAME-26NOV28OKLAMIZZ",
+      "ticker": "KXNCAAFGAME-26NOV28OKLAMIZZ-MIZZ",
+      "from_ts": 1795912463.8443341,
+      "through_ts": 1795912478.8443341,
+      "n_trades": 239,
+      "volume": "24209.30",
+      "first": {
+        "id": "072ab65d-3ff9-99f1-dca1-2edea038b65f",
+        "ts": "2026-11-29T00:34:23.855465Z",
+        "size": "54.85",
+        "price": "0.2600"
+      }
+    },
+    {
+      "event": "KXNFLGAME-26NOV29SEASF",
+      "ticker": "KXNFLGAME-26NOV29SEASF-SEA",
+      "from_ts": 1795998656.739512,
+      "through_ts": 1795998671.739512,
+      "n_trades": 915,
+      "volume": "224547.77",
+      "first": {
+        "id": "072a8eae-3e01-9ab6-2fe5-78bc2a120bfe",
+        "ts": "2026-11-30T00:30:56.747987Z",
+        "size": "15.63",
+        "price": "0.0500"
+      }
+    },
+    {
+      "event": "KXNFLGAME-26DEC03KCLAR",
+      "ticker": "KXNFLGAME-26DEC03KCLAR-LAR",
+      "from_ts": 1796356766.0616891,
+      "through_ts": 1796356781.0616891,
+      "n_trades": 127,
+      "volume": "47713.86",
+      "first": {
+        "id": "072ac3e7-0169-8cbd-a2f5-663a939428f3",
+        "ts": "2026-12-04T03:59:26.06495Z",
+        "size": "444.00",
+        "price": "0.0200"
+      }
+    },
+    {
+      "event": "KXNCAAFGAME-26DEC05TNTCYSU",
+      "ticker": "KXNCAAFGAME-26DEC05TNTCYSU-TNTC",
+      "from_ts": 1796500895.762605,
+      "through_ts": 1796500910.762605,
+      "n_trades": 26,
+      "volume": "745.02",
+      "first": {
+        "id": "072b58fc-dd01-8b74-a867-924e00e4f35e",
+        "ts": "2026-12-05T20:01:36.868517Z",
+        "size": "121.98",
+        "price": "0.1800"
+      }
+    },
+    {
+      "event": "KXNCAAFGAME-26DEC05AAMUPV",
+      "ticker": "KXNCAAFGAME-26DEC05AAMUPV-PV",
+      "from_ts": 1796511316.7858381,
+      "through_ts": 1796511331.7858381,
+      "n_trades": 36,
+      "volume": "5519.24",
+      "first": {
+        "id": "072b69c6-3e89-8efc-ef6c-c016c34a4e22",
+        "ts": "2026-12-05T22:55:17.421647Z",
+        "size": "11.74",
+        "price": "0.0800"
+      }
+    },
+    {
+      "event": "KXNCAAFGAME-26DEC05UNTUTSA",
+      "ticker": "KXNCAAFGAME-26DEC05UNTUTSA-UTSA",
+      "from_ts": 1796532573.673596,
+      "through_ts": 1796532588.673596,
+      "n_trades": 113,
+      "volume": "13192.65",
+      "first": {
+        "id": "072b6f11-de69-a681-b351-5d4a9bb6c00d",
+        "ts": "2026-12-06T04:49:33.999664Z",
+        "size": "12.29",
+        "price": "0.3800"
+      }
+    }
+  ],
+  "college_fees": {
+    "KXNCAAMBGAME": {
+      "fee_type": "quadratic_with_maker_fees",
+      "fee_multiplier": 1,
+      "changes": [
+        {
+          "fee_multiplier": 1,
+          "fee_type": "quadratic_with_maker_fees",
+          "id": "1992d9ba-9916-42f0-91ca-f457e27a6ae1",
+          "scheduled_ts": "2025-11-15T08:00:00Z",
+          "series_ticker": "KXNCAAMBGAME"
+        }
+      ]
+    },
+    "overrides": []
+  },
+  "college_fill_markets": {
+    "KXNCAAMBGAME-26DEC05ILSTCHS-CHS": {
+      "event_ticker": "KXNCAAMBGAME-26DEC05ILSTCHS",
+      "fee_waiver_expiration_time": null,
+      "settlement_value_dollars": "1.0000",
+      "settlement_ts": "2026-12-05T21:35:24.08219Z"
+    },
+    "KXNCAAMBGAME-26DEC05USMORST-USM": {
+      "event_ticker": "KXNCAAMBGAME-26DEC05USMORST",
+      "fee_waiver_expiration_time": null,
+      "settlement_value_dollars": "0.0000",
+      "settlement_ts": "2026-12-06T04:19:24.087251Z"
+    },
+    "KXNCAAMBGAME-26DEC06UTMSCAR-UTM": {
+      "event_ticker": "KXNCAAMBGAME-26DEC06UTMSCAR",
+      "fee_waiver_expiration_time": null,
+      "settlement_value_dollars": "0.0000",
+      "settlement_ts": "2026-12-06T19:22:34.129057Z"
+    },
+    "KXNCAAMBGAME-26DEC07FDUFOR-FDU": {
+      "event_ticker": "KXNCAAMBGAME-26DEC07FDUFOR",
+      "fee_waiver_expiration_time": null,
+      "settlement_value_dollars": "0.0000",
+      "settlement_ts": "2026-12-08T02:19:34.085022Z"
+    },
+    "KXNCAAMBGAME-26DEC07IWMCNS-IW": {
+      "event_ticker": "KXNCAAMBGAME-26DEC07IWMCNS",
+      "fee_waiver_expiration_time": null,
+      "settlement_value_dollars": "0.0000",
+      "settlement_ts": "2026-12-08T02:49:19.036427Z"
+    },
+    "KXNCAAMBGAME-26NOV18CAMPOKLA-CAMP": {
+      "event_ticker": "KXNCAAMBGAME-26NOV18CAMPOKLA",
+      "fee_waiver_expiration_time": null,
+      "settlement_value_dollars": "0.0000",
+      "settlement_ts": "2026-11-19T03:05:15.020783Z"
+    },
+    "KXNCAAMBGAME-26NOV18OAKASU-OAK": {
+      "event_ticker": "KXNCAAMBGAME-26NOV18OAKASU",
+      "fee_waiver_expiration_time": null,
+      "settlement_value_dollars": "0.0000",
+      "settlement_ts": "2026-11-19T04:17:10.09036Z"
+    },
+    "KXNCAAMBGAME-26NOV18PORTCOLO-PORT": {
+      "event_ticker": "KXNCAAMBGAME-26NOV18PORTCOLO",
+      "fee_waiver_expiration_time": null,
+      "settlement_value_dollars": "1.0000",
+      "settlement_ts": "2026-11-19T04:07:15.044273Z"
+    },
+    "KXNCAAMBGAME-26NOV19NEBUT-NE": {
+      "event_ticker": "KXNCAAMBGAME-26NOV19NEBUT",
+      "fee_waiver_expiration_time": null,
+      "settlement_value_dollars": "0.0000",
+      "settlement_ts": "2026-11-20T02:22:04.106911Z"
+    },
+    "KXNCAAMBGAME-26NOV20CAMPKSU-CAMP": {
+      "event_ticker": "KXNCAAMBGAME-26NOV20CAMPKSU",
+      "fee_waiver_expiration_time": null,
+      "settlement_value_dollars": "1.0000",
+      "settlement_ts": "2026-11-21T02:59:09.148744Z"
+    },
+    "KXNCAAMBGAME-26NOV21LAFSYR-LAF": {
+      "event_ticker": "KXNCAAMBGAME-26NOV21LAFSYR",
+      "fee_waiver_expiration_time": null,
+      "settlement_value_dollars": "0.0000",
+      "settlement_ts": "2026-11-21T21:29:14.161103Z"
+    },
+    "KXNCAAMBGAME-26NOV25PVMRSH-PV": {
+      "event_ticker": "KXNCAAMBGAME-26NOV25PVMRSH",
+      "fee_waiver_expiration_time": null,
+      "settlement_value_dollars": "0.0000",
+      "settlement_ts": "2026-11-25T23:01:59.144142Z"
+    },
+    "KXNCAAMBGAME-26NOV26IWHAW-IW": {
+      "event_ticker": "KXNCAAMBGAME-26NOV26IWHAW",
+      "fee_waiver_expiration_time": null,
+      "settlement_value_dollars": "0.0000",
+      "settlement_ts": "2026-11-26T10:01:15.91296Z"
+    },
+    "KXNCAAMBGAME-26NOV28CHSBRAD-CHS": {
+      "event_ticker": "KXNCAAMBGAME-26NOV28CHSBRAD",
+      "fee_waiver_expiration_time": null,
+      "settlement_value_dollars": "1.0000",
+      "settlement_ts": "2026-11-28T21:19:15.866566Z"
+    },
+    "KXNCAAMBGAME-26NOV28SIEHALL-SIE": {
+      "event_ticker": "KXNCAAMBGAME-26NOV28SIEHALL",
+      "fee_waiver_expiration_time": null,
+      "settlement_value_dollars": "0.0000",
+      "settlement_ts": "2026-11-28T19:13:25.825598Z"
+    },
+    "KXNCAAMBGAME-26NOV28UNFCLMB-UNF": {
+      "event_ticker": "KXNCAAMBGAME-26NOV28UNFCLMB",
+      "fee_waiver_expiration_time": null,
+      "settlement_value_dollars": "1.0000",
+      "settlement_ts": "2026-11-28T21:07:20.878676Z"
+    },
+    "KXNCAAMBGAME-26NOV29MILWORST-MILW": {
+      "event_ticker": "KXNCAAMBGAME-26NOV29MILWORST",
+      "fee_waiver_expiration_time": null,
+      "settlement_value_dollars": "0.0000",
+      "settlement_ts": "2026-11-29T21:53:05.862317Z"
+    },
+    "KXNCAAMBGAME-26NOV29MOREETSU-MORE": {
+      "event_ticker": "KXNCAAMBGAME-26NOV29MOREETSU",
+      "fee_waiver_expiration_time": null,
+      "settlement_value_dollars": "0.0000",
+      "settlement_ts": "2026-11-29T23:09:15.857123Z"
+    }
+  }
+}

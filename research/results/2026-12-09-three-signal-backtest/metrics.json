@@ -1,0 +1,937 @@
+{
+  "football_fourth_short": {
+    "dates": 13,
+    "eligible": 64,
+    "pending_game_count": 0,
+    "quote": {
+      "both_sides_entered": {
+        "opposite": {
+          "cost_usd": 17.9995,
+          "entries": 43,
+          "fractional_settlements": 0,
+          "net_cents_per_opportunity": 0.0011627906976744186,
+          "net_usd": 0.0005,
+          "net_usd_extra_cent": -0.4295,
+          "net_usd_without_best_entry": -0.851,
+          "opportunities": 43,
+          "roi_pct": 0.0027778549404150117,
+          "roi_pct_extra_cent": -2.330502726606799,
+          "wins": 18
+        },
+        "selected": {
+          "cost_usd": 26.9733,
+          "entries": 43,
+          "fractional_settlements": 0,
+          "net_cents_per_opportunity": -4.589069767441861,
+          "net_usd": -1.9733,
+          "net_usd_extra_cent": -2.4033,
+          "net_usd_without_best_entry": -2.7309,
+          "opportunities": 43,
+          "roi_pct": -7.315752985359596,
+          "roi_pct_extra_cent": -8.77011162889141,
+          "wins": 25
+        }
+      },
+      "cents_per_eligible_game_intervals": {
+        "opposite": {
+          "95pct": [
+            -5.103768033596838,
+            7.56123639455783
+          ],
+          "99.17pct": [
+            -8.881636805555555,
+            12.285289120370415
+          ]
+        },
+        "selected": {
+          "95pct": [
+            -9.123377358490565,
+            4.001275353773586
+          ],
+          "99.17pct": [
+            -13.600190625,
+            8.141311553030325
+          ]
+        },
+        "selected_minus_opposite": {
+          "95pct": [
+            -16.63727067307692,
+            8.8802910472973
+          ],
+          "99.17pct": [
+            -25.79285584677419,
+            16.781277911970026
+          ]
+        }
+      },
+      "opposite": {
+        "cost_usd": 18.868,
+        "entries": 44,
+        "entry_dates": 11,
+        "fractional_settlements": 0,
+        "net_cents_per_opportunity": 0.20625,
+        "net_usd": 0.132,
+        "net_usd_extra_cent": -0.308,
+        "net_usd_without_best_date": -0.6776,
+        "net_usd_without_best_entry": -0.7195,
+        "opportunities": 64,
+        "periods": {
+          "december": {
+            "cost_usd": 1.6599,
+            "entries": 4,
+            "fractional_settlements": 0,
+            "net_cents_per_opportunity": -8.24875,
+            "net_usd": -0.6599,
+            "net_usd_extra_cent": -0.6999,
+            "net_usd_without_best_entry": -0.8678,
+            "opportunities": 8,
+            "roi_pct": -39.75540695222604,
+            "roi_pct_extra_cent": -41.17301017706924,
+            "wins": 1
+          },
+          "november": {
+            "cost_usd": 17.2081,
+            "entries": 40,
+            "fractional_settlements": 0,
+            "net_cents_per_opportunity": 1.4141071428571428,
+            "net_usd": 0.7919,
+            "net_usd_extra_cent": 0.3919,
+            "net_usd_without_best_entry": -0.0596,
+            "opportunities": 56,
+            "roi_pct": 4.601902592383819,
+            "roi_pct_extra_cent": 2.225680226713842,
+            "wins": 18
+          }
+        },
+        "roi_pct": 0.6995972016111935,
+        "roi_pct_extra_cent": -1.595193702092397,
+        "wins": 19
+      },
+      "selected": {
+        "cost_usd": 27.6686,
+        "entries": 44,
+        "entry_dates": 12,
+        "fractional_settlements": 0,
+        "net_cents_per_opportunity": -2.6071875,
+        "net_usd": -1.6686,
+        "net_usd_extra_cent": -2.1086,
+        "net_usd_without_best_date": -2.1912,
+        "net_usd_without_best_entry": -2.4262,
+        "opportunities": 64,
+        "periods": {
+          "december": {
+            "cost_usd": 2.499,
+            "entries": 4,
+            "fractional_settlements": 0,
+            "net_cents_per_opportunity": 6.2625,
+            "net_usd": 0.501,
+            "net_usd_extra_cent": 0.461,
+            "net_usd_without_best_entry": 0.1277,
+            "opportunities": 8,
+            "roi_pct": 20.048019207683073,
+            "roi_pct_extra_cent": 18.156754627806222,
+            "wins": 3
+          },
+          "november": {
+            "cost_usd": 25.1696,
+            "entries": 40,
+            "fractional_settlements": 0,
+            "net_cents_per_opportunity": -3.8742857142857146,
+            "net_usd": -2.1696,
+            "net_usd_extra_cent": -2.5696,
+            "net_usd_without_best_entry": -2.9272,
+            "opportunities": 56,
+            "roi_pct": -8.619922446125484,
+            "roi_pct_extra_cent": -10.049433702521744,
+            "wins": 23
+          }
+        },
+        "roi_pct": -6.030662917531064,
+        "roi_pct_extra_cent": -7.50161872167237,
+        "wins": 26
+      }
+    },
+    "status": {
+      "opposite": {
+        "invalid book": 3,
+        "no timely quote": 17,
+        "settled": 44
+      },
+      "selected": {
+        "invalid book": 3,
+        "no timely quote": 17,
+        "settled": 44
+      }
+    },
+    "tape": {
+      "both_sides_entered": {
+        "opposite": {
+          "cost_usd": 11.1693,
+          "entries": 25,
+          "fractional_settlements": 0,
+          "net_cents_per_opportunity": -4.6772,
+          "net_usd": -1.1693,
+          "net_usd_extra_cent": -1.4193,
+          "net_usd_without_best_entry": -1.9789,
+          "opportunities": 25,
+          "roi_pct": -10.468874504221393,
+          "roi_pct_extra_cent": -12.42895799217115,
+          "wins": 10
+        },
+        "selected": {
+          "cost_usd": 14.7281,
+          "entries": 25,
+          "fractional_settlements": 0,
+          "net_cents_per_opportunity": 1.0876000000000001,
+          "net_usd": 0.2719,
+          "net_usd_extra_cent": 0.0219,
+          "net_usd_without_best_entry": -0.4857,
+          "opportunities": 25,
+          "roi_pct": 1.84613086548842,
+          "roi_pct_extra_cent": 0.1462134716686362,
+          "wins": 15
+        }
+      },
+      "cents_per_eligible_game_intervals": {
+        "opposite": {
+          "95pct": [
+            -8.204448039215686,
+            5.536279088050318
+          ],
+          "99.17pct": [
+            -11.72607638888889,
+            10.625071908602267
+          ]
+        },
+        "selected": {
+          "95pct": [
+            -9.200777180406213,
+            4.392022535211271
+          ],
+          "99.17pct": [
+            -14.062752160493826,
+            7.138369647562586
+          ]
+        },
+        "selected_minus_opposite": {
+          "95pct": [
+            -13.965869047619048,
+            11.62360495436767
+          ],
+          "99.17pct": [
+            -24.137285052083335,
+            17.389373623084317
+          ]
+        }
+      },
+      "opposite": {
+        "cost_usd": 14.9936,
+        "entries": 36,
+        "entry_dates": 11,
+        "fractional_settlements": 0,
+        "net_cents_per_opportunity": -3.115,
+        "net_usd": -1.9936,
+        "net_usd_extra_cent": -2.3536,
+        "net_usd_without_best_date": -2.8032,
+        "net_usd_without_best_entry": -2.8451,
+        "opportunities": 64,
+        "periods": {
+          "december": {
+            "cost_usd": 1.6599,
+            "entries": 4,
+            "fractional_settlements": 0,
+            "net_cents_per_opportunity": -8.24875,
+            "net_usd": -0.6599,
+            "net_usd_extra_cent": -0.6999,
+            "net_usd_without_best_entry": -0.8678,
+            "opportunities": 8,
+            "roi_pct": -39.75540695222604,
+            "roi_pct_extra_cent": -41.17301017706924,
+            "wins": 1
+          },
+          "november": {
+            "cost_usd": 13.3337,
+            "entries": 32,
+            "fractional_settlements": 0,
+            "net_cents_per_opportunity": -2.381607142857143,
+            "net_usd": -1.3337,
+            "net_usd_extra_cent": -1.6537,
+            "net_usd_without_best_entry": -2.1852,
+            "opportunities": 56,
+            "roi_pct": -10.002474931939371,
+            "roi_pct_extra_cent": -12.111735280546664,
+            "wins": 12
+          }
+        },
+        "roi_pct": -13.296339771635898,
+        "roi_pct_extra_cent": -15.329303876615256,
+        "wins": 13
+      },
+      "selected": {
+        "cost_usd": 16.1707,
+        "entries": 28,
+        "entry_dates": 12,
+        "fractional_settlements": 0,
+        "net_cents_per_opportunity": -0.26671875,
+        "net_usd": -0.1707,
+        "net_usd_extra_cent": -0.4507,
+        "net_usd_without_best_date": -0.6933,
+        "net_usd_without_best_entry": -0.9283,
+        "opportunities": 64,
+        "periods": {
+          "december": {
+            "cost_usd": 1.8723,
+            "entries": 3,
+            "fractional_settlements": 0,
+            "net_cents_per_opportunity": 1.59625,
+            "net_usd": 0.1277,
+            "net_usd_extra_cent": 0.0977,
+            "net_usd_without_best_entry": -0.177,
+            "opportunities": 8,
+            "roi_pct": 6.820488169630935,
+            "roi_pct_extra_cent": 5.135888135415024,
+            "wins": 2
+          },
+          "november": {
+            "cost_usd": 14.2984,
+            "entries": 25,
+            "fractional_settlements": 0,
+            "net_cents_per_opportunity": -0.5328571428571428,
+            "net_usd": -0.2984,
+            "net_usd_extra_cent": -0.5484,
+            "net_usd_without_best_entry": -1.056,
+            "opportunities": 56,
+            "roi_pct": -2.0869467912493707,
+            "roi_pct_extra_cent": -3.769486678947513,
+            "wins": 14
+          }
+        },
+        "roi_pct": -1.0556129295577805,
+        "roi_pct_extra_cent": -2.7397010461560907,
+        "wins": 16
+      }
+    }
+  },
+  "nba_timeout": {
+    "dates": 13,
+    "eligible": 46,
+    "pending_game_count": 0,
+    "quote": {
+      "both_sides_entered": {
+        "opposite": {
+          "cost_usd": 22.4079,
+          "entries": 35,
+          "fractional_settlements": 0,
+          "net_cents_per_opportunity": 7.406,
+          "net_usd": 2.5921,
+          "net_usd_extra_cent": 2.2421,
+          "net_usd_without_best_entry": 1.9683,
+          "opportunities": 35,
+          "roi_pct": 11.567795286483785,
+          "roi_pct_extra_cent": 9.851963493995491,
+          "wins": 25
+        },
+        "selected": {
+          "cost_usd": 14.0142,
+          "entries": 35,
+          "fractional_settlements": 0,
+          "net_cents_per_opportunity": -11.469142857142858,
+          "net_usd": -4.0142,
+          "net_usd_extra_cent": -4.3642,
+          "net_usd_without_best_entry": -4.72,
+          "opportunities": 35,
+          "roi_pct": -28.64380414151361,
+          "roi_pct_extra_cent": -30.38247866222971,
+          "wins": 10
+        }
+      },
+      "cents_per_eligible_game_intervals": {
+        "opposite": {
+          "95pct": [
+            -3.553591836734694,
+            15.442352941176472
+          ],
+          "99.17pct": [
+            -5.8389419642857145,
+            18.60450492994294
+          ]
+        },
+        "selected": {
+          "95pct": [
+            -18.57535055272109,
+            0.4646238142292524
+          ],
+          "99.17pct": [
+            -21.842873647836537,
+            2.723436589147337
+          ]
+        },
+        "selected_minus_opposite": {
+          "95pct": [
+            -34.01185120772947,
+            3.965043367346941
+          ],
+          "99.17pct": [
+            -40.375905306778826,
+            8.542456490929881
+          ]
+        }
+      },
+      "opposite": {
+        "cost_usd": 22.4079,
+        "entries": 35,
+        "entry_dates": 11,
+        "fractional_settlements": 0,
+        "net_cents_per_opportunity": 5.635,
+        "net_usd": 2.5921,
+        "net_usd_extra_cent": 2.2421,
+        "net_usd_without_best_date": 0.92,
+        "net_usd_without_best_entry": 1.9683,
+        "opportunities": 46,
+        "periods": {
+          "december": {
+            "cost_usd": 5.7862,
+            "entries": 10,
+            "fractional_settlements": 0,
+            "net_cents_per_opportunity": 8.67,
+            "net_usd": 1.2138,
+            "net_usd_extra_cent": 1.1138,
+            "net_usd_without_best_entry": 0.7613,
+            "opportunities": 14,
+            "roi_pct": 20.977498185337527,
+            "roi_pct_extra_cent": 18.92222486493833,
+            "wins": 7
+          },
+          "november": {
+            "cost_usd": 16.6217,
+            "entries": 25,
+            "fractional_settlements": 0,
+            "net_cents_per_opportunity": 4.3071875,
+            "net_usd": 1.3783,
+            "net_usd_extra_cent": 1.1283,
+            "net_usd_without_best_entry": 0.7545,
+            "opportunities": 32,
+            "roi_pct": 8.292172280813634,
+            "roi_pct_extra_cent": 6.687530005867814,
+            "wins": 18
+          }
+        },
+        "roi_pct": 11.567795286483785,
+        "roi_pct_extra_cent": 9.851963493995491,
+        "wins": 25
+      },
+      "selected": {
+        "cost_usd": 14.0142,
+        "entries": 35,
+        "entry_dates": 11,
+        "fractional_settlements": 0,
+        "net_cents_per_opportunity": -8.726521739130435,
+        "net_usd": -4.0142,
+        "net_usd_extra_cent": -4.3642,
+        "net_usd_without_best_date": -4.4127,
+        "net_usd_without_best_entry": -4.72,
+        "opportunities": 46,
+        "periods": {
+          "december": {
+            "cost_usd": 4.6468,
+            "entries": 10,
+            "fractional_settlements": 0,
+            "net_cents_per_opportunity": -11.762857142857143,
+            "net_usd": -1.6468,
+            "net_usd_extra_cent": -1.7468,
+            "net_usd_without_best_entry": -2.0894,
+            "opportunities": 14,
+            "roi_pct": -35.43944219678058,
+            "roi_pct_extra_cent": -36.79952810314317,
+            "wins": 3
+          },
+          "november": {
+            "cost_usd": 9.3674,
+            "entries": 25,
+            "fractional_settlements": 0,
+            "net_cents_per_opportunity": -7.398125,
+            "net_usd": -2.3674,
+            "net_usd_extra_cent": -2.6174,
+            "net_usd_without_best_entry": -3.0732,
+            "opportunities": 32,
+            "roi_pct": -25.27275444627111,
+            "roi_pct_extra_cent": -27.215255682408966,
+            "wins": 7
+          }
+        },
+        "roi_pct": -28.64380414151361,
+        "roi_pct_extra_cent": -30.38247866222971,
+        "wins": 10
+      }
+    },
+    "status": {
+      "opposite": {
+        "no timely quote": 11,
+        "settled": 35
+      },
+      "selected": {
+        "no timely quote": 11,
+        "settled": 35
+      }
+    },
+    "tape": {
+      "both_sides_entered": {
+        "opposite": {
+          "cost_usd": 18.4661,
+          "entries": 29,
+          "fractional_settlements": 0,
+          "net_cents_per_opportunity": 5.2893103448275856,
+          "net_usd": 1.5339,
+          "net_usd_extra_cent": 1.2439,
+          "net_usd_without_best_entry": 0.9101,
+          "opportunities": 29,
+          "roi_pct": 8.306572584357282,
+          "roi_pct_extra_cent": 6.631975730562324,
+          "wins": 20
+        },
+        "selected": {
+          "cost_usd": 11.7113,
+          "entries": 29,
+          "fractional_settlements": 0,
+          "net_cents_per_opportunity": -9.349310344827586,
+          "net_usd": -2.7113,
+          "net_usd_extra_cent": -3.0013,
+          "net_usd_without_best_entry": -3.4171,
+          "opportunities": 29,
+          "roi_pct": -23.151144621007063,
+          "roi_pct_extra_cent": -25.00812411988701,
+          "wins": 9
+        }
+      },
+      "cents_per_eligible_game_intervals": {
+        "opposite": {
+          "95pct": [
+            -5.207059684684684,
+            14.18839105156724
+          ],
+          "99.17pct": [
+            -8.013969892178363,
+            17.126500635250647
+          ]
+        },
+        "selected": {
+          "95pct": [
+            -17.755587916666663,
+            2.2352149174528306
+          ],
+          "99.17pct": [
+            -21.224761139455783,
+            4.608725854295213
+          ]
+        },
+        "selected_minus_opposite": {
+          "95pct": [
+            -31.14533721187943,
+            6.359659853249478
+          ],
+          "99.17pct": [
+            -37.32440678104575,
+            11.258103174603256
+          ]
+        }
+      },
+      "opposite": {
+        "cost_usd": 18.9335,
+        "entries": 30,
+        "entry_dates": 11,
+        "fractional_settlements": 0,
+        "net_cents_per_opportunity": 4.4923913043478265,
+        "net_usd": 2.0665,
+        "net_usd_extra_cent": 1.7665,
+        "net_usd_without_best_date": 0.5736,
+        "net_usd_without_best_entry": 1.4427,
+        "opportunities": 46,
+        "periods": {
+          "december": {
+            "cost_usd": 5.1007,
+            "entries": 9,
+            "fractional_settlements": 0,
+            "net_cents_per_opportunity": 6.423571428571429,
+            "net_usd": 0.8993,
+            "net_usd_extra_cent": 0.8093,
+            "net_usd_without_best_entry": 0.4468,
+            "opportunities": 14,
+            "roi_pct": 17.630913404042584,
+            "roi_pct_extra_cent": 15.591346061224883,
+            "wins": 6
+          },
+          "november": {
+            "cost_usd": 13.8328,
+            "entries": 21,
+            "fractional_settlements": 0,
+            "net_cents_per_opportunity": 3.6475,
+            "net_usd": 1.1672,
+            "net_usd_extra_cent": 0.9572,
+            "net_usd_without_best_entry": 0.5434,
+            "opportunities": 32,
+            "roi_pct": 8.437915678676768,
+            "roi_pct_extra_cent": 6.81630444070983,
+            "wins": 15
+          }
+        },
+        "roi_pct": 10.914516597565163,
+        "roi_pct_extra_cent": 9.184495801596173,
+        "wins": 21
+      },
+      "selected": {
+        "cost_usd": 13.4369,
+        "entries": 34,
+        "entry_dates": 11,
+        "fractional_settlements": 0,
+        "net_cents_per_opportunity": -7.471521739130435,
+        "net_usd": -3.4369,
+        "net_usd_extra_cent": -3.7769,
+        "net_usd_without_best_date": -3.8506,
+        "net_usd_without_best_entry": -4.1427,
+        "opportunities": 46,
+        "periods": {
+          "december": {
+            "cost_usd": 4.6468,
+            "entries": 10,
+            "fractional_settlements": 0,
+            "net_cents_per_opportunity": -11.762857142857143,
+            "net_usd": -1.6468,
+            "net_usd_extra_cent": -1.7468,
+            "net_usd_without_best_entry": -2.0894,
+            "opportunities": 14,
+            "roi_pct": -35.43944219678058,
+            "roi_pct_extra_cent": -36.79952810314317,
+            "wins": 3
+          },
+          "november": {
+            "cost_usd": 8.7901,
+            "entries": 24,
+            "fractional_settlements": 0,
+            "net_cents_per_opportunity": -5.5940625,
+            "net_usd": -1.7901,
+            "net_usd_extra_cent": -2.0301,
+            "net_usd_without_best_entry": -2.4959,
+            "opportunities": 32,
+            "roi_pct": -20.364956030079295,
+            "roi_pct_extra_cent": -22.481478610425135,
+            "wins": 7
+          }
+        },
+        "roi_pct": -25.578072323229318,
+        "roi_pct_extra_cent": -27.414730454601543,
+        "wins": 10
+      }
+    }
+  },
+  "nhl_early_opener": {
+    "dates": 15,
+    "eligible": 46,
+    "pending_game_count": 0,
+    "quote": {
+      "both_sides_entered": {
+        "opposite": {
+          "cost_usd": 12.4424,
+          "entries": 34,
+          "fractional_settlements": 0,
+          "net_cents_per_opportunity": -1.3011764705882354,
+          "net_usd": -0.4424,
+          "net_usd_extra_cent": -0.7824,
+          "net_usd_without_best_entry": -1.252,
+          "opportunities": 34,
+          "roi_pct": -3.555584131678776,
+          "roi_pct_extra_cent": -6.120916259857304,
+          "wins": 12
+        },
+        "selected": {
+          "cost_usd": 22.8954,
+          "entries": 34,
+          "fractional_settlements": 0,
+          "net_cents_per_opportunity": -2.633529411764706,
+          "net_usd": -0.8954,
+          "net_usd_extra_cent": -1.2354,
+          "net_usd_without_best_entry": -1.3979,
+          "opportunities": 34,
+          "roi_pct": -3.9108292495435766,
+          "roi_pct_extra_cent": -5.316887163552166,
+          "wins": 22
+        }
+      },
+      "cents_per_eligible_game_intervals": {
+        "opposite": {
+          "95pct": [
+            -11.114868243243244,
+            7.450774735388866
+          ],
+          "99.17pct": [
+            -15.361951809764312,
+            10.343655116110318
+          ]
+        },
+        "selected": {
+          "95pct": [
+            -10.2167,
+            8.047001829268293
+          ],
+          "99.17pct": [
+            -13.034325736788618,
+            12.225811620214055
+          ]
+        },
+        "selected_minus_opposite": {
+          "95pct": [
+            -17.667967945969124,
+            19.174076388888906
+          ],
+          "99.17pct": [
+            -23.33532159090909,
+            27.546013020833474
+          ]
+        }
+      },
+      "opposite": {
+        "cost_usd": 12.4424,
+        "entries": 34,
+        "entry_dates": 15,
+        "fractional_settlements": 0,
+        "net_cents_per_opportunity": -0.9617391304347827,
+        "net_usd": -0.4424,
+        "net_usd_extra_cent": -0.7824,
+        "net_usd_without_best_date": -1.1586,
+        "net_usd_without_best_entry": -1.252,
+        "opportunities": 46,
+        "periods": {
+          "december": {
+            "cost_usd": 4.9709,
+            "entries": 15,
+            "fractional_settlements": 0,
+            "net_cents_per_opportunity": 0.14550000000000002,
+            "net_usd": 0.0291,
+            "net_usd_extra_cent": -0.1209,
+            "net_usd_without_best_entry": -0.7805,
+            "opportunities": 20,
+            "roi_pct": 0.5854070691424088,
+            "roi_pct_extra_cent": -2.360913120740495,
+            "wins": 5
+          },
+          "november": {
+            "cost_usd": 7.4715,
+            "entries": 19,
+            "fractional_settlements": 0,
+            "net_cents_per_opportunity": -1.8134615384615385,
+            "net_usd": -0.4715,
+            "net_usd_extra_cent": -0.6615,
+            "net_usd_without_best_entry": -1.1877,
+            "opportunities": 26,
+            "roi_pct": -6.310647125744496,
+            "roi_pct_extra_cent": -8.634079488350846,
+            "wins": 7
+          }
+        },
+        "roi_pct": -3.555584131678776,
+        "roi_pct_extra_cent": -6.120916259857304,
+        "wins": 12
+      },
+      "selected": {
+        "cost_usd": 22.8954,
+        "entries": 34,
+        "entry_dates": 15,
+        "fractional_settlements": 0,
+        "net_cents_per_opportunity": -1.946521739130435,
+        "net_usd": -0.8954,
+        "net_usd_extra_cent": -1.2354,
+        "net_usd_without_best_date": -1.7021,
+        "net_usd_without_best_entry": -1.3979,
+        "opportunities": 46,
+        "periods": {
+          "december": {
+            "cost_usd": 10.6169,
+            "entries": 15,
+            "fractional_settlements": 0,
+            "net_cents_per_opportunity": -3.0845,
+            "net_usd": -0.6169,
+            "net_usd_extra_cent": -0.7669,
+            "net_usd_without_best_entry": -1.0495,
+            "opportunities": 20,
+            "roi_pct": -5.810547334909437,
+            "roi_pct_extra_cent": -7.122755853588313,
+            "wins": 10
+          },
+          "november": {
+            "cost_usd": 12.2785,
+            "entries": 19,
+            "fractional_settlements": 0,
+            "net_cents_per_opportunity": -1.0711538461538461,
+            "net_usd": -0.2785,
+            "net_usd_extra_cent": -0.4685,
+            "net_usd_without_best_entry": -0.781,
+            "opportunities": 26,
+            "roi_pct": -2.2681923687746877,
+            "roi_pct_extra_cent": -3.757468821430004,
+            "wins": 12
+          }
+        },
+        "roi_pct": -3.9108292495435766,
+        "roi_pct_extra_cent": -5.316887163552166,
+        "wins": 22
+      }
+    },
+    "status": {
+      "opposite": {
+        "no timely quote": 12,
+        "settled": 34
+      },
+      "selected": {
+        "no timely quote": 12,
+        "settled": 34
+      }
+    },
+    "tape": {
+      "both_sides_entered": {
+        "opposite": {
+          "cost_usd": 6.7545,
+          "entries": 19,
+          "fractional_settlements": 0,
+          "net_cents_per_opportunity": -14.49736842105263,
+          "net_usd": -2.7545,
+          "net_usd_extra_cent": -2.9445,
+          "net_usd_without_best_entry": -3.5641,
+          "opportunities": 19,
+          "roi_pct": -40.78022059367829,
+          "roi_pct_extra_cent": -42.40046079631363,
+          "wins": 4
+        },
+        "selected": {
+          "cost_usd": 12.9997,
+          "entries": 19,
+          "fractional_settlements": 0,
+          "net_cents_per_opportunity": 10.527894736842105,
+          "net_usd": 2.0003,
+          "net_usd_extra_cent": 1.8103,
+          "net_usd_without_best_entry": 1.4978,
+          "opportunities": 19,
+          "roi_pct": 15.387278167957723,
+          "roi_pct_extra_cent": 13.725103679386187,
+          "wins": 15
+        }
+      },
+      "cents_per_eligible_game_intervals": {
+        "opposite": {
+          "95pct": [
+            -13.99879971219257,
+            3.7295605691056917
+          ],
+          "99.17pct": [
+            -17.058152608401084,
+            6.550560374860665
+          ]
+        },
+        "selected": {
+          "95pct": [
+            -8.322453614762386,
+            9.813136274509805
+          ],
+          "99.17pct": [
+            -10.898766530797102,
+            13.746211134785373
+          ]
+        },
+        "selected_minus_opposite": {
+          "95pct": [
+            -7.929480263157895,
+            20.010234090909094
+          ],
+          "99.17pct": [
+            -12.304643376795163,
+            26.274909769383147
+          ]
+        }
+      },
+      "opposite": {
+        "cost_usd": 9.3046,
+        "entries": 25,
+        "entry_dates": 13,
+        "fractional_settlements": 0,
+        "net_cents_per_opportunity": -5.01,
+        "net_usd": -2.3046,
+        "net_usd_extra_cent": -2.5546,
+        "net_usd_without_best_date": -2.9129,
+        "net_usd_without_best_entry": -3.1142,
+        "opportunities": 46,
+        "periods": {
+          "december": {
+            "cost_usd": 4.6151,
+            "entries": 14,
+            "fractional_settlements": 0,
+            "net_cents_per_opportunity": -3.0755,
+            "net_usd": -0.6151,
+            "net_usd_extra_cent": -0.7551,
+            "net_usd_without_best_entry": -1.4247,
+            "opportunities": 20,
+            "roi_pct": -13.32798855929449,
+            "roi_pct_extra_cent": -15.879792223086792,
+            "wins": 4
+          },
+          "november": {
+            "cost_usd": 4.6895,
+            "entries": 11,
+            "fractional_settlements": 0,
+            "net_cents_per_opportunity": -6.498076923076923,
+            "net_usd": -1.6895,
+            "net_usd_extra_cent": -1.7995,
+            "net_usd_without_best_entry": -2.2625,
+            "opportunities": 26,
+            "roi_pct": -36.02729502079113,
+            "roi_pct_extra_cent": -37.49348890509428,
+            "wins": 3
+          }
+        },
+        "roi_pct": -24.768394127635794,
+        "roi_pct_extra_cent": -26.736859732484877,
+        "wins": 7
+      },
+      "selected": {
+        "cost_usd": 17.0329,
+        "entries": 25,
+        "entry_dates": 14,
+        "fractional_settlements": 0,
+        "net_cents_per_opportunity": -0.07152173913043479,
+        "net_usd": -0.0329,
+        "net_usd_extra_cent": -0.2829,
+        "net_usd_without_best_date": -0.6859,
+        "net_usd_without_best_entry": -0.5354,
+        "opportunities": 46,
+        "periods": {
+          "december": {
+            "cost_usd": 9.2947,
+            "entries": 13,
+            "fractional_settlements": 0,
+            "net_cents_per_opportunity": 3.5265,
+            "net_usd": 0.7053,
+            "net_usd_extra_cent": 0.5753,
+            "net_usd_without_best_entry": 0.2727,
+            "opportunities": 20,
+            "roi_pct": 7.588195423198167,
+            "roi_pct_extra_cent": 6.104173077127124,
+            "wins": 10
+          },
+          "november": {
+            "cost_usd": 7.7382,
+            "entries": 12,
+            "fractional_settlements": 0,
+            "net_cents_per_opportunity": -2.839230769230769,
+            "net_usd": -0.7382,
+            "net_usd_extra_cent": -0.8582,
+            "net_usd_without_best_entry": -1.2407,
+            "opportunities": 26,
+            "roi_pct": -9.539686231940244,
+            "roi_pct_extra_cent": -10.921076073401034,
+            "wins": 7
+          }
+        },
+        "roi_pct": -0.19315559887042136,
+        "roi_pct_extra_cent": -1.636878070231269,
+        "wins": 17
+      }
+    }
+  }
+}

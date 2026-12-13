@@ -1,0 +1,135 @@
+{
+ "dip_paper": {
+  "candidate": {
+   "fills": 15,
+   "cost": 975,
+   "net": 125.0,
+   "roi_pct": 12.8205
+  },
+  "baseline": {
+   "fills": 12,
+   "cost": 720,
+   "net": 80.0,
+   "roi_pct": 11.1111
+  },
+  "comparison": {
+   "games": 144,
+   "dates": 18,
+   "net_cents": 45.0,
+   "cents_per_game": 0.3125,
+   "date_interval_cents_per_game": [
+    -0.40816,
+    1.22049
+   ],
+   "without_best_net_cents": 10.0
+  }
+ },
+ "dip_reconciled": {
+  "candidate": {
+   "fills": 15,
+   "cost": 981.0,
+   "net": 119.0,
+   "roi_pct": 12.1305
+  },
+  "baseline": {
+   "fills": 13,
+   "cost": 785.46,
+   "net": 114.54,
+   "roi_pct": 14.5825
+  },
+  "comparison": {
+   "games": 144,
+   "dates": 18,
+   "net_cents": 4.46,
+   "cents_per_game": 0.030972,
+   "date_interval_cents_per_game": [
+    -0.58412,
+    0.81528
+   ],
+   "without_best_net_cents": -30.14
+  }
+ },
+ "dip_archive": {
+  "candidate": {
+   "fills": 98,
+   "cost": 6370,
+   "net": 1330.0,
+   "roi_pct": 20.8791
+  },
+  "baseline": {
+   "fills": 83,
+   "cost": 4980,
+   "net": 1220.0,
+   "roi_pct": 24.498
+  },
+  "comparison": {
+   "games": 725,
+   "dates": 117,
+   "net_cents": 110.0,
+   "cents_per_game": 0.151724,
+   "date_interval_cents_per_game": [
+    -0.22049,
+    0.56983
+   ],
+   "without_best_net_cents": 75.0
+  }
+ },
+ "football_quoted": {
+  "candidate": {
+   "fills": 10,
+   "cost": 268.17,
+   "net": 131.83,
+   "roi_pct": 49.1591
+  },
+  "baseline": {
+   "fills": 22,
+   "cost": 410.94,
+   "net": 189.06,
+   "roi_pct": 46.0067
+  },
+  "comparison": {
+   "games": 58,
+   "dates": 12,
+   "net_cents": -57.23,
+   "cents_per_game": -0.986724,
+   "date_interval_cents_per_game": [
+    -8.32514,
+    2.15263
+   ],
+   "without_best_net_cents": -84.58
+  }
+ },
+ "football_tape": {
+  "candidate": {
+   "fills": 7,
+   "cost": 178.64,
+   "net": 121.36,
+   "roi_pct": 67.9355
+  },
+  "baseline": {
+   "fills": 17,
+   "cost": 302.27,
+   "net": 97.73,
+   "roi_pct": 32.332
+  },
+  "comparison": {
+   "games": 58,
+   "dates": 12,
+   "net_cents": 23.63,
+   "cents_per_game": 0.407414,
+   "date_interval_cents_per_game": [
+    -3.8503,
+    2.47949
+   ],
+   "without_best_net_cents": -3.72
+  }
+ },
+ "live_counts": {
+  "60 accepted": 48,
+  "60 real_fill": 3,
+  "60 missed_by_paper": 1,
+  "65 accepted": 2,
+  "65 real_fill": 0,
+  "65 missed_by_paper": 0
+ }
+}

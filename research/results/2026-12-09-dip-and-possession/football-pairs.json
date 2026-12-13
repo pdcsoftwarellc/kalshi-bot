@@ -1,0 +1,1568 @@
+[
+ {
+  "event": "KXNCAAFGAME-26NOV21ECUARMY",
+  "date": "2026-11-21",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "next quote later than 30s",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV21UNTTULN",
+  "date": "2026-11-21",
+  "trailer_has_ball": true,
+  "route_agrees": true,
+  "quote_result": "next quote later than 30s",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV21VANFLA",
+  "date": "2026-11-21",
+  "trailer_has_ball": true,
+  "route_agrees": true,
+  "quote_result": "usable",
+  "all": {
+   "filled": 1,
+   "cost": 3.21,
+   "net": -3.21
+  },
+  "ball": {
+   "filled": 1,
+   "cost": 3.21,
+   "net": -3.21
+  },
+  "tape_all": {
+   "filled": 1,
+   "cost": 3.21,
+   "net": -3.21
+  },
+  "tape_ball": {
+   "filled": 1,
+   "cost": 3.21,
+   "net": -3.21
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV21MEMNAVY",
+  "date": "2026-11-21",
+  "trailer_has_ball": true,
+  "route_agrees": true,
+  "quote_result": "usable",
+  "all": {
+   "filled": 1,
+   "cost": 47.74,
+   "net": 52.26
+  },
+  "ball": {
+   "filled": 1,
+   "cost": 47.74,
+   "net": 52.26
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV21OSUNEB",
+  "date": "2026-11-21",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "usable",
+  "all": {
+   "filled": 1,
+   "cost": 5.34,
+   "net": -5.34
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 1,
+   "cost": 5.34,
+   "net": -5.34
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV21SIUUND",
+  "date": "2026-11-21",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "invalid book or insufficient size",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV21MTUSHSU",
+  "date": "2026-11-21",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "next quote later than 30s",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV21MOSUJVST",
+  "date": "2026-11-21",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "next quote later than 30s",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV21UCLAMICH",
+  "date": "2026-11-21",
+  "trailer_has_ball": true,
+  "route_agrees": true,
+  "quote_result": "usable",
+  "all": {
+   "filled": 1,
+   "cost": 39.65,
+   "net": -39.65
+  },
+  "ball": {
+   "filled": 1,
+   "cost": 39.65,
+   "net": -39.65
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV21TTUBAY",
+  "date": "2026-11-21",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "next quote later than 30s",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV21GASTMRSH",
+  "date": "2026-11-21",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "next quote later than 30s",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV21USAUSM",
+  "date": "2026-11-21",
+  "trailer_has_ball": true,
+  "route_agrees": true,
+  "quote_result": "invalid book or insufficient size",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV21UNLVSJSU",
+  "date": "2026-11-21",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "next quote later than 30s",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV21VTMIA",
+  "date": "2026-11-21",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "next quote later than 30s",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV21CSUFRES",
+  "date": "2026-11-21",
+  "trailer_has_ball": true,
+  "route_agrees": true,
+  "quote_result": "usable",
+  "all": {
+   "filled": 1,
+   "cost": 3.21,
+   "net": -3.21
+  },
+  "ball": {
+   "filled": 1,
+   "cost": 3.21,
+   "net": -3.21
+  },
+  "tape_all": {
+   "filled": 1,
+   "cost": 3.21,
+   "net": -3.21
+  },
+  "tape_ball": {
+   "filled": 1,
+   "cost": 3.21,
+   "net": -3.21
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV21SDSUBSU",
+  "date": "2026-11-22",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "next quote later than 30s",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV21HAWNEV",
+  "date": "2026-11-22",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "next quote later than 30s",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV21USUORST",
+  "date": "2026-11-22",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "invalid book or insufficient size",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNFLGAME-26NOV22NOCHI",
+  "date": "2026-11-22",
+  "trailer_has_ball": true,
+  "route_agrees": true,
+  "quote_result": "next quote later than 30s",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNFLGAME-26NOV22PITPHI",
+  "date": "2026-11-22",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "invalid book or insufficient size",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNFLGAME-26NOV22NYJLAC",
+  "date": "2026-11-22",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "usable",
+  "all": {
+   "filled": 1,
+   "cost": 3.21,
+   "net": -3.21
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 1,
+   "cost": 3.21,
+   "net": -3.21
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNFLGAME-26NOV22JACNYG",
+  "date": "2026-11-22",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "usable",
+  "all": {
+   "filled": 1,
+   "cost": 7.46,
+   "net": -7.46
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 1,
+   "cost": 7.46,
+   "net": -7.46
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNFLGAME-26NOV23CINWAS",
+  "date": "2026-11-23",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "usable",
+  "all": {
+   "filled": 1,
+   "cost": 32.5,
+   "net": 67.5
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 1,
+   "cost": 32.5,
+   "net": 67.5
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV24KENTEMU",
+  "date": "2026-11-24",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "usable",
+  "all": {
+   "filled": 1,
+   "cost": 13.8,
+   "net": -13.8
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 1,
+   "cost": 13.8,
+   "net": -13.8
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV24MOHWMU",
+  "date": "2026-11-24",
+  "trailer_has_ball": true,
+  "route_agrees": true,
+  "quote_result": "usable",
+  "all": {
+   "filled": 1,
+   "cost": 39.65,
+   "net": -39.65
+  },
+  "ball": {
+   "filled": 1,
+   "cost": 39.65,
+   "net": -39.65
+  },
+  "tape_all": {
+   "filled": 1,
+   "cost": 39.65,
+   "net": -39.65
+  },
+  "tape_ball": {
+   "filled": 1,
+   "cost": 39.65,
+   "net": -39.65
+  }
+ },
+ {
+  "event": "KXNFLGAME-26NOV26PHIDAL",
+  "date": "2026-11-26",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "usable",
+  "all": {
+   "filled": 1,
+   "cost": 13.8,
+   "net": 86.2
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV27BUFFAKR",
+  "date": "2026-11-27",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "next quote later than 30s",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV27NDSUSJSU",
+  "date": "2026-11-27",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "usable",
+  "all": {
+   "filled": 1,
+   "cost": 5.34,
+   "net": -5.34
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV28NAVYCHAR",
+  "date": "2026-11-28",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "next quote later than 30s",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV28CONNWYO",
+  "date": "2026-11-28",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "next quote later than 30s",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV28CMUBALL",
+  "date": "2026-11-28",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "next quote later than 30s",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV28HARVMONM",
+  "date": "2026-11-28",
+  "trailer_has_ball": true,
+  "route_agrees": true,
+  "quote_result": "next quote later than 30s",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV28KENNWKU",
+  "date": "2026-11-28",
+  "trailer_has_ball": true,
+  "route_agrees": true,
+  "quote_result": "next quote later than 30s",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV28ULLGAST",
+  "date": "2026-11-28",
+  "trailer_has_ball": true,
+  "route_agrees": true,
+  "quote_result": "usable",
+  "all": {
+   "filled": 1,
+   "cost": 2.14,
+   "net": -2.14
+  },
+  "ball": {
+   "filled": 1,
+   "cost": 2.14,
+   "net": -2.14
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV28TROYARST",
+  "date": "2026-11-28",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "invalid book or insufficient size",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV28SCARCLEM",
+  "date": "2026-11-28",
+  "trailer_has_ball": true,
+  "route_agrees": true,
+  "quote_result": "usable",
+  "all": {
+   "filled": 1,
+   "cost": 65.62,
+   "net": 34.38
+  },
+  "ball": {
+   "filled": 1,
+   "cost": 65.62,
+   "net": 34.38
+  },
+  "tape_all": {
+   "filled": 1,
+   "cost": 65.62,
+   "net": 34.38
+  },
+  "tape_ball": {
+   "filled": 1,
+   "cost": 65.62,
+   "net": 34.38
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV28MASSBGSU",
+  "date": "2026-11-28",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "usable",
+  "all": {
+   "filled": 1,
+   "cost": 9.58,
+   "net": -9.58
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 1,
+   "cost": 9.58,
+   "net": -9.58
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV28PSUMD",
+  "date": "2026-11-28",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "next quote later than 30s",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV28ILSTPEAY",
+  "date": "2026-11-28",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "usable",
+  "all": {
+   "filled": 1,
+   "cost": 3.21,
+   "net": -3.21
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 1,
+   "cost": 3.21,
+   "net": -3.21
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV28OKLAMIZZ",
+  "date": "2026-11-28",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "usable",
+  "all": {
+   "filled": 1,
+   "cost": 27.35,
+   "net": -27.35
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 1,
+   "cost": 27.35,
+   "net": -27.35
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV28AUBALA",
+  "date": "2026-11-28",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "next quote later than 30s",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV28TXSTUSU",
+  "date": "2026-11-29",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "next quote later than 30s",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26NOV28SACHAW",
+  "date": "2026-11-29",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "next quote later than 30s",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNFLGAME-26NOV29NYGIND",
+  "date": "2026-11-29",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "next quote later than 30s",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNFLGAME-26NOV29SEASF",
+  "date": "2026-11-29",
+  "trailer_has_ball": true,
+  "route_agrees": true,
+  "quote_result": "usable",
+  "all": {
+   "filled": 1,
+   "cost": 11.69,
+   "net": -11.69
+  },
+  "ball": {
+   "filled": 1,
+   "cost": 11.69,
+   "net": -11.69
+  },
+  "tape_all": {
+   "filled": 1,
+   "cost": 11.69,
+   "net": -11.69
+  },
+  "tape_ball": {
+   "filled": 1,
+   "cost": 11.69,
+   "net": -11.69
+  }
+ },
+ {
+  "event": "KXNFLGAME-26NOV29LVCLE",
+  "date": "2026-11-29",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "invalid book or insufficient size",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNFLGAME-26DEC03KCLAR",
+  "date": "2026-12-03",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "usable",
+  "all": {
+   "filled": 1,
+   "cost": 2.14,
+   "net": -2.14
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 1,
+   "cost": 2.14,
+   "net": -2.14
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26DEC04UTAHTTU",
+  "date": "2026-12-04",
+  "trailer_has_ball": true,
+  "route_agrees": false,
+  "quote_result": "next quote later than 30s",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26DEC04NDSUUNM",
+  "date": "2026-12-05",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "invalid book or insufficient size",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26DEC05TNTCYSU",
+  "date": "2026-12-05",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "usable",
+  "all": {
+   "filled": 1,
+   "cost": 19.04,
+   "net": -19.04
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 1,
+   "cost": 19.04,
+   "net": -19.04
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26DEC05TOLBUFF",
+  "date": "2026-12-05",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "next quote later than 30s",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26DEC05AAMUPV",
+  "date": "2026-12-05",
+  "trailer_has_ball": true,
+  "route_agrees": true,
+  "quote_result": "usable",
+  "all": {
+   "filled": 1,
+   "cost": 8.52,
+   "net": 91.48
+  },
+  "ball": {
+   "filled": 1,
+   "cost": 8.52,
+   "net": 91.48
+  },
+  "tape_all": {
+   "filled": 1,
+   "cost": 8.52,
+   "net": 91.48
+  },
+  "tape_ball": {
+   "filled": 1,
+   "cost": 8.52,
+   "net": 91.48
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26DEC05UNTUTSA",
+  "date": "2026-12-05",
+  "trailer_has_ball": true,
+  "route_agrees": true,
+  "quote_result": "usable",
+  "all": {
+   "filled": 1,
+   "cost": 46.74,
+   "net": 53.26
+  },
+  "ball": {
+   "filled": 1,
+   "cost": 46.74,
+   "net": 53.26
+  },
+  "tape_all": {
+   "filled": 1,
+   "cost": 46.74,
+   "net": 53.26
+  },
+  "tape_ball": {
+   "filled": 1,
+   "cost": 46.74,
+   "net": 53.26
+  }
+ },
+ {
+  "event": "KXNCAAFGAME-26DEC05NAUSDAK",
+  "date": "2026-12-06",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "invalid book or insufficient size",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNFLGAME-26DEC06LACTB",
+  "date": "2026-12-06",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "next quote later than 30s",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNFLGAME-26DEC06WASTEN",
+  "date": "2026-12-06",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "next quote later than 30s",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNFLGAME-26DEC06DETATL",
+  "date": "2026-12-06",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "next quote later than 30s",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNFLGAME-26DEC06PHIARI",
+  "date": "2026-12-06",
+  "trailer_has_ball": false,
+  "route_agrees": true,
+  "quote_result": "next quote later than 30s",
+  "all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_all": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "tape_ball": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ }
+]

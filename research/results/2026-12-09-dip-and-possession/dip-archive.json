@@ -1,0 +1,10152 @@
+[
+ {
+  "event": "KXNCAAMBGAME-26MAR19HOWMICH",
+  "date": "2026-03-20",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR20LIUARIZ",
+  "date": "2026-03-20",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR20QUCPUR",
+  "date": "2026-03-21",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR20FURCONN",
+  "date": "2026-03-21",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR20WRSTUVA",
+  "date": "2026-03-20",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR20TNSTISU",
+  "date": "2026-03-20",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR19PENNILL",
+  "date": "2026-03-20",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR19KENNGONZ",
+  "date": "2026-03-20",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR19IDHOHOU",
+  "date": "2026-03-20",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR19NDSUMSU",
+  "date": "2026-03-19",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR19SIEDUKE",
+  "date": "2026-03-19",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR19HAWARK",
+  "date": "2026-03-19",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR14CHARUSF",
+  "date": "2026-03-14",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR13GTWNCONN",
+  "date": "2026-03-14",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR13SCSTHOW",
+  "date": "2026-03-14",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR12XAVCONN",
+  "date": "2026-03-13",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR12UCFARIZ",
+  "date": "2026-03-12",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR11SJSUBSU",
+  "date": "2026-03-12",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": -60.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": -65.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR11AFANEV",
+  "date": "2026-03-12",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR09ORSTGONZ",
+  "date": "2026-03-10",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR09MVSUGRAM",
+  "date": "2026-03-10",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR08ILLMD",
+  "date": "2026-03-08",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR08UTSARICE",
+  "date": "2026-03-08",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR08CHARUSF",
+  "date": "2026-03-08",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR08LBSUHAW",
+  "date": "2026-03-08",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": -60.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": -65.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR07BRYUVM",
+  "date": "2026-03-07",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR07AFANEV",
+  "date": "2026-03-08",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR07UNCDUKE",
+  "date": "2026-03-08",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR07PRINYALE",
+  "date": "2026-03-07",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR07KSUKU",
+  "date": "2026-03-07",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR07ASUISU",
+  "date": "2026-03-07",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR06WEBBHP",
+  "date": "2026-03-06",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR06NIUAKR",
+  "date": "2026-03-07",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR05BUCKNAVY",
+  "date": "2026-03-06",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR05EVANUNI",
+  "date": "2026-03-06",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR04UALRLINW",
+  "date": "2026-03-05",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR04CLEVWRST",
+  "date": "2026-03-05",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR05RUTGMSU",
+  "date": "2026-03-06",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR04BAYHOU",
+  "date": "2026-03-05",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR04MDWIS",
+  "date": "2026-03-05",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR04LCHISLU",
+  "date": "2026-03-05",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR03OREILL",
+  "date": "2026-03-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR03GCAFA",
+  "date": "2026-03-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR03MSSTFLA",
+  "date": "2026-03-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR03WAKEUVA",
+  "date": "2026-03-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR02COPPHOW",
+  "date": "2026-03-03",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR01WICHUTSA",
+  "date": "2026-03-02",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR01RIDSIE",
+  "date": "2026-03-01",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26MAR01TULNUSF",
+  "date": "2026-03-01",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB28ORSTSCU",
+  "date": "2026-03-01",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB28DUQSLU",
+  "date": "2026-03-01",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB28MVSUARPB",
+  "date": "2026-03-01",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": -60.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": -65.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB28AFAWYO",
+  "date": "2026-02-28",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB28WEBBSCUS",
+  "date": "2026-02-28",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB28HALLCONN",
+  "date": "2026-02-28",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB28COLOHOU",
+  "date": "2026-02-28",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB27ULLARST",
+  "date": "2026-02-28",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB27ULMTROY",
+  "date": "2026-02-28",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB26CSBUCSD",
+  "date": "2026-02-27",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB26WIUSIUE",
+  "date": "2026-02-27",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB26TARLUVU",
+  "date": "2026-02-27",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB26VMISAM",
+  "date": "2026-02-27",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB26NMSUWKU",
+  "date": "2026-02-27",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB26CHSLIU",
+  "date": "2026-02-27",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB26NCATUNCW",
+  "date": "2026-02-27",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB25PORTGONZ",
+  "date": "2026-02-26",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB25ULMUSA",
+  "date": "2026-02-26",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB25EVANBEL",
+  "date": "2026-02-26",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB25MDNEB",
+  "date": "2026-02-26",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB25CITFUR",
+  "date": "2026-02-26",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB24ISUUTAH",
+  "date": "2026-02-25",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB24MINNMICH",
+  "date": "2026-02-25",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB24NCSTUVA",
+  "date": "2026-02-25",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB21UNLVAFA",
+  "date": "2026-02-21",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB21ARSTULM",
+  "date": "2026-02-21",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB21PACGONZ",
+  "date": "2026-02-22",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB21AMCCMCNS",
+  "date": "2026-02-22",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB21BCSMU",
+  "date": "2026-02-21",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB21SJSUBSU",
+  "date": "2026-02-21",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB21UMKCNDSU",
+  "date": "2026-02-21",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB20AKRBALL",
+  "date": "2026-02-21",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB19WEBBRAD",
+  "date": "2026-02-20",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB17WEBBCHSO",
+  "date": "2026-02-18",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB18GONZSF",
+  "date": "2026-02-19",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB18TROYULM",
+  "date": "2026-02-19",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB18CREICONN",
+  "date": "2026-02-19",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": -60.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": -65.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB18VMIWOF",
+  "date": "2026-02-19",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB17LSUTEX",
+  "date": "2026-02-18",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB17AFAUNM",
+  "date": "2026-02-18",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB17AKRWMU",
+  "date": "2026-02-18",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB17SCARFLA",
+  "date": "2026-02-18",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB16MCNSNWST",
+  "date": "2026-02-17",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB16MVSUALST",
+  "date": "2026-02-17",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB16SYRDUKE",
+  "date": "2026-02-17",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB14SCARALA",
+  "date": "2026-02-15",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB14GTWNCONN",
+  "date": "2026-02-15",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB14LSUTENN",
+  "date": "2026-02-15",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB14AFAFRES",
+  "date": "2026-02-15",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB14MVSUAAMU",
+  "date": "2026-02-15",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB14DSUNORF",
+  "date": "2026-02-15",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB14ULMTXST",
+  "date": "2026-02-14",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB14HPWEBB",
+  "date": "2026-02-14",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB14NWNEB",
+  "date": "2026-02-14",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB14UCLAMICH",
+  "date": "2026-02-14",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB13SLULCHI",
+  "date": "2026-02-14",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB12MURRINST",
+  "date": "2026-02-13",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB12WINWEBB",
+  "date": "2026-02-13",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB12MONMDREX",
+  "date": "2026-02-13",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB11PEPPSMC",
+  "date": "2026-02-12",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB11COLOTTU",
+  "date": "2026-02-12",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB11ULMARST",
+  "date": "2026-02-12",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB10WSUGONZ",
+  "date": "2026-02-11",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB10DUKEPITT",
+  "date": "2026-02-11",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB10CSUAFA",
+  "date": "2026-02-11",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB10FRESUSU",
+  "date": "2026-02-11",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB10HOUUTAH",
+  "date": "2026-02-11",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB09ALCNMVSU",
+  "date": "2026-02-10",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB09HCUMCNS",
+  "date": "2026-02-10",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB09IWSELA",
+  "date": "2026-02-10",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB09PVFAMU",
+  "date": "2026-02-10",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB07SDSUAFA",
+  "date": "2026-02-08",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB07ORUUST",
+  "date": "2026-02-08",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB07RADHP",
+  "date": "2026-02-08",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB07GONZORST",
+  "date": "2026-02-08",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB07IWMCNS",
+  "date": "2026-02-08",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB07WIUTNST",
+  "date": "2026-02-07",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB07OKSTARIZ",
+  "date": "2026-02-07",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB07UNFQUC",
+  "date": "2026-02-07",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB07LASSLU",
+  "date": "2026-02-07",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB07UTAHKU",
+  "date": "2026-02-07",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB07NIAGQUIN",
+  "date": "2026-02-07",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB07DETGB",
+  "date": "2026-02-07",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB07BAYISU",
+  "date": "2026-02-07",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB07ETSUVMI",
+  "date": "2026-02-07",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB07OREPUR",
+  "date": "2026-02-07",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB07SYRUVA",
+  "date": "2026-02-07",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB06BRWNYALE",
+  "date": "2026-02-07",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB05CSBUCI",
+  "date": "2026-02-06",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB05CANQUIN",
+  "date": "2026-02-06",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB05PSUMICH",
+  "date": "2026-02-06",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB05BINGUMBC",
+  "date": "2026-02-06",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB04USDSMC",
+  "date": "2026-02-05",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB04GONZPORT",
+  "date": "2026-02-05",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": -60.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": -65.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB04NWILL",
+  "date": "2026-02-05",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB04NDLOU",
+  "date": "2026-02-05",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB04UCFHOU",
+  "date": "2026-02-05",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB04LONGWEBB",
+  "date": "2026-02-05",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB04UTSAUSF",
+  "date": "2026-02-05",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB04CHSOHP",
+  "date": "2026-02-05",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB03RUTGUCLA",
+  "date": "2026-02-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB03AFAGC",
+  "date": "2026-02-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB03XAVCONN",
+  "date": "2026-02-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB03BCDUKE",
+  "date": "2026-02-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB03AKREMU",
+  "date": "2026-02-04",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB02HOWCOPP",
+  "date": "2026-02-03",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB01UMKCUST",
+  "date": "2026-02-01",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26FEB01PURMD",
+  "date": "2026-02-01",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN31UNMSJSU",
+  "date": "2026-02-01",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN31SCULMU",
+  "date": "2026-02-01",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN31MURRBEL",
+  "date": "2026-02-01",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN31STANFSU",
+  "date": "2026-02-01",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN31NIUMOH",
+  "date": "2026-01-31",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN31VMIMER",
+  "date": "2026-01-31",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN31WEBBCHSO",
+  "date": "2026-02-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN31CINHOU",
+  "date": "2026-01-31",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN30LCHIVCU",
+  "date": "2026-01-31",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN29PREHP",
+  "date": "2026-01-30",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN29GASOULM",
+  "date": "2026-01-30",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN29COLOISU",
+  "date": "2026-01-30",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN29WEBBUNCA",
+  "date": "2026-01-30",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN28WYOUSU",
+  "date": "2026-01-29",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN27ALSTTXSO",
+  "date": "2026-01-27",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN27PROVCONN",
+  "date": "2026-01-28",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN27MVSUSOU",
+  "date": "2026-01-28",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN26ALSTTXSO",
+  "date": "2026-01-27",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN24SFGONZ",
+  "date": "2026-01-25",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN24SMCPORT",
+  "date": "2026-01-25",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN24WAKEDUKE",
+  "date": "2026-01-24",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN24UTAHBYU",
+  "date": "2026-01-25",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN24UNOMCNS",
+  "date": "2026-01-24",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN24COPPNORF",
+  "date": "2026-01-24",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN24AFABSU",
+  "date": "2026-01-24",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN24WVUARIZ",
+  "date": "2026-01-24",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN24DELLIB",
+  "date": "2026-01-24",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN24MDMSU",
+  "date": "2026-01-24",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN23CITETSU",
+  "date": "2026-01-24",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN23ULMAPP",
+  "date": "2026-01-23",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN23STETPEAY",
+  "date": "2026-01-23",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN23OSUMICH",
+  "date": "2026-01-24",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN23CSBHAW",
+  "date": "2026-01-23",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN22STETLIP",
+  "date": "2026-01-22",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN22ULMMRSH",
+  "date": "2026-01-22",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN21ORSTSMC",
+  "date": "2026-01-22",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN21PEPPGONZ",
+  "date": "2026-01-22",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN21UTSAUNT",
+  "date": "2026-01-22",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN21MDILL",
+  "date": "2026-01-22",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN21IUINOAK",
+  "date": "2026-01-22",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": -60.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": -65.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN20SJSUNEV",
+  "date": "2026-01-21",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN20UNLVUSU",
+  "date": "2026-01-21",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": -60.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": -65.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN20AFACSU",
+  "date": "2026-01-21",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN20RUTGIOWA",
+  "date": "2026-01-21",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN20LSUFLA",
+  "date": "2026-01-21",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN20INDMICH",
+  "date": "2026-01-21",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN19ECSUNORF",
+  "date": "2026-01-20",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN19JOESVCU",
+  "date": "2026-01-19",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN18ASUHOU",
+  "date": "2026-01-19",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN17SCUSHP",
+  "date": "2026-01-18",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN17BETHUSD",
+  "date": "2026-01-18",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN17UMKCSDST",
+  "date": "2026-01-18",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN17RICHSLU",
+  "date": "2026-01-18",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN17MICHORE",
+  "date": "2026-01-17",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN17NEVAFA",
+  "date": "2026-01-17",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN17UTEPLIB",
+  "date": "2026-01-17",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN17WMUAKR",
+  "date": "2026-01-17",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN17BRADILST",
+  "date": "2026-01-17",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN17RUTGWIS",
+  "date": "2026-01-17",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN17MINNILL",
+  "date": "2026-01-17",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN17GTNCST",
+  "date": "2026-01-17",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": -60.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": -65.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN16LCHIDAY",
+  "date": "2026-01-17",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN15GONZWSU",
+  "date": "2026-01-16",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN14DUKECAL",
+  "date": "2026-01-15",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN14ASUARIZ",
+  "date": "2026-01-15",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN14UTAHTTU",
+  "date": "2026-01-15",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN14FORSLU",
+  "date": "2026-01-15",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN14ECUUSF",
+  "date": "2026-01-15",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN13WVUHOU",
+  "date": "2026-01-14",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN13BCCLEM",
+  "date": "2026-01-14",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN13CMUMOH",
+  "date": "2026-01-14",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN13BALLAKR",
+  "date": "2026-01-14",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN13MARQSJU",
+  "date": "2026-01-14",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN12NICHMCNS",
+  "date": "2026-01-13",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN10SUUCBU",
+  "date": "2026-01-11",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN10MVSUPV",
+  "date": "2026-01-11",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN10SELAMCNS",
+  "date": "2026-01-11",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN10WSUSMC",
+  "date": "2026-01-11",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN10SFPALIU",
+  "date": "2026-01-10",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN10LCHIGW",
+  "date": "2026-01-10",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN10UNMAFA",
+  "date": "2026-01-10",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN10ULMUSM",
+  "date": "2026-01-10",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN10PSUPUR",
+  "date": "2026-01-10",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN10LSUVAN",
+  "date": "2026-01-10",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN10WISMICH",
+  "date": "2026-01-10",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": -60.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": -65.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN10DEPCONN",
+  "date": "2026-01-10",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN10GTMIA",
+  "date": "2026-01-10",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN09CLEVOAK",
+  "date": "2026-01-10",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN08SCUGONZ",
+  "date": "2026-01-09",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN08RUTGILL",
+  "date": "2026-01-09",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN08SUUUVU",
+  "date": "2026-01-09",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN08QUCJAC",
+  "date": "2026-01-09",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN08MHULIU",
+  "date": "2026-01-09",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN08NHCLMC",
+  "date": "2026-01-09",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN07KSUARIZ",
+  "date": "2026-01-08",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN07CALUVA",
+  "date": "2026-01-08",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN07ASUBYU",
+  "date": "2026-01-08",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN07SDAKUST",
+  "date": "2026-01-08",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN07WASHPUR",
+  "date": "2026-01-08",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN07VMIETSU",
+  "date": "2026-01-08",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN07WEBBHP",
+  "date": "2026-01-08",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN07CITMER",
+  "date": "2026-01-08",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN06USUAFA",
+  "date": "2026-01-07",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN06MICHPSU",
+  "date": "2026-01-07",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN06CMUAKR",
+  "date": "2026-01-07",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN04LMUGONZ",
+  "date": "2026-01-05",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN04USDSCU",
+  "date": "2026-01-05",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN04MARQCONN",
+  "date": "2026-01-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN03BSUSDSU",
+  "date": "2026-01-04",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN03UNFLIP",
+  "date": "2026-01-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN03AFAUNLV",
+  "date": "2026-01-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN03WIUSEMO",
+  "date": "2026-01-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN03ARIZUTAH",
+  "date": "2026-01-03",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN03SJSUUSU",
+  "date": "2026-01-04",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN03WEBBWIN",
+  "date": "2026-01-04",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN03DUKEFSU",
+  "date": "2026-01-03",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN03LASGW",
+  "date": "2026-01-03",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN03LONGHP",
+  "date": "2026-01-03",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN03PROVSJU",
+  "date": "2026-01-03",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": -60.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": -65.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN03UKALA",
+  "date": "2026-01-03",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN02PORTSMC",
+  "date": "2026-01-03",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN02PEPPSCU",
+  "date": "2026-01-03",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN02WVUISU",
+  "date": "2026-01-03",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-26JAN02USCMICH",
+  "date": "2026-01-03",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC31UMKCDEN",
+  "date": "2026-01-01",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC31JOESSLU",
+  "date": "2025-12-31",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC31GTDUKE",
+  "date": "2026-01-01",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC31NJITPENN",
+  "date": "2025-12-31",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC31FORDAY",
+  "date": "2025-12-31",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC29GCSUSF",
+  "date": "2025-12-30",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC30USUFRES",
+  "date": "2025-12-31",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC30LOUCAL",
+  "date": "2025-12-31",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC30ARKTARST",
+  "date": "2025-12-31",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC30FSUUNC",
+  "date": "2025-12-31",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC30SMCPEPP",
+  "date": "2025-12-31",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC30MILWWIS",
+  "date": "2025-12-31",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC30ALBYSCAR",
+  "date": "2025-12-31",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC30HOWNW",
+  "date": "2025-12-31",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC30UMFKME",
+  "date": "2025-12-30",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC29QUCAUB",
+  "date": "2025-12-30",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC29MTUHOU",
+  "date": "2025-12-30",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC29COOKOKST",
+  "date": "2025-12-30",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC29ALCNMISS",
+  "date": "2025-12-30",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC29FDUMINN",
+  "date": "2025-12-30",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC29SDSTARIZ",
+  "date": "2025-12-30",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC29YALEALA",
+  "date": "2025-12-30",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC29JMUARK",
+  "date": "2025-12-30",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC29USMLSU",
+  "date": "2025-12-30",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC29ALSTMSST",
+  "date": "2025-12-30",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC29CORMSU",
+  "date": "2025-12-30",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC29DSURUTG",
+  "date": "2025-12-30",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC29LIUUGA",
+  "date": "2025-12-30",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC29CUWVAKR",
+  "date": "2025-12-30",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC29SOUILL",
+  "date": "2025-12-29",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC29NCCUPSU",
+  "date": "2025-12-29",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC28ARCJOES",
+  "date": "2025-12-28",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC28NEOMORE",
+  "date": "2025-12-29",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC28GONZPEPP",
+  "date": "2025-12-29",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC28ODUMD",
+  "date": "2025-12-29",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC28COLMGAST",
+  "date": "2025-12-29",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC28FAMUGT",
+  "date": "2025-12-28",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC28MTMSDAK",
+  "date": "2025-12-28",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC28WINTTU",
+  "date": "2025-12-28",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC28ULMKSU",
+  "date": "2025-12-28",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC28WORCBRY",
+  "date": "2025-12-28",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC23MORGLMU",
+  "date": "2025-12-24",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC23HARVSJU",
+  "date": "2025-12-24",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC23GRAMOSU",
+  "date": "2025-12-23",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC22USDWASH",
+  "date": "2025-12-23",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC22STETOKLA",
+  "date": "2025-12-23",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC22ECUUNC",
+  "date": "2025-12-23",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC22CMUWIS",
+  "date": "2025-12-23",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC22DAVKU",
+  "date": "2025-12-23",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC22ALSTMEM",
+  "date": "2025-12-23",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC22IUINGC",
+  "date": "2025-12-23",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC22UTUCREI",
+  "date": "2025-12-23",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC22JACFSU",
+  "date": "2025-12-23",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC22CANDUQ",
+  "date": "2025-12-23",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC22PVLSU",
+  "date": "2025-12-23",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC22RIDVCU",
+  "date": "2025-12-23",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC22BRYHP",
+  "date": "2025-12-23",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC22STNHSYR",
+  "date": "2025-12-23",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC22AMERUVA",
+  "date": "2025-12-23",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC22SIEIND",
+  "date": "2025-12-23",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC22DENTLSA",
+  "date": "2025-12-22",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC22MHAMOHIO",
+  "date": "2025-12-22",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC22MCBJWAG",
+  "date": "2025-12-22",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC22NHCFOR",
+  "date": "2025-12-22",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC21UNDNEB",
+  "date": "2025-12-22",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC21MORGSF",
+  "date": "2025-12-22",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC21EKYWICH",
+  "date": "2025-12-22",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC21CONNDEP",
+  "date": "2025-12-22",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC21ETAMTXAM",
+  "date": "2025-12-22",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC21UNHSLU",
+  "date": "2025-12-21",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC21UNCAUAB",
+  "date": "2025-12-21",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC21KENNALA",
+  "date": "2025-12-21",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC21CSFOKST",
+  "date": "2025-12-21",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC21CARKSMU",
+  "date": "2025-12-21",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC21COLGFLA",
+  "date": "2025-12-21",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC20CITRICH",
+  "date": "2025-12-21",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC20BUCKIOWA",
+  "date": "2025-12-21",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC20MDUVA",
+  "date": "2025-12-21",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC20LCHISCU",
+  "date": "2025-12-21",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": -60.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": -65.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC20NESYR",
+  "date": "2025-12-21",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC20HOWUNCW",
+  "date": "2025-12-20",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": -60.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": -65.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC20LAFGT",
+  "date": "2025-12-20",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC20RMUSFPA",
+  "date": "2025-12-20",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC20LMCSBON",
+  "date": "2025-12-20",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC20SDAKKSU",
+  "date": "2025-12-20",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC20LOURTOL",
+  "date": "2025-12-20",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC20OAKMSU",
+  "date": "2025-12-20",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC20MONTLOU",
+  "date": "2025-12-20",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC19MORGCAL",
+  "date": "2025-12-20",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC19CPUCLA",
+  "date": "2025-12-20",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC19FAMUTARL",
+  "date": "2025-12-20",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC19EMUAKR",
+  "date": "2025-12-20",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC19LASHP",
+  "date": "2025-12-20",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC19COPPNAVY",
+  "date": "2025-12-20",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC18ORUTCU",
+  "date": "2025-12-19",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC18DSUJOES",
+  "date": "2025-12-19",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC18TFCWEBB",
+  "date": "2025-12-18",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC18AMERVCU",
+  "date": "2025-12-19",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC18FAIRCCSU",
+  "date": "2025-12-19",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC16TOLMSU",
+  "date": "2025-12-17",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC17PORTORE",
+  "date": "2025-12-18",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC17AFASDSU",
+  "date": "2025-12-18",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC17PRSTCOLO",
+  "date": "2025-12-18",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC17UTSAUSC",
+  "date": "2025-12-18",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC17AAMUMISS",
+  "date": "2025-12-18",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC17CLEVUAB",
+  "date": "2025-12-18",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC17ALSTCIN",
+  "date": "2025-12-18",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC17BPCUWGA",
+  "date": "2025-12-18",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC17MERUCF",
+  "date": "2025-12-18",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC17MHUSYR",
+  "date": "2025-12-18",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC17SOWUSCUS",
+  "date": "2025-12-18",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC17BINGPITT",
+  "date": "2025-12-18",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC16PACBYU",
+  "date": "2025-12-17",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC16QUCARK",
+  "date": "2025-12-17",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC16TOWSKU",
+  "date": "2025-12-17",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC16LMCTEX",
+  "date": "2025-12-17",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC16BUTCONN",
+  "date": "2025-12-17",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC16ETSUUNC",
+  "date": "2025-12-17",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC16UNCOTTU",
+  "date": "2025-12-17",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC16VALPNW",
+  "date": "2025-12-17",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC16LIUMSST",
+  "date": "2025-12-17",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC16FIUMIA",
+  "date": "2025-12-17",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC16CHSBGSU",
+  "date": "2025-12-17",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC16DEPSJU",
+  "date": "2025-12-17",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC16TARLMVSU",
+  "date": "2025-12-17",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC16UMKCOKLA",
+  "date": "2025-12-17",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC16CANURI",
+  "date": "2025-12-17",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC15MCNSHCU",
+  "date": "2025-12-16",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC15RHOCSTET",
+  "date": "2025-12-16",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC15CMPBWKU",
+  "date": "2025-12-16",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC15BRYCSAM",
+  "date": "2025-12-15",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC14WSUUSC",
+  "date": "2025-12-15",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC14JACTXAM",
+  "date": "2025-12-15",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC14QUCWAKE",
+  "date": "2025-12-15",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC14FGCUUNM",
+  "date": "2025-12-15",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC14WMUIOWA",
+  "date": "2025-12-15",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC14COPPRAD",
+  "date": "2025-12-14",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC14OAKCCLEV",
+  "date": "2025-12-14",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC14COOKMIZZ",
+  "date": "2025-12-14",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC14TXSOMINN",
+  "date": "2025-12-14",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC14SFPATEM",
+  "date": "2025-12-14",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC14UMESVT",
+  "date": "2025-12-14",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC13CCARGC",
+  "date": "2025-12-14",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC13MICHMD",
+  "date": "2025-12-14",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC13SCKUMKC",
+  "date": "2025-12-14",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC13CITSCAR",
+  "date": "2025-12-14",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC13SUUWASH",
+  "date": "2025-12-14",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC13ABCAAMU",
+  "date": "2025-12-14",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC13NWSTCAL",
+  "date": "2025-12-14",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC13CHATAUB",
+  "date": "2025-12-14",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC13BETHTTNTC",
+  "date": "2025-12-14",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC13UCDORE",
+  "date": "2025-12-14",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC13UTSACOLO",
+  "date": "2025-12-14",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC13MEMLOU",
+  "date": "2025-12-13",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC13MERCLEM",
+  "date": "2025-12-13",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC13SPCGTWN",
+  "date": "2025-12-13",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC13MARQPUR",
+  "date": "2025-12-13",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC13MASSLQUIN",
+  "date": "2025-12-13",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC13IONASJU",
+  "date": "2025-12-13",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC13ALBYFAU",
+  "date": "2025-12-13",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC12ETAMMCNS",
+  "date": "2025-12-13",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC12DWUSDST",
+  "date": "2025-12-13",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC12NVU-JSTNH",
+  "date": "2025-12-13",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC12BVCWEBB",
+  "date": "2025-12-13",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC12MOSUXAV",
+  "date": "2025-12-13",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC11ALSTMIZZ",
+  "date": "2025-12-12",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC11SJUUST",
+  "date": "2025-12-12",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC11APPECU",
+  "date": "2025-12-12",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC10FISHMASSL",
+  "date": "2025-12-11",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC10ALBYYALE",
+  "date": "2025-12-11",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC09CCUDEN",
+  "date": "2025-12-10",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC09CVSTLINW",
+  "date": "2025-12-10",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC09SOWUCIT",
+  "date": "2025-12-10",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC09ABCULM",
+  "date": "2025-12-09",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC10LAMSDSU",
+  "date": "2025-12-11",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC10DUQBSU",
+  "date": "2025-12-11",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC10ARPBTLSA",
+  "date": "2025-12-11",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC10MINNPUR",
+  "date": "2025-12-11",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC10DELGW",
+  "date": "2025-12-11",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": -60.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": -65.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC09DARTCSU",
+  "date": "2025-12-10",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC09NAUASU",
+  "date": "2025-12-10",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC09PSUIND",
+  "date": "2025-12-10",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC09USCUSD",
+  "date": "2025-12-10",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC09SDAKWYO",
+  "date": "2025-12-10",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC09BRWNPROV",
+  "date": "2025-12-10",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC09MORGDEP",
+  "date": "2025-12-10",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC09COPPJOES",
+  "date": "2025-12-10",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC09UALRWVU",
+  "date": "2025-12-10",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC09VILLMICH",
+  "date": "2025-12-10",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC05LCCPORT",
+  "date": "2025-12-06",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC07CMUSLU",
+  "date": "2025-12-07",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC06DARTWYO",
+  "date": "2025-12-07",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC06FRESARK",
+  "date": "2025-12-07",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC06RUTGMICH",
+  "date": "2025-12-07",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC06STETSCAR",
+  "date": "2025-12-06",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC06UNCANCST",
+  "date": "2025-12-06",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC05SAMVCU",
+  "date": "2025-12-06",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC04CITDAV",
+  "date": "2025-12-05",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC03UNASF",
+  "date": "2025-12-04",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": -60.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": -65.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC03UTUSCU",
+  "date": "2025-12-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC03UMBCGTWN",
+  "date": "2025-12-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC03UNOMEM",
+  "date": "2025-12-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC03CCSUHALL",
+  "date": "2025-12-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC02NICHCREI",
+  "date": "2025-12-03",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC02STETGC",
+  "date": "2025-12-03",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC02VALPMARQ",
+  "date": "2025-12-03",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC02SACBAY",
+  "date": "2025-12-03",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC02WAGMD",
+  "date": "2025-12-03",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC02PURRUTG",
+  "date": "2025-12-03",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC02SHSUOKST",
+  "date": "2025-12-03",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC02EMUBUT",
+  "date": "2025-12-03",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC02FDUPROV",
+  "date": "2025-12-03",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC02CAMPPSU",
+  "date": "2025-12-03",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC02GWARMY",
+  "date": "2025-12-02",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC01TARLCIN",
+  "date": "2025-12-02",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC01SFPAXAV",
+  "date": "2025-12-02",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25DEC01TEMVILL",
+  "date": "2025-12-02",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV30MHUWVU",
+  "date": "2025-11-30",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV29SHUPSU",
+  "date": "2025-11-30",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV29SCUSNEB",
+  "date": "2025-11-29",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV27BSUCHA",
+  "date": "2025-11-27",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV28AAMUCLEM",
+  "date": "2025-11-29",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV28AMCCXAV",
+  "date": "2025-11-29",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV28NCATDAV",
+  "date": "2025-11-29",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV28WRSTBUT",
+  "date": "2025-11-28",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV28NEWAKE",
+  "date": "2025-11-28",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV26ALAUNLV",
+  "date": "2025-11-26",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV25TEXCHA",
+  "date": "2025-11-26",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV26ALSTUNM",
+  "date": "2025-11-27",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV26EMUCIN",
+  "date": "2025-11-27",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": -60.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": -65.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV26UNOTTU",
+  "date": "2025-11-26",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV26WKUVAN",
+  "date": "2025-11-26",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV25MDGONZ",
+  "date": "2025-11-26",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV25WINNEB",
+  "date": "2025-11-26",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV25ODUVILL",
+  "date": "2025-11-26",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV25CAMPWAKE",
+  "date": "2025-11-26",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV25ECUMSU",
+  "date": "2025-11-25",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV24RADSMU",
+  "date": "2025-11-25",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV24HOUSYR",
+  "date": "2025-11-25",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV22CMUMARQ",
+  "date": "2025-11-22",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV23DETDEP",
+  "date": "2025-11-24",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV23SHAWCHAR",
+  "date": "2025-11-23",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV23ALCNOKLA",
+  "date": "2025-11-23",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV22WEBBRICH",
+  "date": "2025-11-23",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV22NICHOKST",
+  "date": "2025-11-22",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV22LIUILL",
+  "date": "2025-11-22",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV22NCCUDAY",
+  "date": "2025-11-22",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV22WAGGTWN",
+  "date": "2025-11-22",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV21PREUCLA",
+  "date": "2025-11-22",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV21ULLSCU",
+  "date": "2025-11-22",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV21SACCAL",
+  "date": "2025-11-22",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV21DENCSU",
+  "date": "2025-11-22",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": -60.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": -65.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV21NWSTGC",
+  "date": "2025-11-22",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV21NEOMLSU",
+  "date": "2025-11-22",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV21PFWSLU",
+  "date": "2025-11-22",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV21MANTXAM",
+  "date": "2025-11-22",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV21CCSURUTG",
+  "date": "2025-11-22",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": -60.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": -65.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV19LMDDUQ",
+  "date": "2025-11-20",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV20CPUTAH",
+  "date": "2025-11-21",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": -60.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": -65.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV20ORUOKLA",
+  "date": "2025-11-21",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV20WMUOSU",
+  "date": "2025-11-21",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV20SDAKMIZZ",
+  "date": "2025-11-21",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV20ELONMIA",
+  "date": "2025-11-21",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV19L-MDDUQ",
+  "date": "2025-11-20",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV17BETHSJSU",
+  "date": "2025-11-18",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV19UNDCREI",
+  "date": "2025-11-20",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV19UMKCTCU",
+  "date": "2025-11-20",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV19BRYVT",
+  "date": "2025-11-20",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV19UMBCGW",
+  "date": "2025-11-20",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV19MSMMD",
+  "date": "2025-11-20",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV19MTUMICH",
+  "date": "2025-11-20",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV18NWSTSF",
+  "date": "2025-11-19",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV18ULLSTAN",
+  "date": "2025-11-19",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV18IDSTSCU",
+  "date": "2025-11-19",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV18PRECAL",
+  "date": "2025-11-19",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV18MONMSYR",
+  "date": "2025-11-19",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV18CHSMINN",
+  "date": "2025-11-19",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV18MONTTXAM",
+  "date": "2025-11-19",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV18WEBBDEP",
+  "date": "2025-11-19",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV18PEAYMISS",
+  "date": "2025-11-19",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV18NAVYUNC",
+  "date": "2025-11-19",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV18NHCHALL",
+  "date": "2025-11-19",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV17UNACLEM",
+  "date": "2025-11-18",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV17ALSTCOLO",
+  "date": "2025-11-18",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV17GASTASU",
+  "date": "2025-11-18",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV17RICETENN",
+  "date": "2025-11-18",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV17SIUEWIS",
+  "date": "2025-11-18",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV17OAKUCF",
+  "date": "2025-11-18",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV17BUCKPITT",
+  "date": "2025-11-18",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV17LAFWVU",
+  "date": "2025-11-18",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV16CHARVT",
+  "date": "2025-11-16",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV16AMCCOKST",
+  "date": "2025-11-16",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV15GBMINN",
+  "date": "2025-11-16",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV15COOKDAY",
+  "date": "2025-11-16",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV15UTEPUSU",
+  "date": "2025-11-15",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV15SELAMSST",
+  "date": "2025-11-15",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV15UNHGMU",
+  "date": "2025-11-15",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV15PRINKU",
+  "date": "2025-11-15",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV15MRSHUVA",
+  "date": "2025-11-15",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV14UNTSMC",
+  "date": "2025-11-15",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV14TARLBAY",
+  "date": "2025-11-15",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV14COLGILL",
+  "date": "2025-11-15",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV14XAVIOWA",
+  "date": "2025-11-15",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV14MILWTTU",
+  "date": "2025-11-15",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV14SAMARK",
+  "date": "2025-11-15",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV14ILSTUSC",
+  "date": "2025-11-15",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV14CSBMISS",
+  "date": "2025-11-15",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV14LEHRUTG",
+  "date": "2025-11-15",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV12SDSTORE",
+  "date": "2025-11-13",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV12MILWIND",
+  "date": "2025-11-13",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV13MONMHALL",
+  "date": "2025-11-14",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV13SJSUMSU",
+  "date": "2025-11-14",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV12MTSTSTAN",
+  "date": "2025-11-13",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV12EKYVAN",
+  "date": "2025-11-13",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV12WEBUSU",
+  "date": "2025-11-13",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV12CPCSU",
+  "date": "2025-11-13",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV12OAKHOU",
+  "date": "2025-11-13",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV12COPPUSF",
+  "date": "2025-11-13",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV12PRESCAR",
+  "date": "2025-11-13",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV11MURRSMU",
+  "date": "2025-11-12",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV11CCGMU",
+  "date": "2025-11-12",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV11UTRGVBSU",
+  "date": "2025-11-12",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV11HAMPUVA",
+  "date": "2025-11-12",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV11BALLWIS",
+  "date": "2025-11-12",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV11WOFAUB",
+  "date": "2025-11-12",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV11QUCDUQ",
+  "date": "2025-11-12",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV11AMCCKU",
+  "date": "2025-11-12",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV11EIUND",
+  "date": "2025-11-12",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV11CCSUBC",
+  "date": "2025-11-12",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": -60.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": -65.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV11MORECLEM",
+  "date": "2025-11-12",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV11SHUVILL",
+  "date": "2025-11-12",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV11DUKEARMY",
+  "date": "2025-11-12",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV11RADUNC",
+  "date": "2025-11-12",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV11FAMUUCF",
+  "date": "2025-11-12",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV11STNHURI",
+  "date": "2025-11-12",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV11PENNPROV",
+  "date": "2025-11-12",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV11CHSBUT",
+  "date": "2025-11-12",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV11ALCNMD",
+  "date": "2025-11-12",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV11APPOSU",
+  "date": "2025-11-12",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV10CSFCAL",
+  "date": "2025-11-11",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV10HCUTAH",
+  "date": "2025-11-11",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV10NIUGC",
+  "date": "2025-11-11",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV10CLEVNW",
+  "date": "2025-11-11",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV10LINWSLU",
+  "date": "2025-11-11",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV10LAMTCU",
+  "date": "2025-11-11",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV10FAIRHALL",
+  "date": "2025-11-11",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV10UNOLSU",
+  "date": "2025-11-11",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV10STETMIA",
+  "date": "2025-11-11",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV10CLMBCONN",
+  "date": "2025-11-11",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV10MERUTG",
+  "date": "2025-11-11",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV09USMSCAR",
+  "date": "2025-11-10",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV09NEOMCSU",
+  "date": "2025-11-10",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV09VMIMIZZ",
+  "date": "2025-11-10",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV09UTUASU",
+  "date": "2025-11-09",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV09MOREUGA",
+  "date": "2025-11-09",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV08PVWICH",
+  "date": "2025-11-09",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV08QUCVILL",
+  "date": "2025-11-09",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV08NKUTENN",
+  "date": "2025-11-08",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV08BELLKSU",
+  "date": "2025-11-09",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV08ARPBLMU",
+  "date": "2025-11-09",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV08IUINBUT",
+  "date": "2025-11-09",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV08CSFWYO",
+  "date": "2025-11-09",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV08CANSBON",
+  "date": "2025-11-09",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV08MONTSTAN",
+  "date": "2025-11-09",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV08TOWSHOU",
+  "date": "2025-11-08",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV08LAFTEX",
+  "date": "2025-11-08",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV08DSUSYR",
+  "date": "2025-11-08",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV08UMBCDAY",
+  "date": "2025-11-08",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV08FIUNEB",
+  "date": "2025-11-08",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV07STNHDEP",
+  "date": "2025-11-08",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV07BRYGT",
+  "date": "2025-11-08",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV07WIUIOWA",
+  "date": "2025-11-08",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV07CHATSMC",
+  "date": "2025-11-08",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV07YSUGC",
+  "date": "2025-11-08",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": -60.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": -65.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV07FGCUILL",
+  "date": "2025-11-08",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV07DETND",
+  "date": "2025-11-08",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV07ALSTFSU",
+  "date": "2025-11-08",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV07WEBBCLEM",
+  "date": "2025-11-08",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV07PFWOSU",
+  "date": "2025-11-08",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV07BUNW",
+  "date": "2025-11-08",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV06WRSTCAL",
+  "date": "2025-11-07",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV06LMCXAV",
+  "date": "2025-11-07",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV05UNAMSST",
+  "date": "2025-11-06",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV05SDAKCREI",
+  "date": "2025-11-06",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV05ETAMUNM",
+  "date": "2025-11-06",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV05AAMUIND",
+  "date": "2025-11-06",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV06DENWASH",
+  "date": "2025-11-07",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV06CHSSLU",
+  "date": "2025-11-07",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV06CAMPWVU",
+  "date": "2025-11-07",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV05LPCPAC",
+  "date": "2025-11-06",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV05SOUMARQ",
+  "date": "2025-11-06",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV05SVURICH",
+  "date": "2025-11-06",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV05DSUTEM",
+  "date": "2025-11-06",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV05COPPLAS",
+  "date": "2025-11-06",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV05USIBUT",
+  "date": "2025-11-06",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV05RIDRUTG",
+  "date": "2025-11-06",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV04HSUSCU",
+  "date": "2025-11-05",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV04LBSUSDSU",
+  "date": "2025-11-05",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV04OCCUSD",
+  "date": "2025-11-05",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV04SUUASU",
+  "date": "2025-11-05",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV04RMUIOWA",
+  "date": "2025-11-05",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV04ORUOKST",
+  "date": "2025-11-05",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV04UNCGKSU",
+  "date": "2025-11-05",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV04LINWTTU",
+  "date": "2025-11-05",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV04NICHUK",
+  "date": "2025-11-05",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV04NJITFOR",
+  "date": "2025-11-05",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": -60.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": -65.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV04ALCNFSU",
+  "date": "2025-11-05",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03EWUUCLA",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03FPUFRES",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03USTSMC",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03CPUSC",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03PFWGC",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03TXSOGONZ",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03NSUWYO",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03JKSTILL",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03SFPAOKLA",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03OAKMICH",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03JACMIA",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03MHUNW",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03LIPVAN",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03AMERWAKE",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03GBKU",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03CAMPWIS",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03SELAMISS",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03CHSDEP",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03FAMUUSF",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03ALBYMARQ",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03WEBBMINN",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03MEGW",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03UMESGT",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03BELLUGA",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03STETURI",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03CARKUNC",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03NIAGDUQ",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03LAFJOES",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03FAIRPSU",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 1,
+   "cost": 60,
+   "net": 40.0
+  },
+  "65": {
+   "filled": 1,
+   "cost": 65,
+   "net": 35.0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03BINGSYR",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03UNHCLEM",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03MERTENN",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03WAGVCU",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03CANDAY",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03COPPMD",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03QUINSJU",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ },
+ {
+  "event": "KXNCAAMBGAME-25NOV03SOUARK",
+  "date": "2025-11-04",
+  "60": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  },
+  "65": {
+   "filled": 0,
+   "cost": 0,
+   "net": 0
+  }
+ }
+]

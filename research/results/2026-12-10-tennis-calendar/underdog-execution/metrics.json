@@ -1,0 +1,1132 @@
+{
+  "2025_gross": {
+    "active": {
+      "cost_dollars": 0.81,
+      "dates": 1,
+      "fill_pct": 22.22222222222222,
+      "fills": 2,
+      "net_cents_per_order": 2.111111111111111,
+      "net_dollars": 0.19,
+      "net_without_best_fill_date_dollars": 0.0,
+      "orders": 9,
+      "return_pct": 23.45679012345679,
+      "scored": 2,
+      "stress_net_dollars": 0.17
+    },
+    "activity_comparison": {
+      "control_cents": -2.6803418803418815,
+      "control_fill_pct": 8.376068376068382,
+      "controls": 62,
+      "difference": 4.791452991452992,
+      "interval95": [
+        0.0,
+        10.041533858477418
+      ],
+      "screened": 9,
+      "screened_cents": 2.111111111111111,
+      "screened_fill_pct": 22.22222222222222
+    },
+    "all": {
+      "cost_dollars": 2.98,
+      "dates": 5,
+      "fill_pct": 8.333333333333334,
+      "fills": 9,
+      "net_cents_per_order": -1.8333333333333333,
+      "net_dollars": -1.98,
+      "net_without_best_fill_date_dollars": -2.17,
+      "orders": 108,
+      "return_pct": -66.44295302013423,
+      "scored": 9,
+      "stress_net_dollars": -2.07
+    },
+    "alternate_execution": {
+      "delayed": {
+        "cost_dollars": 0.0,
+        "dates": 0,
+        "fill_pct": 0.0,
+        "fills": 0,
+        "net_cents_per_order": 0.0,
+        "net_dollars": 0.0,
+        "net_without_best_fill_date_dollars": null,
+        "orders": 4,
+        "return_pct": null,
+        "scored": 0,
+        "stress_net_dollars": 0.0
+      },
+      "taker": {
+        "cost_dollars": 0.0,
+        "dates": 0,
+        "fill_pct": 0.0,
+        "fills": 0,
+        "net_cents_per_order": 0.0,
+        "net_dollars": 0.0,
+        "net_without_best_fill_date_dollars": null,
+        "orders": 4,
+        "return_pct": null,
+        "scored": 0,
+        "stress_net_dollars": 0.0
+      }
+    },
+    "both": {
+      "cost_dollars": 0.0,
+      "dates": 0,
+      "fill_pct": 0.0,
+      "fills": 0,
+      "net_cents_per_order": 0.0,
+      "net_dollars": 0.0,
+      "net_without_best_fill_date_dollars": null,
+      "orders": 4,
+      "return_pct": null,
+      "scored": 0,
+      "stress_net_dollars": 0.0
+    },
+    "comparison": {
+      "control_cents": -1.6103896103896103,
+      "control_fill_pct": 10.389610389610386,
+      "controls": 40,
+      "difference": 1.6103896103896103,
+      "interval95": [
+        -2.778799801620102,
+        7.602752800364241
+      ],
+      "screened": 4,
+      "screened_cents": 0.0,
+      "screened_fill_pct": 0.0
+    },
+    "quarterly": {
+      "1": {
+        "cost_dollars": 0.0,
+        "dates": 0,
+        "fill_pct": null,
+        "fills": 0,
+        "net_cents_per_order": null,
+        "net_dollars": 0.0,
+        "net_without_best_fill_date_dollars": null,
+        "orders": 0,
+        "return_pct": null,
+        "scored": 0,
+        "stress_net_dollars": 0.0
+      },
+      "2": {
+        "cost_dollars": 0.0,
+        "dates": 0,
+        "fill_pct": null,
+        "fills": 0,
+        "net_cents_per_order": null,
+        "net_dollars": 0.0,
+        "net_without_best_fill_date_dollars": null,
+        "orders": 0,
+        "return_pct": null,
+        "scored": 0,
+        "stress_net_dollars": 0.0
+      },
+      "3": {
+        "cost_dollars": 0.0,
+        "dates": 0,
+        "fill_pct": 0.0,
+        "fills": 0,
+        "net_cents_per_order": 0.0,
+        "net_dollars": 0.0,
+        "net_without_best_fill_date_dollars": null,
+        "orders": 2,
+        "return_pct": null,
+        "scored": 0,
+        "stress_net_dollars": 0.0
+      },
+      "4": {
+        "cost_dollars": 0.0,
+        "dates": 0,
+        "fill_pct": 0.0,
+        "fills": 0,
+        "net_cents_per_order": 0.0,
+        "net_dollars": 0.0,
+        "net_without_best_fill_date_dollars": null,
+        "orders": 2,
+        "return_pct": null,
+        "scored": 0,
+        "stress_net_dollars": 0.0
+      }
+    },
+    "tight": {
+      "cost_dollars": 0.81,
+      "dates": 2,
+      "fill_pct": 3.75,
+      "fills": 3,
+      "net_cents_per_order": -1.0125,
+      "net_dollars": -0.81,
+      "net_without_best_fill_date_dollars": -0.66,
+      "orders": 80,
+      "return_pct": -100.0,
+      "scored": 3,
+      "stress_net_dollars": -0.84
+    }
+  },
+  "explored": {
+    "active": {
+      "cost_dollars": 7.3352,
+      "dates": 19,
+      "fill_pct": 39.34426229508197,
+      "fills": 24,
+      "net_cents_per_order": 2.729180327868853,
+      "net_dollars": 1.6648,
+      "net_without_best_fill_date_dollars": 0.7968,
+      "orders": 61,
+      "return_pct": 22.696041007743485,
+      "scored": 24,
+      "stress_net_dollars": 1.4248
+    },
+    "activity_comparison": {
+      "control_cents": -1.3664875830981071,
+      "control_fill_pct": 12.88867087935657,
+      "controls": 659,
+      "difference": 4.09566791096696,
+      "interval95": [
+        -1.628286934174914,
+        10.111987713121318
+      ],
+      "screened": 61,
+      "screened_cents": 2.729180327868853,
+      "screened_fill_pct": 39.34426229508197
+    },
+    "all": {
+      "cost_dollars": 22.5603,
+      "dates": 51,
+      "fill_pct": 9.644670050761421,
+      "fills": 76,
+      "net_cents_per_order": -0.17135786802030456,
+      "net_dollars": -1.3503,
+      "net_without_best_fill_date_dollars": -2.3722,
+      "orders": 788,
+      "return_pct": -5.985292748766638,
+      "scored": 76,
+      "stress_net_dollars": -2.1103
+    },
+    "alternate_execution": {
+      "delayed": {
+        "cost_dollars": 4.2827,
+        "dates": 9,
+        "fill_pct": 42.857142857142854,
+        "fills": 12,
+        "net_cents_per_order": 2.5617857142857146,
+        "net_dollars": 0.7173,
+        "net_without_best_fill_date_dollars": 0.0473,
+        "orders": 28,
+        "return_pct": 16.74877997524926,
+        "scored": 12,
+        "stress_net_dollars": 0.5973
+      },
+      "taker": {
+        "cost_dollars": 1.6422,
+        "dates": 5,
+        "fill_pct": 17.857142857142858,
+        "fills": 5,
+        "net_cents_per_order": 4.849285714285714,
+        "net_dollars": 1.3578,
+        "net_without_best_fill_date_dollars": 0.5899,
+        "orders": 28,
+        "return_pct": 82.68176835951772,
+        "scored": 5,
+        "stress_net_dollars": 1.3078
+      }
+    },
+    "both": {
+      "cost_dollars": 4.2827,
+      "dates": 9,
+      "fill_pct": 42.857142857142854,
+      "fills": 12,
+      "net_cents_per_order": 2.5617857142857146,
+      "net_dollars": 0.7173,
+      "net_without_best_fill_date_dollars": 0.0473,
+      "orders": 28,
+      "return_pct": 16.74877997524926,
+      "scored": 12,
+      "stress_net_dollars": 0.5973
+    },
+    "comparison": {
+      "control_cents": -0.5480711168518064,
+      "control_fill_pct": 11.210013173820908,
+      "controls": 607,
+      "difference": 3.109856831137521,
+      "interval95": [
+        -6.461254801683093,
+        13.074660938098738
+      ],
+      "screened": 28,
+      "screened_cents": 2.5617857142857146,
+      "screened_fill_pct": 42.857142857142854
+    },
+    "quarterly": {
+      "1": {
+        "cost_dollars": 0.5973,
+        "dates": 2,
+        "fill_pct": 50.0,
+        "fills": 2,
+        "net_cents_per_order": -14.932500000000001,
+        "net_dollars": -0.5973,
+        "net_without_best_fill_date_dollars": -0.3339,
+        "orders": 4,
+        "return_pct": -100.0,
+        "scored": 2,
+        "stress_net_dollars": -0.6173
+      },
+      "2": {
+        "cost_dollars": 2.351,
+        "dates": 3,
+        "fill_pct": 54.54545454545455,
+        "fills": 6,
+        "net_cents_per_order": 5.9,
+        "net_dollars": 0.649,
+        "net_without_best_fill_date_dollars": 0.0432,
+        "orders": 11,
+        "return_pct": 27.605274351339858,
+        "scored": 6,
+        "stress_net_dollars": 0.589
+      },
+      "3": {
+        "cost_dollars": 0.7744,
+        "dates": 2,
+        "fill_pct": 25.0,
+        "fills": 2,
+        "net_cents_per_order": 2.8200000000000003,
+        "net_dollars": 0.2256,
+        "net_without_best_fill_date_dollars": -0.29,
+        "orders": 8,
+        "return_pct": 29.132231404958677,
+        "scored": 2,
+        "stress_net_dollars": 0.2056
+      },
+      "4": {
+        "cost_dollars": 0.56,
+        "dates": 2,
+        "fill_pct": 40.0,
+        "fills": 2,
+        "net_cents_per_order": 8.8,
+        "net_dollars": 0.44,
+        "net_without_best_fill_date_dollars": -0.23,
+        "orders": 5,
+        "return_pct": 78.57142857142857,
+        "scored": 2,
+        "stress_net_dollars": 0.42
+      }
+    },
+    "tight": {
+      "cost_dollars": 13.2765,
+      "dates": 30,
+      "fill_pct": 10.46228710462287,
+      "fills": 43,
+      "net_cents_per_order": -0.25948905109489045,
+      "net_dollars": -1.0665,
+      "net_without_best_fill_date_dollars": -2.4123,
+      "orders": 411,
+      "return_pct": -8.032990622528526,
+      "scored": 43,
+      "stress_net_dollars": -1.4965
+    }
+  },
+  "recorded": {
+    "all": {
+      "ask_persisted": 6,
+      "cost_dollars": 18.78,
+      "dates": 10,
+      "fill_pct": 29.680365296803654,
+      "fills": 65,
+      "mark_count": 44,
+      "mean_mid_move_5m_cents": -0.03409090909090909,
+      "median_ask_size": 140.0,
+      "median_bid_size": 202.01,
+      "median_post_fill_cents": -3.0,
+      "net_cents_per_order": -0.639269406392694,
+      "net_dollars": -1.4,
+      "net_without_best_fill_date_dollars": -3.31,
+      "orders": 219,
+      "post_fill_below_bid": 34,
+      "post_fill_marks": 47,
+      "repeat_quote_count": 6,
+      "return_pct": -7.454739084132055,
+      "scored": 65,
+      "stress_net_dollars": -2.05,
+      "taker": {
+        "cost_dollars": 2.0303,
+        "dates": 5,
+        "fill_pct": 2.73972602739726,
+        "fills": 6,
+        "net_cents_per_order": -0.4704566210045662,
+        "net_dollars": -1.0303,
+        "net_without_best_fill_date_dollars": -1.268,
+        "orders": 219,
+        "return_pct": -50.74619514357484,
+        "scored": 6,
+        "stress_net_dollars": -1.0903
+      }
+    },
+    "alternate_execution": {
+      "delayed": {
+        "cost_dollars": 8.47,
+        "dates": 8,
+        "fill_pct": 29.347826086956523,
+        "fills": 27,
+        "net_cents_per_order": -2.2717391304347827,
+        "net_dollars": -2.09,
+        "net_without_best_fill_date_dollars": -3.08,
+        "orders": 92,
+        "return_pct": -24.675324675324674,
+        "scored": 27,
+        "stress_net_dollars": -2.36
+      },
+      "taker": {
+        "cost_dollars": 1.0976,
+        "dates": 2,
+        "fill_pct": 3.260869565217391,
+        "fills": 3,
+        "net_cents_per_order": -0.1060869565217391,
+        "net_dollars": -0.0976,
+        "net_without_best_fill_date_dollars": -0.3353,
+        "orders": 92,
+        "return_pct": -8.89212827988338,
+        "scored": 3,
+        "stress_net_dollars": -0.1276
+      }
+    },
+    "by_month": {
+      "2026-11": {
+        "all": {
+          "cost_dollars": 6.76,
+          "dates": 5,
+          "fill_pct": 29.62962962962963,
+          "fills": 24,
+          "net_cents_per_order": -1.7037037037037037,
+          "net_dollars": -1.38,
+          "net_without_best_fill_date_dollars": -1.96,
+          "orders": 81,
+          "return_pct": -20.414201183431953,
+          "scored": 24,
+          "stress_net_dollars": -1.62
+        },
+        "alternate_execution": {
+          "delayed": {
+            "cost_dollars": 3.41,
+            "dates": 3,
+            "fill_pct": 30.555555555555557,
+            "fills": 11,
+            "net_cents_per_order": -2.861111111111111,
+            "net_dollars": -1.03,
+            "net_without_best_fill_date_dollars": -1.2,
+            "orders": 36,
+            "return_pct": -30.205278592375368,
+            "scored": 11,
+            "stress_net_dollars": -1.14
+          },
+          "taker": {
+            "cost_dollars": 0.3353,
+            "dates": 1,
+            "fill_pct": 2.7777777777777777,
+            "fills": 1,
+            "net_cents_per_order": -0.9313888888888889,
+            "net_dollars": -0.3353,
+            "net_without_best_fill_date_dollars": 0.0,
+            "orders": 36,
+            "return_pct": -100.0,
+            "scored": 1,
+            "stress_net_dollars": -0.3453
+          }
+        },
+        "comparison": {
+          "control_cents": 0.5565104166666667,
+          "control_fill_pct": 20.859375000000004,
+          "controls": 41,
+          "difference": -2.275260416666667,
+          "interval95": [
+            -11.436800778264193,
+            9.883366633366634
+          ],
+          "screened": 32,
+          "screened_cents": -1.71875,
+          "screened_fill_pct": 31.25
+        },
+        "quarterly": {
+          "1": {
+            "cost_dollars": 0.0,
+            "dates": 0,
+            "fill_pct": null,
+            "fills": 0,
+            "net_cents_per_order": null,
+            "net_dollars": 0.0,
+            "net_without_best_fill_date_dollars": null,
+            "orders": 0,
+            "return_pct": null,
+            "scored": 0,
+            "stress_net_dollars": 0.0
+          },
+          "2": {
+            "cost_dollars": 0.0,
+            "dates": 0,
+            "fill_pct": null,
+            "fills": 0,
+            "net_cents_per_order": null,
+            "net_dollars": 0.0,
+            "net_without_best_fill_date_dollars": null,
+            "orders": 0,
+            "return_pct": null,
+            "scored": 0,
+            "stress_net_dollars": 0.0
+          },
+          "3": {
+            "cost_dollars": 0.0,
+            "dates": 0,
+            "fill_pct": null,
+            "fills": 0,
+            "net_cents_per_order": null,
+            "net_dollars": 0.0,
+            "net_without_best_fill_date_dollars": null,
+            "orders": 0,
+            "return_pct": null,
+            "scored": 0,
+            "stress_net_dollars": 0.0
+          },
+          "4": {
+            "cost_dollars": 3.41,
+            "dates": 3,
+            "fill_pct": 30.555555555555557,
+            "fills": 11,
+            "net_cents_per_order": -2.861111111111111,
+            "net_dollars": -1.03,
+            "net_without_best_fill_date_dollars": -1.2,
+            "orders": 36,
+            "return_pct": -30.205278592375368,
+            "scored": 11,
+            "stress_net_dollars": -1.14
+          }
+        },
+        "smaller_queue": {
+          "cost_dollars": 3.41,
+          "dates": 3,
+          "fill_pct": 30.555555555555557,
+          "fills": 11,
+          "net_cents_per_order": -2.861111111111111,
+          "net_dollars": -1.03,
+          "net_without_best_fill_date_dollars": -1.2,
+          "orders": 36,
+          "return_pct": -30.205278592375368,
+          "scored": 11,
+          "stress_net_dollars": -1.14
+        }
+      },
+      "2026-12": {
+        "all": {
+          "cost_dollars": 12.02,
+          "dates": 5,
+          "fill_pct": 29.71014492753623,
+          "fills": 41,
+          "net_cents_per_order": -0.014492753623188406,
+          "net_dollars": -0.02,
+          "net_without_best_fill_date_dollars": -1.93,
+          "orders": 138,
+          "return_pct": -0.16638935108153077,
+          "scored": 41,
+          "stress_net_dollars": -0.43
+        },
+        "alternate_execution": {
+          "delayed": {
+            "cost_dollars": 5.06,
+            "dates": 5,
+            "fill_pct": 28.571428571428573,
+            "fills": 16,
+            "net_cents_per_order": -1.8928571428571428,
+            "net_dollars": -1.06,
+            "net_without_best_fill_date_dollars": -2.05,
+            "orders": 56,
+            "return_pct": -20.948616600790515,
+            "scored": 16,
+            "stress_net_dollars": -1.22
+          },
+          "taker": {
+            "cost_dollars": 0.7623,
+            "dates": 1,
+            "fill_pct": 3.5714285714285716,
+            "fills": 2,
+            "net_cents_per_order": 0.4244642857142858,
+            "net_dollars": 0.2377,
+            "net_without_best_fill_date_dollars": 0.0,
+            "orders": 56,
+            "return_pct": 31.181949363767554,
+            "scored": 2,
+            "stress_net_dollars": 0.2177
+          }
+        },
+        "comparison": {
+          "control_cents": -0.15302450525664774,
+          "control_fill_pct": 35.22985942628801,
+          "controls": 76,
+          "difference": -1.7398326376004951,
+          "interval95": [
+            -19.396994439413557,
+            23.834485758803787
+          ],
+          "screened": 56,
+          "screened_cents": -1.8928571428571428,
+          "screened_fill_pct": 28.571428571428573
+        },
+        "quarterly": {
+          "1": {
+            "cost_dollars": 0.0,
+            "dates": 0,
+            "fill_pct": null,
+            "fills": 0,
+            "net_cents_per_order": null,
+            "net_dollars": 0.0,
+            "net_without_best_fill_date_dollars": null,
+            "orders": 0,
+            "return_pct": null,
+            "scored": 0,
+            "stress_net_dollars": 0.0
+          },
+          "2": {
+            "cost_dollars": 0.0,
+            "dates": 0,
+            "fill_pct": null,
+            "fills": 0,
+            "net_cents_per_order": null,
+            "net_dollars": 0.0,
+            "net_without_best_fill_date_dollars": null,
+            "orders": 0,
+            "return_pct": null,
+            "scored": 0,
+            "stress_net_dollars": 0.0
+          },
+          "3": {
+            "cost_dollars": 0.0,
+            "dates": 0,
+            "fill_pct": null,
+            "fills": 0,
+            "net_cents_per_order": null,
+            "net_dollars": 0.0,
+            "net_without_best_fill_date_dollars": null,
+            "orders": 0,
+            "return_pct": null,
+            "scored": 0,
+            "stress_net_dollars": 0.0
+          },
+          "4": {
+            "cost_dollars": 5.06,
+            "dates": 5,
+            "fill_pct": 28.571428571428573,
+            "fills": 16,
+            "net_cents_per_order": -1.8928571428571428,
+            "net_dollars": -1.06,
+            "net_without_best_fill_date_dollars": -2.05,
+            "orders": 56,
+            "return_pct": -20.948616600790515,
+            "scored": 16,
+            "stress_net_dollars": -1.22
+          }
+        },
+        "smaller_queue": {
+          "cost_dollars": 5.06,
+          "dates": 5,
+          "fill_pct": 28.571428571428573,
+          "fills": 16,
+          "net_cents_per_order": -1.8928571428571428,
+          "net_dollars": -1.06,
+          "net_without_best_fill_date_dollars": -2.05,
+          "orders": 56,
+          "return_pct": -20.948616600790515,
+          "scored": 16,
+          "stress_net_dollars": -1.22
+        }
+      }
+    },
+    "candle_trend": {
+      "agree": 19,
+      "dual_coverage": 20,
+      "separate": {
+        "falling": {
+          "cost_dollars": 0.37,
+          "dates": 1,
+          "fill_pct": 10.0,
+          "fills": 1,
+          "net_cents_per_order": 6.3,
+          "net_dollars": 0.63,
+          "net_without_best_fill_date_dollars": 0.0,
+          "orders": 10,
+          "return_pct": 170.27027027027026,
+          "scored": 1,
+          "stress_net_dollars": 0.62
+        },
+        "flat_or_rising": {
+          "cost_dollars": 4.0,
+          "dates": 8,
+          "fill_pct": 35.0,
+          "fills": 14,
+          "net_cents_per_order": -6.55,
+          "net_dollars": -2.62,
+          "net_without_best_fill_date_dollars": -2.76,
+          "orders": 40,
+          "return_pct": -65.5,
+          "scored": 14,
+          "stress_net_dollars": -2.76
+        },
+        "unknown": {
+          "cost_dollars": 10.74,
+          "dates": 8,
+          "fill_pct": 30.89430894308943,
+          "fills": 38,
+          "net_cents_per_order": -1.4146341463414633,
+          "net_dollars": -1.74,
+          "net_without_best_fill_date_dollars": -3.02,
+          "orders": 123,
+          "return_pct": -16.201117318435752,
+          "scored": 38,
+          "stress_net_dollars": -2.12
+        }
+      }
+    },
+    "comparison": {
+      "control_cents": 0.5136855516718214,
+      "control_fill_pct": 31.3856128615854,
+      "controls": 126,
+      "difference": -2.785424682106604,
+      "interval95": [
+        -12.230250370137236,
+        10.772024877473088
+      ],
+      "screened": 92,
+      "screened_cents": -2.2717391304347827,
+      "screened_fill_pct": 29.347826086956523
+    },
+    "larger_queue": {
+      "ask_persisted": 4,
+      "cost_dollars": 10.31,
+      "dates": 10,
+      "fill_pct": 29.921259842519685,
+      "fills": 38,
+      "mark_count": 24,
+      "mean_mid_move_5m_cents": -0.22916666666666666,
+      "median_ask_size": 39.0,
+      "median_bid_size": 399.0,
+      "median_post_fill_cents": -3.5,
+      "net_cents_per_order": 0.5433070866141733,
+      "net_dollars": 0.69,
+      "net_without_best_fill_date_dollars": -1.9,
+      "orders": 127,
+      "post_fill_below_bid": 18,
+      "post_fill_marks": 28,
+      "repeat_quote_count": 4,
+      "return_pct": 6.692531522793405,
+      "scored": 38,
+      "stress_net_dollars": 0.31,
+      "taker": {
+        "cost_dollars": 0.9327,
+        "dates": 3,
+        "fill_pct": 2.3622047244094486,
+        "fills": 3,
+        "net_cents_per_order": -0.7344094488188976,
+        "net_dollars": -0.9327,
+        "net_without_best_fill_date_dollars": -0.7319,
+        "orders": 127,
+        "return_pct": -100.0,
+        "scored": 3,
+        "stress_net_dollars": -0.9627
+      }
+    },
+    "overlap_with_calendar": {
+      "decisions_within_30s": 0,
+      "events": 32
+    },
+    "post_fill_control": {
+      "matched": 54,
+      "median_filled_change": -5.0,
+      "median_paired_difference": -5.5,
+      "median_unfilled_change": 0.0,
+      "observed": 9
+    },
+    "prior_bid_trend": {
+      "2026-11": {
+        "falling": {
+          "cost_dollars": 0.18,
+          "dates": 1,
+          "fill_pct": 100.0,
+          "fills": 1,
+          "net_cents_per_order": -18.0,
+          "net_dollars": -0.18,
+          "net_without_best_fill_date_dollars": 0.0,
+          "orders": 1,
+          "return_pct": -100.0,
+          "scored": 1,
+          "stress_net_dollars": -0.19
+        },
+        "flat_or_rising": {
+          "cost_dollars": 1.4,
+          "dates": 2,
+          "fill_pct": 36.36363636363637,
+          "fills": 4,
+          "net_cents_per_order": 5.454545454545454,
+          "net_dollars": 0.6,
+          "net_without_best_fill_date_dollars": -0.16,
+          "orders": 11,
+          "return_pct": 42.857142857142854,
+          "scored": 4,
+          "stress_net_dollars": 0.56
+        },
+        "unknown": {
+          "cost_dollars": 5.18,
+          "dates": 5,
+          "fill_pct": 27.536231884057973,
+          "fills": 19,
+          "net_cents_per_order": -2.608695652173913,
+          "net_dollars": -1.8,
+          "net_without_best_fill_date_dollars": -2.54,
+          "orders": 69,
+          "return_pct": -34.74903474903475,
+          "scored": 19,
+          "stress_net_dollars": -1.99
+        }
+      },
+      "2026-12": {
+        "falling": {
+          "cost_dollars": 0.37,
+          "dates": 1,
+          "fill_pct": 16.666666666666668,
+          "fills": 1,
+          "net_cents_per_order": -6.166666666666667,
+          "net_dollars": -0.37,
+          "net_without_best_fill_date_dollars": 0.0,
+          "orders": 6,
+          "return_pct": -100.0,
+          "scored": 1,
+          "stress_net_dollars": -0.38
+        },
+        "flat_or_rising": {
+          "cost_dollars": 1.72,
+          "dates": 3,
+          "fill_pct": 21.428571428571427,
+          "fills": 6,
+          "net_cents_per_order": 8.142857142857142,
+          "net_dollars": 2.28,
+          "net_without_best_fill_date_dollars": 0.23,
+          "orders": 28,
+          "return_pct": 132.5581395348837,
+          "scored": 6,
+          "stress_net_dollars": 2.22
+        },
+        "unknown": {
+          "cost_dollars": 9.93,
+          "dates": 5,
+          "fill_pct": 32.69230769230769,
+          "fills": 34,
+          "net_cents_per_order": -1.8557692307692308,
+          "net_dollars": -1.93,
+          "net_without_best_fill_date_dollars": -3.84,
+          "orders": 104,
+          "return_pct": -19.436052366565963,
+          "scored": 34,
+          "stress_net_dollars": -2.27
+        }
+      },
+      "all": {
+        "falling": {
+          "cost_dollars": 0.55,
+          "dates": 2,
+          "fill_pct": 28.571428571428573,
+          "fills": 2,
+          "net_cents_per_order": -7.857142857142857,
+          "net_dollars": -0.55,
+          "net_without_best_fill_date_dollars": -0.37,
+          "orders": 7,
+          "return_pct": -100.0,
+          "scored": 2,
+          "stress_net_dollars": -0.57
+        },
+        "flat_or_rising": {
+          "cost_dollars": 3.12,
+          "dates": 5,
+          "fill_pct": 25.641025641025642,
+          "fills": 10,
+          "net_cents_per_order": 7.384615384615385,
+          "net_dollars": 2.88,
+          "net_without_best_fill_date_dollars": 0.83,
+          "orders": 39,
+          "return_pct": 92.3076923076923,
+          "scored": 10,
+          "stress_net_dollars": 2.78
+        },
+        "unknown": {
+          "cost_dollars": 15.11,
+          "dates": 10,
+          "fill_pct": 30.63583815028902,
+          "fills": 53,
+          "net_cents_per_order": -2.1560693641618496,
+          "net_dollars": -3.73,
+          "net_without_best_fill_date_dollars": -5.64,
+          "orders": 173,
+          "return_pct": -24.685638649900728,
+          "scored": 53,
+          "stress_net_dollars": -4.26
+        }
+      }
+    },
+    "quarterly": {
+      "1": {
+        "cost_dollars": 0.0,
+        "dates": 0,
+        "fill_pct": null,
+        "fills": 0,
+        "net_cents_per_order": null,
+        "net_dollars": 0.0,
+        "net_without_best_fill_date_dollars": null,
+        "orders": 0,
+        "return_pct": null,
+        "scored": 0,
+        "stress_net_dollars": 0.0
+      },
+      "2": {
+        "cost_dollars": 0.0,
+        "dates": 0,
+        "fill_pct": null,
+        "fills": 0,
+        "net_cents_per_order": null,
+        "net_dollars": 0.0,
+        "net_without_best_fill_date_dollars": null,
+        "orders": 0,
+        "return_pct": null,
+        "scored": 0,
+        "stress_net_dollars": 0.0
+      },
+      "3": {
+        "cost_dollars": 0.0,
+        "dates": 0,
+        "fill_pct": null,
+        "fills": 0,
+        "net_cents_per_order": null,
+        "net_dollars": 0.0,
+        "net_without_best_fill_date_dollars": null,
+        "orders": 0,
+        "return_pct": null,
+        "scored": 0,
+        "stress_net_dollars": 0.0
+      },
+      "4": {
+        "cost_dollars": 8.47,
+        "dates": 8,
+        "fill_pct": 29.347826086956523,
+        "fills": 27,
+        "net_cents_per_order": -2.2717391304347827,
+        "net_dollars": -2.09,
+        "net_without_best_fill_date_dollars": -3.08,
+        "orders": 92,
+        "return_pct": -24.675324675324674,
+        "scored": 27,
+        "stress_net_dollars": -2.36
+      }
+    },
+    "smaller_queue": {
+      "ask_persisted": 2,
+      "cost_dollars": 8.47,
+      "dates": 8,
+      "fill_pct": 29.347826086956523,
+      "fills": 27,
+      "mark_count": 20,
+      "mean_mid_move_5m_cents": 0.2,
+      "median_ask_size": 300.775,
+      "median_bid_size": 33.925,
+      "median_post_fill_cents": -2.5,
+      "net_cents_per_order": -2.2717391304347827,
+      "net_dollars": -2.09,
+      "net_without_best_fill_date_dollars": -3.08,
+      "orders": 92,
+      "post_fill_below_bid": 16,
+      "post_fill_marks": 19,
+      "repeat_quote_count": 2,
+      "return_pct": -24.675324675324674,
+      "scored": 27,
+      "stress_net_dollars": -2.36,
+      "taker": {
+        "cost_dollars": 1.0976,
+        "dates": 2,
+        "fill_pct": 3.260869565217391,
+        "fills": 3,
+        "net_cents_per_order": -0.1060869565217391,
+        "net_dollars": -0.0976,
+        "net_without_best_fill_date_dollars": -0.3353,
+        "orders": 92,
+        "return_pct": -8.89212827988338,
+        "scored": 3,
+        "stress_net_dollars": -0.1276
+      }
+    },
+    "taker_comparison": {
+      "control_cents": -1.4260201863354038,
+      "control_fill_pct": 3.918219461697723,
+      "controls": 126,
+      "difference": 1.3199332298136648,
+      "interval95": [
+        -0.5614525653572944,
+        4.1092641123104
+      ],
+      "screened": 92,
+      "screened_cents": -0.1060869565217391,
+      "screened_fill_pct": 3.260869565217391
+    }
+  },
+  "validation": {
+    "active": {
+      "cost_dollars": 0.3,
+      "dates": 1,
+      "fill_pct": 11.11111111111111,
+      "fills": 1,
+      "net_cents_per_order": -3.3333333333333335,
+      "net_dollars": -0.3,
+      "net_without_best_fill_date_dollars": 0.0,
+      "orders": 9,
+      "return_pct": -100.0,
+      "scored": 1,
+      "stress_net_dollars": -0.31
+    },
+    "activity_comparison": {
+      "control_cents": -0.42041958902424026,
+      "control_fill_pct": 3.242278823674174,
+      "controls": 110,
+      "difference": 0.42041958902424026,
+      "interval95": [
+        -0.3739555162861423,
+        1.3613960790151083
+      ],
+      "screened": 7,
+      "screened_cents": 0.0,
+      "screened_fill_pct": 0.0
+    },
+    "all": {
+      "cost_dollars": 2.397,
+      "dates": 10,
+      "fill_pct": 5.617977528089888,
+      "fills": 10,
+      "net_cents_per_order": -0.22303370786516855,
+      "net_dollars": -0.397,
+      "net_without_best_fill_date_dollars": -1.053,
+      "orders": 178,
+      "return_pct": -16.562369628702548,
+      "scored": 10,
+      "stress_net_dollars": -0.497
+    },
+    "alternate_execution": {
+      "delayed": {
+        "cost_dollars": 0.0,
+        "dates": 0,
+        "fill_pct": 0.0,
+        "fills": 0,
+        "net_cents_per_order": 0.0,
+        "net_dollars": 0.0,
+        "net_without_best_fill_date_dollars": null,
+        "orders": 5,
+        "return_pct": null,
+        "scored": 0,
+        "stress_net_dollars": 0.0
+      },
+      "taker": {
+        "cost_dollars": 0.0,
+        "dates": 0,
+        "fill_pct": 0.0,
+        "fills": 0,
+        "net_cents_per_order": 0.0,
+        "net_dollars": 0.0,
+        "net_without_best_fill_date_dollars": null,
+        "orders": 5,
+        "return_pct": null,
+        "scored": 0,
+        "stress_net_dollars": 0.0
+      }
+    },
+    "both": {
+      "cost_dollars": 0.0,
+      "dates": 0,
+      "fill_pct": 0.0,
+      "fills": 0,
+      "net_cents_per_order": 0.0,
+      "net_dollars": 0.0,
+      "net_without_best_fill_date_dollars": null,
+      "orders": 5,
+      "return_pct": null,
+      "scored": 0,
+      "stress_net_dollars": 0.0
+    },
+    "comparison": {
+      "control_cents": -0.425682261208577,
+      "control_fill_pct": 2.241715399610136,
+      "controls": 69,
+      "difference": 0.425682261208577,
+      "interval95": [
+        0.0,
+        1.1560715815748266
+      ],
+      "screened": 4,
+      "screened_cents": 0.0,
+      "screened_fill_pct": 0.0
+    },
+    "quarterly": {
+      "1": {
+        "cost_dollars": 0.0,
+        "dates": 0,
+        "fill_pct": 0.0,
+        "fills": 0,
+        "net_cents_per_order": 0.0,
+        "net_dollars": 0.0,
+        "net_without_best_fill_date_dollars": null,
+        "orders": 2,
+        "return_pct": null,
+        "scored": 0,
+        "stress_net_dollars": 0.0
+      },
+      "2": {
+        "cost_dollars": 0.0,
+        "dates": 0,
+        "fill_pct": 0.0,
+        "fills": 0,
+        "net_cents_per_order": 0.0,
+        "net_dollars": 0.0,
+        "net_without_best_fill_date_dollars": null,
+        "orders": 1,
+        "return_pct": null,
+        "scored": 0,
+        "stress_net_dollars": 0.0
+      },
+      "3": {
+        "cost_dollars": 0.0,
+        "dates": 0,
+        "fill_pct": 0.0,
+        "fills": 0,
+        "net_cents_per_order": 0.0,
+        "net_dollars": 0.0,
+        "net_without_best_fill_date_dollars": null,
+        "orders": 1,
+        "return_pct": null,
+        "scored": 0,
+        "stress_net_dollars": 0.0
+      },
+      "4": {
+        "cost_dollars": 0.0,
+        "dates": 0,
+        "fill_pct": 0.0,
+        "fills": 0,
+        "net_cents_per_order": 0.0,
+        "net_dollars": 0.0,
+        "net_without_best_fill_date_dollars": null,
+        "orders": 1,
+        "return_pct": null,
+        "scored": 0,
+        "stress_net_dollars": 0.0
+      }
+    },
+    "tight": {
+      "cost_dollars": 1.384,
+      "dates": 5,
+      "fill_pct": 5.681818181818182,
+      "fills": 5,
+      "net_cents_per_order": 0.7,
+      "net_dollars": 0.616,
+      "net_without_best_fill_date_dollars": -0.04,
+      "orders": 88,
+      "return_pct": 44.508670520231206,
+      "scored": 5,
+      "stress_net_dollars": 0.566
+    }
+  }
+}

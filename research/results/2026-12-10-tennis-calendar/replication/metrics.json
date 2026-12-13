@@ -1,0 +1,2573 @@
+{
+  "eligible_roster": 69813,
+  "openings_from_utc": "2026-01-01T00:00:00+00:00",
+  "quoted_by_series": {
+    "KXATPCHALLENGERMATCH": 122,
+    "KXATPMATCH": 100,
+    "KXITFMATCH": 46,
+    "KXITFWMATCH": 33,
+    "KXWTACHALLENGERMATCH": 114,
+    "KXWTAMATCH": 100
+  },
+  "rules": {
+    "favorite_control": {
+      "clears_paper_screen": false,
+      "maker": {
+        "all": {
+          "cost": 14.3113,
+          "dates": 22,
+          "fills": 22,
+          "interval95": [
+            -35.377,
+            30.35
+          ],
+          "interval_family": [
+            -45.471,
+            38.279
+          ],
+          "net": -0.3113,
+          "net_with_extra_cent": -0.5313,
+          "roi": -2.175,
+          "signals": 320,
+          "unscored": 0,
+          "without_best_date": -0.7669
+        },
+        "jan_jun": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "jul_dec": {
+          "cost": 14.3113,
+          "dates": 22,
+          "fills": 22,
+          "interval95": [
+            -35.377,
+            30.35
+          ],
+          "interval_family": [
+            -45.471,
+            38.279
+          ],
+          "net": -0.3113,
+          "net_with_extra_cent": -0.5313,
+          "roi": -2.175,
+          "signals": 320,
+          "unscored": 0,
+          "without_best_date": -0.7669
+        },
+        "jul_sep": {
+          "cost": 7.389,
+          "dates": 11,
+          "fills": 11,
+          "interval95": [
+            -18.032,
+            55.866
+          ],
+          "interval_family": [
+            -32.577,
+            62.432
+          ],
+          "net": 1.611,
+          "net_with_extra_cent": 1.501,
+          "roi": 21.803,
+          "signals": 165,
+          "unscored": 0,
+          "without_best_date": 1.1554
+        },
+        "oct_dec": {
+          "cost": 6.9223,
+          "dates": 11,
+          "fills": 11,
+          "interval95": [
+            -75.891,
+            25.046
+          ],
+          "interval_family": [
+            -86.221,
+            42.0
+          ],
+          "net": -1.9223,
+          "net_with_extra_cent": -2.0323,
+          "roi": -27.77,
+          "signals": 155,
+          "unscored": 0,
+          "without_best_date": -2.3723
+        }
+      },
+      "monthly": {
+        "2026-01": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-02": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-03": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-04": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-05": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-06": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-07": {
+          "cost": 2.651,
+          "dates": 4,
+          "fills": 4,
+          "net": 1.349,
+          "net_with_extra_cent": 1.309,
+          "roi": 50.886,
+          "signals": 58,
+          "unscored": 0
+        },
+        "2026-08": {
+          "cost": 1.9442,
+          "dates": 3,
+          "fills": 3,
+          "net": 0.0558,
+          "net_with_extra_cent": 0.0258,
+          "roi": 2.87,
+          "signals": 48,
+          "unscored": 0
+        },
+        "2026-09": {
+          "cost": 2.7938,
+          "dates": 4,
+          "fills": 4,
+          "net": 0.2062,
+          "net_with_extra_cent": 0.1662,
+          "roi": 7.381,
+          "signals": 59,
+          "unscored": 0
+        },
+        "2026-10": {
+          "cost": 2.5344,
+          "dates": 4,
+          "fills": 4,
+          "net": -0.5344,
+          "net_with_extra_cent": -0.5744,
+          "roi": -21.086,
+          "signals": 52,
+          "unscored": 0
+        },
+        "2026-11": {
+          "cost": 3.1479,
+          "dates": 5,
+          "fills": 5,
+          "net": -0.1479,
+          "net_with_extra_cent": -0.1979,
+          "roi": -4.698,
+          "signals": 67,
+          "unscored": 0
+        },
+        "2026-12": {
+          "cost": 1.24,
+          "dates": 2,
+          "fills": 2,
+          "net": -1.24,
+          "net_with_extra_cent": -1.26,
+          "roi": -100.0,
+          "signals": 36,
+          "unscored": 0
+        }
+      },
+      "opponent": {
+        "all": {
+          "cost": 10.1326,
+          "dates": 27,
+          "fills": 31,
+          "interval95": [
+            -49.43,
+            53.527
+          ],
+          "interval_family": [
+            -63.825,
+            70.679
+          ],
+          "net": 0.1474,
+          "net_with_extra_cent": -0.1626,
+          "roi": 1.455,
+          "signals": 320,
+          "unscored": 0,
+          "without_best_date": -1.0926
+        },
+        "jan_jun": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "jul_dec": {
+          "cost": 10.1326,
+          "dates": 27,
+          "fills": 31,
+          "interval95": [
+            -49.43,
+            53.527
+          ],
+          "interval_family": [
+            -63.825,
+            70.679
+          ],
+          "net": 0.1474,
+          "net_with_extra_cent": -0.1626,
+          "roi": 1.455,
+          "signals": 320,
+          "unscored": 0,
+          "without_best_date": -1.0926
+        },
+        "jul_sep": {
+          "cost": 3.7936,
+          "dates": 11,
+          "fills": 12,
+          "interval95": [
+            -71.532,
+            88.363
+          ],
+          "interval_family": [
+            -100.0,
+            121.738
+          ],
+          "net": 0.2064,
+          "net_with_extra_cent": 0.0864,
+          "roi": 5.441,
+          "signals": 165,
+          "unscored": 0,
+          "without_best_date": -0.5908
+        },
+        "oct_dec": {
+          "cost": 6.339,
+          "dates": 16,
+          "fills": 19,
+          "interval95": [
+            -71.407,
+            69.177
+          ],
+          "interval_family": [
+            -85.403,
+            90.142
+          ],
+          "net": -0.059,
+          "net_with_extra_cent": -0.249,
+          "roi": -0.931,
+          "signals": 155,
+          "unscored": 0,
+          "without_best_date": -1.299
+        }
+      },
+      "sensitivity": {
+        "delayed": {
+          "all": {
+            "cost": 13.6113,
+            "dates": 21,
+            "fills": 21,
+            "interval95": [
+              -30.321,
+              35.288
+            ],
+            "interval_family": [
+              -40.76,
+              43.179
+            ],
+            "net": 0.3887,
+            "net_with_extra_cent": 0.1787,
+            "roi": 2.856,
+            "signals": 320,
+            "unscored": 0,
+            "without_best_date": -0.0669
+          },
+          "jan_jun": {
+            "cost": 0,
+            "dates": 0,
+            "fills": 0,
+            "net": 0,
+            "net_with_extra_cent": 0.0,
+            "roi": null,
+            "signals": 0,
+            "unscored": 0
+          },
+          "jul_dec": {
+            "cost": 13.6113,
+            "dates": 21,
+            "fills": 21,
+            "interval95": [
+              -30.321,
+              35.288
+            ],
+            "interval_family": [
+              -40.76,
+              43.179
+            ],
+            "net": 0.3887,
+            "net_with_extra_cent": 0.1787,
+            "roi": 2.856,
+            "signals": 320,
+            "unscored": 0,
+            "without_best_date": -0.0669
+          },
+          "jul_sep": {
+            "cost": 7.389,
+            "dates": 11,
+            "fills": 11,
+            "interval95": [
+              -18.032,
+              55.866
+            ],
+            "interval_family": [
+              -32.577,
+              62.432
+            ],
+            "net": 1.611,
+            "net_with_extra_cent": 1.501,
+            "roi": 21.803,
+            "signals": 165,
+            "unscored": 0,
+            "without_best_date": 1.1554
+          },
+          "oct_dec": {
+            "cost": 6.2223,
+            "dates": 10,
+            "fills": 10,
+            "interval95": [
+              -71.958,
+              36.315
+            ],
+            "interval_family": [
+              -84.01,
+              50.52
+            ],
+            "net": -1.2223,
+            "net_with_extra_cent": -1.3223,
+            "roi": -19.644,
+            "signals": 155,
+            "unscored": 0,
+            "without_best_date": -1.6723
+          }
+        },
+        "taker": {
+          "all": {
+            "cost": 7.369,
+            "dates": 11,
+            "fills": 11,
+            "interval95": [
+              -65.921,
+              27.698
+            ],
+            "interval_family": [
+              -78.61,
+              40.15
+            ],
+            "net": -1.369,
+            "net_with_extra_cent": -1.479,
+            "roi": -18.578,
+            "signals": 320,
+            "unscored": 0,
+            "without_best_date": -1.7917
+          },
+          "jan_jun": {
+            "cost": 0,
+            "dates": 0,
+            "fills": 0,
+            "net": 0,
+            "net_with_extra_cent": 0.0,
+            "roi": null,
+            "signals": 0,
+            "unscored": 0
+          },
+          "jul_dec": {
+            "cost": 7.369,
+            "dates": 11,
+            "fills": 11,
+            "interval95": [
+              -65.921,
+              27.698
+            ],
+            "interval_family": [
+              -78.61,
+              40.15
+            ],
+            "net": -1.369,
+            "net_with_extra_cent": -1.479,
+            "roi": -18.578,
+            "signals": 320,
+            "unscored": 0,
+            "without_best_date": -1.7917
+          },
+          "jul_sep": {
+            "cost": 4.0521,
+            "dates": 6,
+            "fills": 6,
+            "interval95": [
+              -100.0,
+              38.026
+            ],
+            "interval_family": [
+              -100.0,
+              46.951
+            ],
+            "net": -1.0521,
+            "net_with_extra_cent": -1.1121,
+            "roi": -25.964,
+            "signals": 165,
+            "unscored": 0,
+            "without_best_date": -1.4156
+          },
+          "oct_dec": {
+            "cost": 3.3169,
+            "dates": 5,
+            "fills": 5,
+            "interval95": [
+              -100.0,
+              71.262
+            ],
+            "interval_family": [
+              -100.0,
+              73.22
+            ],
+            "net": -0.3169,
+            "net_with_extra_cent": -0.3669,
+            "roi": -9.554,
+            "signals": 155,
+            "unscored": 0,
+            "without_best_date": -0.7396
+          }
+        }
+      },
+      "validation_by_tour": {
+        "KXATPCHALLENGERMATCH": {
+          "cost": 2.45,
+          "dates": 4,
+          "fills": 4,
+          "net": 0.55,
+          "net_with_extra_cent": 0.51,
+          "roi": 22.449,
+          "signals": 82,
+          "unscored": 0
+        },
+        "KXATPMATCH": {
+          "cost": 1.8922,
+          "dates": 3,
+          "fills": 3,
+          "net": 0.1078,
+          "net_with_extra_cent": 0.0778,
+          "roi": 5.697,
+          "signals": 71,
+          "unscored": 0
+        },
+        "KXITFMATCH": {
+          "cost": 2.68,
+          "dates": 4,
+          "fills": 4,
+          "net": 0.32,
+          "net_with_extra_cent": 0.28,
+          "roi": 11.94,
+          "signals": 24,
+          "unscored": 0
+        },
+        "KXITFWMATCH": {
+          "cost": 2.01,
+          "dates": 3,
+          "fills": 3,
+          "net": -1.01,
+          "net_with_extra_cent": -1.04,
+          "roi": -50.249,
+          "signals": 18,
+          "unscored": 0
+        },
+        "KXWTACHALLENGERMATCH": {
+          "cost": 1.91,
+          "dates": 3,
+          "fills": 3,
+          "net": 1.09,
+          "net_with_extra_cent": 1.06,
+          "roi": 57.068,
+          "signals": 65,
+          "unscored": 0
+        },
+        "KXWTAMATCH": {
+          "cost": 3.3691,
+          "dates": 5,
+          "fills": 5,
+          "net": -1.3691,
+          "net_with_extra_cent": -1.4191,
+          "roi": -40.637,
+          "signals": 60,
+          "unscored": 0
+        }
+      }
+    },
+    "rating_discount": {
+      "clears_paper_screen": false,
+      "maker": {
+        "all": {
+          "cost": 3.6401,
+          "dates": 11,
+          "fills": 11,
+          "interval95": [
+            -30.205,
+            97.786
+          ],
+          "interval_family": [
+            -52.422,
+            111.611
+          ],
+          "net": 1.6399,
+          "net_with_extra_cent": 1.5299,
+          "roi": 45.051,
+          "signals": 139,
+          "unscored": 0,
+          "without_best_date": 1.0299
+        },
+        "jan_jun": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "jul_dec": {
+          "cost": 3.6401,
+          "dates": 11,
+          "fills": 11,
+          "interval95": [
+            -30.205,
+            97.786
+          ],
+          "interval_family": [
+            -52.422,
+            111.611
+          ],
+          "net": 1.6399,
+          "net_with_extra_cent": 1.5299,
+          "roi": 45.051,
+          "signals": 139,
+          "unscored": 0,
+          "without_best_date": 1.0299
+        },
+        "jul_sep": {
+          "cost": 1.6906,
+          "dates": 5,
+          "fills": 5,
+          "interval95": [
+            -100.0,
+            150.501
+          ],
+          "interval_family": [
+            -100.0,
+            153.678
+          ],
+          "net": 1.3094,
+          "net_with_extra_cent": 1.2594,
+          "roi": 77.452,
+          "signals": 75,
+          "unscored": 0,
+          "without_best_date": 0.7036
+        },
+        "oct_dec": {
+          "cost": 1.9495,
+          "dates": 6,
+          "fills": 6,
+          "interval95": [
+            -100.0,
+            93.29
+          ],
+          "interval_family": [
+            -100.0,
+            120.349
+          ],
+          "net": 0.3305,
+          "net_with_extra_cent": 0.2705,
+          "roi": 16.953,
+          "signals": 64,
+          "unscored": 0,
+          "without_best_date": -0.2795
+        }
+      },
+      "monthly": {
+        "2026-01": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-02": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-03": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-04": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-05": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-06": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-07": {
+          "cost": 0.5464,
+          "dates": 2,
+          "fills": 2,
+          "net": 0.4536,
+          "net_with_extra_cent": 0.4336,
+          "roi": 83.016,
+          "signals": 27,
+          "unscored": 0
+        },
+        "2026-08": {
+          "cost": 0.9442,
+          "dates": 2,
+          "fills": 2,
+          "net": 1.0558,
+          "net_with_extra_cent": 1.0358,
+          "roi": 111.82,
+          "signals": 24,
+          "unscored": 0
+        },
+        "2026-09": {
+          "cost": 0.2,
+          "dates": 1,
+          "fills": 1,
+          "net": -0.2,
+          "net_with_extra_cent": -0.21,
+          "roi": -100.0,
+          "signals": 24,
+          "unscored": 0
+        },
+        "2026-10": {
+          "cost": 0.5726,
+          "dates": 2,
+          "fills": 2,
+          "net": 0.4274,
+          "net_with_extra_cent": 0.4074,
+          "roi": 74.642,
+          "signals": 22,
+          "unscored": 0
+        },
+        "2026-11": {
+          "cost": 1.0969,
+          "dates": 3,
+          "fills": 3,
+          "net": 0.1831,
+          "net_with_extra_cent": 0.1531,
+          "roi": 16.692,
+          "signals": 30,
+          "unscored": 0
+        },
+        "2026-12": {
+          "cost": 0.28,
+          "dates": 1,
+          "fills": 1,
+          "net": -0.28,
+          "net_with_extra_cent": -0.29,
+          "roi": -100.0,
+          "signals": 12,
+          "unscored": 0
+        }
+      },
+      "opponent": {
+        "all": {
+          "cost": 5.0257,
+          "dates": 8,
+          "fills": 8,
+          "interval95": [
+            -38.514,
+            73.782
+          ],
+          "interval_family": [
+            -59.1,
+            94.175
+          ],
+          "net": 0.9743,
+          "net_with_extra_cent": 0.8943,
+          "roi": 19.386,
+          "signals": 139,
+          "unscored": 0,
+          "without_best_date": 0.4043
+        },
+        "jan_jun": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "jul_dec": {
+          "cost": 5.0257,
+          "dates": 8,
+          "fills": 8,
+          "interval95": [
+            -38.514,
+            73.782
+          ],
+          "interval_family": [
+            -59.1,
+            94.175
+          ],
+          "net": 0.9743,
+          "net_with_extra_cent": 0.8943,
+          "roi": 19.386,
+          "signals": 139,
+          "unscored": 0,
+          "without_best_date": 0.4043
+        },
+        "jul_sep": {
+          "cost": 2.3557,
+          "dates": 3,
+          "fills": 3,
+          "interval95": [
+            21.566,
+            33.333
+          ],
+          "interval_family": [
+            21.566,
+            33.333
+          ],
+          "net": 0.6443,
+          "net_with_extra_cent": 0.6143,
+          "roi": 27.351,
+          "signals": 75,
+          "unscored": 0,
+          "without_best_date": 0.3943
+        },
+        "oct_dec": {
+          "cost": 2.67,
+          "dates": 5,
+          "fills": 5,
+          "interval95": [
+            -100.0,
+            129.008
+          ],
+          "interval_family": [
+            -100.0,
+            132.558
+          ],
+          "net": 0.33,
+          "net_with_extra_cent": 0.28,
+          "roi": 12.36,
+          "signals": 64,
+          "unscored": 0,
+          "without_best_date": -0.24
+        }
+      },
+      "sensitivity": {
+        "delayed": {
+          "all": {
+            "cost": 3.6401,
+            "dates": 11,
+            "fills": 11,
+            "interval95": [
+              -30.205,
+              97.786
+            ],
+            "interval_family": [
+              -52.422,
+              111.611
+            ],
+            "net": 1.6399,
+            "net_with_extra_cent": 1.5299,
+            "roi": 45.051,
+            "signals": 139,
+            "unscored": 0,
+            "without_best_date": 1.0299
+          },
+          "jan_jun": {
+            "cost": 0,
+            "dates": 0,
+            "fills": 0,
+            "net": 0,
+            "net_with_extra_cent": 0.0,
+            "roi": null,
+            "signals": 0,
+            "unscored": 0
+          },
+          "jul_dec": {
+            "cost": 3.6401,
+            "dates": 11,
+            "fills": 11,
+            "interval95": [
+              -30.205,
+              97.786
+            ],
+            "interval_family": [
+              -52.422,
+              111.611
+            ],
+            "net": 1.6399,
+            "net_with_extra_cent": 1.5299,
+            "roi": 45.051,
+            "signals": 139,
+            "unscored": 0,
+            "without_best_date": 1.0299
+          },
+          "jul_sep": {
+            "cost": 1.6906,
+            "dates": 5,
+            "fills": 5,
+            "interval95": [
+              -100.0,
+              150.501
+            ],
+            "interval_family": [
+              -100.0,
+              153.678
+            ],
+            "net": 1.3094,
+            "net_with_extra_cent": 1.2594,
+            "roi": 77.452,
+            "signals": 75,
+            "unscored": 0,
+            "without_best_date": 0.7036
+          },
+          "oct_dec": {
+            "cost": 1.9495,
+            "dates": 6,
+            "fills": 6,
+            "interval95": [
+              -100.0,
+              93.29
+            ],
+            "interval_family": [
+              -100.0,
+              120.349
+            ],
+            "net": 0.3305,
+            "net_with_extra_cent": 0.2705,
+            "roi": 16.953,
+            "signals": 64,
+            "unscored": 0,
+            "without_best_date": -0.2795
+          }
+        },
+        "taker": {
+          "all": {
+            "cost": 2.971,
+            "dates": 7,
+            "fills": 7,
+            "interval95": [
+              -31.885,
+              192.824
+            ],
+            "interval_family": [
+              -63.658,
+              246.56
+            ],
+            "net": 2.029,
+            "net_with_extra_cent": 1.959,
+            "roi": 68.294,
+            "signals": 139,
+            "unscored": 0,
+            "without_best_date": 1.2298
+          },
+          "jan_jun": {
+            "cost": 0,
+            "dates": 0,
+            "fills": 0,
+            "net": 0,
+            "net_with_extra_cent": 0.0,
+            "roi": null,
+            "signals": 0,
+            "unscored": 0
+          },
+          "jul_dec": {
+            "cost": 2.971,
+            "dates": 7,
+            "fills": 7,
+            "interval95": [
+              -31.885,
+              192.824
+            ],
+            "interval_family": [
+              -63.658,
+              246.56
+            ],
+            "net": 2.029,
+            "net_with_extra_cent": 1.959,
+            "roi": 68.294,
+            "signals": 139,
+            "unscored": 0,
+            "without_best_date": 1.2298
+          },
+          "jul_sep": {
+            "cost": 1.6215,
+            "dates": 4,
+            "fills": 4,
+            "interval95": [
+              -100.0,
+              398.008
+            ],
+            "interval_family": [
+              -100.0,
+              398.008
+            ],
+            "net": 1.3785,
+            "net_with_extra_cent": 1.3385,
+            "roi": 85.014,
+            "signals": 75,
+            "unscored": 0,
+            "without_best_date": 0.5793
+          },
+          "oct_dec": {
+            "cost": 1.3495,
+            "dates": 3,
+            "fills": 3,
+            "interval95": [
+              -100.0,
+              198.24
+            ],
+            "interval_family": [
+              -100.0,
+              198.24
+            ],
+            "net": 0.6505,
+            "net_with_extra_cent": 0.6205,
+            "roi": 48.203,
+            "signals": 64,
+            "unscored": 0,
+            "without_best_date": -0.0142
+          }
+        }
+      },
+      "validation_by_tour": {
+        "KXATPCHALLENGERMATCH": {
+          "cost": 1.42,
+          "dates": 4,
+          "fills": 4,
+          "net": 0.58,
+          "net_with_extra_cent": 0.54,
+          "roi": 40.845,
+          "signals": 38,
+          "unscored": 0
+        },
+        "KXATPMATCH": {
+          "cost": 0.9722,
+          "dates": 4,
+          "fills": 4,
+          "net": 0.0278,
+          "net_with_extra_cent": -0.0122,
+          "roi": 2.859,
+          "signals": 26,
+          "unscored": 0
+        },
+        "KXITFMATCH": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 5,
+          "unscored": 0
+        },
+        "KXITFWMATCH": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 11,
+          "unscored": 0
+        },
+        "KXWTACHALLENGERMATCH": {
+          "cost": 0.56,
+          "dates": 1,
+          "fills": 1,
+          "net": 0.44,
+          "net_with_extra_cent": 0.43,
+          "roi": 78.571,
+          "signals": 30,
+          "unscored": 0
+        },
+        "KXWTAMATCH": {
+          "cost": 0.6879,
+          "dates": 2,
+          "fills": 2,
+          "net": 0.5921,
+          "net_with_extra_cent": 0.5721,
+          "roi": 86.074,
+          "signals": 29,
+          "unscored": 0
+        }
+      }
+    },
+    "rating_favorite": {
+      "clears_paper_screen": false,
+      "maker": {
+        "all": {
+          "cost": 9.0113,
+          "dates": 14,
+          "fills": 14,
+          "interval95": [
+            -54.58,
+            32.965
+          ],
+          "interval_family": [
+            -67.328,
+            45.199
+          ],
+          "net": -1.0113,
+          "net_with_extra_cent": -1.1513,
+          "roi": -11.223,
+          "signals": 201,
+          "unscored": 0,
+          "without_best_date": -1.4669
+        },
+        "jan_jun": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "jul_dec": {
+          "cost": 9.0113,
+          "dates": 14,
+          "fills": 14,
+          "interval95": [
+            -54.58,
+            32.965
+          ],
+          "interval_family": [
+            -67.328,
+            45.199
+          ],
+          "net": -1.0113,
+          "net_with_extra_cent": -1.1513,
+          "roi": -11.223,
+          "signals": 201,
+          "unscored": 0,
+          "without_best_date": -1.4669
+        },
+        "jul_sep": {
+          "cost": 5.109,
+          "dates": 8,
+          "fills": 8,
+          "interval95": [
+            -38.757,
+            67.105
+          ],
+          "interval_family": [
+            -59.784,
+            75.871
+          ],
+          "net": 0.891,
+          "net_with_extra_cent": 0.811,
+          "roi": 17.44,
+          "signals": 110,
+          "unscored": 0,
+          "without_best_date": 0.4354
+        },
+        "oct_dec": {
+          "cost": 3.9023,
+          "dates": 6,
+          "fills": 6,
+          "interval95": [
+            -100.0,
+            22.428
+          ],
+          "interval_family": [
+            -100.0,
+            64.745
+          ],
+          "net": -1.9023,
+          "net_with_extra_cent": -1.9623,
+          "roi": -48.748,
+          "signals": 91,
+          "unscored": 0,
+          "without_best_date": -2.3423
+        }
+      },
+      "monthly": {
+        "2026-01": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-02": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-03": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-04": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-05": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-06": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-07": {
+          "cost": 2.651,
+          "dates": 4,
+          "fills": 4,
+          "net": 1.349,
+          "net_with_extra_cent": 1.309,
+          "roi": 50.886,
+          "signals": 35,
+          "unscored": 0
+        },
+        "2026-08": {
+          "cost": 1.1742,
+          "dates": 2,
+          "fills": 2,
+          "net": -0.1742,
+          "net_with_extra_cent": -0.1942,
+          "roi": -14.836,
+          "signals": 33,
+          "unscored": 0
+        },
+        "2026-09": {
+          "cost": 1.2838,
+          "dates": 2,
+          "fills": 2,
+          "net": -0.2838,
+          "net_with_extra_cent": -0.3038,
+          "roi": -22.106,
+          "signals": 42,
+          "unscored": 0
+        },
+        "2026-10": {
+          "cost": 1.3244,
+          "dates": 2,
+          "fills": 2,
+          "net": -1.3244,
+          "net_with_extra_cent": -1.3444,
+          "roi": -100.0,
+          "signals": 35,
+          "unscored": 0
+        },
+        "2026-11": {
+          "cost": 1.8979,
+          "dates": 3,
+          "fills": 3,
+          "net": 0.1021,
+          "net_with_extra_cent": 0.0721,
+          "roi": 5.38,
+          "signals": 39,
+          "unscored": 0
+        },
+        "2026-12": {
+          "cost": 0.68,
+          "dates": 1,
+          "fills": 1,
+          "net": -0.68,
+          "net_with_extra_cent": -0.69,
+          "roi": -100.0,
+          "signals": 17,
+          "unscored": 0
+        }
+      },
+      "opponent": {
+        "all": {
+          "cost": 5.6842,
+          "dates": 15,
+          "fills": 17,
+          "interval95": [
+            -57.714,
+            91.003
+          ],
+          "interval_family": [
+            -75.629,
+            121.454
+          ],
+          "net": 0.5958,
+          "net_with_extra_cent": 0.4258,
+          "roi": 10.482,
+          "signals": 201,
+          "unscored": 0,
+          "without_best_date": -0.2014
+        },
+        "jan_jun": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "jul_dec": {
+          "cost": 5.6842,
+          "dates": 15,
+          "fills": 17,
+          "interval95": [
+            -57.714,
+            91.003
+          ],
+          "interval_family": [
+            -75.629,
+            121.454
+          ],
+          "net": 0.5958,
+          "net_with_extra_cent": 0.4258,
+          "roi": 10.482,
+          "signals": 201,
+          "unscored": 0,
+          "without_best_date": -0.2014
+        },
+        "jul_sep": {
+          "cost": 1.6952,
+          "dates": 5,
+          "fills": 5,
+          "interval95": [
+            -100.0,
+            240.716
+          ],
+          "interval_family": [
+            -100.0,
+            393.097
+          ],
+          "net": 0.3048,
+          "net_with_extra_cent": 0.2548,
+          "roi": 17.98,
+          "signals": 110,
+          "unscored": 0,
+          "without_best_date": -0.4924
+        },
+        "oct_dec": {
+          "cost": 3.989,
+          "dates": 10,
+          "fills": 12,
+          "interval95": [
+            -73.613,
+            101.915
+          ],
+          "interval_family": [
+            -100.0,
+            142.347
+          ],
+          "net": 0.291,
+          "net_with_extra_cent": 0.171,
+          "roi": 7.295,
+          "signals": 91,
+          "unscored": 0,
+          "without_best_date": -0.4859
+        }
+      },
+      "sensitivity": {
+        "delayed": {
+          "all": {
+            "cost": 9.0113,
+            "dates": 14,
+            "fills": 14,
+            "interval95": [
+              -54.58,
+              32.965
+            ],
+            "interval_family": [
+              -67.328,
+              45.199
+            ],
+            "net": -1.0113,
+            "net_with_extra_cent": -1.1513,
+            "roi": -11.223,
+            "signals": 201,
+            "unscored": 0,
+            "without_best_date": -1.4669
+          },
+          "jan_jun": {
+            "cost": 0,
+            "dates": 0,
+            "fills": 0,
+            "net": 0,
+            "net_with_extra_cent": 0.0,
+            "roi": null,
+            "signals": 0,
+            "unscored": 0
+          },
+          "jul_dec": {
+            "cost": 9.0113,
+            "dates": 14,
+            "fills": 14,
+            "interval95": [
+              -54.58,
+              32.965
+            ],
+            "interval_family": [
+              -67.328,
+              45.199
+            ],
+            "net": -1.0113,
+            "net_with_extra_cent": -1.1513,
+            "roi": -11.223,
+            "signals": 201,
+            "unscored": 0,
+            "without_best_date": -1.4669
+          },
+          "jul_sep": {
+            "cost": 5.109,
+            "dates": 8,
+            "fills": 8,
+            "interval95": [
+              -38.757,
+              67.105
+            ],
+            "interval_family": [
+              -59.784,
+              75.871
+            ],
+            "net": 0.891,
+            "net_with_extra_cent": 0.811,
+            "roi": 17.44,
+            "signals": 110,
+            "unscored": 0,
+            "without_best_date": 0.4354
+          },
+          "oct_dec": {
+            "cost": 3.9023,
+            "dates": 6,
+            "fills": 6,
+            "interval95": [
+              -100.0,
+              22.428
+            ],
+            "interval_family": [
+              -100.0,
+              64.745
+            ],
+            "net": -1.9023,
+            "net_with_extra_cent": -1.9623,
+            "roi": -48.748,
+            "signals": 91,
+            "unscored": 0,
+            "without_best_date": -2.3423
+          }
+        },
+        "taker": {
+          "all": {
+            "cost": 2.4474,
+            "dates": 4,
+            "fills": 4,
+            "interval95": [
+              -100.0,
+              70.3
+            ],
+            "interval_family": [
+              -100.0,
+              70.3
+            ],
+            "net": -0.4474,
+            "net_with_extra_cent": -0.4874,
+            "roi": -18.281,
+            "signals": 201,
+            "unscored": 0,
+            "without_best_date": -0.8602
+          },
+          "jan_jun": {
+            "cost": 0,
+            "dates": 0,
+            "fills": 0,
+            "net": 0,
+            "net_with_extra_cent": 0.0,
+            "roi": null,
+            "signals": 0,
+            "unscored": 0
+          },
+          "jul_dec": {
+            "cost": 2.4474,
+            "dates": 4,
+            "fills": 4,
+            "interval95": [
+              -100.0,
+              70.3
+            ],
+            "interval_family": [
+              -100.0,
+              70.3
+            ],
+            "net": -0.4474,
+            "net_with_extra_cent": -0.4874,
+            "roi": -18.281,
+            "signals": 201,
+            "unscored": 0,
+            "without_best_date": -0.8602
+          },
+          "jul_sep": {
+            "cost": 1.2237,
+            "dates": 2,
+            "fills": 2,
+            "interval95": [
+              -100.0,
+              -100.0
+            ],
+            "interval_family": [
+              -100.0,
+              -100.0
+            ],
+            "net": -1.2237,
+            "net_with_extra_cent": -1.2437,
+            "roi": -100.0,
+            "signals": 110,
+            "unscored": 0,
+            "without_best_date": -1.2237
+          },
+          "oct_dec": {
+            "cost": 1.2237,
+            "dates": 2,
+            "fills": 2,
+            "interval95": [
+              57.109,
+              70.3
+            ],
+            "interval_family": [
+              57.109,
+              70.3
+            ],
+            "net": 0.7763,
+            "net_with_extra_cent": 0.7563,
+            "roi": 63.439,
+            "signals": 91,
+            "unscored": 0,
+            "without_best_date": 0.3635
+          }
+        }
+      },
+      "validation_by_tour": {
+        "KXATPCHALLENGERMATCH": {
+          "cost": 1.14,
+          "dates": 2,
+          "fills": 2,
+          "net": 0.86,
+          "net_with_extra_cent": 0.84,
+          "roi": 75.439,
+          "signals": 42,
+          "unscored": 0
+        },
+        "KXATPMATCH": {
+          "cost": 1.8922,
+          "dates": 3,
+          "fills": 3,
+          "net": 0.1078,
+          "net_with_extra_cent": 0.0778,
+          "roi": 5.697,
+          "signals": 61,
+          "unscored": 0
+        },
+        "KXITFMATCH": {
+          "cost": 0.59,
+          "dates": 1,
+          "fills": 1,
+          "net": 0.41,
+          "net_with_extra_cent": 0.4,
+          "roi": 69.492,
+          "signals": 10,
+          "unscored": 0
+        },
+        "KXITFWMATCH": {
+          "cost": 1.46,
+          "dates": 2,
+          "fills": 2,
+          "net": -1.46,
+          "net_with_extra_cent": -1.48,
+          "roi": -100.0,
+          "signals": 7,
+          "unscored": 0
+        },
+        "KXWTACHALLENGERMATCH": {
+          "cost": 0.56,
+          "dates": 1,
+          "fills": 1,
+          "net": 0.44,
+          "net_with_extra_cent": 0.43,
+          "roi": 78.571,
+          "signals": 37,
+          "unscored": 0
+        },
+        "KXWTAMATCH": {
+          "cost": 3.3691,
+          "dates": 5,
+          "fills": 5,
+          "net": -1.3691,
+          "net_with_extra_cent": -1.4191,
+          "roi": -40.637,
+          "signals": 44,
+          "unscored": 0
+        }
+      }
+    },
+    "recent_winner": {
+      "clears_paper_screen": false,
+      "maker": {
+        "all": {
+          "cost": 1.4571,
+          "dates": 4,
+          "fills": 4,
+          "interval95": [
+            -100.0,
+            203.03
+          ],
+          "interval_family": [
+            -100.0,
+            203.03
+          ],
+          "net": 0.5429,
+          "net_with_extra_cent": 0.5029,
+          "roi": 37.259,
+          "signals": 47,
+          "unscored": 0,
+          "without_best_date": -0.1271
+        },
+        "jan_jun": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "jul_dec": {
+          "cost": 1.4571,
+          "dates": 4,
+          "fills": 4,
+          "interval95": [
+            -100.0,
+            203.03
+          ],
+          "interval_family": [
+            -100.0,
+            203.03
+          ],
+          "net": 0.5429,
+          "net_with_extra_cent": 0.5029,
+          "roi": 37.259,
+          "signals": 47,
+          "unscored": 0,
+          "without_best_date": -0.1271
+        },
+        "jul_sep": {
+          "cost": 0.894,
+          "dates": 2,
+          "fills": 2,
+          "interval95": [
+            -100.0,
+            81.818
+          ],
+          "interval_family": [
+            -100.0,
+            81.818
+          ],
+          "net": 0.106,
+          "net_with_extra_cent": 0.086,
+          "roi": 11.857,
+          "signals": 31,
+          "unscored": 0,
+          "without_best_date": -0.344
+        },
+        "oct_dec": {
+          "cost": 0.5631,
+          "dates": 2,
+          "fills": 2,
+          "interval95": [
+            -100.0,
+            203.03
+          ],
+          "interval_family": [
+            -100.0,
+            203.03
+          ],
+          "net": 0.4369,
+          "net_with_extra_cent": 0.4169,
+          "roi": 77.588,
+          "signals": 16,
+          "unscored": 0,
+          "without_best_date": -0.2331
+        }
+      },
+      "monthly": {
+        "2026-01": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-02": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-03": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-04": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-05": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-06": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-07": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 4,
+          "unscored": 0
+        },
+        "2026-08": {
+          "cost": 0.894,
+          "dates": 2,
+          "fills": 2,
+          "net": 0.106,
+          "net_with_extra_cent": 0.086,
+          "roi": 11.857,
+          "signals": 16,
+          "unscored": 0
+        },
+        "2026-09": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 11,
+          "unscored": 0
+        },
+        "2026-10": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 6,
+          "unscored": 0
+        },
+        "2026-11": {
+          "cost": 0.2331,
+          "dates": 1,
+          "fills": 1,
+          "net": -0.2331,
+          "net_with_extra_cent": -0.2431,
+          "roi": -100.0,
+          "signals": 3,
+          "unscored": 0
+        },
+        "2026-12": {
+          "cost": 0.33,
+          "dates": 1,
+          "fills": 1,
+          "net": 0.67,
+          "net_with_extra_cent": 0.66,
+          "roi": 203.03,
+          "signals": 7,
+          "unscored": 0
+        }
+      },
+      "opponent": {
+        "all": {
+          "cost": 1.6038,
+          "dates": 3,
+          "fills": 3,
+          "interval95": [
+            -100.0,
+            132.558
+          ],
+          "interval_family": [
+            -100.0,
+            132.558
+          ],
+          "net": -0.6038,
+          "net_with_extra_cent": -0.6338,
+          "roi": -37.648,
+          "signals": 47,
+          "unscored": 0,
+          "without_best_date": -1.1738
+        },
+        "jan_jun": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "jul_dec": {
+          "cost": 1.6038,
+          "dates": 3,
+          "fills": 3,
+          "interval95": [
+            -100.0,
+            132.558
+          ],
+          "interval_family": [
+            -100.0,
+            132.558
+          ],
+          "net": -0.6038,
+          "net_with_extra_cent": -0.6338,
+          "roi": -37.648,
+          "signals": 47,
+          "unscored": 0,
+          "without_best_date": -1.1738
+        },
+        "jul_sep": {
+          "cost": 1.1738,
+          "dates": 2,
+          "fills": 2,
+          "interval95": [
+            -100.0,
+            -100.0
+          ],
+          "interval_family": [
+            -100.0,
+            -100.0
+          ],
+          "net": -1.1738,
+          "net_with_extra_cent": -1.1938,
+          "roi": -100.0,
+          "signals": 31,
+          "unscored": 0,
+          "without_best_date": -1.1738
+        },
+        "oct_dec": {
+          "cost": 0.43,
+          "dates": 1,
+          "fills": 1,
+          "interval95": [
+            132.558,
+            132.558
+          ],
+          "interval_family": [
+            132.558,
+            132.558
+          ],
+          "net": 0.57,
+          "net_with_extra_cent": 0.56,
+          "roi": 132.558,
+          "signals": 16,
+          "unscored": 0,
+          "without_best_date": 0.0
+        }
+      },
+      "sensitivity": {
+        "delayed": {
+          "all": {
+            "cost": 1.4571,
+            "dates": 4,
+            "fills": 4,
+            "interval95": [
+              -100.0,
+              203.03
+            ],
+            "interval_family": [
+              -100.0,
+              203.03
+            ],
+            "net": 0.5429,
+            "net_with_extra_cent": 0.5029,
+            "roi": 37.259,
+            "signals": 47,
+            "unscored": 0,
+            "without_best_date": -0.1271
+          },
+          "jan_jun": {
+            "cost": 0,
+            "dates": 0,
+            "fills": 0,
+            "net": 0,
+            "net_with_extra_cent": 0.0,
+            "roi": null,
+            "signals": 0,
+            "unscored": 0
+          },
+          "jul_dec": {
+            "cost": 1.4571,
+            "dates": 4,
+            "fills": 4,
+            "interval95": [
+              -100.0,
+              203.03
+            ],
+            "interval_family": [
+              -100.0,
+              203.03
+            ],
+            "net": 0.5429,
+            "net_with_extra_cent": 0.5029,
+            "roi": 37.259,
+            "signals": 47,
+            "unscored": 0,
+            "without_best_date": -0.1271
+          },
+          "jul_sep": {
+            "cost": 0.894,
+            "dates": 2,
+            "fills": 2,
+            "interval95": [
+              -100.0,
+              81.818
+            ],
+            "interval_family": [
+              -100.0,
+              81.818
+            ],
+            "net": 0.106,
+            "net_with_extra_cent": 0.086,
+            "roi": 11.857,
+            "signals": 31,
+            "unscored": 0,
+            "without_best_date": -0.344
+          },
+          "oct_dec": {
+            "cost": 0.5631,
+            "dates": 2,
+            "fills": 2,
+            "interval95": [
+              -100.0,
+              203.03
+            ],
+            "interval_family": [
+              -100.0,
+              203.03
+            ],
+            "net": 0.4369,
+            "net_with_extra_cent": 0.4169,
+            "roi": 77.588,
+            "signals": 16,
+            "unscored": 0,
+            "without_best_date": -0.2331
+          }
+        },
+        "taker": {
+          "all": {
+            "cost": 0.8625,
+            "dates": 2,
+            "fills": 2,
+            "interval95": [
+              86.047,
+              207.692
+            ],
+            "interval_family": [
+              86.047,
+              207.692
+            ],
+            "net": 1.1375,
+            "net_with_extra_cent": 1.1175,
+            "roi": 131.884,
+            "signals": 47,
+            "unscored": 0,
+            "without_best_date": 0.4625
+          },
+          "jan_jun": {
+            "cost": 0,
+            "dates": 0,
+            "fills": 0,
+            "net": 0,
+            "net_with_extra_cent": 0.0,
+            "roi": null,
+            "signals": 0,
+            "unscored": 0
+          },
+          "jul_dec": {
+            "cost": 0.8625,
+            "dates": 2,
+            "fills": 2,
+            "interval95": [
+              86.047,
+              207.692
+            ],
+            "interval_family": [
+              86.047,
+              207.692
+            ],
+            "net": 1.1375,
+            "net_with_extra_cent": 1.1175,
+            "roi": 131.884,
+            "signals": 47,
+            "unscored": 0,
+            "without_best_date": 0.4625
+          },
+          "jul_sep": {
+            "cost": 0.8625,
+            "dates": 2,
+            "fills": 2,
+            "interval95": [
+              86.047,
+              207.692
+            ],
+            "interval_family": [
+              86.047,
+              207.692
+            ],
+            "net": 1.1375,
+            "net_with_extra_cent": 1.1175,
+            "roi": 131.884,
+            "signals": 31,
+            "unscored": 0,
+            "without_best_date": 0.4625
+          },
+          "oct_dec": {
+            "cost": 0,
+            "dates": 0,
+            "fills": 0,
+            "net": 0,
+            "net_with_extra_cent": 0.0,
+            "roi": null,
+            "signals": 16,
+            "unscored": 0
+          }
+        }
+      },
+      "validation_by_tour": {
+        "KXATPCHALLENGERMATCH": {
+          "cost": 0.55,
+          "dates": 1,
+          "fills": 1,
+          "net": 0.45,
+          "net_with_extra_cent": 0.44,
+          "roi": 81.818,
+          "signals": 7,
+          "unscored": 0
+        },
+        "KXATPMATCH": {
+          "cost": 0.2331,
+          "dates": 1,
+          "fills": 1,
+          "net": -0.2331,
+          "net_with_extra_cent": -0.2431,
+          "roi": -100.0,
+          "signals": 17,
+          "unscored": 0
+        },
+        "KXITFMATCH": {
+          "cost": 0.33,
+          "dates": 1,
+          "fills": 1,
+          "net": 0.67,
+          "net_with_extra_cent": 0.66,
+          "roi": 203.03,
+          "signals": 4,
+          "unscored": 0
+        },
+        "KXITFWMATCH": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 3,
+          "unscored": 0
+        },
+        "KXWTACHALLENGERMATCH": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 8,
+          "unscored": 0
+        },
+        "KXWTAMATCH": {
+          "cost": 0.344,
+          "dates": 1,
+          "fills": 1,
+          "net": -0.344,
+          "net_with_extra_cent": -0.354,
+          "roi": -100.0,
+          "signals": 8,
+          "unscored": 0
+        }
+      }
+    },
+    "rising_favorite": {
+      "clears_paper_screen": false,
+      "maker": {
+        "all": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "jan_jun": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "jul_dec": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "jul_sep": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "oct_dec": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        }
+      },
+      "monthly": {
+        "2026-01": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-02": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-03": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-04": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-05": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-06": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-07": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-08": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-09": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-10": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-11": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "2026-12": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        }
+      },
+      "opponent": {
+        "all": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "jan_jun": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "jul_dec": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "jul_sep": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "oct_dec": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        }
+      },
+      "sensitivity": {
+        "delayed": {
+          "all": {
+            "cost": 0,
+            "dates": 0,
+            "fills": 0,
+            "net": 0,
+            "net_with_extra_cent": 0.0,
+            "roi": null,
+            "signals": 0,
+            "unscored": 0
+          },
+          "jan_jun": {
+            "cost": 0,
+            "dates": 0,
+            "fills": 0,
+            "net": 0,
+            "net_with_extra_cent": 0.0,
+            "roi": null,
+            "signals": 0,
+            "unscored": 0
+          },
+          "jul_dec": {
+            "cost": 0,
+            "dates": 0,
+            "fills": 0,
+            "net": 0,
+            "net_with_extra_cent": 0.0,
+            "roi": null,
+            "signals": 0,
+            "unscored": 0
+          },
+          "jul_sep": {
+            "cost": 0,
+            "dates": 0,
+            "fills": 0,
+            "net": 0,
+            "net_with_extra_cent": 0.0,
+            "roi": null,
+            "signals": 0,
+            "unscored": 0
+          },
+          "oct_dec": {
+            "cost": 0,
+            "dates": 0,
+            "fills": 0,
+            "net": 0,
+            "net_with_extra_cent": 0.0,
+            "roi": null,
+            "signals": 0,
+            "unscored": 0
+          }
+        },
+        "taker": {
+          "all": {
+            "cost": 0,
+            "dates": 0,
+            "fills": 0,
+            "net": 0,
+            "net_with_extra_cent": 0.0,
+            "roi": null,
+            "signals": 0,
+            "unscored": 0
+          },
+          "jan_jun": {
+            "cost": 0,
+            "dates": 0,
+            "fills": 0,
+            "net": 0,
+            "net_with_extra_cent": 0.0,
+            "roi": null,
+            "signals": 0,
+            "unscored": 0
+          },
+          "jul_dec": {
+            "cost": 0,
+            "dates": 0,
+            "fills": 0,
+            "net": 0,
+            "net_with_extra_cent": 0.0,
+            "roi": null,
+            "signals": 0,
+            "unscored": 0
+          },
+          "jul_sep": {
+            "cost": 0,
+            "dates": 0,
+            "fills": 0,
+            "net": 0,
+            "net_with_extra_cent": 0.0,
+            "roi": null,
+            "signals": 0,
+            "unscored": 0
+          },
+          "oct_dec": {
+            "cost": 0,
+            "dates": 0,
+            "fills": 0,
+            "net": 0,
+            "net_with_extra_cent": 0.0,
+            "roi": null,
+            "signals": 0,
+            "unscored": 0
+          }
+        }
+      },
+      "validation_by_tour": {
+        "KXATPCHALLENGERMATCH": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "KXATPMATCH": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "KXITFMATCH": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "KXITFWMATCH": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "KXWTACHALLENGERMATCH": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        },
+        "KXWTAMATCH": {
+          "cost": 0,
+          "dates": 0,
+          "fills": 0,
+          "net": 0,
+          "net_with_extra_cent": 0.0,
+          "roi": null,
+          "signals": 0,
+          "unscored": 0
+        }
+      }
+    }
+  },
+  "sampled": 1199,
+  "settlements_through_utc": "2026-12-10T18:00:00+00:00",
+  "signals_before_utc": "2026-12-10T00:00:00+00:00",
+  "status": {
+    "no qualifying quote": 684,
+    "quoted": 515
+  }
+}

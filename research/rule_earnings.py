@@ -104,6 +104,27 @@ def forward(directory):
     for prefix in ("nba", "vball"):
         for suffix in DIPS:
             paper[prefix+"_"+suffix]
+    timeout_ledger = directory / "nba-timeout-leader.json"
+    if timeout_ledger.exists():
+        from paper.nba_timeout import settled
+
+        games = read(timeout_ledger)["games"]
+        for arm, dest in (("timeout", paper), ("ordinary", controls)):
+            result = dest["nba_"+arm+"_leader"]
+            for game in games.values():
+                leg = game.get("legs", {}).get(arm)
+                if leg and settled(leg):
+                    trade = leg["result"]
+                    result.add(trade["cost"]/100, trade["net"]/100)
+    set_ledger = directory / "tennis-set-two-favorite.json"
+    if set_ledger.exists():
+        from paper.tennis_set_two import totals
+
+        signals = [m["signal"] for m in read(set_ledger)["games"].values() if "signal" in m]
+        for name, fact, dest in (("tennis_set_two_favorite", "break_chances", paper),
+                                 ("tennis_set_two_control", "equal_or_fewer", controls)):
+            r = totals([s for s in signals if s["fact"] == fact])
+            dest[name].add(r["cost_usd"]*100, r["net_usd"]*100, r["entries"])
     for r in raw["road-underdog"]["games"].values():
         if r["status"] == "done":
             controls["road/quote"].add(r["payout"]-r["quote_net"], r["quote_net"])
@@ -250,6 +271,18 @@ def historical():
                 cost, pay = flows(r, key)
                 if cost:
                     hist["forecast/"+label].add(cost,pay-cost)
+    timeout_replay = ROOT / "research/results/2026-12-09-three-signal-backtest/nba-control.json"
+    if timeout_replay.exists():
+        replay_arms = read(timeout_replay)["tape"]["union"]
+        for arm in ("timeout", "ordinary"):
+            r = replay_arms[arm]
+            hist["nba_"+arm+"_leader"].add(100*r["cost_usd"], 100*r["net_usd"], r["entries"])
+    set_replay = ROOT / "research/results/2026-12-09-tennis-fact-backtest/set-start-comparison.json"
+    if set_replay.exists():
+        summary = read(set_replay)["summary"]
+        for name, fact in (("tennis_set_two_favorite", "break_chances"), ("tennis_set_two_control", "equal_or_fewer")):
+            r = summary[fact]["tape"]["all"]
+            hist[name].add(100*r["cost_usd"], 100*r["net_usd"], r["entries"])
     return hist, periods
 
 

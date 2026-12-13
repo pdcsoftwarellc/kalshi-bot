@@ -1,0 +1,1368 @@
+{
+  "football": {
+    "adjusted": {
+      "chosen": 27,
+      "eligible": 31,
+      "pending": 0,
+      "quote": {
+        "cost_usd": 18.0191,
+        "entries": 27,
+        "fractional_settlements": 0,
+        "net_cents_per_opportunity": -9.739032258064517,
+        "net_usd": -3.0191,
+        "net_usd_extra_cent": -3.2891,
+        "net_usd_without_best_entry": -3.6531,
+        "opportunities": 31,
+        "roi_pct": -16.754998862318317,
+        "roi_pct_extra_cent": -17.983935786889457,
+        "wins": 15
+      },
+      "sides": {
+        "selected": 27
+      },
+      "tape": {
+        "cost_usd": 14.5144,
+        "entries": 21,
+        "fractional_settlements": 0,
+        "net_cents_per_opportunity": -8.110967741935484,
+        "net_usd": -2.5144,
+        "net_usd_extra_cent": -2.7244,
+        "net_usd_without_best_entry": -2.9969,
+        "opportunities": 31,
+        "roi_pct": -17.32348564184534,
+        "roi_pct_extra_cent": -18.50262149900845,
+        "wins": 12
+      }
+    },
+    "decisions": [
+      {
+        "adjusted": "selected",
+        "date": "2026-12-03",
+        "event": "KXNFLGAME-26DEC03KCLAR",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-04",
+        "event": "KXNCAAFGAME-26DEC04JVSTLIB",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-04",
+        "event": "KXNCAAFGAME-26DEC04LTGASO",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-04",
+        "event": "KXNCAAFGAME-26DEC04SDSUBSU",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-04",
+        "event": "KXNCAAFGAME-26DEC04UTAHTTU",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-04",
+        "event": "KXNCAAFGAME-26DEC04NDSUUNM",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-05",
+        "event": "KXNCAAFGAME-26DEC05UNDMER",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-05",
+        "event": "KXNCAAFGAME-26DEC05WAKEMIA",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-05",
+        "event": "KXNCAAFGAME-26DEC05TNTCYSU",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-05",
+        "event": "KXNCAAFGAME-26DEC05PEAYLAM",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-05",
+        "event": "KXNCAAFGAME-26DEC05LEHSFA",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-05",
+        "event": "KXNCAAFGAME-26DEC05TOLBUFF",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-05",
+        "event": "KXNCAAFGAME-26DEC05AAMUPV",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-05",
+        "event": "KXNCAAFGAME-26DEC05WEBSDST",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-05",
+        "event": "KXNCAAFGAME-26DEC05HARVMTST",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-05",
+        "event": "KXNCAAFGAME-26DEC05MONTTARL",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-05",
+        "event": "KXNCAAFGAME-26DEC05TEXUGA",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-05",
+        "event": "KXNCAAFGAME-26DEC05UNTUTSA",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-05",
+        "event": "KXNCAAFGAME-26DEC05INDUCLA",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-05",
+        "event": "KXNCAAFGAME-26DEC05NAUSDAK",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-06",
+        "event": "KXNFLGAME-26DEC06CINCLE",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-06",
+        "event": "KXNFLGAME-26DEC06SFNYG",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-06",
+        "event": "KXNFLGAME-26DEC06GBNO",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-06",
+        "event": "KXNFLGAME-26DEC06WASTEN",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-06",
+        "event": "KXNFLGAME-26DEC06DETATL",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-06",
+        "event": "KXNFLGAME-26DEC06LACTB",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-06",
+        "event": "KXNFLGAME-26DEC06PHIARI",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-06",
+        "event": "KXNFLGAME-26DEC06BUFNE",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-06",
+        "event": "KXNFLGAME-26DEC06MIADEN",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-06",
+        "event": "KXNFLGAME-26DEC06HOUPIT",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-07",
+        "event": "KXNFLGAME-26DEC07DALSEA",
+        "unadjusted": null
+      }
+    ],
+    "log_odds_offset": 0.17598230307605392,
+    "november_priced_training_pairs": 145,
+    "paired_intervals_cents_per_game": {
+      "adjusted": [
+        -32.237692307692306,
+        13.239130434782608
+      ],
+      "adjusted_minus_unadjusted": [
+        -32.237692307692306,
+        13.239130434782608
+      ],
+      "unadjusted": [
+        0.0,
+        0.0
+      ]
+    },
+    "unadjusted": {
+      "chosen": 0,
+      "eligible": 31,
+      "pending": 0,
+      "quote": {
+        "cost_usd": 0.0,
+        "entries": 0,
+        "fractional_settlements": 0,
+        "net_cents_per_opportunity": 0.0,
+        "net_usd": 0.0,
+        "net_usd_extra_cent": 0.0,
+        "net_usd_without_best_entry": null,
+        "opportunities": 31,
+        "roi_pct": null,
+        "roi_pct_extra_cent": null,
+        "wins": 0
+      },
+      "sides": {},
+      "tape": {
+        "cost_usd": 0.0,
+        "entries": 0,
+        "fractional_settlements": 0,
+        "net_cents_per_opportunity": 0.0,
+        "net_usd": 0.0,
+        "net_usd_extra_cent": 0.0,
+        "net_usd_without_best_entry": null,
+        "opportunities": 31,
+        "roi_pct": null,
+        "roi_pct_extra_cent": null,
+        "wins": 0
+      }
+    }
+  },
+  "hockey": {
+    "adjusted": {
+      "chosen": 0,
+      "eligible": 21,
+      "pending": 0,
+      "quote": {
+        "cost_usd": 0.0,
+        "entries": 0,
+        "fractional_settlements": 0,
+        "net_cents_per_opportunity": 0.0,
+        "net_usd": 0.0,
+        "net_usd_extra_cent": 0.0,
+        "net_usd_without_best_entry": null,
+        "opportunities": 21,
+        "roi_pct": null,
+        "roi_pct_extra_cent": null,
+        "wins": 0
+      },
+      "sides": {},
+      "tape": {
+        "cost_usd": 0.0,
+        "entries": 0,
+        "fractional_settlements": 0,
+        "net_cents_per_opportunity": 0.0,
+        "net_usd": 0.0,
+        "net_usd_extra_cent": 0.0,
+        "net_usd_without_best_entry": null,
+        "opportunities": 21,
+        "roi_pct": null,
+        "roi_pct_extra_cent": null,
+        "wins": 0
+      }
+    },
+    "decisions": [
+      {
+        "adjusted": null,
+        "date": "2026-12-01",
+        "event": "KXNHLGAME-26DEC01FLANYI",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-01",
+        "event": "KXNHLGAME-26DEC01VANWSH",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-01",
+        "event": "KXNHLGAME-26DEC01COLBOS",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-02",
+        "event": "KXNHLGAME-26DEC02WPGUTA",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-03",
+        "event": "KXNHLGAME-26DEC03SJNYR",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-03",
+        "event": "KXNHLGAME-26DEC03CBJCAR",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-03",
+        "event": "KXNHLGAME-26DEC03UTAVGK",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-04",
+        "event": "KXNHLGAME-26DEC04BUFVAN",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-05",
+        "event": "KXNHLGAME-26DEC05DETBOS",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-05",
+        "event": "KXNHLGAME-26DEC05WSHCGY",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-05",
+        "event": "KXNHLGAME-26DEC05NJPIT",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-05",
+        "event": "KXNHLGAME-26DEC05UTALA",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-06",
+        "event": "KXNHLGAME-26DEC06EDMCHI",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-06",
+        "event": "KXNHLGAME-26DEC06OTTMTL",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-06",
+        "event": "KXNHLGAME-26DEC06WPGANA",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-07",
+        "event": "KXNHLGAME-26DEC07NJNYR",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-08",
+        "event": "KXNHLGAME-26DEC08CHIPIT",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-08",
+        "event": "KXNHLGAME-26DEC08ANAOTT",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-08",
+        "event": "KXNHLGAME-26DEC08BOSFLA",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-08",
+        "event": "KXNHLGAME-26DEC08NSHCGY",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-08",
+        "event": "KXNHLGAME-26DEC08SEASJ",
+        "unadjusted": null
+      }
+    ],
+    "log_odds_offset": -0.00848086584988349,
+    "november_priced_training_pairs": 21,
+    "paired_intervals_cents_per_game": {
+      "adjusted": [
+        0.0,
+        0.0
+      ],
+      "adjusted_minus_unadjusted": [
+        0.0,
+        0.0
+      ],
+      "unadjusted": [
+        0.0,
+        0.0
+      ]
+    },
+    "unadjusted": {
+      "chosen": 0,
+      "eligible": 21,
+      "pending": 0,
+      "quote": {
+        "cost_usd": 0.0,
+        "entries": 0,
+        "fractional_settlements": 0,
+        "net_cents_per_opportunity": 0.0,
+        "net_usd": 0.0,
+        "net_usd_extra_cent": 0.0,
+        "net_usd_without_best_entry": null,
+        "opportunities": 21,
+        "roi_pct": null,
+        "roi_pct_extra_cent": null,
+        "wins": 0
+      },
+      "sides": {},
+      "tape": {
+        "cost_usd": 0.0,
+        "entries": 0,
+        "fractional_settlements": 0,
+        "net_cents_per_opportunity": 0.0,
+        "net_usd": 0.0,
+        "net_usd_extra_cent": 0.0,
+        "net_usd_without_best_entry": null,
+        "opportunities": 21,
+        "roi_pct": null,
+        "roi_pct_extra_cent": null,
+        "wins": 0
+      }
+    }
+  },
+  "tennis": {
+    "adjusted": {
+      "chosen": 50,
+      "eligible": 133,
+      "pending": 0,
+      "quote": {
+        "cost_usd": 28.8737,
+        "entries": 50,
+        "fractional_settlements": 0,
+        "net_cents_per_opportunity": -3.664436090225564,
+        "net_usd": -4.8737,
+        "net_usd_extra_cent": -5.3737,
+        "net_usd_without_best_entry": -5.7147,
+        "opportunities": 133,
+        "roi_pct": -16.87937465582866,
+        "roi_pct_extra_cent": -18.294256426667392,
+        "wins": 24
+      },
+      "sides": {
+        "selected": 50
+      },
+      "tape": {
+        "cost_usd": 9.2463,
+        "entries": 16,
+        "fractional_settlements": 0,
+        "net_cents_per_opportunity": -1.6889473684210525,
+        "net_usd": -2.2463,
+        "net_usd_extra_cent": -2.4063,
+        "net_usd_without_best_entry": -2.789,
+        "opportunities": 133,
+        "roi_pct": -24.294041941100765,
+        "roi_pct_extra_cent": -25.581790927357197,
+        "wins": 7
+      }
+    },
+    "decisions": [
+      {
+        "adjusted": "selected",
+        "date": "2026-12-01",
+        "event": "KXATPCHALLENGERMATCH-26DEC01ALBILK",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-01",
+        "event": "KXATPCHALLENGERMATCH-26DEC01BARDUR",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-01",
+        "event": "KXATPCHALLENGERMATCH-26DEC01BENKAN",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-01",
+        "event": "KXATPCHALLENGERMATCH-26NOV30KRUARN",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-01",
+        "event": "KXATPCHALLENGERMATCH-26NOV30DEMXIL",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-01",
+        "event": "KXATPCHALLENGERMATCH-26DEC01ROTBOI",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-01",
+        "event": "KXATPCHALLENGERMATCH-26DEC01GEEVAS",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-01",
+        "event": "KXATPCHALLENGERMATCH-26DEC01WEHWES",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-01",
+        "event": "KXATPCHALLENGERMATCH-26DEC01DEVIS",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-01",
+        "event": "KXWTACHALLENGERMATCH-26DEC01JACBOU",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-01",
+        "event": "KXATPCHALLENGERMATCH-26DEC01URSBAU",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-01",
+        "event": "KXATPCHALLENGERMATCH-26DEC01EHAMAR",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-01",
+        "event": "KXWTACHALLENGERMATCH-26DEC01FALSOU",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-01",
+        "event": "KXWTACHALLENGERMATCH-26DEC01ZOLSAM",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-01",
+        "event": "KXATPCHALLENGERMATCH-26DEC01DICFER",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-01",
+        "event": "KXATPCHALLENGERMATCH-26DEC01TENDEV",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-01",
+        "event": "KXWTACHALLENGERMATCH-26DEC01EGOSEM",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-01",
+        "event": "KXATPCHALLENGERMATCH-26DEC01AMBHER",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-01",
+        "event": "KXATPCHALLENGERMATCH-26NOV30TSISAK",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-01",
+        "event": "KXWTACHALLENGERMATCH-26DEC01NGOBUR",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-01",
+        "event": "KXWTACHALLENGERMATCH-26DEC01LEPREN",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-01",
+        "event": "KXATPCHALLENGERMATCH-26DEC01FANMAR",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-01",
+        "event": "KXATPCHALLENGERMATCH-26DEC01BROSOT",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-01",
+        "event": "KXATPCHALLENGERMATCH-26DEC01BARBEC",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-01",
+        "event": "KXWTACHALLENGERMATCH-26DEC01TONPAP",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-01",
+        "event": "KXWTACHALLENGERMATCH-26DEC01TUBDOD",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-01",
+        "event": "KXATPCHALLENGERMATCH-26DEC01TURCHE",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-01",
+        "event": "KXATPCHALLENGERMATCH-26DEC01NEFPAG",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-01",
+        "event": "KXATPCHALLENGERMATCH-26DEC01VAAMEN",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-01",
+        "event": "KXATPCHALLENGERMATCH-26DEC01ANDROD",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-02",
+        "event": "KXATPCHALLENGERMATCH-26DEC02BLAGHE",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-02",
+        "event": "KXATPCHALLENGERMATCH-26DEC02IVAFAU",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-02",
+        "event": "KXWTACHALLENGERMATCH-26DEC02PODBOL",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-02",
+        "event": "KXATPCHALLENGERMATCH-26DEC02BENMIS",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-02",
+        "event": "KXATPCHALLENGERMATCH-26DEC02SELNAW",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-02",
+        "event": "KXATPCHALLENGERMATCH-26DEC02MAGMEL",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-03",
+        "event": "KXATPCHALLENGERMATCH-26DEC03BINMAK",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-03",
+        "event": "KXATPCHALLENGERMATCH-26DEC03BLAPLA",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-03",
+        "event": "KXATPCHALLENGERMATCH-26DEC03CEROET",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-03",
+        "event": "KXATPCHALLENGERMATCH-26DEC03PARVRB",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-03",
+        "event": "KXATPCHALLENGERMATCH-26DEC03ARZEHA",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-03",
+        "event": "KXATPCHALLENGERMATCH-26DEC03HUSBOR",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-03",
+        "event": "KXWTACHALLENGERMATCH-26DEC03RENCHE",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-03",
+        "event": "KXWTACHALLENGERMATCH-26DEC03VOGTON",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-03",
+        "event": "KXATPCHALLENGERMATCH-26DEC03GOMBAR",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-03",
+        "event": "KXATPCHALLENGERMATCH-26DEC03MENCLA",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-03",
+        "event": "KXATPCHALLENGERMATCH-26DEC03HERAGA",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-03",
+        "event": "KXATPCHALLENGERMATCH-26DEC03DRERAT",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-04",
+        "event": "KXATPCHALLENGERMATCH-26DEC04DURGUL",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-04",
+        "event": "KXATPCHALLENGERMATCH-26DEC02LOPSAN",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-04",
+        "event": "KXATPCHALLENGERMATCH-26DEC04BORARZ",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-04",
+        "event": "KXATPCHALLENGERMATCH-26DEC02ANGCIZ",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-04",
+        "event": "KXATPCHALLENGERMATCH-26DEC04GEERAQ",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-04",
+        "event": "KXATPCHALLENGERMATCH-26DEC04BILROT",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-04",
+        "event": "KXATPCHALLENGERMATCH-26DEC04ANGFOM",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-04",
+        "event": "KXWTACHALLENGERMATCH-26DEC04PIGVOG",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-04",
+        "event": "KXATPCHALLENGERMATCH-26DEC04GOMRAT",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-04",
+        "event": "KXATPCHALLENGERMATCH-26DEC04ZARMAR",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-04",
+        "event": "KXATPCHALLENGERMATCH-26DEC04HAIKOZ",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-05",
+        "event": "KXATPCHALLENGERMATCH-26DEC05RAQFOM",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-05",
+        "event": "KXATPCHALLENGERMATCH-26DEC05FAUBLA",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-06",
+        "event": "KXATPCHALLENGERMATCH-26DEC06PELHAB",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-06",
+        "event": "KXATPCHALLENGERMATCH-26DEC06LOCAGA",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-06",
+        "event": "KXATPCHALLENGERMATCH-26DEC06PURDAL",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-06",
+        "event": "KXATPCHALLENGERMATCH-26DEC06ZHEZHU",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-06",
+        "event": "KXATPCHALLENGERMATCH-26DEC06CAZMEL",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-06",
+        "event": "KXATPCHALLENGERMATCH-26DEC06TABBUR",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-06",
+        "event": "KXATPCHALLENGERMATCH-26DEC06LALSHE",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-06",
+        "event": "KXATPCHALLENGERMATCH-26DEC06RECIVA",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-06",
+        "event": "KXATPCHALLENGERMATCH-26DEC06PENROT",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-06",
+        "event": "KXATPCHALLENGERMATCH-26DEC06OVCREC",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-06",
+        "event": "KXATPCHALLENGERMATCH-26DEC06CHAGAN",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-06",
+        "event": "KXATPCHALLENGERMATCH-26DEC06JADNAG",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-06",
+        "event": "KXATPCHALLENGERMATCH-26DEC06PALBLA",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-06",
+        "event": "KXATPCHALLENGERMATCH-26DEC06BARRAH",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-06",
+        "event": "KXATPCHALLENGERMATCH-26DEC06DESCH",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-06",
+        "event": "KXATPCHALLENGERMATCH-26DEC06IANSHA",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-06",
+        "event": "KXATPCHALLENGERMATCH-26DEC06OZDPIE",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-06",
+        "event": "KXATPCHALLENGERMATCH-26DEC06SIMFRI",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-06",
+        "event": "KXATPCHALLENGERMATCH-26DEC06GOMKIC",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-06",
+        "event": "KXATPCHALLENGERMATCH-26DEC06URRLOR",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-06",
+        "event": "KXATPCHALLENGERMATCH-26DEC06ELDPER",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-06",
+        "event": "KXATPCHALLENGERMATCH-26DEC06REJFOM",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-06",
+        "event": "KXATPCHALLENGERMATCH-26DEC06MARBRA",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-06",
+        "event": "KXATPCHALLENGERMATCH-26DEC06TRIMOU",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-06",
+        "event": "KXATPCHALLENGERMATCH-26DEC06ARGCAM",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-06",
+        "event": "KXATPCHALLENGERMATCH-26DEC06SVEHOL",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-06",
+        "event": "KXATPCHALLENGERMATCH-26DEC06SIMCHE",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-06",
+        "event": "KXATPCHALLENGERMATCH-26DEC06PURDEL",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-07",
+        "event": "KXATPCHALLENGERMATCH-26DEC07BOOJON",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-07",
+        "event": "KXATPCHALLENGERMATCH-26DEC07DELVAN",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-07",
+        "event": "KXATPCHALLENGERMATCH-26DEC07EHRVAS",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-07",
+        "event": "KXATPCHALLENGERMATCH-26DEC07BARREC",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-07",
+        "event": "KXATPCHALLENGERMATCH-26DEC07HECPIE",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-07",
+        "event": "KXATPCHALLENGERMATCH-26DEC07TABSHE",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-07",
+        "event": "KXATPCHALLENGERMATCH-26DEC07IANBAR",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-07",
+        "event": "KXATPCHALLENGERMATCH-26DEC06PAGZOR",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-07",
+        "event": "KXATPCHALLENGERMATCH-26DEC07NURBER",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-07",
+        "event": "KXATPCHALLENGERMATCH-26DEC07MARGRI",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-07",
+        "event": "KXATPCHALLENGERMATCH-26DEC07BINURR",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-07",
+        "event": "KXATPCHALLENGERMATCH-26DEC07GAGSCH",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-07",
+        "event": "KXATPCHALLENGERMATCH-26DEC07FAULAG",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-07",
+        "event": "KXATPCHALLENGERMATCH-26DEC07BRODEL",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-07",
+        "event": "KXATPCHALLENGERMATCH-26DEC07VOEMOU",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-07",
+        "event": "KXATPCHALLENGERMATCH-26DEC07ALVATUR",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-07",
+        "event": "KXATPCHALLENGERMATCH-26DEC07DELVAL",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-08",
+        "event": "KXATPCHALLENGERMATCH-26DEC08ARNMIY",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-08",
+        "event": "KXATPCHALLENGERMATCH-26DEC08LANMAK",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-08",
+        "event": "KXATPCHALLENGERMATCH-26DEC08HONMAT",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-08",
+        "event": "KXATPCHALLENGERMATCH-26DEC08IVAVAS",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-08",
+        "event": "KXATPCHALLENGERMATCH-26DEC08BALPOT",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-08",
+        "event": "KXATPCHALLENGERMATCH-26DEC08KRAGEN",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-08",
+        "event": "KXATPCHALLENGERMATCH-26DEC08POKSAN",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-08",
+        "event": "KXATPCHALLENGERMATCH-26DEC08FARGAN",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-08",
+        "event": "KXATPCHALLENGERMATCH-26DEC08ANDCUE",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-08",
+        "event": "KXATPCHALLENGERMATCH-26DEC08ROCDUT",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-08",
+        "event": "KXATPCHALLENGERMATCH-26DEC08KELCAR",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-08",
+        "event": "KXATPCHALLENGERMATCH-26DEC08ORLRIB",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-08",
+        "event": "KXATPCHALLENGERMATCH-26DEC08XILMAR",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-08",
+        "event": "KXATPCHALLENGERMATCH-26DEC08ABODEV",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-08",
+        "event": "KXATPCHALLENGERMATCH-26DEC08HERAMB",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-08",
+        "event": "KXATPCHALLENGERMATCH-26DEC08GOMCIG",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-08",
+        "event": "KXATPCHALLENGERMATCH-26DEC08HONJON",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-08",
+        "event": "KXATPCHALLENGERMATCH-26DEC08BOUMIL",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-09",
+        "event": "KXATPCHALLENGERMATCH-26DEC09ROSRIN",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-09",
+        "event": "KXATPCHALLENGERMATCH-26DEC09BARREC",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-09",
+        "event": "KXATPCHALLENGERMATCH-26DEC09SINPAL",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-09",
+        "event": "KXATPCHALLENGERMATCH-26DEC09KARGHI",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-09",
+        "event": "KXATPMATCH-26DEC09KOUBAS",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-09",
+        "event": "KXATPCHALLENGERMATCH-26DEC09MAXTAL",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-09",
+        "event": "KXATPCHALLENGERMATCH-26DEC09DEOVE",
+        "unadjusted": null
+      },
+      {
+        "adjusted": "selected",
+        "date": "2026-12-09",
+        "event": "KXATPMATCH-26DEC09SAKKUM",
+        "unadjusted": null
+      },
+      {
+        "adjusted": null,
+        "date": "2026-12-09",
+        "event": "KXATPCHALLENGERMATCH-26DEC09ANDCOV",
+        "unadjusted": null
+      }
+    ],
+    "log_odds_offset": 0.11256161551979924,
+    "november_priced_training_pairs": 86,
+    "paired_intervals_cents_per_game": {
+      "adjusted": [
+        -3.016875,
+        0.30004870129870415
+      ],
+      "adjusted_minus_unadjusted": [
+        -3.016875,
+        0.30004870129870415
+      ],
+      "unadjusted": [
+        0.0,
+        0.0
+      ]
+    },
+    "unadjusted": {
+      "chosen": 0,
+      "eligible": 133,
+      "pending": 0,
+      "quote": {
+        "cost_usd": 0.0,
+        "entries": 0,
+        "fractional_settlements": 0,
+        "net_cents_per_opportunity": 0.0,
+        "net_usd": 0.0,
+        "net_usd_extra_cent": 0.0,
+        "net_usd_without_best_entry": null,
+        "opportunities": 133,
+        "roi_pct": null,
+        "roi_pct_extra_cent": null,
+        "wins": 0
+      },
+      "sides": {},
+      "tape": {
+        "cost_usd": 0.0,
+        "entries": 0,
+        "fractional_settlements": 0,
+        "net_cents_per_opportunity": 0.0,
+        "net_usd": 0.0,
+        "net_usd_extra_cent": 0.0,
+        "net_usd_without_best_entry": null,
+        "opportunities": 133,
+        "roi_pct": null,
+        "roi_pct_extra_cent": null,
+        "wins": 0
+      }
+    }
+  }
+}

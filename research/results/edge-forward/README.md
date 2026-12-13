@@ -12,6 +12,8 @@ Each status file below gives the time of its last published observation. On the 
 
 The [NBA ladder collector](nba/README.md) records its live counts under `data/raw/edge-forward-nba-v1/`. Frozen protocols, final reviews, and milestone receipts stay in their respective study directories.
 
+The [NHL equalizer study](../../edge_forward/nhl_equalizers.md) uses the running sports recorder. Its [local report](../../edge_forward/nhl_equalizers.py) reads the two-goal comeback and first-equalizer observations from the recorded scores and quotes.
+
 To refresh the published copies from the collection machine, run the following from the repository root. Review the changes under `published/` before committing. The file list names only rolling reports and ledgers.
 
 ```sh

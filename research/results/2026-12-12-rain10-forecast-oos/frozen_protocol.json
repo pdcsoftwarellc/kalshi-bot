@@ -1,0 +1,34 @@
+{
+  "study_id": "2026-12-12-rain10-forecast-oos",
+  "frozen_at_utc": "2026-12-12T16:10:00Z",
+  "validation_inspected_before_freeze": false,
+  "parent_ledger": "/Users/hyperionpett/.gemini/antigravity-cli/brain/aafa486d-0e56-44dd-9e9c-2c95e25ebcfd/scratch/audited_ledger.json",
+  "target_split": "validation",
+  "target_family": "Rain10",
+  "expected_n_markets": 164,
+  "zero_lookahead_inputs": {
+    "mtd_observed": "IEM NWS CLI JSON (product_issue_utc < decision_ts)",
+    "nwp_7d": "Open-Meteo Previous Runs API (gfs_global, ecmwf_ifs025, gem_global), init_date <= (decision_utc - 6h).date(), lead k in 1..7",
+    "climatology_tail": "Open-Meteo ERA5 daily precip (1991..yr-1, strictly pre-target-year), multiplicatively bias-corrected to 1991-2020 NWS CLI monthly normal",
+    "fitted_parameters": 0
+  },
+  "primary_hypotheses": [
+    {
+      "id": "H1_brier_calibration",
+      "description": "Zero-parameter causal probability p_causal and 50/50 blend (0.5*p_mkt + 0.5*p_causal) improve Brier score and LogLoss over market midpoint p_mkt on untouched Rain10 validation (N=164)."
+    },
+    {
+      "id": "H2_p_causal_lt_pmkt_filter",
+      "description": "Filtering Resting NO orders to p_causal < p_mkt outperforms both rejected orders (p_causal >= p_mkt) and unconditional blind Resting NO on untouched Rain10 validation (month-clustered 95% bootstrap CI and P(>0))."
+    },
+    {
+      "id": "H3_nwp_dry_anomaly_filter",
+      "description": "Filtering Resting NO orders to nwp_7d_anom < 0 (causal 7d NWP drier than 1991..yr-1 climatology for those exact 7 days) outperforms wet-anomaly orders (nwp_7d_anom >= 0) on untouched Rain10 validation."
+    }
+  ],
+  "bootstrap": {
+    "resamples": 10000,
+    "seed": 20261212,
+    "cluster_unit": "cluster_date (target calendar month)"
+  }
+}

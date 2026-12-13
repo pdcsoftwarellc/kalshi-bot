@@ -1,0 +1,2523 @@
+{
+  "ordinary_games": 61,
+  "ordinary_status": {
+    "invalid book": 3,
+    "settled": 58
+  },
+  "quote": {
+    "both_signals": {
+      "difference_cents_per_game": 0.3452173913043475,
+      "difference_interval_cents_per_game": {
+        "95pct": [
+          -9.351294435215946,
+          7.900489946705427
+        ],
+        "99.17pct": [
+          -13.428062574537865,
+          10.137919270833336
+        ]
+      },
+      "difference_usd": 0.1588,
+      "games": 46,
+      "ordinary": {
+        "cost_usd": 28.5667,
+        "entries": 44,
+        "fractional_settlements": 0,
+        "net_cents_per_opportunity": 5.289782608695653,
+        "net_usd": 2.4333,
+        "net_usd_extra_cent": 1.9933,
+        "net_usd_without_best_entry": 1.7993,
+        "opportunities": 46,
+        "roi_pct": 8.517959722334046,
+        "roi_pct_extra_cent": 6.871860639093726,
+        "wins": 31
+      },
+      "timeout": {
+        "cost_usd": 22.4079,
+        "entries": 35,
+        "fractional_settlements": 0,
+        "net_cents_per_opportunity": 5.635,
+        "net_usd": 2.5921,
+        "net_usd_extra_cent": 2.2421,
+        "net_usd_without_best_entry": 1.9683,
+        "opportunities": 46,
+        "roi_pct": 11.567795286483785,
+        "roi_pct_extra_cent": 9.851963493995491,
+        "wins": 25
+      }
+    },
+    "union": {
+      "difference_cents_per_game": -1.243114754098361,
+      "difference_interval_cents_per_game": {
+        "95pct": [
+          -9.475518070489844,
+          4.441884575569358
+        ],
+        "99.17pct": [
+          -13.178848163841808,
+          5.934865920928045
+        ]
+      },
+      "difference_usd": -0.7583,
+      "games": 61,
+      "ordinary": {
+        "cost_usd": 37.6496,
+        "entries": 58,
+        "fractional_settlements": 0,
+        "net_cents_per_opportunity": 5.492459016393443,
+        "net_usd": 3.3504,
+        "net_usd_extra_cent": 2.7704,
+        "net_usd_without_best_entry": 2.7164,
+        "opportunities": 61,
+        "roi_pct": 8.898899324295611,
+        "roi_pct_extra_cent": 7.246740745391006,
+        "wins": 41
+      },
+      "timeout": {
+        "cost_usd": 22.4079,
+        "entries": 35,
+        "fractional_settlements": 0,
+        "net_cents_per_opportunity": 4.249344262295081,
+        "net_usd": 2.5921,
+        "net_usd_extra_cent": 2.2421,
+        "net_usd_without_best_entry": 1.9683,
+        "opportunities": 61,
+        "roi_pct": 11.567795286483785,
+        "roi_pct_extra_cent": 9.851963493995491,
+        "wins": 25
+      }
+    }
+  },
+  "rows": [
+    {
+      "arm": {
+        "quote": {
+          "yes_ask_dollars": "1.0000",
+          "yes_ask_size_fp": "0.00",
+          "yes_bid_dollars": "0.9900",
+          "yes_bid_size_fp": "8624.50"
+        },
+        "status": "invalid book",
+        "ticker": "KXNBAGAME-26NOV21MILPHI-PHI"
+      },
+      "clock": 15.0,
+      "date": "2026-11-21",
+      "event": "KXNBAGAME-26NOV21MILPHI",
+      "leader": "home",
+      "listed": [
+        "KXNBAGAME-26NOV21MILPHI-MIL",
+        "KXNBAGAME-26NOV21MILPHI-PHI"
+      ],
+      "quote_row": "2026-11-21.jsonl:29014",
+      "quote_ts": 1795292827.376262,
+      "score_home_away": [
+        128,
+        126
+      ],
+      "signal_row": "2026-11-21.jsonl:28957",
+      "signal_ts": 1795292812.8033621
+    },
+    {
+      "arm": {
+        "cost": 8399,
+        "fee": 99,
+        "net": 1601,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.8300",
+          "yes_ask_size_fp": "3050.26",
+          "yes_bid_dollars": "0.8200",
+          "yes_bid_size_fp": "5256.05"
+        },
+        "settled_at": "2026-11-22T02:57:34.259747Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072a05a7-6a31-ad41-b370-04fd8bf36fbc",
+          "prints": 34,
+          "quantity": "2910.95",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26NOV21PORNYK-NYK"
+      },
+      "clock": 100.0,
+      "date": "2026-11-21",
+      "event": "KXNBAGAME-26NOV21PORNYK",
+      "leader": "home",
+      "listed": [
+        "KXNBAGAME-26NOV21PORNYK-NYK",
+        "KXNBAGAME-26NOV21PORNYK-POR"
+      ],
+      "quote_row": "2026-11-22.jsonl:14879",
+      "quote_ts": 1795315317.269286,
+      "score_home_away": [
+        94,
+        91
+      ],
+      "signal_row": "2026-11-22.jsonl:14862",
+      "signal_ts": 1795315302.647806
+    },
+    {
+      "arm": {
+        "cost": 6660,
+        "fee": 160,
+        "net": 3340,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.6500",
+          "yes_ask_size_fp": "6290.65",
+          "yes_bid_dollars": "0.6400",
+          "yes_bid_size_fp": "10987.54"
+        },
+        "settled_at": "2026-11-22T03:29:44.205103Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072a05f8-cf99-a23e-f714-4e0db4e246fc",
+          "prints": 32,
+          "quantity": "1839.04",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26NOV21LACDAL-DAL"
+      },
+      "clock": 590.0,
+      "date": "2026-11-21",
+      "event": "KXNBAGAME-26NOV21LACDAL",
+      "leader": "home",
+      "listed": [
+        "KXNBAGAME-26NOV21LACDAL-DAL",
+        "KXNBAGAME-26NOV21LACDAL-LAC"
+      ],
+      "quote_row": "2026-11-22.jsonl:16049",
+      "quote_ts": 1795316420.4361951,
+      "score_home_away": [
+        80,
+        78
+      ],
+      "signal_row": "2026-11-22.jsonl:16031",
+      "signal_ts": 1795316405.767773
+    },
+    {
+      "arm": {
+        "cost": 3660,
+        "fee": 160,
+        "net": 6340,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.3500",
+          "yes_ask_size_fp": "247.15",
+          "yes_bid_dollars": "0.3400",
+          "yes_bid_size_fp": "36255.97"
+        },
+        "settled_at": "2026-11-22T05:37:29.343487Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": null,
+          "prints": 0,
+          "quantity": "0",
+          "supported": false
+        },
+        "ticker": "KXNBAGAME-26NOV21BOSSAC-SAC"
+      },
+      "clock": 587.0,
+      "date": "2026-11-21",
+      "event": "KXNBAGAME-26NOV21BOSSAC",
+      "leader": "home",
+      "listed": [
+        "KXNBAGAME-26NOV21BOSSAC-BOS",
+        "KXNBAGAME-26NOV21BOSSAC-SAC"
+      ],
+      "quote_row": "2026-11-22.jsonl:22591",
+      "quote_ts": 1795323767.1087759,
+      "score_home_away": [
+        76,
+        75
+      ],
+      "signal_row": "2026-11-22.jsonl:22570",
+      "signal_ts": 1795323752.512084
+    },
+    {
+      "arm": {
+        "cost": 6070,
+        "fee": 170,
+        "net": -6070,
+        "payout": 0,
+        "quote": {
+          "yes_ask_dollars": "0.5900",
+          "yes_ask_size_fp": "167216.49",
+          "yes_bid_dollars": "0.5800",
+          "yes_bid_size_fp": "50073.91"
+        },
+        "settled_at": "2026-11-22T22:55:39.21081Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072a1024-e5f9-bafa-10ed-374bf7af1303",
+          "prints": 25,
+          "quantity": "5157.75",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26NOV22DETATL-DET"
+      },
+      "clock": 575.0,
+      "date": "2026-11-22",
+      "event": "KXNBAGAME-26NOV22DETATL",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26NOV22DETATL-ATL",
+        "KXNBAGAME-26NOV22DETATL-DET"
+      ],
+      "quote_row": "2026-11-22.jsonl:57136",
+      "quote_ts": 1795386417.9027991,
+      "score_home_away": [
+        84,
+        85
+      ],
+      "signal_row": "2026-11-22.jsonl:57125",
+      "signal_ts": 1795386404.149986
+    },
+    {
+      "arm": {
+        "cost": 7342,
+        "fee": 142,
+        "net": 2658,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.7200",
+          "yes_ask_size_fp": "13214.07",
+          "yes_bid_dollars": "0.7100",
+          "yes_bid_size_fp": "0.41"
+        },
+        "settled_at": "2026-11-23T02:43:34.271626Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072a1ea4-7659-b647-e575-8b6b9d34f255",
+          "prints": 32,
+          "quantity": "7812.06",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26NOV22DENCHI-DEN"
+      },
+      "clock": 481.0,
+      "date": "2026-11-22",
+      "event": "KXNBAGAME-26NOV22DENCHI",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26NOV22DENCHI-CHI",
+        "KXNBAGAME-26NOV22DENCHI-DEN"
+      ],
+      "quote_row": "2026-11-23.jsonl:5657",
+      "quote_ts": 1795399175.6589692,
+      "score_home_away": [
+        108,
+        110
+      ],
+      "signal_row": "2026-11-23.jsonl:5642",
+      "signal_ts": 1795399161.446068
+    },
+    {
+      "arm": {
+        "cost": 9534,
+        "fee": 34,
+        "net": 466,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.9500",
+          "yes_ask_size_fp": "3277.07",
+          "yes_bid_dollars": "0.9400",
+          "yes_bid_size_fp": "6589.89"
+        },
+        "settled_at": "2026-11-23T02:29:39.230667Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072a1ee5-a3f9-a5c6-c7dd-131392331592",
+          "prints": 44,
+          "quantity": "1175.67",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26NOV22DALUTA-DAL"
+      },
+      "clock": 12.0,
+      "date": "2026-11-22",
+      "event": "KXNBAGAME-26NOV22DALUTA",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26NOV22DALUTA-DAL",
+        "KXNBAGAME-26NOV22DALUTA-UTA"
+      ],
+      "quote_row": "2026-11-23.jsonl:6646",
+      "quote_ts": 1795400431.131844,
+      "score_home_away": [
+        112,
+        114
+      ],
+      "signal_row": "2026-11-23.jsonl:6637",
+      "signal_ts": 1795400416.392587
+    },
+    {
+      "arm": {
+        "cost": 7824,
+        "fee": 124,
+        "net": -7824,
+        "payout": 0,
+        "quote": {
+          "yes_ask_dollars": "0.7700",
+          "yes_ask_size_fp": "9826.96",
+          "yes_bid_dollars": "0.7600",
+          "yes_bid_size_fp": "135.08"
+        },
+        "settled_at": "2026-11-23T04:02:04.517332Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072a1fdf-7e29-85f6-b7ce-e59145b82615",
+          "prints": 9,
+          "quantity": "678.43",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26NOV22BOSGSW-BOS"
+      },
+      "clock": 624.0,
+      "date": "2026-11-22",
+      "event": "KXNBAGAME-26NOV22BOSGSW",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26NOV22BOSGSW-BOS",
+        "KXNBAGAME-26NOV22BOSGSW-GSW"
+      ],
+      "quote_row": "2026-11-23.jsonl:8786",
+      "quote_ts": 1795404120.7618098,
+      "score_home_away": [
+        74,
+        77
+      ],
+      "signal_row": "2026-11-23.jsonl:8784",
+      "signal_ts": 1795404106.044876
+    },
+    {
+      "arm": {
+        "cost": 3864,
+        "fee": 164,
+        "net": 6136,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.3700",
+          "yes_ask_size_fp": "924.02",
+          "yes_bid_dollars": "0.3600",
+          "yes_bid_size_fp": "2001.13"
+        },
+        "settled_at": "2026-11-24T03:07:39.302794Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": null,
+          "prints": 0,
+          "quantity": "0",
+          "supported": false
+        },
+        "ticker": "KXNBAGAME-26NOV23MILTOR-MIL"
+      },
+      "clock": 694.0,
+      "date": "2026-11-23",
+      "event": "KXNBAGAME-26NOV23MILTOR",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26NOV23MILTOR-MIL",
+        "KXNBAGAME-26NOV23MILTOR-TOR"
+      ],
+      "quote_row": "2026-11-24.jsonl:8778",
+      "quote_ts": 1795487239.5967429,
+      "score_home_away": [
+        83,
+        85
+      ],
+      "signal_row": "2026-11-24.jsonl:8766",
+      "signal_ts": 1795487224.939243
+    },
+    {
+      "arm": {
+        "cost": 4875,
+        "fee": 175,
+        "net": 5125,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.4700",
+          "yes_ask_size_fp": "216.95",
+          "yes_bid_dollars": "0.4600",
+          "yes_bid_size_fp": "1510.29"
+        },
+        "settled_at": "2026-11-24T02:55:39.207417Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072a26ed-2299-ab2a-0152-fcc24f42842d",
+          "prints": 62,
+          "quantity": "6731.18",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26NOV23OKCIND-IND"
+      },
+      "clock": 594.0,
+      "date": "2026-11-23",
+      "event": "KXNBAGAME-26NOV23OKCIND",
+      "leader": "home",
+      "listed": [
+        "KXNBAGAME-26NOV23OKCIND-IND",
+        "KXNBAGAME-26NOV23OKCIND-OKC"
+      ],
+      "quote_row": "2026-11-24.jsonl:8907",
+      "quote_ts": 1795487406.093802,
+      "score_home_away": [
+        98,
+        96
+      ],
+      "signal_row": "2026-11-24.jsonl:8883",
+      "signal_ts": 1795487376.3191009
+    },
+    {
+      "arm": {
+        "quote": {
+          "yes_ask_dollars": "0.5300",
+          "yes_ask_size_fp": "0.20",
+          "yes_bid_dollars": "0.5200",
+          "yes_bid_size_fp": "29.06"
+        },
+        "status": "invalid book",
+        "ticker": "KXNBAGAME-26NOV23PHXNOP-NOP"
+      },
+      "clock": 646.0,
+      "date": "2026-11-23",
+      "event": "KXNBAGAME-26NOV23PHXNOP",
+      "leader": "home",
+      "listed": [
+        "KXNBAGAME-26NOV23PHXNOP-NOP",
+        "KXNBAGAME-26NOV23PHXNOP-PHX"
+      ],
+      "quote_row": "2026-11-24.jsonl:10513",
+      "quote_ts": 1795489175.994027,
+      "score_home_away": [
+        84,
+        82
+      ],
+      "signal_row": "2026-11-24.jsonl:10485",
+      "signal_ts": 1795489161.3561862
+    },
+    {
+      "arm": {
+        "cost": 7438,
+        "fee": 138,
+        "net": 2562,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.7300",
+          "yes_ask_size_fp": "109.01",
+          "yes_bid_dollars": "0.7200",
+          "yes_bid_size_fp": "30023.48"
+        },
+        "settled_at": "2026-11-24T05:37:39.25388Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": null,
+          "prints": 0,
+          "quantity": "0",
+          "supported": false
+        },
+        "ticker": "KXNBAGAME-26NOV23UTALAL-LAL"
+      },
+      "clock": 695.0,
+      "date": "2026-11-23",
+      "event": "KXNBAGAME-26NOV23UTALAL",
+      "leader": "home",
+      "listed": [
+        "KXNBAGAME-26NOV23UTALAL-LAL",
+        "KXNBAGAME-26NOV23UTALAL-UTA"
+      ],
+      "quote_row": "2026-11-24.jsonl:16259",
+      "quote_ts": 1795496468.660927,
+      "score_home_away": [
+        80,
+        77
+      ],
+      "signal_row": "2026-11-24.jsonl:16241",
+      "signal_ts": 1795496453.9625869
+    },
+    {
+      "arm": {
+        "cost": 5075,
+        "fee": 175,
+        "net": 4925,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.4900",
+          "yes_ask_size_fp": "6973.98",
+          "yes_bid_dollars": "0.4800",
+          "yes_bid_size_fp": "21989.66"
+        },
+        "settled_at": "2026-11-26T02:29:44.22385Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072a43a5-7271-a3df-b162-ef5c2f1da47b",
+          "prints": 27,
+          "quantity": "1691.78",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26NOV25CHICHA-CHI"
+      },
+      "clock": 713.0,
+      "date": "2026-11-25",
+      "event": "KXNBAGAME-26NOV25CHICHA",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26NOV25CHICHA-CHA",
+        "KXNBAGAME-26NOV25CHICHA-CHI"
+      ],
+      "quote_row": "2026-11-26.jsonl:6980",
+      "quote_ts": 1795657803.730737,
+      "score_home_away": [
+        71,
+        73
+      ],
+      "signal_row": "2026-11-26.jsonl:6960",
+      "signal_ts": 1795657789.156644
+    },
+    {
+      "arm": {
+        "cost": 4472,
+        "fee": 172,
+        "net": -4472,
+        "payout": 0,
+        "quote": {
+          "yes_ask_dollars": "0.4300",
+          "yes_ask_size_fp": "3917.47",
+          "yes_bid_dollars": "0.4200",
+          "yes_bid_size_fp": "3314.35"
+        },
+        "settled_at": "2026-11-26T03:02:29.312674Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072a4312-31f9-9547-1479-06c27154b612",
+          "prints": 30,
+          "quantity": "2818.24",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26NOV25CLENYK-CLE"
+      },
+      "clock": 700.0,
+      "date": "2026-11-25",
+      "event": "KXNBAGAME-26NOV25CLENYK",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26NOV25CLENYK-CLE",
+        "KXNBAGAME-26NOV25CLENYK-NYK"
+      ],
+      "quote_row": "2026-11-26.jsonl:9433",
+      "quote_ts": 1795660133.328983,
+      "score_home_away": [
+        82,
+        85
+      ],
+      "signal_row": "2026-11-26.jsonl:9417",
+      "signal_ts": 1795660118.667401
+    },
+    {
+      "arm": {
+        "cost": 6168,
+        "fee": 168,
+        "net": 3832,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.6000",
+          "yes_ask_size_fp": "572.13",
+          "yes_bid_dollars": "0.5800",
+          "yes_bid_size_fp": "16.98"
+        },
+        "settled_at": "2026-11-26T03:11:44.300686Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072a435e-8841-8386-f563-23f05d9af4f9",
+          "prints": 62,
+          "quantity": "5228.31",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26NOV25MINOKC-MIN"
+      },
+      "clock": 541.0,
+      "date": "2026-11-25",
+      "event": "KXNBAGAME-26NOV25MINOKC",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26NOV25MINOKC-MIN",
+        "KXNBAGAME-26NOV25MINOKC-OKC"
+      ],
+      "quote_row": "2026-11-26.jsonl:10160",
+      "quote_ts": 1795660829.496288,
+      "score_home_away": [
+        89,
+        92
+      ],
+      "signal_row": "2026-11-26.jsonl:10153",
+      "signal_ts": 1795660814.742072
+    },
+    {
+      "arm": {
+        "cost": 9063,
+        "fee": 63,
+        "net": 937,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.9000",
+          "yes_ask_size_fp": "356994.71",
+          "yes_bid_dollars": "0.8900",
+          "yes_bid_size_fp": "2261.50"
+        },
+        "settled_at": "2026-11-26T04:05:34.206991Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072a421b-28e9-9b91-cfb9-5b4a4f7fd80a",
+          "prints": 11,
+          "quantity": "848.07",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26NOV25PHXHOU-HOU"
+      },
+      "clock": 285.0,
+      "date": "2026-11-25",
+      "event": "KXNBAGAME-26NOV25PHXHOU",
+      "leader": "home",
+      "listed": [
+        "KXNBAGAME-26NOV25PHXHOU-HOU",
+        "KXNBAGAME-26NOV25PHXHOU-PHX"
+      ],
+      "quote_row": "2026-11-26.jsonl:13278",
+      "quote_ts": 1795664958.1139982,
+      "score_home_away": [
+        101,
+        98
+      ],
+      "signal_row": "2026-11-26.jsonl:13262",
+      "signal_ts": 1795664943.453151
+    },
+    {
+      "arm": {
+        "cost": 6855,
+        "fee": 155,
+        "net": -6855,
+        "payout": 0,
+        "quote": {
+          "yes_ask_dollars": "0.6700",
+          "yes_ask_size_fp": "44511.84",
+          "yes_bid_dollars": "0.6600",
+          "yes_bid_size_fp": "14611.43"
+        },
+        "settled_at": "2026-11-26T05:45:49.403416Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072a4ed4-8cf1-bb5d-5223-0c1aaa580b29",
+          "prints": 51,
+          "quantity": "4502.52",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26NOV25SASPOR-SAS"
+      },
+      "clock": 706.0,
+      "date": "2026-11-25",
+      "event": "KXNBAGAME-26NOV25SASPOR",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26NOV25SASPOR-POR",
+        "KXNBAGAME-26NOV25SASPOR-SAS"
+      ],
+      "quote_row": "2026-11-26.jsonl:15865",
+      "quote_ts": 1795669348.747553,
+      "score_home_away": [
+        84,
+        87
+      ],
+      "signal_row": "2026-11-26.jsonl:15850",
+      "signal_ts": 1795669333.357546
+    },
+    {
+      "arm": {
+        "cost": 6365,
+        "fee": 165,
+        "net": 3635,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.6200",
+          "yes_ask_size_fp": "2542.17",
+          "yes_bid_dollars": "0.6100",
+          "yes_bid_size_fp": "2564.11"
+        },
+        "settled_at": "2026-11-28T02:52:01.338763Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072a6038-2ee9-a30d-b39c-1e038e73c42a",
+          "prints": 96,
+          "quantity": "6541.04",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26NOV27MIANYK-MIA"
+      },
+      "clock": 423.0,
+      "date": "2026-11-27",
+      "event": "KXNBAGAME-26NOV27MIANYK",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26NOV27MIANYK-MIA",
+        "KXNBAGAME-26NOV27MIANYK-NYK"
+      ],
+      "quote_row": "2026-11-28.jsonl:6363",
+      "quote_ts": 1795832327.4123452,
+      "score_home_away": [
+        90,
+        91
+      ],
+      "signal_row": "2026-11-28.jsonl:6348",
+      "signal_ts": 1795832312.741607
+    },
+    {
+      "arm": {
+        "cost": 3762,
+        "fee": 162,
+        "net": 6238,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.3600",
+          "yes_ask_size_fp": "2068.96",
+          "yes_bid_dollars": "0.3500",
+          "yes_bid_size_fp": "4390.07"
+        },
+        "settled_at": "2026-11-28T03:23:45.953798Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072aa039-d431-ad9a-f1c0-ecb6e7d78df4",
+          "prints": 77,
+          "quantity": "10118.49",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26NOV27ATLBOS-ATL"
+      },
+      "clock": 696.0,
+      "date": "2026-11-27",
+      "event": "KXNBAGAME-26NOV27ATLBOS",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26NOV27ATLBOS-ATL",
+        "KXNBAGAME-26NOV27ATLBOS-BOS"
+      ],
+      "quote_row": "2026-11-28.jsonl:8014",
+      "quote_ts": 1795834067.436678,
+      "score_home_away": [
+        69,
+        70
+      ],
+      "signal_row": "2026-11-28.jsonl:7984",
+      "signal_ts": 1795834037.610294
+    },
+    {
+      "arm": {
+        "cost": 5475,
+        "fee": 175,
+        "net": 4525,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.5300",
+          "yes_ask_size_fp": "3167.66",
+          "yes_bid_dollars": "0.5200",
+          "yes_bid_size_fp": "6928.48"
+        },
+        "settled_at": "2026-11-28T03:55:40.924249Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": null,
+          "prints": 0,
+          "quantity": "0",
+          "supported": false
+        },
+        "ticker": "KXNBAGAME-26NOV27MEMMIN-MEM"
+      },
+      "clock": 699.0,
+      "date": "2026-11-27",
+      "event": "KXNBAGAME-26NOV27MEMMIN",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26NOV27MEMMIN-MEM",
+        "KXNBAGAME-26NOV27MEMMIN-MIN"
+      ],
+      "quote_row": "2026-11-28.jsonl:9375",
+      "quote_ts": 1795835897.777997,
+      "score_home_away": [
+        81,
+        82
+      ],
+      "signal_row": "2026-11-28.jsonl:9365",
+      "signal_ts": 1795835883.0703092
+    },
+    {
+      "arm": {
+        "cost": 6562,
+        "fee": 162,
+        "net": -6562,
+        "payout": 0,
+        "quote": {
+          "yes_ask_dollars": "0.6400",
+          "yes_ask_size_fp": "1350.09",
+          "yes_bid_dollars": "0.6300",
+          "yes_bid_size_fp": "3445.42"
+        },
+        "settled_at": "2026-11-28T04:33:40.945717Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": null,
+          "prints": 0,
+          "quantity": "0",
+          "supported": false
+        },
+        "ticker": "KXNBAGAME-26NOV27DALPHX-PHX"
+      },
+      "clock": 167.0,
+      "date": "2026-11-27",
+      "event": "KXNBAGAME-26NOV27DALPHX",
+      "leader": "home",
+      "listed": [
+        "KXNBAGAME-26NOV27DALPHX-DAL",
+        "KXNBAGAME-26NOV27DALPHX-PHX"
+      ],
+      "quote_row": "2026-11-28.jsonl:11241",
+      "quote_ts": 1795839558.735378,
+      "score_home_away": [
+        102,
+        101
+      ],
+      "signal_row": "2026-11-28.jsonl:11230",
+      "signal_ts": 1795839544.011861
+    },
+    {
+      "arm": {
+        "cost": 7438,
+        "fee": 138,
+        "net": 2562,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.7300",
+          "yes_ask_size_fp": "1177.71",
+          "yes_bid_dollars": "0.7200",
+          "yes_bid_size_fp": "10398.84"
+        },
+        "settled_at": "2026-11-28T04:52:10.973847Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": null,
+          "prints": 0,
+          "quantity": "0",
+          "supported": false
+        },
+        "ticker": "KXNBAGAME-26NOV27DENUTA-DEN"
+      },
+      "clock": 699.0,
+      "date": "2026-11-27",
+      "event": "KXNBAGAME-26NOV27DENUTA",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26NOV27DENUTA-DEN",
+        "KXNBAGAME-26NOV27DENUTA-UTA"
+      ],
+      "quote_row": "2026-11-28.jsonl:11262",
+      "quote_ts": 1795839604.7744908,
+      "score_home_away": [
+        85,
+        86
+      ],
+      "signal_row": "2026-11-28.jsonl:11254",
+      "signal_ts": 1795839589.356885
+    },
+    {
+      "arm": {
+        "cost": 5674,
+        "fee": 174,
+        "net": 4326,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.5500",
+          "yes_ask_size_fp": "6598.16",
+          "yes_bid_dollars": "0.5400",
+          "yes_bid_size_fp": "3044.90"
+        },
+        "settled_at": "2026-11-28T05:02:25.91401Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072aa1f5-c681-9828-5287-e12c837e05e9",
+          "prints": 4,
+          "quantity": "382.33",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26NOV27NOPLAC-NOP"
+      },
+      "clock": 697.0,
+      "date": "2026-11-27",
+      "event": "KXNBAGAME-26NOV27NOPLAC",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26NOV27NOPLAC-LAC",
+        "KXNBAGAME-26NOV27NOPLAC-NOP"
+      ],
+      "quote_row": "2026-11-28.jsonl:11335",
+      "quote_ts": 1795839785.696272,
+      "score_home_away": [
+        77,
+        80
+      ],
+      "signal_row": "2026-11-28.jsonl:11332",
+      "signal_ts": 1795839770.980024
+    },
+    {
+      "arm": {
+        "cost": 7342,
+        "fee": 142,
+        "net": 2658,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.7200",
+          "yes_ask_size_fp": "936.88",
+          "yes_bid_dollars": "0.7100",
+          "yes_bid_size_fp": "54035.70"
+        },
+        "settled_at": "2026-11-28T05:19:46.529563Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072aa1cc-afb1-9ff1-59af-454819153131",
+          "prints": 79,
+          "quantity": "20371.46",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26NOV27LALSAS-SAS"
+      },
+      "clock": 693.0,
+      "date": "2026-11-27",
+      "event": "KXNBAGAME-26NOV27LALSAS",
+      "leader": "home",
+      "listed": [
+        "KXNBAGAME-26NOV27LALSAS-LAL",
+        "KXNBAGAME-26NOV27LALSAS-SAS"
+      ],
+      "quote_row": "2026-11-28.jsonl:11452",
+      "quote_ts": 1795840088.2727191,
+      "score_home_away": [
+        70,
+        68
+      ],
+      "signal_row": "2026-11-28.jsonl:11441",
+      "signal_ts": 1795840058.5358012
+    },
+    {
+      "arm": {
+        "cost": 9063,
+        "fee": 63,
+        "net": 937,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.9000",
+          "yes_ask_size_fp": "17775.18",
+          "yes_bid_dollars": "0.8800",
+          "yes_bid_size_fp": "522.50"
+        },
+        "settled_at": "2026-11-29T01:39:41.00725Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072ab732-7fa1-af62-412e-b430063f1798",
+          "prints": 83,
+          "quantity": "3914.81",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26NOV28BKNCHA-BKN"
+      },
+      "clock": 11.0,
+      "date": "2026-11-28",
+      "event": "KXNBAGAME-26NOV28BKNCHA",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26NOV28BKNCHA-BKN",
+        "KXNBAGAME-26NOV28BKNCHA-CHA"
+      ],
+      "quote_row": "2026-11-29.jsonl:5303",
+      "quote_ts": 1795916078.231617,
+      "score_home_away": [
+        116,
+        118
+      ],
+      "signal_row": "2026-11-29.jsonl:5278",
+      "signal_ts": 1795916063.541394
+    },
+    {
+      "arm": {
+        "cost": 4975,
+        "fee": 175,
+        "net": 5025,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.4800",
+          "yes_ask_size_fp": "12602.86",
+          "yes_bid_dollars": "0.4700",
+          "yes_bid_size_fp": "5981.56"
+        },
+        "settled_at": "2026-11-29T03:21:30.989508Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072ab1ec-b5f9-a2e7-d8c7-efffc5b63aca",
+          "prints": 24,
+          "quantity": "791.73",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26NOV28OKCMIL-MIL"
+      },
+      "clock": 563.0,
+      "date": "2026-11-28",
+      "event": "KXNBAGAME-26NOV28OKCMIL",
+      "leader": "home",
+      "listed": [
+        "KXNBAGAME-26NOV28OKCMIL-MIL",
+        "KXNBAGAME-26NOV28OKCMIL-OKC"
+      ],
+      "quote_row": "2026-11-29.jsonl:9258",
+      "quote_ts": 1795920660.940275,
+      "score_home_away": [
+        93,
+        90
+      ],
+      "signal_row": "2026-11-29.jsonl:9241",
+      "signal_ts": 1795920646.253054
+    },
+    {
+      "arm": {
+        "cost": 6562,
+        "fee": 162,
+        "net": -6562,
+        "payout": 0,
+        "quote": {
+          "yes_ask_dollars": "0.6400",
+          "yes_ask_size_fp": "493.23",
+          "yes_bid_dollars": "0.6300",
+          "yes_bid_size_fp": "10228.15"
+        },
+        "settled_at": "2026-11-29T03:25:40.952665Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072ab1ce-7429-b66e-7990-d335293db7bc",
+          "prints": 6,
+          "quantity": "367.28",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26NOV28INDCHI-IND"
+      },
+      "clock": 550.0,
+      "date": "2026-11-28",
+      "event": "KXNBAGAME-26NOV28INDCHI",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26NOV28INDCHI-CHI",
+        "KXNBAGAME-26NOV28INDCHI-IND"
+      ],
+      "quote_row": "2026-11-29.jsonl:9523",
+      "quote_ts": 1795921054.370251,
+      "score_home_away": [
+        85,
+        88
+      ],
+      "signal_row": "2026-11-29.jsonl:9516",
+      "signal_ts": 1795921039.6677382
+    },
+    {
+      "arm": {
+        "cost": 6562,
+        "fee": 162,
+        "net": 3438,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.6400",
+          "yes_ask_size_fp": "2815.43",
+          "yes_bid_dollars": "0.6300",
+          "yes_bid_size_fp": "3046.04"
+        },
+        "settled_at": "2026-11-29T23:13:45.969104Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": null,
+          "prints": 0,
+          "quantity": "0",
+          "supported": false
+        },
+        "ticker": "KXNBAGAME-26NOV29MIACLE-MIA"
+      },
+      "clock": 581.0,
+      "date": "2026-11-29",
+      "event": "KXNBAGAME-26NOV29MIACLE",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26NOV29MIACLE-CLE",
+        "KXNBAGAME-26NOV29MIACLE-MIA"
+      ],
+      "quote_row": "2026-11-29.jsonl:58683",
+      "quote_ts": 1795991606.900639,
+      "score_home_away": [
+        90,
+        93
+      ],
+      "signal_row": "2026-11-29.jsonl:58668",
+      "signal_ts": 1795991592.283798
+    },
+    {
+      "arm": {
+        "cost": 7245,
+        "fee": 145,
+        "net": 2755,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.7100",
+          "yes_ask_size_fp": "2582.05",
+          "yes_bid_dollars": "0.7000",
+          "yes_bid_size_fp": "26107.29"
+        },
+        "settled_at": "2026-11-29T23:25:55.947072Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072a8fd4-c541-a6af-5955-7804bc39c0c4",
+          "prints": 24,
+          "quantity": "2383.45",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26NOV29LALMEM-LAL"
+      },
+      "clock": 362.0,
+      "date": "2026-11-29",
+      "event": "KXNBAGAME-26NOV29LALMEM",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26NOV29LALMEM-LAL",
+        "KXNBAGAME-26NOV29LALMEM-MEM"
+      ],
+      "quote_row": "2026-11-29.jsonl:60254",
+      "quote_ts": 1795993724.407404,
+      "score_home_away": [
+        85,
+        88
+      ],
+      "signal_row": "2026-11-29.jsonl:60236",
+      "signal_ts": 1795993694.693082
+    },
+    {
+      "arm": {
+        "cost": 5674,
+        "fee": 174,
+        "net": 4326,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.5500",
+          "yes_ask_size_fp": "4814.68",
+          "yes_bid_dollars": "0.5400",
+          "yes_bid_size_fp": "3.59"
+        },
+        "settled_at": "2026-11-30T00:25:40.918956Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072a8f5b-c739-92d5-ad6f-38489be413f8",
+          "prints": 4,
+          "quantity": "9.37",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26NOV29PHXUTA-UTA"
+      },
+      "clock": 643.0,
+      "date": "2026-11-29",
+      "event": "KXNBAGAME-26NOV29PHXUTA",
+      "leader": "home",
+      "listed": [
+        "KXNBAGAME-26NOV29PHXUTA-PHX",
+        "KXNBAGAME-26NOV29PHXUTA-UTA"
+      ],
+      "quote_row": "2026-11-29.jsonl:61724",
+      "quote_ts": 1795996296.399273,
+      "score_home_away": [
+        85,
+        82
+      ],
+      "signal_row": "2026-11-29.jsonl:61710",
+      "signal_ts": 1795996266.558924
+    },
+    {
+      "arm": {
+        "cost": 6562,
+        "fee": 162,
+        "net": -6562,
+        "payout": 0,
+        "quote": {
+          "yes_ask_dollars": "0.6400",
+          "yes_ask_size_fp": "2094.34",
+          "yes_bid_dollars": "0.6300",
+          "yes_bid_size_fp": "47.60"
+        },
+        "settled_at": "2026-11-30T01:31:51.035817Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072a8e23-c791-9f00-60d1-8d2f6ad0e87c",
+          "prints": 78,
+          "quantity": "17837.88",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26NOV29DENTOR-DEN"
+      },
+      "clock": 696.0,
+      "date": "2026-11-29",
+      "event": "KXNBAGAME-26NOV29DENTOR",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26NOV29DENTOR-DEN",
+        "KXNBAGAME-26NOV29DENTOR-TOR"
+      ],
+      "quote_row": "2026-11-30.jsonl:1188",
+      "quote_ts": 1796000290.811575,
+      "score_home_away": [
+        87,
+        89
+      ],
+      "signal_row": "2026-11-30.jsonl:1183",
+      "signal_ts": 1796000276.096478
+    },
+    {
+      "arm": {
+        "cost": 7050,
+        "fee": 150,
+        "net": 2950,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.6900",
+          "yes_ask_size_fp": "7206.89",
+          "yes_bid_dollars": "0.6800",
+          "yes_bid_size_fp": "2563.68"
+        },
+        "settled_at": "2026-11-30T01:37:31.052299Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072a820f-d119-ae22-f79a-31f355f898f9",
+          "prints": 43,
+          "quantity": "1231.68",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26NOV29ORLDET-ORL"
+      },
+      "clock": 311.0,
+      "date": "2026-11-29",
+      "event": "KXNBAGAME-26NOV29ORLDET",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26NOV29ORLDET-DET",
+        "KXNBAGAME-26NOV29ORLDET-ORL"
+      ],
+      "quote_row": "2026-11-30.jsonl:1430",
+      "quote_ts": 1796001183.3856242,
+      "score_home_away": [
+        92,
+        95
+      ],
+      "signal_row": "2026-11-30.jsonl:1427",
+      "signal_ts": 1796001168.627363
+    },
+    {
+      "arm": {
+        "cost": 5971,
+        "fee": 171,
+        "net": -5971,
+        "payout": 0,
+        "quote": {
+          "yes_ask_dollars": "0.5800",
+          "yes_ask_size_fp": "1.17",
+          "yes_bid_dollars": "0.5700",
+          "yes_bid_size_fp": "831.15"
+        },
+        "settled_at": "2026-11-30T01:57:35.990121Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072a825b-d1a9-8e24-219a-062cdc29d342",
+          "prints": 11,
+          "quantity": "323.99",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26NOV29NOPPOR-NOP"
+      },
+      "clock": 295.0,
+      "date": "2026-11-29",
+      "event": "KXNBAGAME-26NOV29NOPPOR",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26NOV29NOPPOR-NOP",
+        "KXNBAGAME-26NOV29NOPPOR-POR"
+      ],
+      "quote_row": "2026-11-30.jsonl:1741",
+      "quote_ts": 1796002181.635649,
+      "score_home_away": [
+        96,
+        99
+      ],
+      "signal_row": "2026-11-30.jsonl:1733",
+      "signal_ts": 1796002166.932013
+    },
+    {
+      "arm": {
+        "cost": 5475,
+        "fee": 175,
+        "net": -5475,
+        "payout": 0,
+        "quote": {
+          "yes_ask_dollars": "0.5300",
+          "yes_ask_size_fp": "164510.74",
+          "yes_bid_dollars": "0.5200",
+          "yes_bid_size_fp": "5304.16"
+        },
+        "settled_at": "2026-11-30T03:49:36.052215Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072a83aa-29e9-b682-6d74-63939e067d1a",
+          "prints": 23,
+          "quantity": "3616.41",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26NOV29LACGSW-LAC"
+      },
+      "clock": 439.0,
+      "date": "2026-11-29",
+      "event": "KXNBAGAME-26NOV29LACGSW",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26NOV29LACGSW-GSW",
+        "KXNBAGAME-26NOV29LACGSW-LAC"
+      ],
+      "quote_row": "2026-11-30.jsonl:2740",
+      "quote_ts": 1796008794.265306,
+      "score_home_away": [
+        91,
+        92
+      ],
+      "signal_row": "2026-11-30.jsonl:2737",
+      "signal_ts": 1796008779.06899
+    },
+    {
+      "arm": {
+        "cost": 7438,
+        "fee": 138,
+        "net": 2562,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.7300",
+          "yes_ask_size_fp": "17682.21",
+          "yes_bid_dollars": "0.7200",
+          "yes_bid_size_fp": "6297.27"
+        },
+        "settled_at": "2026-12-01T02:51:40.99831Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072a92cf-49f9-aebb-f6eb-1fce34a5a170",
+          "prints": 42,
+          "quantity": "699.88",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26NOV30OKCBKN-OKC"
+      },
+      "clock": 605.0,
+      "date": "2026-11-30",
+      "event": "KXNBAGAME-26NOV30OKCBKN",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26NOV30OKCBKN-BKN",
+        "KXNBAGAME-26NOV30OKCBKN-OKC"
+      ],
+      "quote_row": "2026-12-01.jsonl:5503",
+      "quote_ts": 1796091770.553298,
+      "score_home_away": [
+        85,
+        86
+      ],
+      "signal_row": "2026-12-01.jsonl:5487",
+      "signal_ts": 1796091755.957381
+    },
+    {
+      "arm": {
+        "cost": 7438,
+        "fee": 138,
+        "net": 2562,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.7300",
+          "yes_ask_size_fp": "174398.07",
+          "yes_bid_dollars": "0.7200",
+          "yes_bid_size_fp": "3686.49"
+        },
+        "settled_at": "2026-12-01T05:39:51.086602Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072a901b-8f69-b8d9-f9d9-95322588de86",
+          "prints": 69,
+          "quantity": "13573.74",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26NOV30NOPSAC-NOP"
+      },
+      "clock": 555.0,
+      "date": "2026-11-30",
+      "event": "KXNBAGAME-26NOV30NOPSAC",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26NOV30NOPSAC-NOP",
+        "KXNBAGAME-26NOV30NOPSAC-SAC"
+      ],
+      "quote_row": "2026-12-01.jsonl:9599",
+      "quote_ts": 1796101164.393418,
+      "score_home_away": [
+        85,
+        88
+      ],
+      "signal_row": "2026-12-01.jsonl:9589",
+      "signal_ts": 1796101149.745116
+    },
+    {
+      "arm": {
+        "cost": 6070,
+        "fee": 170,
+        "net": -6070,
+        "payout": 0,
+        "quote": {
+          "yes_ask_dollars": "0.5900",
+          "yes_ask_size_fp": "28662.07",
+          "yes_bid_dollars": "0.5800",
+          "yes_bid_size_fp": "14360.13"
+        },
+        "settled_at": "2026-12-02T02:23:36.29401Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072ae5a1-d819-b3ab-6e95-1e27c56882af",
+          "prints": 26,
+          "quantity": "2481.88",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26DEC01MEMPHI-MEM"
+      },
+      "clock": 706.0,
+      "date": "2026-12-01",
+      "event": "KXNBAGAME-26DEC01MEMPHI",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26DEC01MEMPHI-MEM",
+        "KXNBAGAME-26DEC01MEMPHI-PHI"
+      ],
+      "quote_row": "2026-12-02.jsonl:9995",
+      "quote_ts": 1796176424.6315572,
+      "score_home_away": [
+        82,
+        85
+      ],
+      "signal_row": "2026-12-02.jsonl:9978",
+      "signal_ts": 1796176409.994329
+    },
+    {
+      "arm": {
+        "cost": 5773,
+        "fee": 173,
+        "net": 4227,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.5600",
+          "yes_ask_size_fp": "21204.25",
+          "yes_bid_dollars": "0.5500",
+          "yes_bid_size_fp": "5790.69"
+        },
+        "settled_at": "2026-12-02T02:25:36.248996Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072ae5af-3aa9-9658-7acf-a97711382cd7",
+          "prints": 2,
+          "quantity": "1.15",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26DEC01INDCLE-IND"
+      },
+      "clock": 702.0,
+      "date": "2026-12-01",
+      "event": "KXNBAGAME-26DEC01INDCLE",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26DEC01INDCLE-CLE",
+        "KXNBAGAME-26DEC01INDCLE-IND"
+      ],
+      "quote_row": "2026-12-02.jsonl:10103",
+      "quote_ts": 1796176500.1912162,
+      "score_home_away": [
+        91,
+        93
+      ],
+      "signal_row": "2026-12-02.jsonl:10088",
+      "signal_ts": 1796176485.5795991
+    },
+    {
+      "arm": {
+        "cost": 7050,
+        "fee": 150,
+        "net": 2950,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.6900",
+          "yes_ask_size_fp": "11832.81",
+          "yes_bid_dollars": "0.6800",
+          "yes_bid_size_fp": "24457.57"
+        },
+        "settled_at": "2026-12-02T03:12:01.218246Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072ae6fb-0dd9-8339-0b05-bf4b322ad534",
+          "prints": 71,
+          "quantity": "40177.42",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26DEC01ATLMIA-MIA"
+      },
+      "clock": 689.0,
+      "date": "2026-12-01",
+      "event": "KXNBAGAME-26DEC01ATLMIA",
+      "leader": "home",
+      "listed": [
+        "KXNBAGAME-26DEC01ATLMIA-ATL",
+        "KXNBAGAME-26DEC01ATLMIA-MIA"
+      ],
+      "quote_row": "2026-12-02.jsonl:13129",
+      "quote_ts": 1796178768.990158,
+      "score_home_away": [
+        82,
+        79
+      ],
+      "signal_row": "2026-12-02.jsonl:13111",
+      "signal_ts": 1796178754.309651
+    },
+    {
+      "arm": {
+        "cost": 7438,
+        "fee": 138,
+        "net": -7438,
+        "payout": 0,
+        "quote": {
+          "yes_ask_dollars": "0.7300",
+          "yes_ask_size_fp": "10981.12",
+          "yes_bid_dollars": "0.7200",
+          "yes_bid_size_fp": "53220.80"
+        },
+        "settled_at": "2026-12-02T03:35:26.266113Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072ae67d-d601-b781-6ce7-8d8fd537cdf7",
+          "prints": 9,
+          "quantity": "954.06",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26DEC01NYKCHI-NYK"
+      },
+      "clock": 669.0,
+      "date": "2026-12-01",
+      "event": "KXNBAGAME-26DEC01NYKCHI",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26DEC01NYKCHI-CHI",
+        "KXNBAGAME-26DEC01NYKCHI-NYK"
+      ],
+      "quote_row": "2026-12-02.jsonl:14970",
+      "quote_ts": 1796180478.1984398,
+      "score_home_away": [
+        87,
+        90
+      ],
+      "signal_row": "2026-12-02.jsonl:14966",
+      "signal_ts": 1796180463.559561
+    },
+    {
+      "arm": {
+        "cost": 7147,
+        "fee": 147,
+        "net": 2853,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.7000",
+          "yes_ask_size_fp": "9689.02",
+          "yes_bid_dollars": "0.6900",
+          "yes_bid_size_fp": "70.23"
+        },
+        "settled_at": "2026-12-02T04:03:36.240116Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": null,
+          "prints": 0,
+          "quantity": "0",
+          "supported": false
+        },
+        "ticker": "KXNBAGAME-26DEC01TORHOU-HOU"
+      },
+      "clock": 629.0,
+      "date": "2026-12-01",
+      "event": "KXNBAGAME-26DEC01TORHOU",
+      "leader": "home",
+      "listed": [
+        "KXNBAGAME-26DEC01TORHOU-HOU",
+        "KXNBAGAME-26DEC01TORHOU-TOR"
+      ],
+      "quote_row": "2026-12-02.jsonl:16512",
+      "quote_ts": 1796182066.849149,
+      "score_home_away": [
+        90,
+        88
+      ],
+      "signal_row": "2026-12-02.jsonl:16504",
+      "signal_ts": 1796182052.1967502
+    },
+    {
+      "arm": {
+        "cost": 7050,
+        "fee": 150,
+        "net": 2950,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.6900",
+          "yes_ask_size_fp": "99.11",
+          "yes_bid_dollars": "0.6800",
+          "yes_bid_size_fp": "1305.08"
+        },
+        "settled_at": "2026-12-02T04:29:36.22315Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072ae737-d9c9-bdd0-40d0-506fd2d6b13f",
+          "prints": 129,
+          "quantity": "5199.63",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26DEC01LACPHX-LAC"
+      },
+      "clock": 397.0,
+      "date": "2026-12-01",
+      "event": "KXNBAGAME-26DEC01LACPHX",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26DEC01LACPHX-LAC",
+        "KXNBAGAME-26DEC01LACPHX-PHX"
+      ],
+      "quote_row": "2026-12-02.jsonl:18861",
+      "quote_ts": 1796184582.899328,
+      "score_home_away": [
+        86,
+        88
+      ],
+      "signal_row": "2026-12-02.jsonl:18848",
+      "signal_ts": 1796184568.225138
+    },
+    {
+      "arm": {
+        "cost": 4975,
+        "fee": 175,
+        "net": 5025,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.4800",
+          "yes_ask_size_fp": "8095.74",
+          "yes_bid_dollars": "0.4700",
+          "yes_bid_size_fp": "25763.08"
+        },
+        "settled_at": "2026-12-02T05:39:31.270201Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072ae172-3fb9-91a6-d61d-4235066d467d",
+          "prints": 62,
+          "quantity": "15941.34",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26DEC01UTAGSW-UTA"
+      },
+      "clock": 683.0,
+      "date": "2026-12-01",
+      "event": "KXNBAGAME-26DEC01UTAGSW",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26DEC01UTAGSW-GSW",
+        "KXNBAGAME-26DEC01UTAGSW-UTA"
+      ],
+      "quote_row": "2026-12-02.jsonl:20697",
+      "quote_ts": 1796187229.88032,
+      "score_home_away": [
+        74,
+        76
+      ],
+      "signal_row": "2026-12-02.jsonl:20689",
+      "signal_ts": 1796187215.182351
+    },
+    {
+      "arm": {
+        "cost": 4573,
+        "fee": 173,
+        "net": 5427,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.4400",
+          "yes_ask_size_fp": "15321.42",
+          "yes_bid_dollars": "0.4300",
+          "yes_bid_size_fp": "141.24"
+        },
+        "settled_at": "2026-12-02T06:39:46.381872Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": null,
+          "prints": 0,
+          "quantity": "0",
+          "supported": false
+        },
+        "ticker": "KXNBAGAME-26DEC01MINPOR-MIN"
+      },
+      "clock": 699.0,
+      "date": "2026-12-02",
+      "event": "KXNBAGAME-26DEC01MINPOR",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26DEC01MINPOR-MIN",
+        "KXNBAGAME-26DEC01MINPOR-POR"
+      ],
+      "quote_row": "2026-12-02.jsonl:22655",
+      "quote_ts": 1796191296.892628,
+      "score_home_away": [
+        86,
+        87
+      ],
+      "signal_row": "2026-12-02.jsonl:22651",
+      "signal_ts": 1796191281.54275
+    },
+    {
+      "arm": {
+        "cost": 4875,
+        "fee": 175,
+        "net": -4875,
+        "payout": 0,
+        "quote": {
+          "yes_ask_dollars": "0.4700",
+          "yes_ask_size_fp": "2861.79",
+          "yes_bid_dollars": "0.4600",
+          "yes_bid_size_fp": "272.01"
+        },
+        "settled_at": "2026-12-03T02:45:51.225418Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072adfe4-5eb1-b541-d6f8-d6261c7a3610",
+          "prints": 46,
+          "quantity": "2542.92",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26DEC02MEMDET-MEM"
+      },
+      "clock": 698.0,
+      "date": "2026-12-02",
+      "event": "KXNBAGAME-26DEC02MEMDET",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26DEC02MEMDET-DET",
+        "KXNBAGAME-26DEC02MEMDET-MEM"
+      ],
+      "quote_row": "2026-12-03.jsonl:14230",
+      "quote_ts": 1796263034.6132438,
+      "score_home_away": [
+        67,
+        68
+      ],
+      "signal_row": "2026-12-03.jsonl:14202",
+      "signal_ts": 1796263019.923007
+    },
+    {
+      "arm": {
+        "cost": 8112,
+        "fee": 112,
+        "net": 1888,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.8000",
+          "yes_ask_size_fp": "19267.67",
+          "yes_bid_dollars": "0.7900",
+          "yes_bid_size_fp": "746.50"
+        },
+        "settled_at": "2026-12-03T02:57:36.177221Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": null,
+          "prints": 0,
+          "quantity": "0",
+          "supported": false
+        },
+        "ticker": "KXNBAGAME-26DEC02CHABOS-BOS"
+      },
+      "clock": 659.0,
+      "date": "2026-12-02",
+      "event": "KXNBAGAME-26DEC02CHABOS",
+      "leader": "home",
+      "listed": [
+        "KXNBAGAME-26DEC02CHABOS-BOS",
+        "KXNBAGAME-26DEC02CHABOS-CHA"
+      ],
+      "quote_row": "2026-12-03.jsonl:16839",
+      "quote_ts": 1796264894.787777,
+      "score_home_away": [
+        78,
+        75
+      ],
+      "signal_row": "2026-12-03.jsonl:16831",
+      "signal_ts": 1796264880.083859
+    },
+    {
+      "arm": {
+        "cost": 5574,
+        "fee": 174,
+        "net": 4426,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.5400",
+          "yes_ask_size_fp": "99.90",
+          "yes_bid_dollars": "0.5300",
+          "yes_bid_size_fp": "15646.75"
+        },
+        "settled_at": "2026-12-03T03:25:36.208005Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": null,
+          "prints": 0,
+          "quantity": "0",
+          "supported": false
+        },
+        "ticker": "KXNBAGAME-26DEC02NYKMIL-MIL"
+      },
+      "clock": 692.0,
+      "date": "2026-12-02",
+      "event": "KXNBAGAME-26DEC02NYKMIL",
+      "leader": "home",
+      "listed": [
+        "KXNBAGAME-26DEC02NYKMIL-MIL",
+        "KXNBAGAME-26DEC02NYKMIL-NYK"
+      ],
+      "quote_row": "2026-12-03.jsonl:18561",
+      "quote_ts": 1796266299.8190331,
+      "score_home_away": [
+        88,
+        86
+      ],
+      "signal_row": "2026-12-03.jsonl:18546",
+      "signal_ts": 1796266285.112324
+    },
+    {
+      "arm": {
+        "cost": 5674,
+        "fee": 174,
+        "net": -5674,
+        "payout": 0,
+        "quote": {
+          "yes_ask_dollars": "0.5500",
+          "yes_ask_size_fp": "1667.34",
+          "yes_bid_dollars": "0.5400",
+          "yes_bid_size_fp": "205.42"
+        },
+        "settled_at": "2026-12-03T03:33:41.242154Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072ade87-3e99-aab7-ced7-1b4115f347ff",
+          "prints": 43,
+          "quantity": "1144.87",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26DEC02LALNOP-NOP"
+      },
+      "clock": 706.0,
+      "date": "2026-12-02",
+      "event": "KXNBAGAME-26DEC02LALNOP",
+      "leader": "home",
+      "listed": [
+        "KXNBAGAME-26DEC02LALNOP-LAL",
+        "KXNBAGAME-26DEC02LALNOP-NOP"
+      ],
+      "quote_row": "2026-12-03.jsonl:18892",
+      "quote_ts": 1796266586.948493,
+      "score_home_away": [
+        98,
+        95
+      ],
+      "signal_row": "2026-12-03.jsonl:18869",
+      "signal_ts": 1796266572.23361
+    },
+    {
+      "arm": {
+        "cost": 7632,
+        "fee": 132,
+        "net": -7632,
+        "payout": 0,
+        "quote": {
+          "yes_ask_dollars": "0.7500",
+          "yes_ask_size_fp": "30.46",
+          "yes_bid_dollars": "0.7400",
+          "yes_bid_size_fp": "2198.10"
+        },
+        "settled_at": "2026-12-03T03:38:06.179052Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": null,
+          "prints": 0,
+          "quantity": "0",
+          "supported": false
+        },
+        "ticker": "KXNBAGAME-26DEC02BKNOKC-OKC"
+      },
+      "clock": 694.0,
+      "date": "2026-12-02",
+      "event": "KXNBAGAME-26DEC02BKNOKC",
+      "leader": "home",
+      "listed": [
+        "KXNBAGAME-26DEC02BKNOKC-BKN",
+        "KXNBAGAME-26DEC02BKNOKC-OKC"
+      ],
+      "quote_row": "2026-12-03.jsonl:18920",
+      "quote_ts": 1796266617.200748,
+      "score_home_away": [
+        85,
+        84
+      ],
+      "signal_row": "2026-12-03.jsonl:18908",
+      "signal_ts": 1796266602.4945412
+    },
+    {
+      "arm": {
+        "cost": 8780,
+        "fee": 80,
+        "net": 1220,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.8700",
+          "yes_ask_size_fp": "41974.32",
+          "yes_bid_dollars": "0.8600",
+          "yes_bid_size_fp": "16269.04"
+        },
+        "settled_at": "2026-12-03T03:39:36.311646Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": null,
+          "prints": 0,
+          "quantity": "0",
+          "supported": false
+        },
+        "ticker": "KXNBAGAME-26DEC02TORSAS-SAS"
+      },
+      "clock": 644.0,
+      "date": "2026-12-02",
+      "event": "KXNBAGAME-26DEC02TORSAS",
+      "leader": "home",
+      "listed": [
+        "KXNBAGAME-26DEC02TORSAS-SAS",
+        "KXNBAGAME-26DEC02TORSAS-TOR"
+      ],
+      "quote_row": "2026-12-03.jsonl:19180",
+      "quote_ts": 1796266874.489538,
+      "score_home_away": [
+        89,
+        86
+      ],
+      "signal_row": "2026-12-03.jsonl:19175",
+      "signal_ts": 1796266859.840333
+    },
+    {
+      "arm": {
+        "cost": 6168,
+        "fee": 168,
+        "net": 3832,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.6000",
+          "yes_ask_size_fp": "5866.76",
+          "yes_bid_dollars": "0.5900",
+          "yes_bid_size_fp": "0.20"
+        },
+        "settled_at": "2026-12-03T03:39:36.224246Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072adea9-e7c1-8f9f-b122-744bd49f59b9",
+          "prints": 2,
+          "quantity": "57.97",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26DEC02ORLDAL-ORL"
+      },
+      "clock": 589.0,
+      "date": "2026-12-02",
+      "event": "KXNBAGAME-26DEC02ORLDAL",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26DEC02ORLDAL-DAL",
+        "KXNBAGAME-26DEC02ORLDAL-ORL"
+      ],
+      "quote_row": "2026-12-03.jsonl:19470",
+      "quote_ts": 1796267116.426055,
+      "score_home_away": [
+        78,
+        80
+      ],
+      "signal_row": "2026-12-03.jsonl:19449",
+      "signal_ts": 1796267101.73585
+    },
+    {
+      "arm": {
+        "cost": 5971,
+        "fee": 171,
+        "net": -5971,
+        "payout": 0,
+        "quote": {
+          "yes_ask_dollars": "0.5800",
+          "yes_ask_size_fp": "2000.84",
+          "yes_bid_dollars": "0.5700",
+          "yes_bid_size_fp": "4461.92"
+        },
+        "settled_at": "2026-12-03T06:05:51.411467Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072ad32d-ee39-8bab-810b-f1dd7a6ba1a5",
+          "prints": 94,
+          "quantity": "10231.71",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26DEC02MINLAC-LAC"
+      },
+      "clock": 661.0,
+      "date": "2026-12-02",
+      "event": "KXNBAGAME-26DEC02MINLAC",
+      "leader": "home",
+      "listed": [
+        "KXNBAGAME-26DEC02MINLAC-LAC",
+        "KXNBAGAME-26DEC02MINLAC-MIN"
+      ],
+      "quote_row": "2026-12-03.jsonl:25251",
+      "quote_ts": 1796275463.658792,
+      "score_home_away": [
+        99,
+        96
+      ],
+      "signal_row": "2026-12-03.jsonl:25241",
+      "signal_ts": 1796275448.988203
+    },
+    {
+      "arm": {
+        "cost": 4573,
+        "fee": 173,
+        "net": -4573,
+        "payout": 0,
+        "quote": {
+          "yes_ask_dollars": "0.4400",
+          "yes_ask_size_fp": "35168.94",
+          "yes_bid_dollars": "0.4300",
+          "yes_bid_size_fp": "0.51"
+        },
+        "settled_at": "2026-12-04T03:09:39.17904Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072ac5a2-add9-b99d-426e-131a697438db",
+          "prints": 38,
+          "quantity": "5370.90",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26DEC03WASMIA-WAS"
+      },
+      "clock": 702.0,
+      "date": "2026-12-03",
+      "event": "KXNBAGAME-26DEC03WASMIA",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26DEC03WASMIA-MIA",
+        "KXNBAGAME-26DEC03WASMIA-WAS"
+      ],
+      "quote_row": "2026-12-04.jsonl:6580",
+      "quote_ts": 1796351138.217073,
+      "score_home_away": [
+        85,
+        88
+      ],
+      "signal_row": "2026-12-04.jsonl:6572",
+      "signal_ts": 1796351123.6103501
+    },
+    {
+      "arm": {
+        "cost": 7632,
+        "fee": 132,
+        "net": 2368,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.7500",
+          "yes_ask_size_fp": "31439.34",
+          "yes_bid_dollars": "0.7400",
+          "yes_bid_size_fp": "21080.57"
+        },
+        "settled_at": "2026-12-04T05:35:49.403892Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072ac2ce-85b1-9bcd-1965-1979f966f7c9",
+          "prints": 65,
+          "quantity": "12585.60",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26DEC03UTAPOR-POR"
+      },
+      "clock": 588.0,
+      "date": "2026-12-03",
+      "event": "KXNBAGAME-26DEC03UTAPOR",
+      "leader": "home",
+      "listed": [
+        "KXNBAGAME-26DEC03UTAPOR-POR",
+        "KXNBAGAME-26DEC03UTAPOR-UTA"
+      ],
+      "quote_row": "2026-12-04.jsonl:12012",
+      "quote_ts": 1796360230.053897,
+      "score_home_away": [
+        88,
+        85
+      ],
+      "signal_row": "2026-12-04.jsonl:12003",
+      "signal_ts": 1796360215.293246
+    },
+    {
+      "arm": {
+        "quote": {
+          "yes_ask_dollars": "0.7000",
+          "yes_ask_size_fp": "0.01",
+          "yes_bid_dollars": "0.6900",
+          "yes_bid_size_fp": "2897.21"
+        },
+        "status": "invalid book",
+        "ticker": "KXNBAGAME-26DEC04PHIATL-PHI"
+      },
+      "clock": 665.0,
+      "date": "2026-12-04",
+      "event": "KXNBAGAME-26DEC04PHIATL",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26DEC04PHIATL-ATL",
+        "KXNBAGAME-26DEC04PHIATL-PHI"
+      ],
+      "quote_row": "2026-12-05.jsonl:4853",
+      "quote_ts": 1796436356.659609,
+      "score_home_away": [
+        79,
+        82
+      ],
+      "signal_row": "2026-12-05.jsonl:4839",
+      "signal_ts": 1796436328.2185469
+    },
+    {
+      "arm": {
+        "cost": 8017,
+        "fee": 117,
+        "net": 1983,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.7900",
+          "yes_ask_size_fp": "149.90",
+          "yes_bid_dollars": "0.7800",
+          "yes_bid_size_fp": "0.02"
+        },
+        "settled_at": "2026-12-05T05:25:54.343499Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072b56d3-1179-bc80-ffa2-fb485ca76865",
+          "prints": 29,
+          "quantity": "2067.21",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26DEC04SASDAL-SAS"
+      },
+      "clock": 354.0,
+      "date": "2026-12-04",
+      "event": "KXNBAGAME-26DEC04SASDAL",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26DEC04SASDAL-DAL",
+        "KXNBAGAME-26DEC04SASDAL-SAS"
+      ],
+      "quote_row": "2026-12-05.jsonl:7971",
+      "quote_ts": 1796446676.377129,
+      "score_home_away": [
+        105,
+        108
+      ],
+      "signal_row": "2026-12-05.jsonl:7964",
+      "signal_ts": 1796446646.586473
+    },
+    {
+      "arm": {
+        "cost": 6168,
+        "fee": 168,
+        "net": 3832,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.6000",
+          "yes_ask_size_fp": "4174.91",
+          "yes_bid_dollars": "0.5900",
+          "yes_bid_size_fp": "0.02"
+        },
+        "settled_at": "2026-12-07T01:42:04.306835Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072b765e-7f19-a89a-b1c0-a950b22078b0",
+          "prints": 60,
+          "quantity": "5969.44",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26DEC06WASNYK-WAS"
+      },
+      "clock": 295.0,
+      "date": "2026-12-06",
+      "event": "KXNBAGAME-26DEC06WASNYK",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26DEC06WASNYK-NYK",
+        "KXNBAGAME-26DEC06WASNYK-WAS"
+      ],
+      "quote_row": "2026-12-07.jsonl:2971",
+      "quote_ts": 1796606218.3096619,
+      "score_home_away": [
+        93,
+        96
+      ],
+      "signal_row": "2026-12-07.jsonl:2958",
+      "signal_ts": 1796606203.472285
+    },
+    {
+      "arm": {
+        "cost": 6365,
+        "fee": 165,
+        "net": -6365,
+        "payout": 0,
+        "quote": {
+          "yes_ask_dollars": "0.6200",
+          "yes_ask_size_fp": "12763.03",
+          "yes_bid_dollars": "0.6100",
+          "yes_bid_size_fp": "12334.62"
+        },
+        "settled_at": "2026-12-07T02:27:39.390475Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072b76f4-3399-837f-c4b4-d3a466c54acd",
+          "prints": 23,
+          "quantity": "1753.19",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26DEC06LALOKC-OKC"
+      },
+      "clock": 711.0,
+      "date": "2026-12-06",
+      "event": "KXNBAGAME-26DEC06LALOKC",
+      "leader": "home",
+      "listed": [
+        "KXNBAGAME-26DEC06LALOKC-LAL",
+        "KXNBAGAME-26DEC06LALOKC-OKC"
+      ],
+      "quote_row": "2026-12-07.jsonl:4400",
+      "quote_ts": 1796608184.3666408,
+      "score_home_away": [
+        86,
+        84
+      ],
+      "signal_row": "2026-12-07.jsonl:4396",
+      "signal_ts": 1796608169.7194428
+    },
+    {
+      "arm": {
+        "cost": 7632,
+        "fee": 132,
+        "net": 2368,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.7500",
+          "yes_ask_size_fp": "65.74",
+          "yes_bid_dollars": "0.7400",
+          "yes_bid_size_fp": "664.14"
+        },
+        "settled_at": "2026-12-07T02:39:39.258045Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": null,
+          "prints": 0,
+          "quantity": "0",
+          "supported": false
+        },
+        "ticker": "KXNBAGAME-26DEC06LACMIN-MIN"
+      },
+      "clock": 701.0,
+      "date": "2026-12-06",
+      "event": "KXNBAGAME-26DEC06LACMIN",
+      "leader": "home",
+      "listed": [
+        "KXNBAGAME-26DEC06LACMIN-LAC",
+        "KXNBAGAME-26DEC06LACMIN-MIN"
+      ],
+      "quote_row": "2026-12-07.jsonl:4624",
+      "quote_ts": 1796608562.6041431,
+      "score_home_away": [
+        80,
+        77
+      ],
+      "signal_row": "2026-12-07.jsonl:4604",
+      "signal_ts": 1796608532.769614
+    },
+    {
+      "arm": {
+        "cost": 6168,
+        "fee": 168,
+        "net": 3832,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.6000",
+          "yes_ask_size_fp": "5756.71",
+          "yes_bid_dollars": "0.5900",
+          "yes_bid_size_fp": "4.10"
+        },
+        "settled_at": "2026-12-08T03:15:24.174788Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": null,
+          "prints": 0,
+          "quantity": "0",
+          "supported": false
+        },
+        "ticker": "KXNBAGAME-26DEC07CHATOR-TOR"
+      },
+      "clock": 685.0,
+      "date": "2026-12-07",
+      "event": "KXNBAGAME-26DEC07CHATOR",
+      "leader": "home",
+      "listed": [
+        "KXNBAGAME-26DEC07CHATOR-CHA",
+        "KXNBAGAME-26DEC07CHATOR-TOR"
+      ],
+      "quote_row": "2026-12-08.jsonl:7399",
+      "quote_ts": 1796697214.225895,
+      "score_home_away": [
+        85,
+        83
+      ],
+      "signal_row": "2026-12-08.jsonl:7387",
+      "signal_ts": 1796697199.506025
+    },
+    {
+      "arm": {
+        "cost": 7147,
+        "fee": 147,
+        "net": 2853,
+        "payout": 10000,
+        "quote": {
+          "yes_ask_dollars": "0.7000",
+          "yes_ask_size_fp": "12822.67",
+          "yes_bid_dollars": "0.6900",
+          "yes_bid_size_fp": "25841.96"
+        },
+        "settled_at": "2026-12-08T03:49:34.331588Z",
+        "status": "settled",
+        "tape": {
+          "first_trade_id": "072b1d22-e469-ac6f-78da-7a230004f243",
+          "prints": 59,
+          "quantity": "3348.67",
+          "supported": true
+        },
+        "ticker": "KXNBAGAME-26DEC07GSWNOP-GSW"
+      },
+      "clock": 705.0,
+      "date": "2026-12-07",
+      "event": "KXNBAGAME-26DEC07GSWNOP",
+      "leader": "away",
+      "listed": [
+        "KXNBAGAME-26DEC07GSWNOP-GSW",
+        "KXNBAGAME-26DEC07GSWNOP-NOP"
+      ],
+      "quote_row": "2026-12-08.jsonl:8552",
+      "quote_ts": 1796699362.921311,
+      "score_home_away": [
+        90,
+        91
+      ],
+      "signal_row": "2026-12-08.jsonl:8545",
+      "signal_ts": 1796699348.263618
+    }
+  ],
+  "tape": {
+    "both_signals": {
+      "difference_cents_per_game": 3.760652173913044,
+      "difference_interval_cents_per_game": {
+        "95pct": [
+          -5.645424107142857,
+          12.174795454545457
+        ],
+        "99.17pct": [
+          -9.723478125000002,
+          14.788697366102909
+        ]
+      },
+      "difference_usd": 1.7299,
+      "games": 46,
+      "ordinary": {
+        "cost_usd": 23.6634,
+        "entries": 36,
+        "fractional_settlements": 0,
+        "net_cents_per_opportunity": 0.7317391304347826,
+        "net_usd": 0.3366,
+        "net_usd_extra_cent": -0.0234,
+        "net_usd_without_best_entry": -0.2872,
+        "opportunities": 46,
+        "roi_pct": 1.4224498592763508,
+        "roi_pct_extra_cent": -0.09740503009565674,
+        "wins": 24
+      },
+      "timeout": {
+        "cost_usd": 18.9335,
+        "entries": 30,
+        "fractional_settlements": 0,
+        "net_cents_per_opportunity": 4.4923913043478265,
+        "net_usd": 2.0665,
+        "net_usd_extra_cent": 1.7665,
+        "net_usd_without_best_entry": 1.4427,
+        "opportunities": 46,
+        "roi_pct": 10.914516597565163,
+        "roi_pct_extra_cent": 9.184495801596173,
+        "wins": 21
+      }
+    },
+    "union": {
+      "difference_cents_per_game": 3.367868852459017,
+      "difference_interval_cents_per_game": {
+        "95pct": [
+          -4.3605815830721,
+          9.713834285714286
+        ],
+        "99.17pct": [
+          -7.575080238095238,
+          11.702006250000005
+        ]
+      },
+      "difference_usd": 2.0544,
+      "games": 61,
+      "ordinary": {
+        "cost_usd": 27.9879,
+        "entries": 43,
+        "fractional_settlements": 0,
+        "net_cents_per_opportunity": 0.019836065573770493,
+        "net_usd": 0.0121,
+        "net_usd_extra_cent": -0.4179,
+        "net_usd_without_best_entry": -0.6117,
+        "opportunities": 61,
+        "roi_pct": 0.043232968532830256,
+        "roi_pct_extra_cent": -1.4705520112323571,
+        "wins": 28
+      },
+      "timeout": {
+        "cost_usd": 18.9335,
+        "entries": 30,
+        "fractional_settlements": 0,
+        "net_cents_per_opportunity": 3.387704918032787,
+        "net_usd": 2.0665,
+        "net_usd_extra_cent": 1.7665,
+        "net_usd_without_best_entry": 1.4427,
+        "opportunities": 61,
+        "roi_pct": 10.914516597565163,
+        "roi_pct_extra_cent": 9.184495801596173,
+        "wins": 21
+      }
+    }
+  }
+}

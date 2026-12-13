@@ -1,0 +1,1452 @@
+[
+  {
+    "event": "KXNCAAFGAME-26NOV21ECUARMY",
+    "date": "2026-11-21",
+    "signal_row": "2026-11-21.jsonl:25032",
+    "signal_ts": 1795291439.011965,
+    "milestone": "06f0f525-83fd-5535-9df5-e55ad86c9405",
+    "teams": {
+      "home": {
+        "id": "ddaff44b-6899-434f-bc89-456e3d598be3",
+        "ticker": "KXNCAAFGAME-26NOV21ECUARMY-ARMY",
+        "created": "2026-11-07T17:05:39.367181Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21ECUARMY-ARMY"
+      },
+      "away": {
+        "id": "41b7f8fa-a692-46a3-b216-653e7800ca53",
+        "ticker": "KXNCAAFGAME-26NOV21ECUARMY-ECU",
+        "created": "2026-11-07T17:05:39.367181Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21ECUARMY-ECU"
+      }
+    },
+    "ball_id": "41b7f8fa-a692-46a3-b216-653e7800ca53",
+    "possession_side": "away",
+    "trailing_side": "home",
+    "quote_result": "next quote later than 30s"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV21UNTTULN",
+    "date": "2026-11-21",
+    "signal_row": "2026-11-21.jsonl:25974",
+    "signal_ts": 1795291770.844671,
+    "milestone": "0d3b00dd-b589-5b5d-a001-e5dc2065048d",
+    "teams": {
+      "home": {
+        "id": "677805e1-9feb-41c6-b810-9b9f4997fb9a",
+        "ticker": "KXNCAAFGAME-26NOV21UNTTULN-TULN",
+        "created": "2026-11-07T20:05:30.539078Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21UNTTULN-TULN"
+      },
+      "away": {
+        "id": "6ef86191-9211-4ea4-bbe4-bb7cdc04ebf4",
+        "ticker": "KXNCAAFGAME-26NOV21UNTTULN-UNT",
+        "created": "2026-11-07T20:05:30.539078Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21UNTTULN-UNT"
+      }
+    },
+    "ball_id": "6ef86191-9211-4ea4-bbe4-bb7cdc04ebf4",
+    "possession_side": "away",
+    "trailing_side": "away",
+    "quote_result": "next quote later than 30s"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV21VANFLA",
+    "date": "2026-11-21",
+    "signal_row": "2026-11-21.jsonl:28818",
+    "signal_ts": 1795292752.3282712,
+    "milestone": "970c47b5-7692-5f4d-b13b-1ec5ddd281d8",
+    "teams": {
+      "home": {
+        "id": "339366c5-6d28-41f6-a37e-31fc6ff60c3b",
+        "ticker": "KXNCAAFGAME-26NOV21VANFLA-FLA",
+        "created": "2026-11-07T20:06:01.660184Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21VANFLA-FLA"
+      },
+      "away": {
+        "id": "bb63ad49-2d07-442b-a61b-37a79da6ef01",
+        "ticker": "KXNCAAFGAME-26NOV21VANFLA-VAN",
+        "created": "2026-11-07T20:06:01.660184Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21VANFLA-VAN"
+      }
+    },
+    "ball_id": "bb63ad49-2d07-442b-a61b-37a79da6ef01",
+    "possession_side": "away",
+    "trailing_side": "away",
+    "quote_result": "usable"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV21MEMNAVY",
+    "date": "2026-11-21",
+    "signal_row": "2026-11-21.jsonl:29376",
+    "signal_ts": 1795292949.117093,
+    "milestone": "bcf14e05-fddc-50c4-b010-9054556be759",
+    "teams": {
+      "home": {
+        "id": "1efc4e06-89bd-45ed-a580-5667af36aa02",
+        "ticker": "KXNCAAFGAME-26NOV21MEMNAVY-NAVY",
+        "created": "2026-11-07T17:05:54.801781Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21MEMNAVY-NAVY"
+      },
+      "away": {
+        "id": "32c6235b-341c-4d7b-bf83-fddd09cfaf89",
+        "ticker": "KXNCAAFGAME-26NOV21MEMNAVY-MEM",
+        "created": "2026-11-07T17:05:54.801781Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21MEMNAVY-MEM"
+      }
+    },
+    "ball_id": "1efc4e06-89bd-45ed-a580-5667af36aa02",
+    "possession_side": "home",
+    "trailing_side": "home",
+    "quote_result": "usable"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV21OSUNEB",
+    "date": "2026-11-21",
+    "signal_row": "2026-11-21.jsonl:30551",
+    "signal_ts": 1795293401.6258318,
+    "milestone": "e6167615-807f-5c38-9c26-27cc180ecd48",
+    "teams": {
+      "home": {
+        "id": "ed0415f7-41a7-4f79-a071-850f9dc58667",
+        "ticker": "KXNCAAFGAME-26NOV21OSUNEB-NEB",
+        "created": "2026-11-07T20:11:46.339151Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21OSUNEB-NEB"
+      },
+      "away": {
+        "id": "a5ebc6ee-e58f-4e9e-81ad-df210ea801af",
+        "ticker": "KXNCAAFGAME-26NOV21OSUNEB-OSU",
+        "created": "2026-11-07T20:11:46.339151Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21OSUNEB-OSU"
+      }
+    },
+    "ball_id": "ed0415f7-41a7-4f79-a071-850f9dc58667",
+    "possession_side": "home",
+    "trailing_side": "away",
+    "quote_result": "usable"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV21SIUUND",
+    "date": "2026-11-21",
+    "signal_row": "2026-11-21.jsonl:43402",
+    "signal_ts": 1795298814.0801432,
+    "milestone": "79facf7d-6bf1-5761-8154-2eead809e36f",
+    "teams": {
+      "home": {
+        "id": "1d26f5cd-dcf9-48a6-85fa-d453edaf2efa",
+        "ticker": "KXNCAAFGAME-26NOV21SIUUND-UND",
+        "created": "2026-11-07T20:20:57.606736Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21SIUUND-UND"
+      },
+      "away": {
+        "id": "4d4d88c2-4a32-4c4f-8816-36e56b6119b5",
+        "ticker": "KXNCAAFGAME-26NOV21SIUUND-SIU",
+        "created": "2026-11-07T20:20:57.606736Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21SIUUND-SIU"
+      }
+    },
+    "ball_id": "1d26f5cd-dcf9-48a6-85fa-d453edaf2efa",
+    "possession_side": "home",
+    "trailing_side": "away",
+    "quote_result": "invalid book or insufficient size"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV21MTUSHSU",
+    "date": "2026-11-21",
+    "signal_row": "2026-11-21.jsonl:44220",
+    "signal_ts": 1795299207.075632,
+    "milestone": "296e2515-63b4-5c80-b191-0631e0c5a657",
+    "teams": {
+      "home": {
+        "id": "49f26808-9595-45ec-946d-2aa58d67b782",
+        "ticker": "KXNCAAFGAME-26NOV21MTUSHSU-SHSU",
+        "created": "2026-11-07T20:15:10.925455Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21MTUSHSU-SHSU"
+      },
+      "away": {
+        "id": "b3ccfec5-eb24-450e-98af-f3cc85099153",
+        "ticker": "KXNCAAFGAME-26NOV21MTUSHSU-MTU",
+        "created": "2026-11-07T20:15:10.925455Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21MTUSHSU-MTU"
+      }
+    },
+    "ball_id": "b3ccfec5-eb24-450e-98af-f3cc85099153",
+    "possession_side": "away",
+    "trailing_side": "home",
+    "quote_result": "next quote later than 30s"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV21MOSUJVST",
+    "date": "2026-11-21",
+    "signal_row": "2026-11-21.jsonl:44399",
+    "signal_ts": 1795299297.868352,
+    "milestone": "dc7539d4-1131-583a-a9b7-46176233332c",
+    "teams": {
+      "home": {
+        "id": "f18defe1-5718-44d5-b244-80b01b449943",
+        "ticker": "KXNCAAFGAME-26NOV21MOSUJVST-JVST",
+        "created": "2026-11-07T20:14:54.875516Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21MOSUJVST-JVST"
+      },
+      "away": {
+        "id": "e72adc95-046e-49bc-b16b-1495dc1dd4b7",
+        "ticker": "KXNCAAFGAME-26NOV21MOSUJVST-MOSU",
+        "created": "2026-11-07T20:14:54.875516Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21MOSUJVST-MOSU"
+      }
+    },
+    "ball_id": "f18defe1-5718-44d5-b244-80b01b449943",
+    "possession_side": "home",
+    "trailing_side": "away",
+    "quote_result": "next quote later than 30s"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV21UCLAMICH",
+    "date": "2026-11-21",
+    "signal_row": "2026-11-21.jsonl:53627",
+    "signal_ts": 1795304831.384917,
+    "milestone": "779d7bf1-8567-59bd-ae62-07c6a01af4c5",
+    "teams": {
+      "home": {
+        "id": "24f587ff-0cd0-42ed-b232-f3850407fc0a",
+        "ticker": "KXNCAAFGAME-26NOV21UCLAMICH-MICH",
+        "created": "2026-11-07T20:11:15.349118Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21UCLAMICH-MICH"
+      },
+      "away": {
+        "id": "970f770a-bb53-48aa-8bfe-c9d332d8154d",
+        "ticker": "KXNCAAFGAME-26NOV21UCLAMICH-UCLA",
+        "created": "2026-11-07T20:11:15.349118Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21UCLAMICH-UCLA"
+      }
+    },
+    "ball_id": "970f770a-bb53-48aa-8bfe-c9d332d8154d",
+    "possession_side": "away",
+    "trailing_side": "away",
+    "quote_result": "usable"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV21TTUBAY",
+    "date": "2026-11-21",
+    "signal_row": "2026-11-21.jsonl:53972",
+    "signal_ts": 1795305057.9469812,
+    "milestone": "2d73b09c-b5c5-597b-991b-6938887d8a9c",
+    "teams": {
+      "home": {
+        "id": "8ce020e8-9b57-4b59-afb5-7ad24fad3e9e",
+        "ticker": "KXNCAAFGAME-26NOV21TTUBAY-BAY",
+        "created": "2026-11-07T20:07:21.507059Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21TTUBAY-BAY"
+      },
+      "away": {
+        "id": "8c2bb3a9-6c76-47f6-8ccb-eef514f2d166",
+        "ticker": "KXNCAAFGAME-26NOV21TTUBAY-TTU",
+        "created": "2026-11-07T20:07:21.507059Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21TTUBAY-TTU"
+      }
+    },
+    "ball_id": "8c2bb3a9-6c76-47f6-8ccb-eef514f2d166",
+    "possession_side": "away",
+    "trailing_side": "home",
+    "quote_result": "next quote later than 30s"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV21GASTMRSH",
+    "date": "2026-11-21",
+    "signal_row": "2026-11-22.jsonl:887",
+    "signal_ts": 1795306114.208619,
+    "milestone": "beac00a3-0ee5-552f-b2b4-07964906690e",
+    "teams": {
+      "home": {
+        "id": "0ac8aab5-3706-481a-a85c-7bc2f33606f7",
+        "ticker": "KXNCAAFGAME-26NOV21GASTMRSH-MRSH",
+        "created": "2026-11-07T20:13:19.745407Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21GASTMRSH-MRSH"
+      },
+      "away": {
+        "id": "faa5d9ae-48b0-4f85-8f2f-8dcc92fde9f3",
+        "ticker": "KXNCAAFGAME-26NOV21GASTMRSH-GAST",
+        "created": "2026-11-07T20:13:19.745407Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21GASTMRSH-GAST"
+      }
+    },
+    "ball_id": "0ac8aab5-3706-481a-a85c-7bc2f33606f7",
+    "possession_side": "home",
+    "trailing_side": "away",
+    "quote_result": "next quote later than 30s"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV21USAUSM",
+    "date": "2026-11-21",
+    "signal_row": "2026-11-22.jsonl:2462",
+    "signal_ts": 1795306975.29793,
+    "milestone": "9dfd8f66-5d96-518b-a3e3-bc61fab20652",
+    "teams": {
+      "home": {
+        "id": "3b2e88fe-6639-4e45-a75d-751c75b64f5f",
+        "ticker": "KXNCAAFGAME-26NOV21USAUSM-USM",
+        "created": "2026-11-07T20:13:35.553528Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21USAUSM-USM"
+      },
+      "away": {
+        "id": "ce517a4f-3a08-49b7-8c6b-998a27d6bf47",
+        "ticker": "KXNCAAFGAME-26NOV21USAUSM-USA",
+        "created": "2026-11-07T20:13:35.553528Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21USAUSM-USA"
+      }
+    },
+    "ball_id": "3b2e88fe-6639-4e45-a75d-751c75b64f5f",
+    "possession_side": "home",
+    "trailing_side": "home",
+    "quote_result": "invalid book or insufficient size"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV21UNLVSJSU",
+    "date": "2026-11-21",
+    "signal_row": "2026-11-22.jsonl:17139",
+    "signal_ts": 1795317447.1931279,
+    "milestone": "6a844655-db34-52d3-a4ac-0748b0821686",
+    "teams": {
+      "home": {
+        "id": "adf4bbc4-05b7-45fa-9916-da416f2ea481",
+        "ticker": "KXNCAAFGAME-26NOV21UNLVSJSU-SJSU",
+        "created": "2026-11-08T02:04:58.932418Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21UNLVSJSU-SJSU"
+      },
+      "away": {
+        "id": "35ce7734-dbbd-4c4e-985c-992d4d6b5a61",
+        "ticker": "KXNCAAFGAME-26NOV21UNLVSJSU-UNLV",
+        "created": "2026-11-08T02:04:58.932418Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21UNLVSJSU-UNLV"
+      }
+    },
+    "ball_id": "35ce7734-dbbd-4c4e-985c-992d4d6b5a61",
+    "possession_side": "away",
+    "trailing_side": "home",
+    "quote_result": "next quote later than 30s"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV21VTMIA",
+    "date": "2026-11-21",
+    "signal_row": "2026-11-22.jsonl:17932",
+    "signal_ts": 1795318263.217154,
+    "milestone": "a1b23a26-8625-58b7-be3f-9ca54ebca97c",
+    "teams": {
+      "home": {
+        "id": "f17cc58a-4b13-4c14-b420-c3b7dd172fe4",
+        "ticker": "KXNCAAFGAME-26NOV21VTMIA-MIA",
+        "created": "2026-11-16T02:16:00.412472Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21VTMIA-MIA"
+      },
+      "away": {
+        "id": "58435bc1-489d-4661-b211-5037c934b192",
+        "ticker": "KXNCAAFGAME-26NOV21VTMIA-VT",
+        "created": "2026-11-16T02:16:00.412472Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21VTMIA-VT"
+      }
+    },
+    "ball_id": "f17cc58a-4b13-4c14-b420-c3b7dd172fe4",
+    "possession_side": "home",
+    "trailing_side": "away",
+    "quote_result": "next quote later than 30s"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV21CSUFRES",
+    "date": "2026-11-21",
+    "signal_row": "2026-11-22.jsonl:20174",
+    "signal_ts": 1795321181.479116,
+    "milestone": "00d31c14-d9f1-5a68-9c12-abad6fef1068",
+    "teams": {
+      "home": {
+        "id": "a4a6a11a-d3fe-4a6c-9742-1cb853b47750",
+        "ticker": "KXNCAAFGAME-26NOV21CSUFRES-FRES",
+        "created": "2026-11-08T02:05:14.378478Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21CSUFRES-FRES"
+      },
+      "away": {
+        "id": "378b4aa7-e3e3-401b-af77-e9355a4e6c87",
+        "ticker": "KXNCAAFGAME-26NOV21CSUFRES-CSU",
+        "created": "2026-11-08T02:05:14.378478Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21CSUFRES-CSU"
+      }
+    },
+    "ball_id": "378b4aa7-e3e3-401b-af77-e9355a4e6c87",
+    "possession_side": "away",
+    "trailing_side": "away",
+    "quote_result": "usable"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV21SDSUBSU",
+    "date": "2026-11-22",
+    "signal_row": "2026-11-22.jsonl:25519",
+    "signal_ts": 1795327305.26135,
+    "milestone": "5577fb0e-05bf-53a4-b044-3f859b8bc60c",
+    "teams": {
+      "home": {
+        "id": "4ee0688f-67c3-4450-b6b3-5907cd60bd9f",
+        "ticker": "KXNCAAFGAME-26NOV21SDSUBSU-BSU",
+        "created": "2026-11-08T05:06:14.023758Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21SDSUBSU-BSU"
+      },
+      "away": {
+        "id": "a73077eb-4cf1-4550-8e20-15a8747da266",
+        "ticker": "KXNCAAFGAME-26NOV21SDSUBSU-SDSU",
+        "created": "2026-11-08T05:06:14.023758Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21SDSUBSU-SDSU"
+      }
+    },
+    "ball_id": "4ee0688f-67c3-4450-b6b3-5907cd60bd9f",
+    "possession_side": "home",
+    "trailing_side": "away",
+    "quote_result": "next quote later than 30s"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV21HAWNEV",
+    "date": "2026-11-22",
+    "signal_row": "2026-11-22.jsonl:27468",
+    "signal_ts": 1795330449.680568,
+    "milestone": "f6d235b6-1a6b-57b9-aa72-28e00dd69326",
+    "teams": {
+      "home": {
+        "id": "547eaf27-448e-4498-ba41-9fb335f9e495",
+        "ticker": "KXNCAAFGAME-26NOV21HAWNEV-NEV",
+        "created": "2026-11-07T20:12:33.222744Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21HAWNEV-NEV"
+      },
+      "away": {
+        "id": "0c1080fa-b69c-48d6-b161-5694029980e8",
+        "ticker": "KXNCAAFGAME-26NOV21HAWNEV-HAW",
+        "created": "2026-11-07T20:12:33.222744Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21HAWNEV-HAW"
+      }
+    },
+    "ball_id": "547eaf27-448e-4498-ba41-9fb335f9e495",
+    "possession_side": "home",
+    "trailing_side": "away",
+    "quote_result": "next quote later than 30s"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV21USUORST",
+    "date": "2026-11-22",
+    "signal_row": "2026-11-22.jsonl:27610",
+    "signal_ts": 1795330706.65118,
+    "milestone": "2126b471-9dd2-516c-b0e4-5adff5df906f",
+    "teams": {
+      "home": {
+        "id": "0edfed6e-072f-4e43-829b-b20941a95b60",
+        "ticker": "KXNCAAFGAME-26NOV21USUORST-ORST",
+        "created": "2026-11-08T05:06:29.490088Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21USUORST-ORST"
+      },
+      "away": {
+        "id": "b4937c1f-1950-4f84-a9f7-62604e437398",
+        "ticker": "KXNCAAFGAME-26NOV21USUORST-USU",
+        "created": "2026-11-08T05:06:29.490088Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV21USUORST-USU"
+      }
+    },
+    "ball_id": "0edfed6e-072f-4e43-829b-b20941a95b60",
+    "possession_side": "home",
+    "trailing_side": "away",
+    "quote_result": "invalid book or insufficient size"
+  },
+  {
+    "event": "KXNFLGAME-26NOV22NOCHI",
+    "date": "2026-11-22",
+    "signal_row": "2026-11-22.jsonl:54241",
+    "signal_ts": 1795381357.537817,
+    "milestone": "3548ea00-dfd6-44d2-94c6-cd4a749b63de",
+    "teams": {
+      "home": {
+        "id": "9a77500a-1945-495e-b6f5-5c35bedaa8b9",
+        "ticker": "KXNFLGAME-26NOV22NOCHI-CHI",
+        "created": "2026-11-10T05:01:53.176271Z",
+        "recorded_ticker": "KXNFLGAME-26NOV22NOCHI-CHI"
+      },
+      "away": {
+        "id": "f7c2cd06-61bf-469e-984f-3ef56cb8f3d7",
+        "ticker": "KXNFLGAME-26NOV22NOCHI-NO",
+        "created": "2026-11-10T05:01:53.176271Z",
+        "recorded_ticker": "KXNFLGAME-26NOV22NOCHI-NO"
+      }
+    },
+    "ball_id": "f7c2cd06-61bf-469e-984f-3ef56cb8f3d7",
+    "possession_side": "away",
+    "trailing_side": "away",
+    "quote_result": "next quote later than 30s"
+  },
+  {
+    "event": "KXNFLGAME-26NOV22PITPHI",
+    "date": "2026-11-22",
+    "signal_row": "2026-11-22.jsonl:54455",
+    "signal_ts": 1795381734.356333,
+    "milestone": "1250f335-504d-4df3-b404-a13a702adde9",
+    "teams": {
+      "home": {
+        "id": "bc65405b-5bda-425c-b7c5-681c382e6a5a",
+        "ticker": "KXNFLGAME-26NOV22PITPHI-PHI",
+        "created": "2026-11-10T05:03:24.189961Z",
+        "recorded_ticker": "KXNFLGAME-26NOV22PITPHI-PHI"
+      },
+      "away": {
+        "id": "6aa76797-7833-45e1-85e3-96e0122801e1",
+        "ticker": "KXNFLGAME-26NOV22PITPHI-PIT",
+        "created": "2026-11-10T05:03:24.189961Z",
+        "recorded_ticker": "KXNFLGAME-26NOV22PITPHI-PIT"
+      }
+    },
+    "ball_id": "bc65405b-5bda-425c-b7c5-681c382e6a5a",
+    "possession_side": "home",
+    "trailing_side": "away",
+    "quote_result": "invalid book or insufficient size"
+  },
+  {
+    "event": "KXNFLGAME-26NOV22NYJLAC",
+    "date": "2026-11-22",
+    "signal_row": "2026-11-22.jsonl:59716",
+    "signal_ts": 1795390999.181398,
+    "milestone": "5fa32a20-6cce-4108-be50-f9e7f1d5986a",
+    "teams": {
+      "home": {
+        "id": "611e3786-3bfe-4919-bbd5-bc70fc13d827",
+        "ticker": "KXNFLGAME-26NOV22NYJLAC-LAC",
+        "created": "2026-11-10T05:03:39.250971Z",
+        "recorded_ticker": "KXNFLGAME-26NOV22NYJLAC-LAC"
+      },
+      "away": {
+        "id": "ccc2af2d-5c4d-4717-8036-5ba6bec5cfbd",
+        "ticker": "KXNFLGAME-26NOV22NYJLAC-NYJ",
+        "created": "2026-11-10T05:03:39.250971Z",
+        "recorded_ticker": "KXNFLGAME-26NOV22NYJLAC-NYJ"
+      }
+    },
+    "ball_id": "ccc2af2d-5c4d-4717-8036-5ba6bec5cfbd",
+    "possession_side": "away",
+    "trailing_side": "home",
+    "quote_result": "usable"
+  },
+  {
+    "event": "KXNFLGAME-26NOV22JACNYG",
+    "date": "2026-11-22",
+    "signal_row": "2026-11-23.jsonl:2393",
+    "signal_ts": 1795394927.217576,
+    "milestone": "a642279b-6969-43d1-97c2-aa34e66cf372",
+    "teams": {
+      "home": {
+        "id": "4fa3f3ec-f7e7-41ec-9383-a40af2d26297",
+        "ticker": "KXNFLGAME-26NOV22JACNYG-NYG",
+        "created": "2026-11-10T05:04:09.44436Z",
+        "recorded_ticker": "KXNFLGAME-26NOV22JACNYG-NYG"
+      },
+      "away": {
+        "id": "61a75ab7-eaf0-4601-b920-86b1e165007d",
+        "ticker": "KXNFLGAME-26NOV22JACNYG-JAC",
+        "created": "2026-11-10T05:04:09.44436Z",
+        "recorded_ticker": "KXNFLGAME-26NOV22JACNYG-JAC"
+      }
+    },
+    "ball_id": "4fa3f3ec-f7e7-41ec-9383-a40af2d26297",
+    "possession_side": "home",
+    "trailing_side": "away",
+    "quote_result": "usable"
+  },
+  {
+    "event": "KXNFLGAME-26NOV23CINWAS",
+    "date": "2026-11-23",
+    "signal_row": "2026-11-24.jsonl:14234",
+    "signal_ts": 1795493730.348706,
+    "milestone": "cdba304f-077f-4611-a7ac-1c4d8591151a",
+    "teams": {
+      "home": {
+        "id": "aa65dda6-9cb8-4c8b-812b-d0c1feaae54f",
+        "ticker": "KXNFLGAME-26NOV23CINWAS-WAS",
+        "created": "2026-11-10T05:04:39.642978Z",
+        "recorded_ticker": "KXNFLGAME-26NOV23CINWAS-WAS"
+      },
+      "away": {
+        "id": "b007a1ab-bca6-42c7-8706-62607a605866",
+        "ticker": "KXNFLGAME-26NOV23CINWAS-CIN",
+        "created": "2026-11-10T05:04:39.642978Z",
+        "recorded_ticker": "KXNFLGAME-26NOV23CINWAS-CIN"
+      }
+    },
+    "ball_id": "b007a1ab-bca6-42c7-8706-62607a605866",
+    "possession_side": "away",
+    "trailing_side": "home",
+    "quote_result": "usable"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV24KENTEMU",
+    "date": "2026-11-24",
+    "signal_row": "2026-11-25.jsonl:15695",
+    "signal_ts": 1795575343.633664,
+    "milestone": "2b113bdc-bb08-5504-88d9-54054abcdf0d",
+    "teams": {
+      "home": {
+        "id": "586a7e29-a8b0-4fcd-9ccb-6b12df0162fe",
+        "ticker": "KXNCAAFGAME-26NOV24KENTEMU-EMU",
+        "created": "2026-11-11T02:04:07.411411Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV24KENTEMU-EMU"
+      },
+      "away": {
+        "id": "be107279-93fe-4a83-b57a-3d2cb2e81737",
+        "ticker": "KXNCAAFGAME-26NOV24KENTEMU-KENT",
+        "created": "2026-11-11T02:04:07.411411Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV24KENTEMU-KENT"
+      }
+    },
+    "ball_id": "586a7e29-a8b0-4fcd-9ccb-6b12df0162fe",
+    "possession_side": "home",
+    "trailing_side": "away",
+    "quote_result": "usable"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV24MOHWMU",
+    "date": "2026-11-24",
+    "signal_row": "2026-11-25.jsonl:17143",
+    "signal_ts": 1795577098.859742,
+    "milestone": "f9ff1d31-fda7-573c-a8c1-df5faa09125a",
+    "teams": {
+      "home": {
+        "id": "8bb956de-6bd1-4a23-9c17-2650b9799ffe",
+        "ticker": "KXNCAAFGAME-26NOV24MOHWMU-WMU",
+        "created": "2026-11-10T20:04:41.029415Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV24MOHWMU-WMU"
+      },
+      "away": {
+        "id": "8035af46-2259-433c-ae79-2f0f7d88e789",
+        "ticker": "KXNCAAFGAME-26NOV24MOHWMU-MOH",
+        "created": "2026-11-10T20:04:41.029415Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV24MOHWMU-MOH"
+      }
+    },
+    "ball_id": "8bb956de-6bd1-4a23-9c17-2650b9799ffe",
+    "possession_side": "home",
+    "trailing_side": "home",
+    "quote_result": "usable"
+  },
+  {
+    "event": "KXNFLGAME-26NOV26PHIDAL",
+    "date": "2026-11-26",
+    "signal_row": "2026-11-27.jsonl:1323",
+    "signal_ts": 1795742440.381034,
+    "milestone": "0105e4aa-62ef-4966-8686-a1f52ffca181",
+    "teams": {
+      "home": {
+        "id": "62b97b7c-5503-461c-b328-fd8543219b22",
+        "ticker": "KXNFLGAME-26NOV26PHIDAL-DAL",
+        "created": "2026-11-17T05:01:26.346874Z",
+        "recorded_ticker": "KXNFLGAME-26NOV26PHIDAL-DAL"
+      },
+      "away": {
+        "id": "bc65405b-5bda-425c-b7c5-681c382e6a5a",
+        "ticker": "KXNFLGAME-26NOV26PHIDAL-PHI",
+        "created": "2026-11-17T05:01:26.346874Z",
+        "recorded_ticker": "KXNFLGAME-26NOV26PHIDAL-PHI"
+      }
+    },
+    "ball_id": "62b97b7c-5503-461c-b328-fd8543219b22",
+    "possession_side": "home",
+    "trailing_side": "away",
+    "quote_result": "usable"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV27BUFFAKR",
+    "date": "2026-11-27",
+    "signal_row": "2026-11-27.jsonl:32576",
+    "signal_ts": 1795809635.053638,
+    "milestone": "bc27c4f6-22c0-56a4-ba9f-66b48d1ed2a7",
+    "teams": {
+      "home": {
+        "id": "a47620b5-5fac-400f-b01c-50018f17a645",
+        "ticker": "KXNCAAFGAME-26NOV27BUFFAKR-AKR",
+        "created": "2026-11-13T17:05:15.915256Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV27BUFFAKR-AKR"
+      },
+      "away": {
+        "id": "d02cb013-fc71-47a8-81fe-29e0b6882e24",
+        "ticker": "KXNCAAFGAME-26NOV27BUFFAKR-BUFF",
+        "created": "2026-11-13T17:05:15.915256Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV27BUFFAKR-BUFF"
+      }
+    },
+    "ball_id": "d02cb013-fc71-47a8-81fe-29e0b6882e24",
+    "possession_side": "away",
+    "trailing_side": "home",
+    "quote_result": "next quote later than 30s"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV27NDSUSJSU",
+    "date": "2026-11-27",
+    "signal_row": "2026-11-28.jsonl:461",
+    "signal_ts": 1795824668.550863,
+    "milestone": "f4d069d7-ab38-5224-b7a4-259ed108af28",
+    "teams": {
+      "home": {
+        "id": "adf4bbc4-05b7-45fa-9916-da416f2ea481",
+        "ticker": "KXNCAAFGAME-26NOV27NDSUSJSU-SJSU",
+        "created": "2026-11-13T23:04:37.93333Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV27NDSUSJSU-SJSU"
+      },
+      "away": {
+        "id": "3ae8d24d-bfdf-472b-b2e8-d45088e15391",
+        "ticker": "KXNCAAFGAME-26NOV27NDSUSJSU-NDSU",
+        "created": "2026-11-13T23:04:37.93333Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV27NDSUSJSU-NDSU"
+      }
+    },
+    "ball_id": "3ae8d24d-bfdf-472b-b2e8-d45088e15391",
+    "possession_side": "away",
+    "trailing_side": "home",
+    "quote_result": "usable"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV28NAVYCHAR",
+    "date": "2026-11-28",
+    "signal_row": "2026-11-28.jsonl:34408",
+    "signal_ts": 1795895922.873238,
+    "milestone": "5df25d90-bb21-5f9b-9325-4e628606e904",
+    "teams": {
+      "home": {
+        "id": "837c6f6d-b9c0-4490-a00e-3b56b7a963f5",
+        "ticker": "KXNCAAFGAME-26NOV28NAVYCHAR-CHAR",
+        "created": "2026-11-14T20:04:16.367218Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV28NAVYCHAR-CHAR"
+      },
+      "away": {
+        "id": "1efc4e06-89bd-45ed-a580-5667af36aa02",
+        "ticker": "KXNCAAFGAME-26NOV28NAVYCHAR-NAVY",
+        "created": "2026-11-14T20:04:16.367218Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV28NAVYCHAR-NAVY"
+      }
+    },
+    "ball_id": "1efc4e06-89bd-45ed-a580-5667af36aa02",
+    "possession_side": "away",
+    "trailing_side": "home",
+    "quote_result": "next quote later than 30s"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV28CONNWYO",
+    "date": "2026-11-28",
+    "signal_row": "2026-11-28.jsonl:34655",
+    "signal_ts": 1795896149.8980129,
+    "milestone": "f3d74cee-309a-5d06-a541-ffb367e38a33",
+    "teams": {
+      "home": {
+        "id": "e64b56ac-9932-453b-8c68-9ba9c7033cd6",
+        "ticker": "KXNCAAFGAME-26NOV28CONNWYO-WYO",
+        "created": "2026-11-14T20:09:09.791248Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV28CONNWYO-WYO"
+      },
+      "away": {
+        "id": "6dafc587-bda4-450e-b94c-535b11de64fe",
+        "ticker": "KXNCAAFGAME-26NOV28CONNWYO-CONN",
+        "created": "2026-11-14T20:09:09.791248Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV28CONNWYO-CONN"
+      }
+    },
+    "ball_id": "6dafc587-bda4-450e-b94c-535b11de64fe",
+    "possession_side": "away",
+    "trailing_side": "home",
+    "quote_result": "next quote later than 30s"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV28CMUBALL",
+    "date": "2026-11-28",
+    "signal_row": "2026-11-28.jsonl:34974",
+    "signal_ts": 1795896331.34632,
+    "milestone": "1666b176-7347-59d6-b899-ab8fcb3ecf78",
+    "teams": {
+      "home": {
+        "id": "5af0118b-3a61-45fd-9703-c167d20b8825",
+        "ticker": "KXNCAAFGAME-26NOV28CMUBALL-BALL",
+        "created": "2026-11-14T17:04:14.859868Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV28CMUBALL-BALL"
+      },
+      "away": {
+        "id": "5f9eb380-c875-493a-8ec5-7b26e27a4f6e",
+        "ticker": "KXNCAAFGAME-26NOV28CMUBALL-CMU",
+        "created": "2026-11-14T17:04:14.859868Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV28CMUBALL-CMU"
+      }
+    },
+    "ball_id": "5f9eb380-c875-493a-8ec5-7b26e27a4f6e",
+    "possession_side": "away",
+    "trailing_side": "home",
+    "quote_result": "next quote later than 30s"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV28HARVMONM",
+    "date": "2026-11-28",
+    "signal_row": "2026-11-28.jsonl:36304",
+    "signal_ts": 1795897027.2977521,
+    "milestone": "710801ad-8c44-50d7-83a5-9453cc4972bc",
+    "teams": {
+      "home": {
+        "id": "bcc3fa99-bf6b-481f-87e5-d24fe2bbef87",
+        "ticker": "KXNCAAFGAME-26NOV28HARVMONM-MONM",
+        "created": "2026-11-25T17:01:25.14266Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV28HARVMONM-MONM"
+      },
+      "away": {
+        "id": "458892c7-5011-4170-b953-6baa0e7eddcd",
+        "ticker": "KXNCAAFGAME-26NOV28HARVMONM-HARV",
+        "created": "2026-11-25T17:01:25.14266Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV28HARVMONM-HARV"
+      }
+    },
+    "ball_id": "bcc3fa99-bf6b-481f-87e5-d24fe2bbef87",
+    "possession_side": "home",
+    "trailing_side": "home",
+    "quote_result": "next quote later than 30s"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV28KENNWKU",
+    "date": "2026-11-28",
+    "signal_row": "2026-11-28.jsonl:45763",
+    "signal_ts": 1795902350.919219,
+    "milestone": "72a93739-1148-5ee3-bfb1-115ee0ac4784",
+    "teams": {
+      "home": {
+        "id": "2eafddaf-140c-4c46-9a18-3a8a9d671964",
+        "ticker": "KXNCAAFGAME-26NOV28KENNWKU-WKU",
+        "created": "2026-11-14T20:10:28.427234Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV28KENNWKU-WKU"
+      },
+      "away": {
+        "id": "292dc322-c3f9-46d8-919c-d72a097bf829",
+        "ticker": "KXNCAAFGAME-26NOV28KENNWKU-KENN",
+        "created": "2026-11-14T20:10:28.427234Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV28KENNWKU-KENN"
+      }
+    },
+    "ball_id": "2eafddaf-140c-4c46-9a18-3a8a9d671964",
+    "possession_side": "home",
+    "trailing_side": "home",
+    "quote_result": "next quote later than 30s"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV28ULLGAST",
+    "date": "2026-11-28",
+    "signal_row": "2026-11-28.jsonl:48120",
+    "signal_ts": 1795903999.6558459,
+    "milestone": "0741fca6-24ea-5887-9bea-39f97252aa74",
+    "teams": {
+      "home": {
+        "id": "faa5d9ae-48b0-4f85-8f2f-8dcc92fde9f3",
+        "ticker": "KXNCAAFGAME-26NOV28ULLGAST-GAST",
+        "created": "2026-11-14T20:09:25.234606Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV28ULLGAST-GAST"
+      },
+      "away": {
+        "id": "f41c0d18-8de2-45e4-ad95-81c05cf52dfb",
+        "ticker": "KXNCAAFGAME-26NOV28ULLGAST-ULL",
+        "created": "2026-11-14T20:09:25.234606Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV28ULLGAST-ULL"
+      }
+    },
+    "ball_id": "faa5d9ae-48b0-4f85-8f2f-8dcc92fde9f3",
+    "possession_side": "home",
+    "trailing_side": "home",
+    "quote_result": "usable"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV28TROYARST",
+    "date": "2026-11-28",
+    "signal_row": "2026-11-28.jsonl:50181",
+    "signal_ts": 1795905724.239645,
+    "milestone": "a0ace280-23f6-517e-88e8-144d54b09c5b",
+    "teams": {
+      "home": {
+        "id": "1535c6e0-9f19-413c-940e-7212d0f834fa",
+        "ticker": "KXNCAAFGAME-26NOV28TROYARST-ARST",
+        "created": "2026-11-14T20:11:30.342734Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV28TROYARST-ARST"
+      },
+      "away": {
+        "id": "a3484578-3134-4a25-9c98-e1a05965f9aa",
+        "ticker": "KXNCAAFGAME-26NOV28TROYARST-TROY",
+        "created": "2026-11-14T20:11:30.342734Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV28TROYARST-TROY"
+      }
+    },
+    "ball_id": "1535c6e0-9f19-413c-940e-7212d0f834fa",
+    "possession_side": "home",
+    "trailing_side": "away",
+    "quote_result": "invalid book or insufficient size"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV28SCARCLEM",
+    "date": "2026-11-28",
+    "signal_row": "2026-11-28.jsonl:53753",
+    "signal_ts": 1795909143.009669,
+    "milestone": "7c182828-36e3-5e66-af94-9e8eb20bffc0",
+    "teams": {
+      "home": {
+        "id": "f060e85c-9173-4f46-97b3-93644748c16e",
+        "ticker": "KXNCAAFGAME-26NOV28SCARCLEM-CLEM",
+        "created": "2026-11-22T08:04:50.193669Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV28SCARCLEM-CLEM"
+      },
+      "away": {
+        "id": "e075fc6c-3596-42a9-99f0-c7c05b358808",
+        "ticker": "KXNCAAFGAME-26NOV28SCARCLEM-SCAR",
+        "created": "2026-11-22T08:04:50.193669Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV28SCARCLEM-SCAR"
+      }
+    },
+    "ball_id": "f060e85c-9173-4f46-97b3-93644748c16e",
+    "possession_side": "home",
+    "trailing_side": "home",
+    "quote_result": "usable"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV28MASSBGSU",
+    "date": "2026-11-28",
+    "signal_row": "2026-11-28.jsonl:53900",
+    "signal_ts": 1795909264.023571,
+    "milestone": "e7df2b9b-b890-5ef3-b326-8779db5268a4",
+    "teams": {
+      "home": {
+        "id": "63512fa9-9e9d-4b93-a7f3-6fb0a1412c18",
+        "ticker": "KXNCAAFGAME-26NOV28MASSBGSU-BGSU",
+        "created": "2026-11-14T17:04:30.26796Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV28MASSBGSU-BGSU"
+      },
+      "away": {
+        "id": "ab3974f1-c2f4-43de-85a0-62e0dd0b94bd",
+        "ticker": "KXNCAAFGAME-26NOV28MASSBGSU-MASS",
+        "created": "2026-11-14T17:04:30.26796Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV28MASSBGSU-MASS"
+      }
+    },
+    "ball_id": "ab3974f1-c2f4-43de-85a0-62e0dd0b94bd",
+    "possession_side": "away",
+    "trailing_side": "home",
+    "quote_result": "usable"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV28PSUMD",
+    "date": "2026-11-28",
+    "signal_row": "2026-11-28.jsonl:54659",
+    "signal_ts": 1795910050.56498,
+    "milestone": "c83b8b20-be78-585f-89d4-a90b5ad06a22",
+    "teams": {
+      "home": {
+        "id": "47bd6fd0-2ab9-448b-b698-f0bb15c5f2cc",
+        "ticker": "KXNCAAFGAME-26NOV28PSUMD-MD",
+        "created": "2026-11-14T20:08:38.975942Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV28PSUMD-MD"
+      },
+      "away": {
+        "id": "2a063f95-6320-451a-8175-1d85c9198790",
+        "ticker": "KXNCAAFGAME-26NOV28PSUMD-PSU",
+        "created": "2026-11-14T20:08:38.975942Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV28PSUMD-PSU"
+      }
+    },
+    "ball_id": "2a063f95-6320-451a-8175-1d85c9198790",
+    "possession_side": "away",
+    "trailing_side": "home",
+    "quote_result": "next quote later than 30s"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV28ILSTPEAY",
+    "date": "2026-11-28",
+    "signal_row": "2026-11-29.jsonl:1100",
+    "signal_ts": 1795911662.456171,
+    "milestone": "7d1f8c6e-54af-52b7-9a58-912825a5a95d",
+    "teams": {
+      "home": {
+        "id": "62ed71ca-54e7-488b-aebe-87f5a7bdf93f",
+        "ticker": "KXNCAAFGAME-26NOV28ILSTPEAY-PEAY",
+        "created": "2026-11-25T20:03:54.331961Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV28ILSTPEAY-PEAY"
+      },
+      "away": {
+        "id": "e355b997-56b0-403a-97f4-cad8649e2876",
+        "ticker": "KXNCAAFGAME-26NOV28ILSTPEAY-ILST",
+        "created": "2026-11-25T20:03:54.331961Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV28ILSTPEAY-ILST"
+      }
+    },
+    "ball_id": "62ed71ca-54e7-488b-aebe-87f5a7bdf93f",
+    "possession_side": "home",
+    "trailing_side": "away",
+    "quote_result": "usable"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV28OKLAMIZZ",
+    "date": "2026-11-28",
+    "signal_row": "2026-11-29.jsonl:1897",
+    "signal_ts": 1795912433.8814662,
+    "milestone": "87c0613f-f6b1-5f51-aa74-2c774d2419e3",
+    "teams": {
+      "home": {
+        "id": "2d4b8148-d11d-44f4-9284-61da616770cc",
+        "ticker": "KXNCAAFGAME-26NOV28OKLAMIZZ-MIZZ",
+        "created": "2026-11-14T20:05:33.842591Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV28OKLAMIZZ-MIZZ"
+      },
+      "away": {
+        "id": "19e65a21-93aa-44d9-be82-9078509fcc6a",
+        "ticker": "KXNCAAFGAME-26NOV28OKLAMIZZ-OKLA",
+        "created": "2026-11-14T20:05:33.842591Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV28OKLAMIZZ-OKLA"
+      }
+    },
+    "ball_id": "19e65a21-93aa-44d9-be82-9078509fcc6a",
+    "possession_side": "away",
+    "trailing_side": "home",
+    "quote_result": "usable"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV28AUBALA",
+    "date": "2026-11-28",
+    "signal_row": "2026-11-29.jsonl:11990",
+    "signal_ts": 1795925242.912881,
+    "milestone": "19943a32-338f-57d1-9f14-a29ec006c96b",
+    "teams": {
+      "home": {
+        "id": "d76c78bf-3249-4d7a-86d6-df7df6c0fb60",
+        "ticker": "KXNCAAFGAME-26NOV28AUBALA-ALA",
+        "created": "2026-11-22T08:12:16.745844Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV28AUBALA-ALA"
+      },
+      "away": {
+        "id": "a1a9b074-3b37-4077-908a-f25a6f962a4d",
+        "ticker": "KXNCAAFGAME-26NOV28AUBALA-AUB",
+        "created": "2026-11-22T08:12:16.745844Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV28AUBALA-AUB"
+      }
+    },
+    "ball_id": "a1a9b074-3b37-4077-908a-f25a6f962a4d",
+    "possession_side": "away",
+    "trailing_side": "home",
+    "quote_result": "next quote later than 30s"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV28TXSTUSU",
+    "date": "2026-11-29",
+    "signal_row": "2026-11-29.jsonl:14671",
+    "signal_ts": 1795933170.388138,
+    "milestone": "662e036a-fd48-5320-aa16-49b5f66eb683",
+    "teams": {
+      "home": {
+        "id": "b4937c1f-1950-4f84-a9f7-62604e437398",
+        "ticker": "KXNCAAFGAME-26NOV28TXSTUSU-USU",
+        "created": "2026-11-22T08:13:01.496503Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV28TXSTUSU-USU"
+      },
+      "away": {
+        "id": "c42e1ab3-4311-4a65-b28d-d4d71e9e8cf9",
+        "ticker": "KXNCAAFGAME-26NOV28TXSTUSU-TXST",
+        "created": "2026-11-22T08:13:01.496503Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV28TXSTUSU-TXST"
+      }
+    },
+    "ball_id": "b4937c1f-1950-4f84-a9f7-62604e437398",
+    "possession_side": "home",
+    "trailing_side": "away",
+    "quote_result": "next quote later than 30s"
+  },
+  {
+    "event": "KXNCAAFGAME-26NOV28SACHAW",
+    "date": "2026-11-29",
+    "signal_row": "2026-11-29.jsonl:15083",
+    "signal_ts": 1795936483.384201,
+    "milestone": "d70a8fad-8ef3-5152-ba21-dc6b1f6e0ceb",
+    "teams": {
+      "home": {
+        "id": "0c1080fa-b69c-48d6-b161-5694029980e8",
+        "ticker": "KXNCAAFGAME-26NOV28SACHAW-HAW",
+        "created": "2026-11-15T05:03:44.721127Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV28SACHAW-HAW"
+      },
+      "away": {
+        "id": "3a527168-1048-4cb3-ae17-13a86efde559",
+        "ticker": "KXNCAAFGAME-26NOV28SACHAW-SAC",
+        "created": "2026-11-15T05:03:44.721127Z",
+        "recorded_ticker": "KXNCAAFGAME-26NOV28SACHAW-SAC"
+      }
+    },
+    "ball_id": "0c1080fa-b69c-48d6-b161-5694029980e8",
+    "possession_side": "home",
+    "trailing_side": "away",
+    "quote_result": "next quote later than 30s"
+  },
+  {
+    "event": "KXNFLGAME-26NOV29NYGIND",
+    "date": "2026-11-29",
+    "signal_row": "2026-11-29.jsonl:52993",
+    "signal_ts": 1795986003.319094,
+    "milestone": "0b25a5b5-5fa2-46c1-9aac-c09c266cfaa9",
+    "teams": {
+      "home": {
+        "id": "fe5f8219-fef4-4498-83d5-f6cc6f2cb7bf",
+        "ticker": "KXNFLGAME-26NOV29NYGIND-IND",
+        "created": "2026-11-17T05:03:10.847219Z",
+        "recorded_ticker": "KXNFLGAME-26NOV29NYGIND-IND"
+      },
+      "away": {
+        "id": "4fa3f3ec-f7e7-41ec-9383-a40af2d26297",
+        "ticker": "KXNFLGAME-26NOV29NYGIND-NYG",
+        "created": "2026-11-17T05:03:10.847219Z",
+        "recorded_ticker": "KXNFLGAME-26NOV29NYGIND-NYG"
+      }
+    },
+    "ball_id": "4fa3f3ec-f7e7-41ec-9383-a40af2d26297",
+    "possession_side": "away",
+    "trailing_side": "home",
+    "quote_result": "next quote later than 30s"
+  },
+  {
+    "event": "KXNFLGAME-26NOV29SEASF",
+    "date": "2026-11-29",
+    "signal_row": "2026-11-30.jsonl:655",
+    "signal_ts": 1795998642.001055,
+    "milestone": "b3c9b922-0fd1-486e-963c-1b9d779959d2",
+    "teams": {
+      "home": {
+        "id": "bfaa7639-8bdf-47b2-8d28-98d2cdbefbcb",
+        "ticker": "KXNFLGAME-26NOV29SEASF-SF",
+        "created": "2026-11-17T05:03:55.65143Z",
+        "recorded_ticker": "KXNFLGAME-26NOV29SEASF-SF"
+      },
+      "away": {
+        "id": "8e52cc75-cba8-4373-9b62-b535b53b3be8",
+        "ticker": "KXNFLGAME-26NOV29SEASF-SEA",
+        "created": "2026-11-17T05:03:55.65143Z",
+        "recorded_ticker": "KXNFLGAME-26NOV29SEASF-SEA"
+      }
+    },
+    "ball_id": "8e52cc75-cba8-4373-9b62-b535b53b3be8",
+    "possession_side": "away",
+    "trailing_side": "away",
+    "quote_result": "usable"
+  },
+  {
+    "event": "KXNFLGAME-26NOV29LVCLE",
+    "date": "2026-11-29",
+    "signal_row": "2026-11-30.jsonl:3290",
+    "signal_ts": 1796012456.803861,
+    "milestone": "7f10ff15-3703-4a15-b75f-1168c9400cfe",
+    "teams": {
+      "home": {
+        "id": "05cc62a4-bd74-4b2c-ab7b-1b177b9f6790",
+        "ticker": "KXNFLGAME-26NOV29LVCLE-CLE",
+        "created": "2026-11-17T05:02:55.924659Z",
+        "recorded_ticker": "KXNFLGAME-26NOV29LVCLE-CLE"
+      },
+      "away": {
+        "id": "8b1ce23e-7d64-4213-85e9-7d12bc8c4d85",
+        "ticker": "KXNFLGAME-26NOV29LVCLE-LV",
+        "created": "2026-11-17T05:02:55.924659Z",
+        "recorded_ticker": "KXNFLGAME-26NOV29LVCLE-LV"
+      }
+    },
+    "ball_id": "8b1ce23e-7d64-4213-85e9-7d12bc8c4d85",
+    "possession_side": "away",
+    "trailing_side": "home",
+    "quote_result": "invalid book or insufficient size"
+  },
+  {
+    "event": "KXNFLGAME-26DEC03KCLAR",
+    "date": "2026-12-03",
+    "signal_row": "2026-12-04.jsonl:10315",
+    "signal_ts": 1796356751.9975019,
+    "milestone": "00d9988c-e88e-4ae2-8ba9-1172d8f2db36",
+    "teams": {
+      "home": {
+        "id": "422d5fd7-ad18-4c96-902d-6f7c50e4660f",
+        "ticker": "KXNFLGAME-26DEC03KCLAR-LAR",
+        "created": "2026-11-24T05:01:48.87142Z",
+        "recorded_ticker": "KXNFLGAME-26DEC03KCLAR-LAR"
+      },
+      "away": {
+        "id": "64f72720-2e4a-4cc8-a39b-ca148aecb389",
+        "ticker": "KXNFLGAME-26DEC03KCLAR-KC",
+        "created": "2026-11-24T05:01:48.87142Z",
+        "recorded_ticker": "KXNFLGAME-26DEC03KCLAR-KC"
+      }
+    },
+    "ball_id": "64f72720-2e4a-4cc8-a39b-ca148aecb389",
+    "possession_side": "away",
+    "trailing_side": "home",
+    "quote_result": "usable"
+  },
+  {
+    "event": "KXNCAAFGAME-26DEC04UTAHTTU",
+    "date": "2026-12-04",
+    "signal_row": "2026-12-05.jsonl:7958",
+    "signal_ts": 1796446631.285694,
+    "milestone": "39e357c5-c153-5faf-89a2-59d1bb1edd72",
+    "teams": {
+      "home": {
+        "id": "721c6368-9a6a-47f1-8fdb-302f25594b6e",
+        "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-UTAH",
+        "created": "2026-11-27T05:01:22.438273Z",
+        "recorded_ticker": "KXNCAAFGAME-26DEC04UTAHTTU-TTU"
+      },
+      "away": {
+        "id": "8c2bb3a9-6c76-47f6-8ccb-eef514f2d166",
+        "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-TTU",
+        "created": "2026-11-27T05:01:22.438273Z",
+        "recorded_ticker": "KXNCAAFGAME-26DEC04UTAHTTU-UTAH"
+      }
+    },
+    "ball_id": "721c6368-9a6a-47f1-8fdb-302f25594b6e",
+    "possession_side": "home",
+    "trailing_side": "home",
+    "quote_result": "next quote later than 30s"
+  },
+  {
+    "event": "KXNCAAFGAME-26DEC04NDSUUNM",
+    "date": "2026-12-05",
+    "signal_row": "2026-12-05.jsonl:8701",
+    "signal_ts": 1796451305.712965,
+    "milestone": "dbdb6fdc-d3f0-5bb3-b4cf-35a530dfc1c9",
+    "teams": {
+      "home": {
+        "id": "090e67b0-1460-4922-91f9-7f442b2eb856",
+        "ticker": "KXNCAAFGAME-26DEC04NDSUUNM-UNM",
+        "created": "2026-11-29T20:00:56.199716Z",
+        "recorded_ticker": "KXNCAAFGAME-26DEC04NDSUUNM-UNM"
+      },
+      "away": {
+        "id": "3ae8d24d-bfdf-472b-b2e8-d45088e15391",
+        "ticker": "KXNCAAFGAME-26DEC04NDSUUNM-NDSU",
+        "created": "2026-11-29T20:00:56.199716Z",
+        "recorded_ticker": "KXNCAAFGAME-26DEC04NDSUUNM-NDSU"
+      }
+    },
+    "ball_id": "090e67b0-1460-4922-91f9-7f442b2eb856",
+    "possession_side": "home",
+    "trailing_side": "away",
+    "quote_result": "invalid book or insufficient size"
+  },
+  {
+    "event": "KXNCAAFGAME-26DEC05TNTCYSU",
+    "date": "2026-12-05",
+    "signal_row": "2026-12-05.jsonl:36948",
+    "signal_ts": 1796500880.8184671,
+    "milestone": "9b47b50a-aec0-5602-8126-c485e98a733b",
+    "teams": {
+      "home": {
+        "id": "811682fa-9d13-4ecb-ab8a-03944ff5731e",
+        "ticker": "KXNCAAFGAME-26DEC05TNTCYSU-YSU",
+        "created": "2026-11-28T23:02:43.352904Z",
+        "recorded_ticker": "KXNCAAFGAME-26DEC05TNTCYSU-YSU"
+      },
+      "away": {
+        "id": "6d448d1b-775d-4f8c-bf6a-dc3190ccdf0d",
+        "ticker": "KXNCAAFGAME-26DEC05TNTCYSU-TNTC",
+        "created": "2026-11-28T23:02:43.352904Z",
+        "recorded_ticker": "KXNCAAFGAME-26DEC05TNTCYSU-TNTC"
+      }
+    },
+    "ball_id": "811682fa-9d13-4ecb-ab8a-03944ff5731e",
+    "possession_side": "home",
+    "trailing_side": "away",
+    "quote_result": "usable"
+  },
+  {
+    "event": "KXNCAAFGAME-26DEC05TOLBUFF",
+    "date": "2026-12-05",
+    "signal_row": "2026-12-05.jsonl:42268",
+    "signal_ts": 1796503543.5794308,
+    "milestone": "d0c0ddeb-5875-585b-b8a4-dd4682aef785",
+    "teams": {
+      "home": {
+        "id": "d02cb013-fc71-47a8-81fe-29e0b6882e24",
+        "ticker": "KXNCAAFGAME-26DEC05TOLBUFF-BUFF",
+        "created": "2026-11-28T02:01:38.191548Z",
+        "recorded_ticker": "KXNCAAFGAME-26DEC05TOLBUFF-BUFF"
+      },
+      "away": {
+        "id": "763afe17-0607-42d7-8d23-bbec306c1c4b",
+        "ticker": "KXNCAAFGAME-26DEC05TOLBUFF-TOL",
+        "created": "2026-11-28T02:01:38.191548Z",
+        "recorded_ticker": "KXNCAAFGAME-26DEC05TOLBUFF-TOL"
+      }
+    },
+    "ball_id": "763afe17-0607-42d7-8d23-bbec306c1c4b",
+    "possession_side": "away",
+    "trailing_side": "home",
+    "quote_result": "next quote later than 30s"
+  },
+  {
+    "event": "KXNCAAFGAME-26DEC05AAMUPV",
+    "date": "2026-12-05",
+    "signal_row": "2026-12-05.jsonl:52425",
+    "signal_ts": 1796511301.7872372,
+    "milestone": "70434f47-d54a-59da-b252-b730ae0dc019",
+    "teams": {
+      "home": {
+        "id": "45c13c2b-38fd-4ea8-b382-fb54069c2ecb",
+        "ticker": "KXNCAAFGAME-26DEC05AAMUPV-PV",
+        "created": "2026-11-22T05:02:14.153039Z",
+        "recorded_ticker": "KXNCAAFGAME-26DEC05AAMUPV-PV"
+      },
+      "away": {
+        "id": "e9b72d42-ea8b-42be-9c23-695e6b7294b3",
+        "ticker": "KXNCAAFGAME-26DEC05AAMUPV-AAMU",
+        "created": "2026-11-22T05:02:14.153039Z",
+        "recorded_ticker": "KXNCAAFGAME-26DEC05AAMUPV-AAMU"
+      }
+    },
+    "ball_id": "45c13c2b-38fd-4ea8-b382-fb54069c2ecb",
+    "possession_side": "home",
+    "trailing_side": "home",
+    "quote_result": "usable"
+  },
+  {
+    "event": "KXNCAAFGAME-26DEC05UNTUTSA",
+    "date": "2026-12-05",
+    "signal_row": "2026-12-06.jsonl:14789",
+    "signal_ts": 1796532544.337109,
+    "milestone": "a9f5f619-50e2-5eb9-aa6b-98f460ae2ed1",
+    "teams": {
+      "home": {
+        "id": "5c8ee0ed-a25e-4827-97cf-32467c77f904",
+        "ticker": "KXNCAAFGAME-26DEC05UNTUTSA-UTSA",
+        "created": "2026-11-29T02:01:32.092157Z",
+        "recorded_ticker": "KXNCAAFGAME-26DEC05UNTUTSA-UTSA"
+      },
+      "away": {
+        "id": "6ef86191-9211-4ea4-bbe4-bb7cdc04ebf4",
+        "ticker": "KXNCAAFGAME-26DEC05UNTUTSA-UNT",
+        "created": "2026-11-29T02:01:32.092157Z",
+        "recorded_ticker": "KXNCAAFGAME-26DEC05UNTUTSA-UNT"
+      }
+    },
+    "ball_id": "5c8ee0ed-a25e-4827-97cf-32467c77f904",
+    "possession_side": "home",
+    "trailing_side": "home",
+    "quote_result": "usable"
+  },
+  {
+    "event": "KXNCAAFGAME-26DEC05NAUSDAK",
+    "date": "2026-12-06",
+    "signal_row": "2026-12-06.jsonl:17726",
+    "signal_ts": 1796538094.611881,
+    "milestone": "f06467e0-4cf6-59eb-9083-17eb255209c5",
+    "teams": {
+      "home": {
+        "id": "71105e96-4ac4-416c-acc5-6df9745b4534",
+        "ticker": "KXNCAAFGAME-26DEC05NAUSDAK-SDAK",
+        "created": "2026-11-29T02:02:20.258009Z",
+        "recorded_ticker": "KXNCAAFGAME-26DEC05NAUSDAK-SDAK"
+      },
+      "away": {
+        "id": "23b7bfb4-d82a-4b3d-9a7e-34f3ec7a7658",
+        "ticker": "KXNCAAFGAME-26DEC05NAUSDAK-NAU",
+        "created": "2026-11-29T02:02:20.258009Z",
+        "recorded_ticker": "KXNCAAFGAME-26DEC05NAUSDAK-NAU"
+      }
+    },
+    "ball_id": "71105e96-4ac4-416c-acc5-6df9745b4534",
+    "possession_side": "home",
+    "trailing_side": "away",
+    "quote_result": "invalid book or insufficient size"
+  },
+  {
+    "event": "KXNFLGAME-26DEC06LACTB",
+    "date": "2026-12-06",
+    "signal_row": "2026-12-06.jsonl:45520",
+    "signal_ts": 1796590322.627732,
+    "milestone": "8773c26f-6ea8-4d09-a496-11a73900cdc2",
+    "teams": {
+      "home": {
+        "id": "1105fa0d-c798-4020-9e24-f377a334b3d9",
+        "ticker": "KXNFLGAME-26DEC06LACTB-TB",
+        "created": "2026-11-24T05:03:34.581927Z",
+        "recorded_ticker": "KXNFLGAME-26DEC06LACTB-TB"
+      },
+      "away": {
+        "id": "611e3786-3bfe-4919-bbd5-bc70fc13d827",
+        "ticker": "KXNFLGAME-26DEC06LACTB-LAC",
+        "created": "2026-11-24T05:03:34.581927Z",
+        "recorded_ticker": "KXNFLGAME-26DEC06LACTB-LAC"
+      }
+    },
+    "ball_id": "1105fa0d-c798-4020-9e24-f377a334b3d9",
+    "possession_side": "home",
+    "trailing_side": "away",
+    "quote_result": "next quote later than 30s"
+  },
+  {
+    "event": "KXNFLGAME-26DEC06WASTEN",
+    "date": "2026-12-06",
+    "signal_row": "2026-12-06.jsonl:45708",
+    "signal_ts": 1796590519.3333461,
+    "milestone": "c9339c2f-77af-4b68-8c6f-1aba4a62caed",
+    "teams": {
+      "home": {
+        "id": "7c86629b-eafc-47b4-9204-b46a2d0e9cbb",
+        "ticker": "KXNFLGAME-26DEC06WASTEN-TEN",
+        "created": "2026-11-24T05:02:34.077412Z",
+        "recorded_ticker": "KXNFLGAME-26DEC06WASTEN-TEN"
+      },
+      "away": {
+        "id": "aa65dda6-9cb8-4c8b-812b-d0c1feaae54f",
+        "ticker": "KXNFLGAME-26DEC06WASTEN-WAS",
+        "created": "2026-11-24T05:02:34.077412Z",
+        "recorded_ticker": "KXNFLGAME-26DEC06WASTEN-WAS"
+      }
+    },
+    "ball_id": "7c86629b-eafc-47b4-9204-b46a2d0e9cbb",
+    "possession_side": "home",
+    "trailing_side": "away",
+    "quote_result": "next quote later than 30s"
+  },
+  {
+    "event": "KXNFLGAME-26DEC06DETATL",
+    "date": "2026-12-06",
+    "signal_row": "2026-12-06.jsonl:45713",
+    "signal_ts": 1796590534.410675,
+    "milestone": "a47ceab8-6837-4e30-a302-62545596f435",
+    "teams": {
+      "home": {
+        "id": "75685be6-4388-4bba-8bcb-d0b0c24feb50",
+        "ticker": "KXNFLGAME-26DEC06DETATL-ATL",
+        "created": "2026-11-24T05:02:49.090101Z",
+        "recorded_ticker": "KXNFLGAME-26DEC06DETATL-ATL"
+      },
+      "away": {
+        "id": "f95a55a7-8472-4ffa-be20-14547e3c32ff",
+        "ticker": "KXNFLGAME-26DEC06DETATL-DET",
+        "created": "2026-11-24T05:02:49.090101Z",
+        "recorded_ticker": "KXNFLGAME-26DEC06DETATL-DET"
+      }
+    },
+    "ball_id": "f95a55a7-8472-4ffa-be20-14547e3c32ff",
+    "possession_side": "away",
+    "trailing_side": "home",
+    "quote_result": "next quote later than 30s"
+  },
+  {
+    "event": "KXNFLGAME-26DEC06PHIARI",
+    "date": "2026-12-06",
+    "signal_row": "2026-12-07.jsonl:194",
+    "signal_ts": 1796601893.77493,
+    "milestone": "452f6ba8-5b17-4eef-8e60-5162767ab4ca",
+    "teams": {
+      "home": {
+        "id": "d73dae4f-1f08-4b5e-bf23-4e25e9b6a69c",
+        "ticker": "KXNFLGAME-26DEC06PHIARI-ARI",
+        "created": "2026-11-24T05:03:49.566581Z",
+        "recorded_ticker": "KXNFLGAME-26DEC06PHIARI-ARI"
+      },
+      "away": {
+        "id": "bc65405b-5bda-425c-b7c5-681c382e6a5a",
+        "ticker": "KXNFLGAME-26DEC06PHIARI-PHI",
+        "created": "2026-11-24T05:03:49.566581Z",
+        "recorded_ticker": "KXNFLGAME-26DEC06PHIARI-PHI"
+      }
+    },
+    "ball_id": "d73dae4f-1f08-4b5e-bf23-4e25e9b6a69c",
+    "possession_side": "home",
+    "trailing_side": "away",
+    "quote_result": "next quote later than 30s"
+  }
+]

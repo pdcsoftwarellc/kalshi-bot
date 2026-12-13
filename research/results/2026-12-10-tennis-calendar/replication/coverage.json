@@ -1,0 +1,122 @@
+{
+  "cutoff_utc": "2026-12-10",
+  "fees": {
+    "KXATPCHALLENGERMATCH": {
+      "changes": [],
+      "fee_multiplier": 1,
+      "fee_type": "quadratic"
+    },
+    "KXATPMATCH": {
+      "changes": [
+        {
+          "fee_multiplier": 1,
+          "fee_type": "quadratic_with_maker_fees",
+          "id": "7c0c04b4-98bc-4de7-aa58-88bef099b8fa",
+          "scheduled_ts": "2025-11-15T08:00:00Z",
+          "series_ticker": "KXATPMATCH"
+        }
+      ],
+      "fee_multiplier": 1,
+      "fee_type": "quadratic_with_maker_fees"
+    },
+    "KXITFMATCH": {
+      "changes": [],
+      "fee_multiplier": 1,
+      "fee_type": "quadratic"
+    },
+    "KXITFWMATCH": {
+      "changes": [],
+      "fee_multiplier": 1,
+      "fee_type": "quadratic"
+    },
+    "KXWTACHALLENGERMATCH": {
+      "changes": [],
+      "fee_multiplier": 1,
+      "fee_type": "quadratic"
+    },
+    "KXWTAMATCH": {
+      "changes": [
+        {
+          "fee_multiplier": 1,
+          "fee_type": "quadratic_with_maker_fees",
+          "id": "ae48f939-cb32-44fd-b355-e4f577d4da3b",
+          "scheduled_ts": "2025-11-15T08:00:00Z",
+          "series_ticker": "KXWTAMATCH"
+        }
+      ],
+      "fee_multiplier": 1,
+      "fee_type": "quadratic_with_maker_fees"
+    },
+    "overrides": []
+  },
+  "followup_history_eligible": null,
+  "matches_sha256": "b3a43df887f5883f7ee7714c15215b136dd9e3fcb72bf6dc46ce6c585cb054ad",
+  "roster": {
+    "KXATPCHALLENGERMATCH 2026-01": 601,
+    "KXATPCHALLENGERMATCH 2026-02": 938,
+    "KXATPCHALLENGERMATCH 2026-03": 1186,
+    "KXATPCHALLENGERMATCH 2026-04": 1157,
+    "KXATPCHALLENGERMATCH 2026-05": 1036,
+    "KXATPCHALLENGERMATCH 2026-06": 1070,
+    "KXATPCHALLENGERMATCH 2026-07": 1149,
+    "KXATPCHALLENGERMATCH 2026-08": 1036,
+    "KXATPCHALLENGERMATCH 2026-09": 1227,
+    "KXATPCHALLENGERMATCH 2026-10": 1120,
+    "KXATPCHALLENGERMATCH 2026-11": 1395,
+    "KXATPCHALLENGERMATCH 2026-12": 375,
+    "KXATPMATCH 2026-01": 433,
+    "KXATPMATCH 2026-02": 416,
+    "KXATPMATCH 2026-03": 350,
+    "KXATPMATCH 2026-04": 344,
+    "KXATPMATCH 2026-05": 457,
+    "KXATPMATCH 2026-06": 466,
+    "KXATPMATCH 2026-07": 350,
+    "KXATPMATCH 2026-08": 479,
+    "KXATPMATCH 2026-09": 186,
+    "KXATPMATCH 2026-10": 412,
+    "KXATPMATCH 2026-11": 93,
+    "KXATPMATCH 2026-12": 12,
+    "KXITFMATCH 2026-04": 1871,
+    "KXITFMATCH 2026-05": 4268,
+    "KXITFMATCH 2026-06": 4376,
+    "KXITFMATCH 2026-07": 3036,
+    "KXITFMATCH 2026-08": 2735,
+    "KXITFMATCH 2026-09": 2505,
+    "KXITFMATCH 2026-10": 2378,
+    "KXITFMATCH 2026-11": 2416,
+    "KXITFMATCH 2026-12": 711,
+    "KXITFWMATCH 2026-04": 2018,
+    "KXITFWMATCH 2026-05": 3920,
+    "KXITFWMATCH 2026-06": 3681,
+    "KXITFWMATCH 2026-07": 2819,
+    "KXITFWMATCH 2026-08": 2121,
+    "KXITFWMATCH 2026-09": 2132,
+    "KXITFWMATCH 2026-10": 2892,
+    "KXITFWMATCH 2026-11": 2336,
+    "KXITFWMATCH 2026-12": 663,
+    "KXWTACHALLENGERMATCH 2026-01": 15,
+    "KXWTACHALLENGERMATCH 2026-02": 248,
+    "KXWTACHALLENGERMATCH 2026-03": 159,
+    "KXWTACHALLENGERMATCH 2026-04": 234,
+    "KXWTACHALLENGERMATCH 2026-05": 187,
+    "KXWTACHALLENGERMATCH 2026-06": 267,
+    "KXWTACHALLENGERMATCH 2026-07": 350,
+    "KXWTACHALLENGERMATCH 2026-08": 74,
+    "KXWTACHALLENGERMATCH 2026-09": 444,
+    "KXWTACHALLENGERMATCH 2026-10": 352,
+    "KXWTACHALLENGERMATCH 2026-11": 194,
+    "KXWTACHALLENGERMATCH 2026-12": 47,
+    "KXWTAMATCH 2026-01": 514,
+    "KXWTAMATCH 2026-02": 323,
+    "KXWTAMATCH 2026-03": 362,
+    "KXWTAMATCH 2026-04": 291,
+    "KXWTAMATCH 2026-05": 449,
+    "KXWTAMATCH 2026-06": 497,
+    "KXWTAMATCH 2026-07": 325,
+    "KXWTAMATCH 2026-08": 472,
+    "KXWTAMATCH 2026-09": 303,
+    "KXWTAMATCH 2026-10": 427,
+    "KXWTAMATCH 2026-11": 113
+  },
+  "sample": 1199
+}

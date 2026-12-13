@@ -2,7 +2,15 @@
 
 The prior Freddie Mac rate was 7.21%. The comparison uses the December 9 MBA survey and the unchanged prior rate on the same strike.
 
-The two direct-book reads are scheduled for December 9 at 9:00 and 9:01 a.m. Central. The Freddie Mac release is due December 10 at 11:00 a.m. Central.
+December 10 mortgage review • KX30YMORTW-26DEC10-T7.21
+
+Freddie first print 7.23%. Actual YES payout 100¢.
+
+Candidate forecast 7.28%, YES. Decision displayed one-lot, arrival displayed one-lot. Arrival ask 75¢, required funding 76.32¢. Modeled net 23.68¢, one cent worse 22.72¢.
+
+Control forecast 7.21%, NO. Decision displayed one-lot, arrival displayed one-lot. Arrival ask 43¢, required funding 44.72¢. Modeled net -44.72¢, one cent worse -45.73¢.
+
+Paired improvement 68.4¢.
 
 [December 8 rehearsal, excluded from scoring](preflight.json)
 

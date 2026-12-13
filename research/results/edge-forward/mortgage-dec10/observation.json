@@ -1,6 +1,649 @@
 {
-  "attempts": {},
+  "arrival_book": {
+    "book_status": "two_sided",
+    "error": null,
+    "http_age": null,
+    "http_date": "Wed, 09 Dec 2026 15:01:00 GMT",
+    "label": "arrival_book",
+    "no_ask": "43",
+    "no_ask_size": "1",
+    "no_bid": "25",
+    "no_bid_size": "1",
+    "received": 1796828460.481864,
+    "refs": [
+      {
+        "body_file": "bodies/8e3a127eda6205638fcf591903c988c6eeb83250d379ff8938ed6d23ca6f2670.gz",
+        "body_sha256": "8e3a127eda6205638fcf591903c988c6eeb83250d379ff8938ed6d23ca6f2670",
+        "elapsed_seconds": 0.11709191603586078,
+        "error": null,
+        "http_age": null,
+        "http_date": "Wed, 09 Dec 2026 15:01:00 GMT",
+        "http_status": 200,
+        "method": "GET",
+        "params": {
+          "tickers": "KX30YMORTW-26DEC10-T7.21"
+        },
+        "path": "/markets/orderbooks",
+        "quality": "ok",
+        "receipt_file": "requests/arrival_book/1796828460364771-cc2c8c91635ac44a79e739a1ec1fc8a39da9c9497bebdb38648f5ab7a0bfa806.json",
+        "receipt_sha256": "cc2c8c91635ac44a79e739a1ec1fc8a39da9c9497bebdb38648f5ab7a0bfa806",
+        "received": 1796828460.481864,
+        "sent": 1796828460.3647711,
+        "stage": "arrival_book",
+        "url": "https://external-api.kalshi.com/trade-api/v2/markets/orderbooks?tickers=KX30YMORTW-26DEC10-T7.21"
+      }
+    ],
+    "sent": 1796828460.3647711,
+    "stage_file": "stages/arrival_book/3c9d40d5eb973e32312e06503144fea7c867831e77a055da62be2e7a21cc1287.json",
+    "ticker": "KX30YMORTW-26DEC10-T7.21",
+    "valid": true,
+    "yes_ask": "75",
+    "yes_ask_size": "1",
+    "yes_bid": "57",
+    "yes_bid_size": "1"
+  },
+  "attempts": {
+    "arrival_book": [
+      {
+        "file": "arrival_book-1.json",
+        "next": 1796828460.2908373,
+        "started": "2026-12-09T15:01:00.140+00:00",
+        "status": "observed"
+      }
+    ],
+    "decision_book": [
+      {
+        "file": "decision_book-1.json",
+        "next": 1796828400.29371,
+        "started": "2026-12-09T15:00:00.143+00:00",
+        "status": "observed"
+      }
+    ],
+    "freddie": [
+      {
+        "file": "freddie-1.json",
+        "next": 1796922120.0652301,
+        "started": "2026-12-10T17:00:00.065+00:00",
+        "status": "no eligible response"
+      },
+      {
+        "file": "freddie-2.json",
+        "next": 1796922240.1392288,
+        "started": "2026-12-10T17:02:00.139+00:00",
+        "status": "observed"
+      }
+    ],
+    "mba": [
+      {
+        "file": "mba-1.json",
+        "next": 1796817900.1412191,
+        "started": "2026-12-09T12:00:00.141+00:00",
+        "status": "no eligible response"
+      },
+      {
+        "file": "mba-2.json",
+        "next": 1796818200.289481,
+        "started": "2026-12-09T12:05:00.289+00:00",
+        "status": "observed"
+      }
+    ],
+    "selection": [
+      {
+        "file": "selection-1.json",
+        "next": 1796828115.149492,
+        "started": "2026-12-09T14:55:00.149+00:00",
+        "status": "observed"
+      }
+    ],
+    "settled_market": [
+      {
+        "file": "settled_market-1.json",
+        "next": 1796922123.923817,
+        "started": "2026-12-10T17:00:03.923+00:00",
+        "status": "no eligible response"
+      },
+      {
+        "file": "settled_market-2.json",
+        "next": 1796922243.923937,
+        "started": "2026-12-10T17:02:03.923+00:00",
+        "status": "no eligible response"
+      },
+      {
+        "file": "settled_market-3.json",
+        "next": 1796922363.9983628,
+        "started": "2026-12-10T17:04:03.998+00:00",
+        "status": "no eligible response"
+      },
+      {
+        "file": "settled_market-4.json",
+        "next": 1796922484.071393,
+        "started": "2026-12-10T17:06:04.071+00:00",
+        "status": "no eligible response"
+      },
+      {
+        "file": "settled_market-5.json",
+        "next": 1796922604.145097,
+        "started": "2026-12-10T17:08:04.145+00:00",
+        "status": "no eligible response"
+      },
+      {
+        "file": "settled_market-6.json",
+        "next": 1796922724.28278,
+        "started": "2026-12-10T17:10:04.282+00:00",
+        "status": "no eligible response"
+      },
+      {
+        "file": "settled_market-7.json",
+        "next": 1796922844.4311948,
+        "started": "2026-12-10T17:12:04.431+00:00",
+        "status": "no eligible response"
+      },
+      {
+        "file": "settled_market-8.json",
+        "next": 1796922964.558164,
+        "started": "2026-12-10T17:14:04.558+00:00",
+        "status": "no eligible response"
+      },
+      {
+        "file": "settled_market-9.json",
+        "next": 1796923084.706513,
+        "started": "2026-12-10T17:16:04.706+00:00",
+        "status": "no eligible response"
+      },
+      {
+        "file": "settled_market-10.json",
+        "next": 1796923204.8335612,
+        "started": "2026-12-10T17:18:04.833+00:00",
+        "status": "no eligible response"
+      },
+      {
+        "file": "settled_market-11.json",
+        "next": 1796923324.9499269,
+        "started": "2026-12-10T17:20:04.949+00:00",
+        "status": "no eligible response"
+      },
+      {
+        "file": "settled_market-12.json",
+        "next": 1796923445.066284,
+        "started": "2026-12-10T17:22:05.066+00:00",
+        "status": "no eligible response"
+      },
+      {
+        "file": "settled_market-13.json",
+        "next": 1796923565.203972,
+        "started": "2026-12-10T17:24:05.203+00:00",
+        "status": "no eligible response"
+      },
+      {
+        "file": "settled_market-14.json",
+        "next": 1796923685.340524,
+        "started": "2026-12-10T17:26:05.340+00:00",
+        "status": "no eligible response"
+      },
+      {
+        "file": "settled_market-15.json",
+        "next": 1796923805.487944,
+        "started": "2026-12-10T17:28:05.487+00:00",
+        "status": "no eligible response"
+      },
+      {
+        "file": "settled_market-16.json",
+        "next": 1796923925.6361558,
+        "started": "2026-12-10T17:30:05.636+00:00",
+        "status": "no eligible response"
+      },
+      {
+        "file": "settled_market-17.json",
+        "next": 1796924045.784533,
+        "started": "2026-12-10T17:32:05.784+00:00",
+        "status": "no eligible response"
+      },
+      {
+        "file": "settled_market-18.json",
+        "next": 1796924165.9328651,
+        "started": "2026-12-10T17:34:05.932+00:00",
+        "status": "no eligible response"
+      },
+      {
+        "file": "settled_market-19.json",
+        "next": 1796924286.0704541,
+        "started": "2026-12-10T17:36:06.070+00:00",
+        "status": "no eligible response"
+      },
+      {
+        "file": "settled_market-20.json",
+        "next": 1796924406.2021,
+        "started": "2026-12-10T17:38:06.202+00:00",
+        "status": "no eligible response"
+      },
+      {
+        "file": "settled_market-21.json",
+        "next": 1796924526.324351,
+        "started": "2026-12-10T17:40:06.324+00:00",
+        "status": "observed"
+      }
+    ]
+  },
+  "decision_book": {
+    "book_status": "two_sided",
+    "error": null,
+    "http_age": null,
+    "http_date": "Wed, 09 Dec 2026 15:00:00 GMT",
+    "label": "decision_book",
+    "no_ask": "43",
+    "no_ask_size": "1",
+    "no_bid": "25",
+    "no_bid_size": "1",
+    "received": 1796828400.4546208,
+    "refs": [
+      {
+        "body_file": "bodies/8d275ba86b5de7472e4f6373c0872c73b6a39264a2efc9b82ea466942de53f1c.gz",
+        "body_sha256": "8d275ba86b5de7472e4f6373c0872c73b6a39264a2efc9b82ea466942de53f1c",
+        "elapsed_seconds": 0.11258929199539125,
+        "error": null,
+        "http_age": null,
+        "http_date": "Wed, 09 Dec 2026 15:00:00 GMT",
+        "http_status": 200,
+        "method": "GET",
+        "params": {
+          "tickers": "KX30YMORTW-26DEC10-T7.21"
+        },
+        "path": "/markets/orderbooks",
+        "quality": "ok",
+        "receipt_file": "requests/decision_book/1796828400342032-a877dba314b4dcce91466cb4812bcfab674dace98c543afccfa086ba6296eec5.json",
+        "receipt_sha256": "a877dba314b4dcce91466cb4812bcfab674dace98c543afccfa086ba6296eec5",
+        "received": 1796828400.4546208,
+        "sent": 1796828400.342032,
+        "stage": "decision_book",
+        "url": "https://external-api.kalshi.com/trade-api/v2/markets/orderbooks?tickers=KX30YMORTW-26DEC10-T7.21"
+      }
+    ],
+    "sent": 1796828400.342032,
+    "stage_file": "stages/decision_book/fd80c9cd8a798f7b8684c92bbc06b3c06dca95516a3ea200fa359c716b4242a3.json",
+    "ticker": "KX30YMORTW-26DEC10-T7.21",
+    "valid": true,
+    "yes_ask": "75",
+    "yes_ask_size": "1",
+    "yes_bid": "57",
+    "yes_bid_size": "1"
+  },
   "event": "KX30YMORTW-26DEC10",
+  "freddie": {
+    "body_path": "/Users/hyperionpett/code/kalshi-bot/data/raw/mortgage-forward-dec10/study/mortgage-week-sources/2026-12-10/freddie/bodies/f4497e91624db447446d7013092d81d8b465333447b12cc76ad86ad0cfa7f9ae.gz",
+    "evidence": "Freddie Mac dated 30-year PMMS release sentence, 2026-12-10, 7.23%",
+    "first_print_basis": "dated issuer release, first local observation",
+    "provenance": {
+      "clock_basis": "local completion of public GET",
+      "date_basis": "target source release date on page or release-day vintage",
+      "final_url": "https://www.freddiemac.com/pmms",
+      "first_print_basis": "dated issuer release, first local observation",
+      "kind": "Freddie Mac current release",
+      "requested": "https://www.freddiemac.com/pmms"
+    },
+    "rate": "7.23",
+    "receipt_path": "/Users/hyperionpett/code/kalshi-bot/data/raw/mortgage-forward-dec10/study/mortgage-week-sources/2026-12-10/freddie/requests/1796922120239618000-87450-06119dfde2.json",
+    "received": 1796922120.371325,
+    "release_date": "2026-12-10",
+    "retrospective_read": false,
+    "sent": 1796922120.239618,
+    "sha256": "f4497e91624db447446d7013092d81d8b465333447b12cc76ad86ad0cfa7f9ae",
+    "source_kind": "Freddie Mac current release",
+    "url": "https://www.freddiemac.com/pmms",
+    "urls": [
+      "https://www.freddiemac.com/pmms"
+    ]
+  },
+  "mba": {
+    "body_path": "/Users/hyperionpett/code/kalshi-bot/data/raw/mortgage-forward-dec10/study/mortgage-week-sources/2026-12-09/mba/bodies/0e0b6ed22afb53030f31c182743b87fe50b2dd902ba284cf3533da8edba648ac.gz",
+    "current": "7.35",
+    "evidence": "MBA 30-Year Mortgage Rate | 2026-12-09 | survey ended 2026-12-04 | actual 7.35% | previous 7.28%",
+    "previous": "7.28",
+    "provenance": {
+      "clock_basis": "local completion of public GET",
+      "date_basis": "target source release date on page or release-day vintage",
+      "final_url": "https://tradingeconomics.com/united-states/mortgage-rate",
+      "first_print_basis": null,
+      "kind": "Trading Economics dated MBA release row",
+      "requested": "https://tradingeconomics.com/united-states/mortgage-rate"
+    },
+    "receipt_path": "/Users/hyperionpett/code/kalshi-bot/data/raw/mortgage-forward-dec10/study/mortgage-week-sources/2026-12-09/mba/requests/1796817900430498000-64338-4f7782257f.json",
+    "received": 1796817900.6238542,
+    "release_date": "2026-12-09",
+    "retrospective_read": false,
+    "sent": 1796817900.4304981,
+    "sha256": "0e0b6ed22afb53030f31c182743b87fe50b2dd902ba284cf3533da8edba648ac",
+    "source_kind": "Trading Economics dated MBA release row",
+    "url": "https://tradingeconomics.com/united-states/mortgage-rate",
+    "urls": [
+      "https://tradingeconomics.com/united-states/mortgage-rate"
+    ]
+  },
   "prior_rate": "7.21",
-  "stages": {}
+  "selection": {
+    "at": 1796828400.0,
+    "board_size": 20,
+    "fee_info": {
+      "KX30YMORTW": {
+        "changes": [],
+        "fee_multiplier": 1,
+        "fee_type": "quadratic"
+      },
+      "overrides": []
+    },
+    "market": {
+      "can_close_early": true,
+      "close_time": "2026-12-10T16:59:00Z",
+      "created_time": "2026-12-04T15:14:52.690879Z",
+      "early_close_condition": "This market will close and expire early if the economic data is released.",
+      "event_ticker": "KX30YMORTW-26DEC10",
+      "exchange_index": 0,
+      "expected_expiration_time": "2026-12-17T17:00:00Z",
+      "expiration_value": "",
+      "floor_strike": 7.21,
+      "last_price_dollars": "0.7100",
+      "latest_expiration_time": "2027-03-10T15:00:00Z",
+      "market_type": "binary",
+      "no_ask_dollars": "0.4300",
+      "no_bid_dollars": "0.2500",
+      "no_sub_title": "Above 7.21%",
+      "notional_value_dollars": "1.0000",
+      "occurrence_datetime": "2026-12-10T17:00:00Z",
+      "open_interest_fp": "350.35",
+      "open_time": "2026-12-04T15:30:00Z",
+      "previous_price_dollars": "0.5700",
+      "previous_yes_ask_dollars": "0.6600",
+      "previous_yes_bid_dollars": "0.5600",
+      "price_level_structure": "linear_cent",
+      "price_ranges": [
+        {
+          "end": "1.0000",
+          "start": "0.0000",
+          "step": "0.0100"
+        }
+      ],
+      "result": "",
+      "rules_primary": "If the average U.S. 30-year fixed-rate mortgage rate for Dec 10, 2026 is above 7.21%, then the market resolves to Yes.",
+      "rules_secondary": "The Underlying is the 30-Year Fixed-Rate Mortgage national average published by Freddie Mac in its Primary Mortgage Market Survey (PMMS) for Dec 10, 2026.\n\nFor a standard Thursday publication, the weekly measurement period runs from 12:00 a.m. ET on the preceding Thursday through 11:59 p.m. ET on Wednesday. The resulting national average is published Thursday at 12:00 p.m. ET. This market will use Freddie Mac's first published PMMS value for the specified week. Subsequent corrections or revisions made after expiration will not affect resolution.",
+      "settlement_bounds_type": "default",
+      "settlement_timer_seconds": 1800,
+      "status": "active",
+      "strike_type": "greater",
+      "ticker": "KX30YMORTW-26DEC10-T7.21",
+      "title": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 10, 2026 be above 7.21%?",
+      "updated_time": "2026-12-04T15:30:01.284744Z",
+      "volume_24h_fp": "374.61",
+      "volume_fp": "620.91",
+      "yes_ask_dollars": "0.7500",
+      "yes_ask_size_fp": "1.00",
+      "yes_bid_dollars": "0.5700",
+      "yes_bid_size_fp": "1.00",
+      "yes_sub_title": "Above 7.21%"
+    },
+    "prior_rate": "7.21",
+    "received": 1796828103.046292,
+    "refs": [
+      {
+        "body_file": "bodies/2079e86f768c027425bd691f6070c282fe308d1ad36d050dfa82a8b9994c1206.gz",
+        "body_sha256": "2079e86f768c027425bd691f6070c282fe308d1ad36d050dfa82a8b9994c1206",
+        "elapsed_seconds": 0.11794162495061755,
+        "error": null,
+        "http_age": null,
+        "http_date": "Wed, 09 Dec 2026 14:55:00 GMT",
+        "http_status": 200,
+        "method": "GET",
+        "params": {
+          "event_ticker": "KX30YMORTW-26DEC10",
+          "limit": 1000
+        },
+        "path": "/markets",
+        "quality": "ok",
+        "receipt_file": "requests/selection/1796828100352642-c8e25032fa6a6aa8c58eecec0b9359bba8004a2b9074a577b3f2a36a60c0f14e.json",
+        "receipt_sha256": "c8e25032fa6a6aa8c58eecec0b9359bba8004a2b9074a577b3f2a36a60c0f14e",
+        "received": 1796828100.4705842,
+        "sent": 1796828100.352642,
+        "stage": "selection",
+        "url": "https://external-api.kalshi.com/trade-api/v2/markets?event_ticker=KX30YMORTW-26DEC10&limit=1000"
+      },
+      {
+        "body_file": "bodies/02c07d08fc24cd33383e250c3dff03625480b1fc91ae65ea778b9dcfa08fa02a.gz",
+        "body_sha256": "02c07d08fc24cd33383e250c3dff03625480b1fc91ae65ea778b9dcfa08fa02a",
+        "elapsed_seconds": 0.09853983321227133,
+        "error": null,
+        "http_age": null,
+        "http_date": "Wed, 09 Dec 2026 14:55:01 GMT",
+        "http_status": 200,
+        "method": "GET",
+        "params": {},
+        "path": "/series/KX30YMORTW",
+        "quality": "ok",
+        "receipt_file": "requests/selection/1796828101200926-4a58fbe2feb610847091abe9f9a3e72e8ff24d38fc3d83780b43d878ec82938f.json",
+        "receipt_sha256": "4a58fbe2feb610847091abe9f9a3e72e8ff24d38fc3d83780b43d878ec82938f",
+        "received": 1796828101.299467,
+        "sent": 1796828101.200926,
+        "stage": "selection",
+        "url": "https://external-api.kalshi.com/trade-api/v2/series/KX30YMORTW"
+      },
+      {
+        "body_file": "bodies/6780c8eb7edbb5e1ca3b15166f17cef054befacb2cc8f4bc479c54074a9a2c18.gz",
+        "body_sha256": "6780c8eb7edbb5e1ca3b15166f17cef054befacb2cc8f4bc479c54074a9a2c18",
+        "elapsed_seconds": 0.08703516679815948,
+        "error": null,
+        "http_age": null,
+        "http_date": "Wed, 09 Dec 2026 14:55:02 GMT",
+        "http_status": 200,
+        "method": "GET",
+        "params": {
+          "series_ticker": "KX30YMORTW",
+          "show_historical": "true"
+        },
+        "path": "/series/fee_changes",
+        "quality": "ok",
+        "receipt_file": "requests/selection/1796828102039113-7610d5b89e1a233f83f5d6fa8dc9f794843c2d0f4de7f5b1a898468579e49c0a.json",
+        "receipt_sha256": "7610d5b89e1a233f83f5d6fa8dc9f794843c2d0f4de7f5b1a898468579e49c0a",
+        "received": 1796828102.1261492,
+        "sent": 1796828102.039113,
+        "stage": "selection",
+        "url": "https://external-api.kalshi.com/trade-api/v2/series/fee_changes?series_ticker=KX30YMORTW&show_historical=true"
+      },
+      {
+        "body_file": "bodies/4d755a11d76cd85bec7a4758a2d226815fd2a935a5563dbafae35ee9d373da45.gz",
+        "body_sha256": "4d755a11d76cd85bec7a4758a2d226815fd2a935a5563dbafae35ee9d373da45",
+        "elapsed_seconds": 0.16293537500314415,
+        "error": null,
+        "http_age": null,
+        "http_date": "Wed, 09 Dec 2026 14:55:03 GMT",
+        "http_status": 200,
+        "method": "GET",
+        "params": {
+          "event_ticker": "KX30YMORTW-26DEC10",
+          "limit": 1000
+        },
+        "path": "/events/fee_changes",
+        "quality": "ok",
+        "receipt_file": "requests/selection/1796828102883355-ad38b3b63a0b60b3c365ea5f16a9730f6abdc5d8c7b55a230013dc53ee60f2b2.json",
+        "receipt_sha256": "ad38b3b63a0b60b3c365ea5f16a9730f6abdc5d8c7b55a230013dc53ee60f2b2",
+        "received": 1796828103.046292,
+        "sent": 1796828102.8833559,
+        "stage": "selection",
+        "url": "https://external-api.kalshi.com/trade-api/v2/events/fee_changes?event_ticker=KX30YMORTW-26DEC10&limit=1000"
+      }
+    ],
+    "selected_at": 1796828103.050263,
+    "sent": 1796828100.352642,
+    "stage_file": "stages/selection/0fc4dc04bd7b4487cbdbefa89ea601ffe2bad4d4b849d0076c060fce77a5950c.json",
+    "strike": "7.21"
+  },
+  "settled_market": {
+    "can_close_early": true,
+    "close_time": "2026-12-10T16:59:00Z",
+    "created_time": "2026-12-04T15:14:52.690879Z",
+    "early_close_condition": "This market will close and expire early if the economic data is released.",
+    "event_ticker": "KX30YMORTW-26DEC10",
+    "exchange_index": 0,
+    "expected_expiration_time": "2026-12-17T17:00:00Z",
+    "expiration_value": "7.23",
+    "floor_strike": 7.21,
+    "last_price_dollars": "0.7200",
+    "latest_expiration_time": "2027-03-10T15:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "1.0000",
+    "no_bid_dollars": "0.0000",
+    "no_sub_title": "Above 7.21%",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-10T17:00:00Z",
+    "open_interest_fp": "450.28",
+    "open_time": "2026-12-04T15:30:00Z",
+    "previous_price_dollars": "0.7100",
+    "previous_yes_ask_dollars": "0.8000",
+    "previous_yes_bid_dollars": "0.5600",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "yes",
+    "rules_primary": "If the average U.S. 30-year fixed-rate mortgage rate for Dec 10, 2026 is above 7.21%, then the market resolves to Yes.",
+    "rules_secondary": "The Underlying is the 30-Year Fixed-Rate Mortgage national average published by Freddie Mac in its Primary Mortgage Market Survey (PMMS) for Dec 10, 2026.\n\nFor a standard Thursday publication, the weekly measurement period runs from 12:00 a.m. ET on the preceding Thursday through 11:59 p.m. ET on Wednesday. The resulting national average is published Thursday at 12:00 p.m. ET. This market will use Freddie Mac's first published PMMS value for the specified week. Subsequent corrections or revisions made after expiration will not affect resolution.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 1800,
+    "settlement_ts": "2026-12-10T17:39:06.030473Z",
+    "settlement_value_dollars": "1.0000",
+    "status": "finalized",
+    "strike_type": "greater",
+    "ticker": "KX30YMORTW-26DEC10-T7.21",
+    "title": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 10, 2026 be above 7.21%?",
+    "updated_time": "2026-12-10T17:39:06.317055Z",
+    "volume_24h_fp": "127.81",
+    "volume_fp": "748.72",
+    "yes_ask_dollars": "1.0000",
+    "yes_ask_size_fp": "0.00",
+    "yes_bid_dollars": "0.0000",
+    "yes_bid_size_fp": "0.00",
+    "yes_sub_title": "Above 7.21%"
+  },
+  "settlement_receipt": {
+    "market": {
+      "can_close_early": true,
+      "close_time": "2026-12-10T16:59:00Z",
+      "created_time": "2026-12-04T15:14:52.690879Z",
+      "early_close_condition": "This market will close and expire early if the economic data is released.",
+      "event_ticker": "KX30YMORTW-26DEC10",
+      "exchange_index": 0,
+      "expected_expiration_time": "2026-12-17T17:00:00Z",
+      "expiration_value": "7.23",
+      "floor_strike": 7.21,
+      "last_price_dollars": "0.7200",
+      "latest_expiration_time": "2027-03-10T15:00:00Z",
+      "market_type": "binary",
+      "no_ask_dollars": "1.0000",
+      "no_bid_dollars": "0.0000",
+      "no_sub_title": "Above 7.21%",
+      "notional_value_dollars": "1.0000",
+      "occurrence_datetime": "2026-12-10T17:00:00Z",
+      "open_interest_fp": "450.28",
+      "open_time": "2026-12-04T15:30:00Z",
+      "previous_price_dollars": "0.7100",
+      "previous_yes_ask_dollars": "0.8000",
+      "previous_yes_bid_dollars": "0.5600",
+      "price_level_structure": "linear_cent",
+      "price_ranges": [
+        {
+          "end": "1.0000",
+          "start": "0.0000",
+          "step": "0.0100"
+        }
+      ],
+      "result": "yes",
+      "rules_primary": "If the average U.S. 30-year fixed-rate mortgage rate for Dec 10, 2026 is above 7.21%, then the market resolves to Yes.",
+      "rules_secondary": "The Underlying is the 30-Year Fixed-Rate Mortgage national average published by Freddie Mac in its Primary Mortgage Market Survey (PMMS) for Dec 10, 2026.\n\nFor a standard Thursday publication, the weekly measurement period runs from 12:00 a.m. ET on the preceding Thursday through 11:59 p.m. ET on Wednesday. The resulting national average is published Thursday at 12:00 p.m. ET. This market will use Freddie Mac's first published PMMS value for the specified week. Subsequent corrections or revisions made after expiration will not affect resolution.",
+      "settlement_bounds_type": "default",
+      "settlement_timer_seconds": 1800,
+      "settlement_ts": "2026-12-10T17:39:06.030473Z",
+      "settlement_value_dollars": "1.0000",
+      "status": "finalized",
+      "strike_type": "greater",
+      "ticker": "KX30YMORTW-26DEC10-T7.21",
+      "title": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 10, 2026 be above 7.21%?",
+      "updated_time": "2026-12-10T17:39:06.317055Z",
+      "volume_24h_fp": "127.81",
+      "volume_fp": "748.72",
+      "yes_ask_dollars": "1.0000",
+      "yes_ask_size_fp": "0.00",
+      "yes_bid_dollars": "0.0000",
+      "yes_bid_size_fp": "0.00",
+      "yes_sub_title": "Above 7.21%"
+    },
+    "received": 1796924407.398921,
+    "refs": [
+      {
+        "body_file": "bodies/e44dc1c42e252a0dfecbab215d473f3889b9fbc240ae5204083ca37ea61c0480.gz",
+        "body_sha256": "e44dc1c42e252a0dfecbab215d473f3889b9fbc240ae5204083ca37ea61c0480",
+        "elapsed_seconds": 0.09665291686542332,
+        "error": null,
+        "http_age": null,
+        "http_date": "Thu, 10 Dec 2026 17:40:06 GMT",
+        "http_status": 200,
+        "method": "GET",
+        "params": {},
+        "path": "/historical/cutoff",
+        "quality": "ok",
+        "receipt_file": "requests/settlement/1796924406467567-6577220a04c537f92b6030fe5be76f32d16d08be97278cfe5bc93372f3e60f83.json",
+        "receipt_sha256": "6577220a04c537f92b6030fe5be76f32d16d08be97278cfe5bc93372f3e60f83",
+        "received": 1796924406.564218,
+        "sent": 1796924406.4675672,
+        "stage": "settlement",
+        "url": "https://external-api.kalshi.com/trade-api/v2/historical/cutoff"
+      },
+      {
+        "body_file": "bodies/2ef37d82b0689bcec784bf72ef734f60d1e20c67d9280a476360dcc6e5ce7eee.gz",
+        "body_sha256": "2ef37d82b0689bcec784bf72ef734f60d1e20c67d9280a476360dcc6e5ce7eee",
+        "elapsed_seconds": 0.08098379196599126,
+        "error": null,
+        "http_age": null,
+        "http_date": "Thu, 10 Dec 2026 17:40:07 GMT",
+        "http_status": 200,
+        "method": "GET",
+        "params": {},
+        "path": "/markets/KX30YMORTW-26DEC10-T7.21",
+        "quality": "ok",
+        "receipt_file": "requests/settlement/1796924407317937-846932b5c9122f95dc7a0da1cc90b743a984cf8caa43421b93ab6a6d1da61a3a.json",
+        "receipt_sha256": "846932b5c9122f95dc7a0da1cc90b743a984cf8caa43421b93ab6a6d1da61a3a",
+        "received": 1796924407.398921,
+        "sent": 1796924407.3179379,
+        "stage": "settlement",
+        "url": "https://external-api.kalshi.com/trade-api/v2/markets/KX30YMORTW-26DEC10-T7.21"
+      }
+    ],
+    "sent": 1796924406.4675672,
+    "stage_file": "stages/settlement/540c0983a5a059a81f9cfa4fdedb29b5f5aab674b63e3672a127e4c13821fd24.json"
+  },
+  "stages": {
+    "arrival_book": {
+      "reason": "timely response saved",
+      "status": "observed"
+    },
+    "decision_book": {
+      "reason": "timely response saved",
+      "status": "observed"
+    },
+    "freddie": {
+      "reason": "timely response saved",
+      "status": "observed"
+    },
+    "mba": {
+      "reason": "timely response saved",
+      "status": "observed"
+    },
+    "selection": {
+      "reason": "timely response saved",
+      "status": "observed"
+    },
+    "settled_market": {
+      "reason": "timely response saved",
+      "status": "observed"
+    }
+  }
 }

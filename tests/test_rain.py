@@ -371,16 +371,53 @@ def test_parse_forecast_window_and_fail_safe_logging(tmp_path, capsys):
     assert "Forecast Diagnostic" in out
     assert "HRRR <  0.254mm (dry)" in out
 
-    # 2. Forecast failure NEVER blocks live order submission
+    # 2. Forecast failure NEVER blocks live order submission (falls back to base contracts)
     tmp2 = tmp_path / "fail_fc"
     tmp2.mkdir()
     broker = FakeBroker(contracts=1, max_exposure=15.0, max_loss=10.0)
     def boom(c, ct, n):
         raise httpx.ConnectTimeout("open-meteo down")
-    t2 = rain.RainTrader(api, out=tmp2, broker=broker, clock=lambda: entry_ts + 5, forecast_fn=boom)
+    t2 = rain.RainTrader(api, out=tmp2, broker=broker, clock=lambda: entry_ts + 5, forecast_fn=boom, dry_contracts=3)
     t2.step(entry_ts + 5)
     assert len(broker.sent) == 1
+    assert broker.sent[0]["count"] == 1
     assert "forecast" not in t2.state["orders"][0]
+
+
+def test_dry_contracts_conviction_sizing_and_exposure_check(tmp_path):
+    close_ts = datetime(2026, 12, 12, 5, 0, tzinfo=timezone.utc).timestamp()
+    entry_ts = close_ts - rain.LEAD_SECONDS
+    api = FakeApi(
+        markets=[
+            make_market("KXRAIN-26DEC11-AUS", close_ts),  # dry HRRR -> 3 ct @ 60c = $1.80
+            make_market("KXRAIN-26DEC11-HOU", close_ts),  # wet HRRR -> 1 ct @ 60c = $0.60
+            make_market("KXRAIN-26DEC11-MIA", close_ts),  # dry HRRR -> 3 ct @ 60c = $1.80 (exceeds $3.00 cap!)
+        ],
+        books={
+            "KXRAIN-26DEC11-AUS": make_book(36, 40),
+            "KXRAIN-26DEC11-HOU": make_book(36, 40),
+            "KXRAIN-26DEC11-MIA": make_book(36, 40),
+        },
+    )
+    forecasts = {
+        "AUS": {"hrrr_mm": 0.0, "n_wet_025": 1, "models_mm": {"gfs_hrrr": 0.0}},
+        "HOU": {"hrrr_mm": 1.4, "n_wet_025": 5, "models_mm": {"gfs_hrrr": 1.4}},
+        "MIA": {"hrrr_mm": 0.0, "n_wet_025": 0, "models_mm": {"gfs_hrrr": 0.0}},
+    }
+    broker = FakeBroker(contracts=1, max_exposure=3.00, max_loss=10.0)
+    t = rain.RainTrader(
+        api, out=tmp_path, broker=broker, clock=lambda: entry_ts + 5,
+        forecast_fn=lambda c, ct, n: forecasts[c], dry_contracts=3,
+    )
+    t.step(entry_ts + 5)
+
+    # Sorted by ticker: AUS (3ct, $1.80) sent, HOU (1ct, $0.60 -> total $2.40) sent, MIA (3ct, $1.80 -> $4.20 > $3.00) skipped!
+    assert [(s["ticker"], s["count"]) for s in broker.sent] == [
+        ("KXRAIN-26DEC11-AUS", 3),
+        ("KXRAIN-26DEC11-HOU", 1),
+    ]
+    mia = next(o for o in t.state["orders"] if o["ticker"] == "KXRAIN-26DEC11-MIA" and o["rule"] == "rain_no")
+    assert mia["live_skip"] == "max_exposure"
 
 
 def test_queue_error_logged_without_blocking(tmp_path, capsys):

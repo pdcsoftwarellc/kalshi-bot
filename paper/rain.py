@@ -68,6 +68,7 @@ LOSS_TZ = ZoneInfo("America/Chicago")
 TERMINAL_ORDER = {"executed", "canceled", "cancelled"}
 OPEN_METEO_URL = "https://api.open-meteo.com/v1/forecast"
 FORECAST_MODELS = ("ncep_nbm_conus", "gfs_hrrr", "ecmwf_ifs025", "gem_seamless", "icon_seamless")
+HRRR_DRY_MM = 0.254            # 0.01 inches measurable threshold for HRRR dry conviction sizing
 STATIONS = {
     "ATL": (33.6407, -84.4277), "AUS": (30.1945, -97.6699), "BOS": (42.3656, -71.0096),
     "CHI": (41.7868, -87.7522), "DAL": (32.8998, -97.0403), "DC":  (38.8512, -77.0402),
@@ -139,7 +140,7 @@ def fetch_open_meteo_forecast(city, close_ts, now=None, client=None):
         resp.raise_for_status()
         payload = resp.json()
     else:
-        with httpx.Client(timeout=8.0) as c:
+        with httpx.Client(timeout=5.0) as c:
             resp = c.get(OPEN_METEO_URL, params=params)
             resp.raise_for_status()
             payload = resp.json()
@@ -223,12 +224,13 @@ def strict_through(trades, side, limit, after, until):
 
 
 class RainTrader:
-    def __init__(self, api, out=OUT, broker=None, clock=time.time, forecast_fn=fetch_open_meteo_forecast):
+    def __init__(self, api, out=OUT, broker=None, clock=time.time, forecast_fn=fetch_open_meteo_forecast, dry_contracts=None):
         self.api = api
         self.out = Path(out)
         self.broker = broker
         self.clock = clock
         self.forecast_fn = forecast_fn
+        self.dry_contracts = dry_contracts
         self.out.mkdir(parents=True, exist_ok=True)
         self.file = self.out / FILE
         if self.file.exists():
@@ -314,6 +316,16 @@ class RainTrader:
                 loss += max(0.0, -float(live["pnl"]))
         return loss
 
+    def live_count(self, o):
+        if not self.broker:
+            return 0
+        base = self.broker.contracts
+        if self.dry_contracts is not None:
+            hrrr = (o.get("forecast") or {}).get("hrrr_mm")
+            if hrrr is not None and hrrr < HRRR_DRY_MM:
+                return self.dry_contracts
+        return base
+
     def can_send_live(self, o, now):
         if not self.broker:
             return False, "paper"
@@ -321,7 +333,7 @@ class RainTrader:
             return False, "not_live_eligible"
         if (self.out / "STOP").exists():
             return False, "stop_file"
-        count = self.broker.contracts
+        count = self.live_count(o)
         if count <= 0:
             return False, "zero_size"
         reserve = count * o["price"] / 100.0
@@ -345,7 +357,7 @@ class RainTrader:
             if self.broker and o["rule"] == "rain_no" and o["tier"] == "validated":
                 o["live_skip"] = reason
             return
-        count = self.broker.contracts
+        count = self.live_count(o)
         cid = f"rain-{o['ticker'].lower()}-{uuid.uuid4().hex[:8]}"
         try:
             resp = self.broker.buy(o["ticker"], "no", o["price"], count, rest=True, post_only=True, client_order_id=cid)
@@ -444,12 +456,12 @@ class RainTrader:
                 taker_ask=q["yes_ask"],
                 taker_fee=taker_fee_cents(q["yes_ask"]),
             )
-            self.state["orders"].extend((no_order, yes_ctrl))
-            self.send_live(no_order, now)
             fc = self.safe_forecast(city, close_ts, now)
             if fc is not None:
                 no_order["forecast"] = fc
                 yes_ctrl["forecast"] = fc
+            self.state["orders"].extend((no_order, yes_ctrl))
+            self.send_live(no_order, now)
             fc_tag = (f" | hrrr={fc['hrrr_mm']:.2f}mm wet={fc['n_wet_025']}/{len(fc['models_mm'])}"
                       if fc and fc.get("hrrr_mm") is not None else "")
             print(f"{datetime.now(timezone.utc):%H:%M:%S} ORDER {ticker} ({tier}) "
@@ -639,6 +651,7 @@ def main():
     parser.add_argument("--dir", default=str(OUT), help="where rain.json is kept")
     parser.add_argument("--live", action="store_true", help="place real post-only NO orders on validated KXRAIN cities")
     parser.add_argument("--contracts", type=int, default=1, help="contracts per live order")
+    parser.add_argument("--dry-contracts", type=int, default=None, help="override live contracts when HRRR < 0.254mm (dry)")
     parser.add_argument("--max-exposure", type=float, default=15, help="max unsettled live dollars")
     parser.add_argument("--max-loss", type=float, default=10, help="daily settled live loss stop (US Central)")
     args = parser.parse_args()
@@ -659,12 +672,13 @@ def main():
         broker = None
         if args.live:
             broker = Broker(args.contracts, args.max_exposure, args.max_loss, ("rain_no",))
+            dry_tag = f" (dry HRRR: {args.dry_contracts} ct)" if args.dry_contracts is not None else ""
             print(f"LIVE (rain_no, 15 validated cities): real post-only NO bids on production, "
-                  f"balance ${broker.balance():.2f}; {args.contracts} ct/city, max ${args.max_exposure:.0f} unsettled, "
+                  f"balance ${broker.balance():.2f}; {args.contracts} ct/city{dry_tag}, max ${args.max_exposure:.0f} unsettled, "
                   f"stop after ${args.max_loss:.0f} daily loss", flush=True)
         else:
             print("PAPER (rain_no + rain_yes_control, 15 validated + shadow cities): simulated strict trade-through fills", flush=True)
-        trader = RainTrader(Api(), args.dir, broker)
+        trader = RainTrader(Api(), args.dir, broker, dry_contracts=args.dry_contracts)
         stop = time.time() + args.hours * 3600
         passes = 0
         while time.time() < stop:
